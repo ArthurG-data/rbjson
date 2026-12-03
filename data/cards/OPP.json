@@ -2450,6 +2450,8 @@
           "collectorNumber": 17,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/689178_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -3033,6 +3035,28 @@
           },
           "tcgplayer": {
             "name": "Akali, Brash (Champion)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "OPP-RAD015.top-8",
+          "uuid": "22f5081f-7269-51aa-a850-07b388219b74",
+          "collectorNumber": 15,
+          "variant": "top-8",
+          "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735907_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              735907
+            ]
+          },
+          "tcgplayer": {
+            "name": "Akali, Brash (Top 8)",
             "match": "minted"
           },
           "finishes": [
@@ -4028,6 +4052,8 @@
           "collectorNumber": 51,
           "variant": "champion",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/685263_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -4897,6 +4923,8 @@
           "collectorNumber": 185,
           "variant": "metal-best-of",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/684755_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -4918,6 +4946,8 @@
           "collectorNumber": 185,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/689184_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -5133,6 +5163,8 @@
           "collectorNumber": 195,
           "variant": "metal-best-of",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/684986_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -5154,6 +5186,8 @@
           "collectorNumber": 195,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/689187_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -5190,6 +5224,8 @@
           "collectorNumber": 197,
           "variant": "metal-best-of",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/684753_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -5211,6 +5247,8 @@
           "collectorNumber": 197,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/689183_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -5247,6 +5285,8 @@
           "collectorNumber": 199,
           "variant": "metal-best-of",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/684756_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -5268,6 +5308,8 @@
           "collectorNumber": 199,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/689185_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -5426,6 +5468,8 @@
           "collectorNumber": 205,
           "variant": "metal-best-of",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/684973_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -5447,6 +5491,8 @@
           "collectorNumber": 205,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/689186_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -6593,6 +6639,8 @@
           "collectorNumber": 185,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/696697_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -6853,6 +6901,8 @@
           "collectorNumber": 199,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/696693_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -6927,6 +6977,8 @@
           "collectorNumber": 203,
           "variant": "metal-prize-wall",
           "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/696696_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -8379,8 +8431,7 @@
           },
           "finishes": [
             "nonfoil"
-          ],
-          "finishesInferred": true
+          ]
         }
       ]
     },
