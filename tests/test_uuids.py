@@ -261,4 +261,182 @@ def test_history_refuses_an_oracle_id_that_changed():
 
 def test_a_registry_from_before_oracles_reads_with_none():
     old = {k: {"keys": {}, "bridges": {}} for k in ("cards", "printings", "products")}
-    assert uuids.parse(json.dumps(old))["oracles"] == {"keys": {}, "bridges": {}}
+    assert uuids.parse(json.dumps(old))["oracles"] == {"keys": {}, "bridges": {}, "successors": {}}
+
+
+def test_a_registry_from_before_sets_and_successors_reads_with_none():
+    old = {k: {"keys": {"id:X": "u"}, "bridges": {}} for k in ("cards", "printings", "products", "oracles")}
+    registry = uuids.parse(json.dumps(old))
+    assert registry["sets"] == {"keys": {}, "bridges": {}, "successors": {}}
+    assert registry["cards"]["successors"] == {} and registry["cards"]["keys"] == {"id:X": "u"}
+    assert uuids.KINDS[-1] == "sets"
+
+
+# sets
+
+def _sets(*pairs):
+    """[set, ...] from (code, [TCGplayer group ids]) pairs."""
+    return [{"id": code, "type": "booster", "releases": [{"language": "en", "name": code, "source": "https://x"}],
+             **({"tcgplayerGroupIds": groups} if groups else {})} for code, groups in pairs]
+
+
+def _set_uuids(sets, registry):
+    uuids.assign_sets(sets, registry)
+    return {s["id"]: s["uuid"] for s in sets}
+
+
+def test_a_set_first_seen_gets_uuid5_of_sets_and_its_code_right_after_its_id():
+    sets = _sets(("OGN", [24344]))
+    assert _set_uuids(sets, uuids.empty()) == {"OGN": str(uuid.uuid5(uuids.NAMESPACE, "sets:OGN"))}
+    assert list(sets[0])[:3] == ["id", "uuid", "type"]
+
+
+def test_a_set_keeps_its_uuid_whatever_its_groups_and_a_second_run_changes_nothing():
+    registry = uuids.empty()
+    u = _set_uuids(_sets(("OGN", [1])), registry)["OGN"]
+    before = copy.deepcopy(registry)
+    assert _set_uuids(_sets(("OGN", [1, 2])), registry) == {"OGN": u}
+    sets = _sets(("OGN", [1, 2]))
+    _set_uuids(sets, registry)
+    again = copy.deepcopy((sets, registry))
+    _set_uuids(sets, registry)
+    assert (sets, registry) == again
+    assert registry["sets"]["keys"] == before["sets"]["keys"]
+
+
+def test_a_set_recoded_with_its_tcgplayer_group_keeps_its_uuid():
+    registry = uuids.empty()
+    u = _set_uuids(_sets(("OGN", [5])), registry)["OGN"]
+    assert _set_uuids(_sets(("OGX", [5])), registry) == {"OGX": u}
+
+
+def test_a_new_set_does_not_take_the_uuid_of_a_set_still_in_the_data():
+    registry = uuids.empty()
+    both = _set_uuids(_sets(("OGN", [5])), registry)
+    after = _set_uuids(_sets(("OGN", [5]), ("OGX", [5])), registry)
+    assert after["OGN"] == both["OGN"] != after["OGX"]
+
+
+def test_errors_names_a_set_with_no_uuid_a_wrong_one_and_a_shared_one():
+    registry = uuids.empty()
+    sets = _sets(("OGN", []), ("OGS", []), ("SFD", []))
+    _set_uuids(sets, registry)
+    assert uuids.errors({}, {}, registry, sets) == []
+    del sets[0]["uuid"]
+    sets[1]["uuid"] = sets[2]["uuid"] = str(uuid.uuid4())
+    found = uuids.errors({}, {}, registry, sets)
+    assert any(e.startswith("set OGN has no uuid") for e in found)
+    assert any(e.startswith("set OGS: uuid") for e in found)
+    assert any(e.endswith("is on 2 records") for e in found)
+
+
+def test_history_refuses_a_set_uuid_that_changed_or_was_dropped_and_a_registry_without_sets_reads_as_none():
+    before = uuids.empty()
+    _set_uuids(_sets(("OGN", []), ("OGS", [])), before)
+    after = copy.deepcopy(before)
+    after["sets"]["keys"]["id:OGN"] = str(uuid.uuid4())
+    del after["sets"]["keys"]["id:OGS"]
+    assert [e.split(":")[0] for e in uuids.history_errors(before, after)] == ["set id", "set id"]
+    old = {k: {"keys": {}, "bridges": {}} for k in ("cards", "printings", "products", "oracles")}
+    assert uuids.history_errors(uuids.parse(json.dumps(old)), after) == []
+
+
+# successors
+
+def _successors(registry, kind):
+    return registry[kind]["successors"]
+
+
+def test_an_oracle_merge_records_the_oracle_it_joined_as_the_successor_of_the_one_that_left():
+    registry = uuids.empty()
+    before = _oracles(_deck(_card("OGN-001", "Alpha"), _card("OGN-002", "Alphq")), registry)
+    # Riot fixes the typo: OGN-002 is now Alpha, and joins OGN-001's oracle
+    after = _oracles(_deck(_card("OGN-001", "Alpha"), _card("OGN-002", "Alpha")), registry)
+    assert after["OGN-002"] == after["OGN-001"] == before["OGN-001"]
+    assert _successors(registry, "oracles") == {before["OGN-002"]: [before["OGN-001"]]}
+
+
+def test_a_card_merge_records_the_card_the_printings_moved_to():
+    registry = uuids.empty()
+    first = _files(("OGN-001", [_printing("OGN-001")]), ("OGN-002", [_printing("OGN-002")]))
+    _run(first, registry)
+    before = _cards(first)
+    second = _files(("OGN-001", [_printing("OGN-001"), _printing("OGN-002")]))
+    _run(second, registry)
+    assert _cards(second) == {"OGN-001": before["OGN-001"]}
+    assert _successors(registry, "cards") == {before["OGN-002"]: [before["OGN-001"]]}
+    assert _successors(registry, "printings") == {}
+
+
+def test_a_minted_printing_whose_product_moves_to_a_gallery_printing_is_that_printings_predecessor():
+    registry = uuids.empty()
+    both = _run(_files(("OGN-R01", [_printing("OGN-R01"), _minted("OGN-R01.x", 7)])), registry)
+    after = _run(_files(("OGN-R01", [_printing("OGN-R01", [7])])), registry)
+    assert after == {"OGN-R01": both["OGN-R01"]}
+    assert _successors(registry, "printings") == {both["OGN-R01.x"]: [both["OGN-R01"]]}
+
+
+def test_a_successor_is_cleared_when_the_record_returns():
+    registry = uuids.empty()
+    whole = _files(("OGN-R01", [_printing("OGN-R01"), _minted("OGN-R01.x", 7)]))
+    both = _run(copy.deepcopy(whole), registry)
+    _run(_files(("OGN-R01", [_printing("OGN-R01", [7])])), registry)
+    assert _successors(registry, "printings")
+    assert _run(copy.deepcopy(whole), registry) == {"OGN-R01": both["OGN-R01"], "OGN-R01.x": both["OGN-R01.x"]}
+    assert _successors(registry, "printings") == {}
+
+
+def test_successors_merge_with_what_is_recorded_and_stay_sorted_and_a_second_run_changes_nothing():
+    registry = uuids.empty()
+    _run(_files(("OGN-001", [_printing("OGN-001"), _minted("OGN-001.x", 7), _minted("OGN-001.y", 8)])), registry)
+    registry["printings"]["successors"]["gone"] = ["zzz"]
+    files = _files(("OGN-001", [_printing("OGN-001", [7, 8])]))
+    _run(files, registry)
+    pairs = _successors(registry, "printings")
+    assert pairs["gone"] == ["zzz"] and len(pairs) == 3
+    assert [v for k, v in pairs.items() if k != "gone"] == [[files["OGN"]["cards"][0]["printings"][0]["uuid"]]] * 2
+    again = copy.deepcopy((files, registry))
+    _run(files, registry)
+    assert (files, registry) == again
+
+
+def test_a_sealed_id_that_passes_to_another_product_does_not_make_it_the_first_products_successor():
+    registry = uuids.empty()
+    _products(_sealed(("x", 100), ("x-200", 200)), registry)
+    _products(_sealed(("x", 200)), registry)
+    assert _successors(registry, "products") == {}
+
+
+def test_a_bridge_to_a_uuid_that_left_names_a_successor_when_the_key_names_the_records_own():
+    registry = uuids.empty()
+    files = _files(("OGN-001", [_printing("OGN-001", [7])]))
+    own = _run(files, registry)["OGN-001"]
+    gone = str(uuid.uuid5(uuids.NAMESPACE, "printings:gone"))
+    registry["printings"]["keys"].update({"tcgplayer:7": own, "id:gone": gone})
+    registry["printings"]["bridges"]["tcgplayer:7"] = gone
+    _run(files, registry)
+    assert _successors(registry, "printings") == {gone: [own]}
+
+
+def test_save_writes_successors_sorted_and_a_load_gives_them_back(tmp_path):
+    registry = uuids.empty()
+    registry["cards"]["successors"] = {"b": ["z", "a"], "a": ["c"]}
+    uuids.save(registry, tmp_path / "u.json")
+    text = (tmp_path / "u.json").read_text(encoding="utf-8")
+    assert text.index('"a"') < text.index('"b"')
+    assert uuids.load(tmp_path / "u.json")["cards"]["successors"] == {"a": ["c"], "b": ["a", "z"]}
+
+
+def test_a_backfill_from_an_earlier_registry_records_what_the_rule_would_have():
+    registry = uuids.empty()
+    first = _files(("OGN-001", [_printing("OGN-001")]), ("OGN-002", [_printing("OGN-002")]))
+    _run(first, registry)
+    prior = copy.deepcopy(registry)
+    second = _files(("OGN-001", [_printing("OGN-001"), _printing("OGN-002")]))
+    _run(second, registry)
+    registry["cards"]["successors"] = {}  # the registry as it was before successors were recorded
+    uuids.backfill_successors(registry, prior, [], second, {})
+    assert _successors(registry, "cards") == {_cards(first)["OGN-002"]: [_cards(second)["OGN-001"]]}
+    again = copy.deepcopy(registry)
+    uuids.backfill_successors(registry, prior, [], second, {})
+    assert registry == again

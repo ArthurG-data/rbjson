@@ -21,25 +21,66 @@ written for one needs little change for another.
 
 ## Using the data
 
-Each tagged release attaches four files to a GitHub release, each with its JSON schema beside it
-(`AllSets.schema.json`, ...):
+Each tagged release attaches the record files and the UUID registry to a GitHub release:
 
 ```
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllSets.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllCards.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllPrintings.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllProducts.json
+https://github.com/ArthurG-data/rbjson/releases/latest/download/Uuids.json
+https://github.com/ArthurG-data/rbjson/releases/latest/download/AllUuids.json
 ```
 
-Every file is `{"meta": {"version": "0.4.0", "date": "2026-11-04"}, "data": {...}}`, where `date` is the day the data last changed. All four come from one
-build, so a reader that downloads them separately can check that the versions agree.
+Every file is `{"meta": {"version": "0.7.0", "date": "2026-12-03", "contractVersion": 2}, "data": {...}}`, with no
+other top-level key. `meta.version` is the release version without its `v`. `meta.date` is the day, in UTC, of the
+last commit that changed `sets/` or `data/`, so a release that changes only code keeps the date before it and
+building the same commit twice gives the same bytes. `meta.contractVersion` is `2` in the four record files: they
+follow version 2 of the contract the four datasets share (opjson, pkmjson, ygjson and rbjson). `Uuids.json` has
+`uuidsVersion` in its place, and `AllUuids.json` keeps the `version` and `date` it always had. All the files come
+from one build, so a reader that downloads them separately can check that the versions agree. In the four record
+files every record has an `id` equal to its key.
 
 | File | Keyed by | Holds |
 |---|---|---|
-| `AllSets.json` | set code (`OGN`) | type, set size, parent set, TCGplayer group ids (`tcgplayerGroupIds`), Cardmarket expansion ids (`cardmarketExpansionIds`), and per release (`en`, and `ko` for Origins and Proving Grounds) the name, date, source page and key art |
-| `AllCards.json` | card number (`OGN-119`) | the facts every printing of the card shares, its name and subtitle in each language it has printings in, its set, its `oracleId`, and the ids of its printings |
-| `AllPrintings.json` | printing id (`OGN-119a`, `OGN-119a~ko`) | set, card number, language, collector number, suffix, rarity, image link, artists, finishes, gallery, TCGplayer and Cardmarket (`cardmarketProductIds`) identifiers |
-| `AllProducts.json` | product id (`origins-booster-display`) | the sealed products: set, category, name, release date, TCGplayer product id, and what the product holds |
+| `AllSets.json` | set code (`OGN`) | the set's `id` and `uuid`, type, set size, parent set, TCGplayer group ids (`tcgplayerGroupIds`), Cardmarket expansion ids (`cardmarketExpansionIds`), and per release (`en`, and `ko` for Origins and Proving Grounds) the name, date, source page and key art |
+| `AllCards.json` | card number (`OGN-119`) | the card number again as `id`, the card's `uuid` and `oracleId`, the facts every printing of the card shares, its name and subtitle in each language it has printings in, its set, and the ids of its printings |
+| `AllPrintings.json` | printing id (`OGN-119a`, `OGN-119a~ko`) | the printing's `id`, `uuid` and `oracleId` (its card's), set, card number, language, collector number, suffix, rarity, image link, artists, finishes, gallery, TCGplayer and Cardmarket (`cardmarketProductIds`) identifiers |
+| `AllProducts.json` | product id (`origins-booster-display`) | the sealed products: `id`, `uuid`, set, category, name, release date, TCGplayer product id, and what the product holds |
+| `Uuids.json` | kind, then UUID | every UUID rbjson has given, live or retired, with the id of its record, the ids it had before and what replaced it (see [UUIDs](#uuids)) |
+| `AllUuids.json` | kind, then `keys` and `bridges` | the registry as rbjson published it before `Uuids.json`: every identity key and the other keys that lead to a UUID. It stays as it is until the readers that use it have moved |
+
+The release also attaches:
+
+| File | Holds |
+|---|---|
+| `AllSets.schema.json`, `AllCards.schema.json`, `AllPrintings.schema.json`, `AllProducts.schema.json` | the JSON Schema the build checked each record file against. Every field is declared |
+| `AllUuids.schema.json` | the schema of `AllUuids.json` |
+| `dataset_release.schema.json`, `dataset_uuids.schema.json` | unchanged copies of the two schemas opjson, rbjson, ygjson and pkmjson share (`schema/release/`). The four record schemas extend `dataset_release.schema.json`, and `Uuids.json` is checked against `dataset_uuids.schema.json` |
+| `<file>.gz`, for each JSON file | a gzip copy, with no time or file name in its header |
+| `SHA256SUMS` | the SHA-256 of every other file: `sha256sum -c SHA256SUMS` checks a download |
+
+The record schemas have no `$id` and refer to `dataset_release.schema.json` by its file name. To check a download in
+Python, register the two shared copies under their file names:
+
+```python
+import json
+from jsonschema import Draft202012Validator
+from referencing import Registry, Resource
+
+def load(name):
+    with open(name, encoding="utf-8") as f:
+        return json.load(f)
+
+registry = Registry().with_resources((name, Resource.from_contents(load(name)))
+                                     for name in ("dataset_release.schema.json", "dataset_uuids.schema.json"))
+Draft202012Validator(load("AllPrintings.schema.json"), registry=registry).validate(load("AllPrintings.json"))
+Draft202012Validator(load("dataset_uuids.schema.json"), registry=registry).validate(load("Uuids.json"))
+```
+
+The files, the wrapper and the record ids follow version 2 of the contract; `Uuids.json` follows version 1 of the
+registry format. The contract is `docs/architecture/DATASET_UUID_CONTRACT.md` in
+[AutoMana](https://github.com/ArthurG-data/AutoMana).
 
 The files are also what the repository's `data/` folder holds, flattened: a reader that wants the cards of one
 set can read `data/cards/<set>.json` straight from a checkout instead.
@@ -93,8 +134,9 @@ not yet link a reprint to the card it reprints.
 
 ### UUIDs
 
-Every card, printing and sealed product also carries a `uuid`, the key a catalogue should store. A UUID belongs to
-what a record is, which is not always its id. A gallery printing is its printed code and a card its number, but a
+Every set, card, printing and sealed product also carries a `uuid`, the key a catalogue should store. A UUID belongs
+to what a record is, which is not always its id. A gallery printing is its printed code, a card its number and a set
+its code, but a
 printing made from TCGplayer's catalogue and a sealed product are a TCGplayer product. Their ids
 (`OPP-OGN269.metal-best-of`, `origins-booster-display`) are built from product names TCGplayer may change, and a
 sealed id can pass to another product when the one holding it is delisted. So each record has an identity key:
@@ -104,20 +146,28 @@ sealed id can pass to another product when the one holding it is delisted. So ea
 | gallery printing | `id:<printing id>` |
 | printing made from TCGplayer, sealed product | `tcgplayer:<lowest TCGplayer product id>` |
 | card | `id:<number>` |
+| set | `id:<code>` |
 | oracle (a card and its reprints, see below) | `name:<name>\|<subtitle>`, both folded |
 
-`data/uuids.json` maps every identity key ever seen to its UUID, and the importers stamp it on what they write:
+`data/uuids.json` maps every identity key ever seen to its UUID, and the importers stamp it on the cards, printings
+and sealed products they write. `tools/uuids.py` runs after them and stamps the sets, which are kept by hand:
 
 - A key seen for the first time gets `uuid5(NAMESPACE, "<kind>:<id>")`, where `NAMESPACE` is
-  `uuid5(NAMESPACE_URL, "https://github.com/ArthurG-data/rbjson")` and the kind is `cards`, `printings` or
-  `products` (`oracle` for an oracle). A rebuild from nothing gives every record the UUID it had.
+  `uuid5(NAMESPACE_URL, "https://github.com/ArthurG-data/rbjson")` and the kind is `cards`, `printings`, `products`
+  or `sets` (`oracle` for an oracle). A rebuild from nothing gives every record the UUID it had.
 - A known key keeps its UUID, however often the importers run and whatever id the record has now. Two promo
   printings whose names TCGplayer swaps keep their own UUIDs.
 - A record with a new key that replaces one that left takes its UUID. The records' other ids, their TCGplayer
   products and, for a card, its printings' UUIDs say what each was on (`bridges`). So a rune TCGplayer sold
   before the gallery listed it keeps its UUID when the gallery starts listing it, a card renumbered with its
-  printings keeps its UUID, and a sealed product relisted under its old name gets its old UUID.
+  printings keeps its UUID, a sealed product relisted under its old name gets its old UUID, and a set recoded
+  with its TCGplayer groups keeps its UUID.
 - A record that leaves keeps its key, so it gets its UUID back if it returns.
+- A record that answers to a key an earlier UUID was on, and is not that UUID, is the earlier one's successor, and
+  `data/uuids.json` records it under `successors` (`{retired UUID: [UUIDs]}`, per kind) when no live record holds the
+  earlier UUID. Two oracles that join (a typo fixed in a card's name), a card that takes another card's printings
+  and a minted printing whose TCGplayer product now sits on a gallery printing each leave one. A UUID that comes
+  back to a live record loses its entry.
 
 A key never changes UUID and is never dropped. `tools/validate.py --since <git ref>` checks that against an
 earlier `data/uuids.json`, and CI runs it against the branch a PR targets and against where a branch was before
@@ -132,6 +182,32 @@ typo in a card's name or subtitle, the card and its reprints keep their `oracleI
 refuses an `oracleId` that changed. `validate.py` refuses two cards of one `oracleId` that
 state different types, domains, costs or might. Tags are not compared: a reprint can print other tags than its
 first printing (Vayne, Hunter gains SENTINEL in Spiritforged).
+
+A printing carries its card's `oracleId` as well as its own `uuid`, so a reader that wants a printing's oracle does
+not have to go through the card. A card carries its number as `id`, like every other record.
+
+#### Resolving a UUID or an old id
+
+`Uuids.json` lists the UUIDs of each kind (`printings`, `oracles`, `sets`, `products`, and rbjson's own `cards`):
+
+```json
+{"meta": {"version": "0.7.0", "date": "2026-12-03", "uuidsVersion": 1},
+ "data": {"printings": {"<uuid>": {"id": "UNL-R01c", "oracleId": "<uuid>", "aliases": ["OPP-R01c"]},
+                        "<uuid>": {"status": "retired", "successors": [], "id": "..."}},
+          "oracles": {"<uuid>": {"id": "ahri|inquisitive"}},
+          "sets": {"<uuid>": {"id": "OGN"}},
+          "products": {"<uuid>": {"id": "origins-booster-display"}}}}
+```
+
+A live entry has the `id` of its record in the matching file (an oracle has no record, so its `id` is its key in
+`data/uuids.json` without the `name:`), and a printing its `oracleId`. To resolve a UUID, look it up in its kind. If
+the entry has `"status": "retired"`, no record holds it any more: follow `successors` to the UUIDs that replaced it
+(each is in the same kind, and may itself be retired), or stop at an empty list. A retired entry keeps its last `id`
+and, for a printing, its `oracleId` when rbjson still knows them. To resolve an id you stored, search the `id` and
+`aliases` of the kind: `aliases` lists the ids a record had before (`OPP-R01c` is now `UNL-R01c`), and no id is on
+two entries of a kind. A UUID is in one kind only. A reader ignores a kind it does not know. `build.py` and
+`validate.py` check that every live record is in `Uuids.json` once, live, with its `id`, so a record without an
+entry stops a release.
 
 ## Cards and printings
 
@@ -377,7 +453,7 @@ the gallery import stays as the cross-check.
 
 ## Layout
 
-- `sets/sets.json` lists every set, with its type, set size, parent and releases (with their key art). Hand-kept.
+- `sets/sets.json` lists every set, with its UUID, type, set size, parent and releases (with their key art). Hand-kept, and `tools/uuids.py` writes the UUIDs.
 - `data/cards/<set>.json` holds the cards of one set, each with every printing of it. Written by the importer.
 - `review/gallery.json` lists the variants whose gallery entry disagrees with their base. Written by the importer.
 - `review/gallery-tags.json` lists the cards of one name and subtitle whose tags differ. Written by the same importer.
@@ -388,25 +464,31 @@ the gallery import stays as the cross-check.
 - `review/sealed.json` lists the sealed products of groups that are not a set. Written by the same importer.
 - `data/tcgplayer_finishes.json` records every finish TCGplayer has priced each product in, across runs.
 - `data/tcgplayer_images.json` records the TCGplayer products whose image TCGplayer's CDN serves.
-- `data/uuids.json` maps the identity key of every card, printing, sealed product and oracle ever seen to its UUID (see
-  [UUIDs](#uuids)). Written by the importers and `tools/uuids.py`; never edited by hand.
+- `data/uuids.json` maps the identity key of every set, card, printing, sealed product and oracle ever seen to its UUID,
+  and records what replaced each UUID that left (see [UUIDs](#uuids)). Written by the importers and `tools/uuids.py`;
+  never edited by hand.
 - `schema/sets.schema.json`, `schema/cards.schema.json` and `schema/sealed.schema.json` define the file shapes.
-- `tools/` holds the importers (gallery, TCGCSV, sealed, Cardmarket), the validator, the build script, and the gallery, TCGCSV and Cardmarket fetchers.
+- `schema/release/` holds unchanged copies of `dataset_release.schema.json` and `dataset_uuids.schema.json`, the two
+  schemas the four datasets share. They come from AutoMana's `docs/architecture/`. `tools/release_schema.py` builds
+  the schema of each release file on them.
+- `tools/` holds the importers (gallery, TCGCSV, sealed, Cardmarket), the validator, the build script (with
+  `release_schema.py` and `uuids_file.py`, which write the release schemas and `Uuids.json`), and the gallery,
+  TCGCSV and Cardmarket fetchers.
 - `tests/` checks the tools against a small gallery fixture and the committed data against the schemas.
 
 ## Building
 
 ```
 uv sync --group dev
-uv run python tools/refresh.py [--refresh]     # every importer below in order, readme.py, then validate.py
+uv run python tools/refresh.py [--refresh]     # every importer below in order, uuids.py, readme.py, then validate.py
 uv run python tools/readme.py [--check]        # write the README's counts and set table from the data
 uv run python tools/import_gallery.py          # rebuild data/cards from the gallery (English, then ko-kr), cached in .cache/ (--refresh to fetch again)
 uv run python tools/import_tcgcsv.py           # TCGplayer product ids and finishes, cached in .cache/tcgcsv
 uv run python tools/import_sealed.py           # sealed products, after import_tcgcsv
 uv run python tools/import_cardmarket.py       # Cardmarket product ids, cached in .cache/cardmarket
-uv run python tools/uuids.py                   # stamp UUIDs (the importers already do; this repairs a hand edit)
+uv run python tools/uuids.py                   # stamp UUIDs, the sets' too (the importers stamp the rest; this repairs a hand edit)
 uv run python tools/validate.py [--online [--images]] [--since main]
-uv run python tools/build.py --version 0.4.0   # write dist/AllSets.json, AllCards.json, AllPrintings.json, AllProducts.json
+uv run python tools/build.py --version 0.7.0   # dist/: the release files, their schemas, gzip copies, SHA256SUMS
 uv run pytest -q
 ```
 
@@ -416,16 +498,25 @@ printing or sealed product, a Cardmarket product sits on one English printing, a
 data lacks, and asks TCGCSV whether every TCGplayer product id, on a printing or a sealed product, still exists, and Cardmarket whether every Cardmarket product id is still in its singles list. `--images` also asks Riot whether
 every card image is still served, about 1,800 requests, so CI runs it only for a release tag.
 
-Every record must carry the UUID `data/uuids.json` gives its id, and the registry must list no id the data lacks.
-`--since <ref>` also checks that no id has changed or lost its UUID since that git ref.
+Every record must carry the UUID `data/uuids.json` gives its id. `--since <ref>` also checks that no id has changed
+or lost its UUID since that git ref.
 
-`build.py` refuses to write `dist/` while the data is invalid.
+`validate.py` also builds the four record files and `Uuids.json` in memory and checks them as `build.py` would: every
+record's `id` is its key, each file matches its release schema (`tools/release_schema.py`), and `Uuids.json` matches
+`dataset_uuids.schema.json` and holds every live record once, with its `id`. So a pull request catches what a release
+would refuse. It also checks that a TCGplayer group sits on one set.
+
+`build.py` refuses to write `dist/` while the data is invalid, or a record file its release schema does not describe.
+It dates the release from git, so it needs the whole history and refuses a shallow clone (`--date` sets the date
+instead).
 
 ## Releasing
 
-Tag `vX.Y.Z` on `main`. CI validates the data, builds `dist/` and attaches the five files, including
-`AllUuids.json` (the UUID registry, so a reader can find the UUID of an id it stored that rbjson no longer uses), and
-their schemas to a GitHub release named after the tag. Readers follow `releases/latest/download/<file>`, so a new tag is all a release takes.
+Tag `vX.Y.Z` on `main`. CI validates the data, builds `dist/` and attaches every file `dist/SHA256SUMS` lists, and
+`SHA256SUMS` itself, to a GitHub release named after the tag: the four record files, `Uuids.json`, `AllUuids.json`
+(the old registry, so a reader can find the UUID of an id it stored that rbjson no longer uses), the schemas, the two
+shared schemas and a gzip copy of each. Readers follow `releases/latest/download/<file>`, so a new tag is all a
+release takes. The release needs the whole git history to date its files, which the CI checkout fetches.
 
 You can also publish a release from the GitHub web or app: choose a new tag `vX.Y.Z` on `main` and publish it.
 CI runs the same checks and attaches the files to that release, usually within ten minutes. If a check
@@ -444,7 +535,8 @@ to create and approve pull requests". By hand:
    and `import_cardmarket` in that order, each fetching its source again, then `validate.py`. Each importer
    rebuilds what the one before it wrote, so run them all, not one alone.
 2. If the gallery names a new set, the run stops there: add the set to `sets/sets.json` with its code, type, set
-   size and English name, and its `cardmarketExpansionIds`, then run step 1 again.
+   size and English name, and its `cardmarketExpansionIds`, then run step 1 again. `refresh.py` runs `tools/uuids.py`
+   after the importers, which gives the new set its UUID.
 3. If two records claim one UUID (a record came back after another took its UUID), the importer stops with a
    conflict and writes nothing: decide which record it is.
 4. If the gallery stops listing a set, `import_gallery` removes that set's gallery printings and says so. A set

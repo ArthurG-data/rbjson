@@ -76,14 +76,17 @@ jobs:
       - run: uv sync --group dev
       - run: uv run python tools/build.py --version "${GITHUB_REF_NAME#v}"
       # A pushed tag has no release yet, so create it. A release published in the UI already exists, so attach
-      # the files to it (--clobber replaces them when a second run gets here).
+      # the files to it (--clobber replaces them when a second run gets here). SHA256SUMS lists every asset the build
+      # wrote, so a file an older build left in dist/ is not attached.
       - run: |
-          files="dist/AllSets.json dist/AllCards.json dist/AllPrintings.json dist/AllProducts.json dist/AllUuids.json"
-          files="$files dist/AllSets.schema.json dist/AllCards.schema.json dist/AllPrintings.schema.json dist/AllProducts.schema.json dist/AllUuids.schema.json"
+          files=(dist/SHA256SUMS)
+          while read -r _ name; do
+            files+=("dist/$name")
+          done < dist/SHA256SUMS
           if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
-            gh release upload "$GITHUB_REF_NAME" $files --clobber
+            gh release upload "$GITHUB_REF_NAME" "${files[@]}" --clobber
           else
-            gh release create "$GITHUB_REF_NAME" $files --generate-notes
+            gh release create "$GITHUB_REF_NAME" "${files[@]}" --generate-notes
           fi
         env:
           GH_TOKEN: ${{ github.token }}

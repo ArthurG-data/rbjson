@@ -1,6 +1,7 @@
 [
   {
     "id": "OGN",
+    "uuid": "a909b5d6-5949-5b5c-a773-98134f91d94c",
     "type": "booster",
     "collectorNumberMax": 298,
     "releases": [
@@ -34,6 +35,7 @@
   },
   {
     "id": "OGS",
+    "uuid": "14f38962-880f-5b76-8a12-76bc729dd7ae",
     "type": "starter",
     "parent": "OGN",
     "collectorNumberMax": 24,
@@ -59,6 +61,7 @@
   },
   {
     "id": "SFD",
+    "uuid": "db548d5f-4ae7-5931-a4e5-3b1f45c756ec",
     "type": "booster",
     "collectorNumberMax": 221,
     "releases": [
@@ -85,6 +88,7 @@
   },
   {
     "id": "UNL",
+    "uuid": "4119c580-1f67-58e2-9b80-e0d647a38a20",
     "type": "booster",
     "collectorNumberMax": 219,
     "releases": [
@@ -111,6 +115,7 @@
   },
   {
     "id": "VEN",
+    "uuid": "f96d98d3-e91d-5c0f-b62b-85ed9934a851",
     "type": "booster",
     "collectorNumberMax": 166,
     "releases": [
@@ -137,6 +142,7 @@
   },
   {
     "id": "RAD",
+    "uuid": "4199f1b2-1e20-5eae-84e9-e83743418901",
     "type": "booster",
     "collectorNumberMax": 167,
     "releases": [
@@ -163,6 +169,7 @@
   },
   {
     "id": "OPP",
+    "uuid": "bb9ec0f9-2577-546f-956d-0c5dc006a5e4",
     "type": "promo",
     "releases": [
       {
@@ -177,6 +184,7 @@
   },
   {
     "id": "PR",
+    "uuid": "4665767d-6cd1-5f24-869a-44e177a2a2c9",
     "type": "promo",
     "releases": [
       {
@@ -191,6 +199,7 @@
   },
   {
     "id": "JDG",
+    "uuid": "568fb055-f3cf-571e-a28e-603b9fabbc0c",
     "type": "promo",
     "releases": [
       {

@@ -214,11 +214,34 @@ def test_a_non_integer_cardmarket_expansion_id_fails_the_schema():
     assert any("cardmarketExpansionIds" in e for e in rbjson.validate(sets, files))
 
 
+def test_flatten_gives_every_card_its_number_as_id_and_every_printing_its_cards_oracle_id():
+    flat = rbjson.flatten(*_data())
+    assert all(c["id"] == number for number, c in flat["cards"].items())
+    assert all(p["oracleId"] == flat["cards"][p["number"]]["oracleId"] for p in flat["printings"].values())
+    assert all(s["id"] == code and "uuid" in s for code, s in flat["sets"].items())
+
+
+def test_a_tcgplayer_group_on_two_sets_fails_validation():
+    sets, files = _data()
+    sets = copy.deepcopy(sets)
+    group = sets[0]["tcgplayerGroupIds"][0]
+    sets[1]["tcgplayerGroupIds"] = [*sets[1].get("tcgplayerGroupIds", []), group]
+    errors = rbjson.validate(sets, files)
+    assert any(f"TCGplayer group {group} is on {sets[0]['id']} and {sets[1]['id']}" in e for e in errors)
+
+
+def test_a_set_uuid_that_is_not_a_uuid_fails_the_schema():
+    sets, files = _data()
+    sets = copy.deepcopy(sets)
+    sets[0]["uuid"] = "nope"
+    assert any("uuid" in e for e in rbjson.validate(sets, files))
+
+
 def test_refresh_runs_the_importers_in_the_order_each_needs_then_validates():
     import refresh
     steps = [cmd[1].rsplit("/", 1)[1] for cmd in refresh.commands(refresh=True, online=False)]
-    assert steps == ["import_gallery.py", "import_tcgcsv.py", "import_sealed.py", "import_cardmarket.py", "readme.py",
-                     "validate.py"]
+    assert steps == ["import_gallery.py", "import_tcgcsv.py", "import_sealed.py", "import_cardmarket.py", "uuids.py",
+                     "readme.py", "validate.py"]
     assert all("--refresh" in cmd for cmd in refresh.commands(True, False)[:4])
     assert "--online" in refresh.commands(False, True)[-1]
 

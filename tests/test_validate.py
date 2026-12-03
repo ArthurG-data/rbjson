@@ -83,3 +83,35 @@ def test_online_errors_fetches_the_korean_gallery_for_korean_printings(monkeypat
         "gallery entry ogn-002-298 is not in the data: run tools/import_gallery.py",
         "printing OGN-001~ko: ko gallery entry ogn-001-298 is gone",
         "ko gallery entry ogn-002-298 is not in the data: run tools/import_gallery.py"]
+
+
+def _committed():
+    import rbjson
+    import uuids
+    return rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed(), uuids.load()
+
+
+def test_the_committed_data_passes_every_offline_check_a_release_would_make():
+    sets, files, sealed, registry = _committed()
+    assert validate.offline_errors(sets, files, sealed, registry, registry) == []
+
+
+def test_validate_names_a_set_without_its_uuid_and_a_uuid_registry_that_no_longer_describes_the_records():
+    import copy
+    sets, files, sealed, registry = _committed()
+    no_uuid = copy.deepcopy(sets)
+    del no_uuid[0]["uuid"]
+    assert any(e.startswith(f"set {no_uuid[0]['id']} has no uuid") for e in
+               validate.offline_errors(no_uuid, files, sealed, registry))
+    # a registry that holds the UUID, and a Uuids.json that has lost it: the build check catches it before a release does
+    flat_errors = validate.release_errors(sets, files, sealed, {**registry, "sets": {"keys": {}, "bridges": {}, "successors": {}}})
+    assert any("is not in Uuids.json under sets" in e for e in flat_errors)
+
+
+def test_validate_checks_history_even_when_a_uuid_is_missing():
+    import copy
+    sets, files, sealed, registry = _committed()
+    before = copy.deepcopy(registry)
+    before["sets"]["keys"]["id:ZZZ"] = "00000000-0000-0000-0000-000000000000"
+    found = validate.offline_errors(sets, files, sealed, registry, before)
+    assert found == ["set id:ZZZ: its uuid 00000000-0000-0000-0000-000000000000 was dropped from data/uuids.json"]

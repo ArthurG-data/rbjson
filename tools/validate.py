@@ -1,6 +1,11 @@
 """Check sets/sets.json and data/cards against the schemas and each other. Exits 1 on any problem.
 
-    uv run python tools/validate.py [--online [--images]]
+    uv run python tools/validate.py [--since REF] [--online [--images]]
+
+Every set, card, printing and sealed product must carry the UUID data/uuids.json gives it (run tools/uuids.py after the
+importers), and the files a build would write must pass what build.py checks: every record's id is its key, each
+record file matches its release schema (tools/release_schema.py), and Uuids.json describes the records
+(tools/uuids_file.py). --since also checks that no UUID data/uuids.json gave at git REF was dropped or changed.
 
 --online fetches the gallery again (English, and each other language the data has printings in) and reports any
 printing whose gallery entry is gone, and any gallery entry the data lacks (in another language, one whose image
@@ -12,7 +17,6 @@ IMAGE_WORKERS at a time, and a 5xx or a dropped connection is retried before it 
 from __future__ import annotations
 
 import argparse
-import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -22,9 +26,13 @@ import cardmarket
 import gallery
 import net
 import rbjson
+import release_schema
 import tcgcsv
 import uuids
+import uuids_file
 
+# The meta of the files checked here. build.py stamps the real version and date.
+CHECK_META = {"version": "0.0.0-dev", "date": "2000-01-01"}
 IMAGE_WORKERS = 6
 
 
@@ -90,15 +98,29 @@ def image_errors(printings: dict[str, dict], head=net.head_status) -> list[str]:
 
 def registry_at(ref: str) -> dict:
     """data/uuids.json as git ``ref`` has it; empty at a commit from before the registry existed."""
-    path = uuids.REGISTRY.relative_to(rbjson.ROOT).as_posix()
+    return uuids.registry_at(ref)
 
-    def git(*args: str) -> subprocess.CompletedProcess:
-        return subprocess.run(["git", *args], cwd=rbjson.ROOT, capture_output=True, text=True)
-    if git("rev-parse", "--verify", "--quiet", f"{ref}^{{commit}}").returncode != 0:
-        raise SystemExit(f"--since {ref}: git knows no such commit")
-    if git("cat-file", "-e", f"{ref}:{path}").returncode != 0:
-        return uuids.empty()
-    return uuids.parse(git("show", f"{ref}:{path}").stdout)
+
+def release_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict) -> list[str]:
+    """What building the release files would refuse: a record file against its release schema, an id that is not its
+    key, and a Uuids.json that does not describe the records."""
+    flat = rbjson.flatten(sets, files, sealed)
+    errors = release_schema.errors(release_schema.documents(flat, CHECK_META))
+    return errors or uuids_file.errors(uuids_file.document(flat, registry, CHECK_META), flat)
+
+
+def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
+                   before: dict | None = None) -> list[str]:
+    """Every problem found without the network: the data and its references, then every record's UUID against
+    ``registry``, then the release files a build would write, then, given an earlier registry, any UUID it gave that
+    ``registry`` dropped or changed."""
+    errors = rbjson.validate(sets, files, sealed)
+    if errors:
+        return errors  # what follows assumes valid data
+    errors = uuids.errors(files, sealed, registry, sets) or release_errors(sets, files, sealed, registry)
+    if before is not None:
+        errors += uuids.history_errors(before, registry)
+    return errors
 
 
 def main() -> None:
@@ -108,12 +130,7 @@ def main() -> None:
     ap.add_argument("--since", metavar="REF", help="also check that no id changed or lost its uuid since git REF")
     args = ap.parse_args()
     sets, files, sealed = rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed()
-    errors = rbjson.validate(sets, files, sealed)
-    if not errors:
-        registry = uuids.load()
-        errors = uuids.errors(files, sealed, registry)
-        if args.since:
-            errors += uuids.history_errors(registry_at(args.since), registry)
+    errors = offline_errors(sets, files, sealed, uuids.load(), registry_at(args.since) if args.since else None)
     if not errors and args.online:
         errors = online_errors(sets, files, args.images, sealed)
     if errors:
