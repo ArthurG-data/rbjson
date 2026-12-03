@@ -21,16 +21,29 @@ identity key, and data/uuids.json maps each identity key ever seen to its UUID, 
 - A known identity key keeps its UUID. A record that leaves keeps its key, so it gets its UUID back if it returns.
 - An oracle's first UUID is ``uuid5(NAMESPACE, "oracle:<name>|<subtitle>")`` (rbjson.oracle_id), which is
   what each oracleId was before the registry held them.
+- A set's identity key is ``id:<code>``, and its aliases are its TCGplayer groups (``tcgplayerGroup:<id>``): a set
+  recoded with its groups keeps its UUID. A set's first UUID is ``uuid5(NAMESPACE, "sets:<code>")``.
 - A new TCGplayer product with the id of one that left (a sealed product relisted under its old name) is taken to be
   that product and gets its UUID; a product whose own key is known keeps its own, whatever id it now has.
 
 ``keys`` only grows and never changes a value: that is the whole promise, and ``history_errors`` checks it between
 two versions of the registry (validate.py --since, run in CI).
+
+``successors`` says what replaced a UUID that no record holds any more, per kind: {retired UUID: [UUIDs]}. A record
+that answers to a key an earlier UUID was on, and is not that UUID, is the earlier one's successor, unless a live
+record still holds the earlier one. This covers an oracle that joins another (a typo fixed in a card's name), a card
+that takes the printings of another, and a minted printing whose TCGplayer product now sits on a gallery printing.
+A UUID held by a live record has no successors: a record that returns is live again. A sealed product or a minted
+printing's ``id:`` alias is left out, because a name passing to another product does not make that product the first
+one's replacement. ``--successors-since REF`` runs the same rule against the registry as git REF had it, once, for
+UUIDs that left before successors were recorded.
 """
 from __future__ import annotations
 
+import argparse
 import collections
 import json
+import subprocess
 import uuid
 from pathlib import Path
 
@@ -38,7 +51,8 @@ import rbjson
 
 NAMESPACE = rbjson.NAMESPACE
 REGISTRY = rbjson.ROOT / "data" / "uuids.json"
-KINDS = ("cards", "printings", "products", "oracles")
+KINDS = ("cards", "printings", "products", "oracles", "sets")
+PARTS = ("keys", "bridges", "successors")
 # The prefix of a first UUID's name, where it is not the kind: an oracleId was uuid5("oracle:...") before the registry
 # held oracles, and stays so.
 PREFIX = {"oracles": "oracle"}
@@ -50,14 +64,16 @@ class Conflict(Exception):
 
 
 def empty() -> dict:
-    return {k: {"keys": {}, "bridges": {}} for k in KINDS}
+    return {k: {part: {} for part in PARTS} for k in KINDS}
 
 
 def parse(text: str) -> dict:
-    """A registry from its JSON, with every kind: one written before a kind existed holds none of it."""
+    """A registry from its JSON, with every kind and part: one written before a kind or successors existed holds none
+    of it."""
     registry = json.loads(text)
     for kind in KINDS:
-        registry.setdefault(kind, {"keys": {}, "bridges": {}})
+        for part in PARTS:
+            registry.setdefault(kind, {}).setdefault(part, {})
     return registry
 
 
@@ -66,8 +82,10 @@ def load(path: Path = REGISTRY) -> dict:
 
 
 def save(registry: dict, path: Path = REGISTRY) -> None:
-    """Keys sorted, so a run that changes nothing leaves the file as it was."""
-    rbjson.dump(path, {k: {part: dict(sorted(registry[k][part].items())) for part in ("keys", "bridges")} for k in KINDS})
+    """Keys sorted, and each UUID's successors, so a run that changes nothing leaves the file as it was."""
+    body = {k: {**{part: dict(sorted(registry[k][part].items())) for part in ("keys", "bridges")},
+                "successors": {u: sorted(v) for u, v in sorted(registry[k]["successors"].items())}} for k in KINDS}
+    rbjson.dump(path, body)
 
 
 def first(kind: str, key: str, used: set[str]) -> str:
@@ -91,6 +109,8 @@ def identity(kind: str, record: dict) -> str:
         return f"id:{record['number']}"
     if kind == "oracles":
         return f"name:{record['id']}"
+    if kind == "sets":
+        return f"id:{record['id']}"
     products = _products(record)
     if products and (kind == "products" or record.get("source") == "tcgplayer"):
         return f"tcgplayer:{products[0]}"
@@ -99,13 +119,42 @@ def identity(kind: str, record: dict) -> str:
 
 def _aliases(kind: str, record: dict) -> list[str]:
     """Every key the record answers to: its identity, its id, its TCGplayer products, a card's printings, an oracle's
-    cards."""
+    cards, a set's TCGplayer groups."""
     if kind == "oracles":
         return [identity(kind, record), *sorted(f"card:{c['uuid']}" for c in record["cards"])]
     if kind == "cards":
         return [f"id:{record['number']}", *sorted(f"printing:{p['uuid']}" for p in record["printings"])]
+    if kind == "sets":
+        return [f"id:{record['id']}", *(f"tcgplayerGroup:{g}" for g in sorted(record.get("tcgplayerGroupIds", [])))]
     return list(dict.fromkeys([identity(kind, record), f"id:{record['id']}",
                                *(f"tcgplayer:{pid}" for pid in _products(record))]))
+
+
+def successors(prior: dict, kind: str, records: dict[str, dict], out: dict[str, str]) -> dict[str, set[str]]:
+    """{UUID: the UUIDs of ``records`` that replaced it}: each live record that answers, by an alias other than its
+    identity, to a UUID ``prior`` (an earlier view of the registry, or its state before this run) had on that alias,
+    which is not the record's own and which no live record holds. ``out`` is {record id: its UUID}."""
+    part, held, found = prior[kind], set(out.values()), collections.defaultdict(set)
+    for rid, record in records.items():
+        key = identity(kind, record)
+        for alias in _aliases(kind, record):
+            # an id is a name, and a name passing to another product does not make it the first one's replacement
+            if alias == key or (alias.startswith("id:") and not key.startswith("id:")):
+                continue
+            # a key and a bridge can name two UUIDs: the one an identity was first given, and the last record on it
+            for old in {part["keys"].get(alias), part["bridges"].get(alias)} - {None, out[rid]}:
+                if old not in held:
+                    found[old].add(out[rid])
+    return found
+
+
+def _record_successors(registry: dict, kind: str, found: dict[str, set[str]], held: set[str]) -> None:
+    """Merge ``found`` into the registry's successors, as a union, and drop the entry of any UUID that is live."""
+    recorded = registry[kind].setdefault("successors", {})
+    for old, new in found.items():
+        recorded[old] = sorted(set(recorded.get(old, [])) | new)
+    for u in held:
+        recorded.pop(u, None)
 
 
 def _assign(registry: dict, kind: str, records: dict[str, dict]) -> dict[str, str]:
@@ -130,6 +179,7 @@ def _assign(registry: dict, kind: str, records: dict[str, dict]) -> dict[str, st
         u = u or first(kind, rid, used)
         out[rid], held[u] = u, rid
         used.add(u)
+    _record_successors(registry, kind, successors(registry, kind, records, out), set(out.values()))
     for rid, record in records.items():
         keys.setdefault(ident[rid], out[rid])
         for alias in _aliases(kind, record):
@@ -177,13 +227,19 @@ def assign_cards(files: dict[str, dict], registry: dict) -> None:
             _stamp(card, "uuid", out[key], "oracleId")
 
 
+def assign_sets(sets: list[dict], registry: dict) -> None:
+    """Stamp a UUID on every set, right after its id, and record them in ``registry``."""
+    _run(registry, "sets", {s["id"]: s for s in sets}, "id")
+
+
 def assign_products(sealed: dict[str, dict], registry: dict) -> None:
     """Stamp a UUID on every sealed product, and record them in ``registry``."""
     _run(registry, "products", {p["id"]: p for b in sealed.values() for p in b["products"]}, "id")
 
 
-def _live(files: dict[str, dict], sealed: dict[str, dict]) -> dict[str, dict[str, dict]]:
-    return {"cards": {c["number"]: c for b in files.values() for c in b["cards"]},
+def _live(files: dict[str, dict], sealed: dict[str, dict], sets: list[dict] | None = None) -> dict[str, dict[str, dict]]:
+    return {"sets": {s["id"]: s for s in sets or []},
+            "cards": {c["number"]: c for b in files.values() for c in b["cards"]},
             "printings": {p["id"]: p for b in files.values() for c in b["cards"] for p in c["printings"]},
             "products": {p["id"]: p for b in sealed.values() for p in b["products"]},
             "oracles": _oracles(files)}
@@ -196,13 +252,13 @@ def _held(kind: str, record: dict) -> set[str]:
     return {record["uuid"]} if "uuid" in record else set()
 
 
-def errors(files: dict[str, dict], sealed: dict[str, dict], registry: dict) -> list[str]:
+def errors(files: dict[str, dict], sealed: dict[str, dict], registry: dict, sets: list[dict] | None = None) -> list[str]:
     """The records whose UUID is missing or is not the one data/uuids.json gives their identity, and any UUID two
-    records share."""
+    records share. Sets are checked when ``sets`` is given."""
     found: list[str] = []
     every: collections.Counter = collections.Counter()
     oracles: collections.Counter = collections.Counter()
-    for kind, records in _live(files, sealed).items():
+    for kind, records in _live(files, sealed, sets).items():
         keys = registry[kind]["keys"]
         for rid, record in sorted(records.items()):
             key = identity(kind, record)
@@ -238,20 +294,53 @@ def history_errors(before: dict, after: dict) -> list[str]:
     return found
 
 
+def registry_at(ref: str) -> dict:
+    """data/uuids.json as git ``ref`` has it; empty at a commit from before the registry existed."""
+    path = REGISTRY.relative_to(rbjson.ROOT).as_posix()
+
+    def git(*args: str) -> subprocess.CompletedProcess:
+        return subprocess.run(["git", *args], cwd=rbjson.ROOT, capture_output=True, text=True)
+    if git("rev-parse", "--verify", "--quiet", f"{ref}^{{commit}}").returncode != 0:
+        raise SystemExit(f"git knows no such commit: {ref}")
+    if git("cat-file", "-e", f"{ref}:{path}").returncode != 0:
+        return empty()
+    return parse(git("show", f"{ref}:{path}").stdout)
+
+
+def backfill_successors(registry: dict, prior: dict, sets: list[dict], files: dict[str, dict],
+                        sealed: dict[str, dict]) -> None:
+    """Record, in ``registry``, the successors the rule finds between ``prior``, an earlier registry, and the stamped
+    live records: for UUIDs that left before successors were recorded. It adds to what is recorded, so a second run
+    changes nothing."""
+    for kind, records in _live(files, sealed, sets).items():
+        out = {rid: next(iter(held)) for rid, r in records.items() if (held := _held(kind, r))}
+        found = successors(prior, kind, {rid: records[rid] for rid in out}, out)
+        _record_successors(registry, kind, found, set(out.values()))
+
+
 def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--successors-since", metavar="REF",
+                    help="also record the successors found against data/uuids.json as git REF had it")
+    args = ap.parse_args()
     registry = load()
-    files, sealed = rbjson.load_cards(), rbjson.load_sealed()
+    sets, files, sealed = rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed()
+    assign_sets(sets, registry)
     assign_cards(files, registry)
     assign_products(sealed, registry)
+    if args.successors_since:
+        backfill_successors(registry, registry_at(args.successors_since), sets, files, sealed)
+    rbjson.dump(rbjson.SETS, sets)
     for stem, body in files.items():
         rbjson.dump(rbjson.CARDS / f"{stem}.json", body)
     for stem, body in sealed.items():
         rbjson.dump(rbjson.SEALED / f"{stem}.json", body)
     save(registry)
-    live = _live(files, sealed)
+    live = _live(files, sealed, sets)
     retired = {k: len(set(registry[k]["keys"].values()) - set().union(*(_held(k, r) for r in live[k].values())))
                for k in KINDS}
-    print("uuids: " + ", ".join(f"{len(live[k])} {k} ({retired[k]} retired)" for k in KINDS))
+    print("uuids: " + ", ".join(f"{len(live[k])} {k} ({retired[k]} retired, {len(registry[k]['successors'])} with "
+                                f"successors)" for k in KINDS))
 
 
 if __name__ == "__main__":

@@ -38,7 +38,7 @@ def counts(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict]) ->
             f"printings come from the gallery and {_n(len(minted))} from TCGplayer's catalogue: the runes, signatures, "
             f"tokens and promos the gallery leaves out, {_n(pictured)} of them with TCGplayer's image. {_n(sold)} "
             f"English printings carry the TCGplayer product that sells them, and {_n(cardmarket)} carry the Cardmarket "
-            f"product that sells them. Every card, printing and sealed product has a UUID that never changes.")
+            f"product that sells them. Every set, card, printing and sealed product has a UUID that never changes.")
 
 
 def sets_table(sets: list[dict], files: dict[str, dict]) -> str:

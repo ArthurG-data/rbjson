@@ -1,66 +1,115 @@
-"""Write dist/AllSets.json, AllCards.json, AllPrintings.json, AllProducts.json and AllUuids.json, each with its schema
-beside it (dist/AllSets.schema.json, ...). AllUuids is the UUID registry: a reader that stored an id rbjson no longer
-uses (a printing renumbered or moved to another set) finds the record's UUID in its bridges. Refuses to build invalid
-data, or a file its schema does not describe.
+"""Write the release assets to dist/: AllSets.json, AllCards.json, AllPrintings.json, AllProducts.json, Uuids.json
+and AllUuids.json, the release schema of each file that has one (AllSets.schema.json, ..., AllUuids.schema.json), the
+copies of the two schemas the record files extend (dataset_release.schema.json, dataset_uuids.schema.json), a gzip
+copy of each, and SHA256SUMS. Refuses to build invalid data, data whose UUIDs are not the ones data/uuids.json gives
+(run tools/uuids.py), a record file its release schema refuses (tools/release_schema.py), or a Uuids.json that
+does not describe the records (tools/uuids_file.py).
 
-    uv run python tools/build.py --version 0.4.0 [--date 2026-11-27]
+    uv run python tools/build.py --version 0.7.0 [--date 2026-11-27]
 
-meta.date is the date of the data, not of the build: by default the day of the last commit that changed sets/ or
-data/, so building one commit twice writes the same files.
+Uuids.json is the UUID registry in the shape the four datasets share. AllUuids.json is the registry as rbjson
+published it before: a reader that stored an id rbjson no longer uses (a printing renumbered or moved to another set)
+finds the record's UUID in its bridges. It keeps its shape until the readers have moved.
+
+meta.date is the date of the data, not of the build: by default the UTC day of the last commit that changed sets/ or
+data/, so building one commit twice, on any day, writes the same bytes and the same SHA256SUMS. That needs the whole
+git history. --date sets it instead.
 """
 from __future__ import annotations
 
 import argparse
 import datetime
+import gzip
+import hashlib
 import json
 import subprocess
 import sys
-
-from jsonschema import Draft202012Validator, FormatChecker
+from pathlib import Path
 
 import rbjson
 import release_schema
 import uuids
+import uuids_file
 
 DIST = rbjson.ROOT / "dist"
-FILES = (("AllSets", "sets"), ("AllCards", "cards"), ("AllPrintings", "printings"), ("AllProducts", "products"),
-         ("AllUuids", "uuids"))
+DATA_PATHS = ("sets", "data")
 
 
-def data_date() -> str:
-    """The day of the last commit that changed sets/ or data/; today when git cannot say."""
-    try:
-        shown = subprocess.run(["git", "log", "-1", "--format=%cs", "--", "sets", "data"], cwd=rbjson.ROOT,
-                               capture_output=True, text=True, check=True).stdout.strip()
-    except (OSError, subprocess.CalledProcessError):
-        shown = ""
-    return shown or datetime.date.today().isoformat()
+class Invalid(Exception):
+    """The data, a release file or the date cannot be built; the message lists every problem."""
+
+
+def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict, meta: dict) -> dict[str, dict]:
+    """{file name: document} for the record files, Uuids.json and AllUuids.json, and the schemas of the files that
+    have one. ``meta`` is {"version", "date"}. Raises Invalid, listing every problem, when the data, its UUIDs or a
+    release file are invalid, so that a build writes every file or none."""
+    errors = rbjson.validate(sets, files, sealed) or uuids.errors(files, sealed, registry, sets)
+    flat = rbjson.flatten(sets, files, sealed)
+    docs = release_schema.documents(flat, meta)
+    if not errors:
+        errors = release_schema.errors(docs)
+    registry_doc = uuids_file.document(flat, registry, meta)
+    if not errors:
+        errors = uuids_file.errors(registry_doc, flat)
+    if errors:
+        raise Invalid("\n".join(errors))
+    docs["Uuids.json"] = registry_doc
+    docs["AllUuids.json"] = {"meta": meta, "data": {k: {"keys": registry[k]["keys"], "bridges": registry[k]["bridges"]}
+                                                    for k in release_schema.LEGACY_KINDS}}
+    return docs | release_schema.schemas() | {"AllUuids.schema.json": release_schema.uuids_schema()}
+
+
+def assets(docs: dict[str, dict]) -> dict[str, bytes]:
+    """{asset name: bytes} for every file a release attaches: each document of outputs(), the shared schemas as
+    schema/release/ has them, a gzip copy of each, and SHA256SUMS, one line per other asset. The gzip copies hold
+    no time or file name, so the same documents always give the same bytes."""
+    out = {name: (json.dumps(doc, ensure_ascii=False, indent=2) + "\n" if name.endswith(".schema.json")
+                  else json.dumps(doc, ensure_ascii=False, sort_keys=True)).encode("utf-8")
+           for name, doc in docs.items()}
+    out |= {name: (release_schema.SHARED / name).read_bytes() for name in release_schema.SHARED_FILES}
+    out |= {f"{name}.gz": gzip.compress(data, mtime=0) for name, data in out.items()}
+    out["SHA256SUMS"] = "".join(f"{hashlib.sha256(data).hexdigest()}  {name}\n"
+                                for name, data in sorted(out.items())).encode("utf-8")
+    return out
+
+
+def write(files: dict[str, bytes], dist: Path | None = None) -> None:
+    dist = dist or DIST
+    dist.mkdir(exist_ok=True)
+    for name, data in files.items():
+        (dist / name).write_bytes(data)
+
+
+def data_date(root: Path = rbjson.ROOT) -> str:
+    """meta.date: the UTC day of the last commit that changed sets/ or data/. Refuses a shallow clone, where the
+    oldest commit fetched looks as if it added every file."""
+    def git(*args: str) -> str:
+        return subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
+    if git("rev-parse", "--is-shallow-repository") == "true":
+        raise Invalid("meta.date needs the whole git history, and this clone is shallow (git fetch --unshallow), "
+                      "or pass --date")
+    stamp = git("log", "-1", "--format=%ct", "--", *DATA_PATHS)
+    if not stamp:
+        raise Invalid("meta.date: no commit changed sets/ or data/")
+    return datetime.datetime.fromtimestamp(int(stamp), datetime.UTC).date().isoformat()
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", default="0.0.0-dev")
-    ap.add_argument("--date", type=datetime.date.fromisoformat, help="meta.date; default: the day sets/ or data/ last changed")
+    ap.add_argument("--date", type=datetime.date.fromisoformat, help="meta.date; default: the UTC day sets/ or data/ last changed")
     args = ap.parse_args()
-    sets, files, sealed = rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed()
-    errors = rbjson.validate(sets, files, sealed) or uuids.errors(files, sealed, uuids.load())
-    if errors:
-        sys.exit("refusing to build:\n" + "\n".join(errors))
-    meta = {"version": args.version, "date": args.date.isoformat() if args.date else data_date()}
-    flat = rbjson.flatten(sets, files, sealed)
-    schemas = release_schema.schemas()
-    flat["uuids"] = uuids.load()
-    documents = {name: {"meta": meta, "data": flat[key]} for name, key in FILES}
-    errors = [f"{name}.json: {e.json_path}: {e.message}" for name, doc in documents.items()
-              for e in Draft202012Validator(schemas[name], format_checker=FormatChecker()).iter_errors(doc)]
-    if errors:
-        sys.exit("refusing to build: the release files do not match their schemas:\n" + "\n".join(errors[:50]))
-    DIST.mkdir(exist_ok=True)
-    for name, doc in documents.items():
-        (DIST / f"{name}.json").write_text(json.dumps(doc, ensure_ascii=False, sort_keys=True), encoding="utf-8")
-        rbjson.dump(DIST / f"{name}.schema.json", schemas[name])
-    print(f"dist/ written: {len(flat['sets'])} sets, {len(flat['cards'])} cards, {len(flat['printings'])} printings, "
-          f"{len(flat['products'])} sealed products")
+    try:
+        meta = {"version": args.version, "date": args.date.isoformat() if args.date else data_date()}
+        docs = outputs(rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed(), uuids.load(), meta)
+    except (Invalid, subprocess.CalledProcessError, OSError) as e:
+        sys.exit(f"refusing to build:\n{e}")
+    files = assets(docs)
+    write(files)
+    n = {name: len(docs[name]["data"]) for name in release_schema.RECORD_FILES}
+    print(f"dist/ written, {len(files)} files dated {meta['date']}: {n['AllSets.json']} sets, {n['AllCards.json']} cards, "
+          f"{n['AllPrintings.json']} printings, {n['AllProducts.json']} sealed products, Uuids.json, AllUuids.json, "
+          "the schemas, their gzip copies and SHA256SUMS")
 
 
 if __name__ == "__main__":
