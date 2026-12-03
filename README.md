@@ -10,7 +10,7 @@ Every gallery entry is one printing. The variants of one collector number (`OGN-
 came from, so a reader can always get back to Riot's own record.
 
 <!-- counts:start -->
-The data holds 9 sets, 1,478 cards, 2,153 printings and 67 sealed products. 1,778 printings are English and 375 are Korean, each beside its English twin on the same card, which carries its Korean name. 1,783 printings come from the gallery and 370 from TCGplayer's catalogue: the runes, signatures, tokens and promos the gallery leaves out, 257 of them with TCGplayer's image. 1,769 English printings carry the TCGplayer product that sells them, and 941 carry the Cardmarket product that sells them. Every card, printing and sealed product has a UUID that never changes.
+The data holds 9 sets, 1,478 cards, 2,153 printings and 67 sealed products. 1,778 printings are English and 375 are Korean, each beside its English twin on the same card, which carries its Korean name. 1,783 printings come from the gallery and 370 from TCGplayer's catalogue: the runes, signatures, tokens and promos the gallery leaves out, 257 of them with TCGplayer's image. 1,769 English printings carry the TCGplayer product that sells them, and 941 carry the Cardmarket product that sells them. Every set, card, printing and sealed product has a UUID that never changes.
 <!-- counts:end -->
 The starter set names its parent, and each booster set carries its key art.
 
