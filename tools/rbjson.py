@@ -235,7 +235,7 @@ def _printing_errors(files: dict[str, dict], releases: dict[str, set[str]], prin
 
 
 def _owner_errors(files: dict[str, dict], sets: list[dict], product_owner: dict[int, str]) -> list[str]:
-    """A TCGplayer or Cardmarket product on one printing only, and a Cardmarket expansion on one set. Fills
+    """A TCGplayer or Cardmarket product on one printing only, and a Cardmarket expansion or TCGplayer group on one set. Fills
     ``product_owner`` with {TCGplayer product id: printing id}, for the sealed check."""
     errors: list[str] = []
     cardmarket_owner: dict[int, str] = {}
@@ -247,12 +247,13 @@ def _owner_errors(files: dict[str, dict], sets: list[dict], product_owner: dict[
                     if product_id in owners:
                         errors.append(f"{shop} product {product_id} is on {owners[product_id]} and {p['id']}")
                     owners[product_id] = p["id"]
-    expansion_owner: dict[int, str] = {}
-    for s in sets:
-        for expansion in s.get("cardmarketExpansionIds", []):
-            if expansion in expansion_owner:
-                errors.append(f"sets.json: Cardmarket expansion {expansion} is on {expansion_owner[expansion]} and {s['id']}")
-            expansion_owner[expansion] = s["id"]
+    for field, shop, what in (("cardmarketExpansionIds", "Cardmarket", "expansion"), ("tcgplayerGroupIds", "TCGplayer", "group")):
+        owner: dict[int, str] = {}
+        for s in sets:
+            for n in s.get(field, []):
+                if n in owner:
+                    errors.append(f"sets.json: {shop} {what} {n} is on {owner[n]} and {s['id']}")
+                owner[n] = s["id"]
     return errors
 
 
@@ -290,20 +291,21 @@ def _sealed_errors(sealed: dict[str, dict], set_ids, printing_ids: set[str], pro
 
 
 def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None) -> dict[str, dict]:
-    """The release shape: sets, cards, printings and sealed products each keyed by id, every printing carrying
-    its set and card."""
+    """The release shape: sets, cards, printings and sealed products each keyed by id, every card carrying its number
+    as id and every printing its set, card and card's oracleId."""
     out_sets = {s["id"]: s for s in sets}
     cards: dict[str, dict] = {}
     printings: dict[str, dict] = {}
     for body in files.values():
         for card in body["cards"]:
-            facts = {k: v for k, v in card.items() if k != "printings"}
+            facts = {"id": card["number"], **{k: v for k, v in card.items() if k != "printings"}}
             facts["set"] = card["number"].split("-", 1)[0]
             facts.setdefault("oracleId", oracle_id(card))
             facts["printings"] = [p["id"] for p in card["printings"]]
             cards[card["number"]] = facts
             for p in card["printings"]:
                 printings[p["id"]] = {"number": card["number"], "set": facts["set"], "language": language(p),
+                                      "oracleId": facts["oracleId"],
                                       **{k: v for k, v in p.items() if k != "language"},
                                       "finishesKnown": "finishes" in p}
     products = {p["id"]: p for body in (sealed or {}).values() for p in body["products"]}

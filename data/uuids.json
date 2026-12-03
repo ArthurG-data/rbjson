@@ -3645,6 +3645,44 @@
       "printing:ff54881b-d1f0-5789-820c-9146145429d9": "e086bd9d-e817-5099-b526-9abb55000b10",
       "printing:ffce3e29-f5fa-5fe7-9568-095075171320": "3dac53bf-7b22-5302-8de1-50dba96057e0",
       "printing:ffe7010c-6ac3-5552-a867-505531a389da": "0ce68db5-f7cb-5255-b21a-438dc580885e"
+    },
+    "successors": {
+      "1412455a-2c8e-5bf3-a6b8-049bd3253389": [
+        "8c76d10c-a8a8-5e86-b6ca-8a2a3d26283e"
+      ],
+      "1563cee7-62a8-5e4b-92eb-5d2e0882ea96": [
+        "09fab57f-1984-50e7-bef7-a590bda3cf3e"
+      ],
+      "198c5ad7-177e-52c6-b36e-ac2215f5970d": [
+        "7a0a14e9-d783-539e-a3bd-ada76fe65900"
+      ],
+      "2b0bc5ab-8c24-568c-b4d4-3484bdf98965": [
+        "cd0fc22c-a24b-5011-a05e-cd36277d551f"
+      ],
+      "4a22e591-5454-5fdb-a5a6-fb5c3586f824": [
+        "dd0bb789-a8d8-59ef-b40a-6025a4f10f23"
+      ],
+      "5768e5ba-095e-55c7-9c72-cf2c54a24027": [
+        "49f01119-12b4-59e6-a210-4e6766418c50"
+      ],
+      "7b8a4298-e920-5cb5-8aff-a16f5b9ce28b": [
+        "4641b11a-d5f8-551f-aed4-3dfb0de781f7"
+      ],
+      "7ca30448-8a5e-5202-9dcf-ade5e79b6e24": [
+        "6ff3b9e0-1057-583a-ace5-a6a3d8ed5616"
+      ],
+      "89d549b6-c6e3-5802-ada9-f5469e3ba42e": [
+        "bb7ac63e-e04d-57d5-b93e-19ae9c6c74e6"
+      ],
+      "8b5f7e79-9c90-54d6-83e5-142fdce869fc": [
+        "b3073e72-3539-5ed5-83f3-73d71ca3d823"
+      ],
+      "ac812302-a3d3-598a-a3f1-c3d410876045": [
+        "8a6ef1a6-6775-5dec-9c8e-958803d86ee7"
+      ],
+      "acc71634-b1bf-5764-a877-825537778cbe": [
+        "ef47815c-f1aa-50f2-a100-2aa5f5ab99a6"
+      ]
     }
   },
   "printings": {
@@ -7584,7 +7622,8 @@
       "tcgplayer:723435": "8d6c808f-28c8-5bb8-aa78-ab0a66b84958",
       "tcgplayer:723436": "cf4e1d60-a9ad-5dde-949f-153a3c63b986",
       "tcgplayer:723437": "ac2d491b-5601-5f7b-90fa-dc036f59e03e"
-    }
+    },
+    "successors": {}
   },
   "products": {
     "keys": {
@@ -7724,7 +7763,8 @@
       "id:vendetta-sleeved-booster-pack-art-bundle-set-of-3": "9ea63714-4fe2-5dd3-8703-c2184f77a155",
       "id:vendetta-vault-bundle": "143f0721-6db8-5eb6-8aed-a70a9db2e963",
       "id:vendetta-vault-bundle-case": "e4101731-9a0d-5501-a5d0-592daf0598fd"
-    }
+    },
+    "successors": {}
   },
   "oracles": {
     "keys": {
@@ -10347,6 +10387,32 @@
       "card:ff766af8-6ec4-5c45-b4cb-df6ce39a7105": "b1221a6a-0054-5fee-905c-2149aa46db73",
       "card:ff9afa1d-dd1a-55b9-97ab-d1bc2c0654a5": "98f73806-ebc3-5c52-b22c-481645af3739",
       "card:ffac57b6-8d7e-5c23-90cd-5946bde4dad4": "1bf0cc23-1863-5baa-beab-eef61226c00c"
-    }
+    },
+    "successors": {}
+  },
+  "sets": {
+    "keys": {
+      "id:JDG": "568fb055-f3cf-571e-a28e-603b9fabbc0c",
+      "id:OGN": "a909b5d6-5949-5b5c-a773-98134f91d94c",
+      "id:OGS": "14f38962-880f-5b76-8a12-76bc729dd7ae",
+      "id:OPP": "bb9ec0f9-2577-546f-956d-0c5dc006a5e4",
+      "id:PR": "4665767d-6cd1-5f24-869a-44e177a2a2c9",
+      "id:RAD": "4199f1b2-1e20-5eae-84e9-e83743418901",
+      "id:SFD": "db548d5f-4ae7-5931-a4e5-3b1f45c756ec",
+      "id:UNL": "4119c580-1f67-58e2-9b80-e0d647a38a20",
+      "id:VEN": "f96d98d3-e91d-5c0f-b62b-85ed9934a851"
+    },
+    "bridges": {
+      "tcgplayerGroup:24343": "4665767d-6cd1-5f24-869a-44e177a2a2c9",
+      "tcgplayerGroup:24344": "a909b5d6-5949-5b5c-a773-98134f91d94c",
+      "tcgplayerGroup:24439": "14f38962-880f-5b76-8a12-76bc729dd7ae",
+      "tcgplayerGroup:24519": "db548d5f-4ae7-5931-a4e5-3b1f45c756ec",
+      "tcgplayerGroup:24528": "bb9ec0f9-2577-546f-956d-0c5dc006a5e4",
+      "tcgplayerGroup:24552": "568fb055-f3cf-571e-a28e-603b9fabbc0c",
+      "tcgplayerGroup:24560": "4119c580-1f67-58e2-9b80-e0d647a38a20",
+      "tcgplayerGroup:24698": "f96d98d3-e91d-5c0f-b62b-85ed9934a851",
+      "tcgplayerGroup:24819": "4199f1b2-1e20-5eae-84e9-e83743418901"
+    },
+    "successors": {}
   }
 }

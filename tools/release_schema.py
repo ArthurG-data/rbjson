@@ -1,31 +1,116 @@
 """The JSON schemas of the release files, dist/All*.json, built from the schemas of the files in data/.
 
-A release file is ``{"meta": {"version", "date"}, "data": {id: record}}``, and its records are the data/ records
-flattened (rbjson.flatten): a card carries its set and oracleId and lists its printings by id, and a printing
-carries its card number, set and language. Building these from schema/ keeps the two from drifting apart. build.py
-checks each file against its schema and writes the schemas next to the files, for a reader to check its download.
+The four record files, AllSets.json, AllCards.json, AllPrintings.json and AllProducts.json, are
+``{"meta": {...}, "data": {id: record}}``. Each record extends a record of dataset_release.schema.json, the schema
+AutoMana shares with the other datasets (contract version 2, docs/architecture/DATASET_UUID_CONTRACT.md in AutoMana).
+schema/release/ holds unchanged copies of it and of dataset_uuids.schema.json, and a release ships both. A release
+schema has no $id: a reader resolves its $ref by registering the two copies under their file names, as registry()
+does.
+
+The records are those of sets/ and data/ flattened (rbjson.flatten): a card carries its number as id and its set,
+oracleId and the ids of its printings, and a printing carries its card number, set, language and the card's oracleId.
+Building the schemas from schema/ keeps the two from drifting apart. Every field is declared, so a field flatten adds
+without a schema stops the build. build.py checks each file against its schema and writes the schemas next to the
+files, for a reader to check its download.
+
+AllUuids.json, the registry as rbjson published it before Uuids.json, keeps the schema it had (uuids_schema()).
 """
 from __future__ import annotations
 
 import copy
+import functools
 import json
 
-import rbjson
-import uuids
+from jsonschema import Draft202012Validator, FormatChecker
+from referencing import Registry, Resource
 
-BASE = "https://github.com/ArthurG-data/rbjson/schema/release"
+import rbjson
+
+SHARED = rbjson.SCHEMAS / "release"
+SHARED_FILES = ("dataset_release.schema.json", "dataset_uuids.schema.json")
+# {record file: its key in rbjson.flatten}
+RECORD_FILES = {"AllSets.json": "sets", "AllCards.json": "cards", "AllPrintings.json": "printings",
+                "AllProducts.json": "products"}
 UUID = {"type": "string", "format": "uuid"}
+# The kinds of AllUuids.json, which stays as it was: keys and bridges of each, and nothing else.
+LEGACY_KINDS = ("cards", "printings", "products", "oracles")
+BASE = "https://github.com/ArthurG-data/rbjson/schema/release"
+# Schema errors listed per file. A field gone wrong on every printing would otherwise list 2,000 lines.
+MAX_ERRORS = 20
 
 
 def _source(name: str) -> dict:
     return json.loads((rbjson.SCHEMAS / name).read_text(encoding="utf-8"))
 
 
-def _release(name: str, title: str, record: dict, defs: dict | None = None) -> dict:
-    schema = {
+def _record(shared: str, source: dict, required: list[str], **properties: dict) -> dict:
+    """source, a record of a schema in schema/, with properties added, extending the shared record. It is closed
+    with unevaluatedProperties rather than additionalProperties, which would refuse the fields the $ref brings."""
+    record = copy.deepcopy(source)
+    record.pop("additionalProperties", None)
+    record["properties"].update(properties)
+    record["required"] = list(dict.fromkeys([*record.get("required", []), *required]))
+    return {"$ref": f"dataset_release.schema.json#/$defs/{shared}", **record, "unevaluatedProperties": False}
+
+
+def _file(title: str, description: str, record: dict, defs: dict | None = None) -> dict:
+    return {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
-        "$id": f"{BASE}/{name}.schema.json",
         "title": title,
+        "description": description,
+        "$ref": "dataset_release.schema.json#/$defs/file",
+        "properties": {"data": {"additionalProperties": {"$ref": "#/$defs/record"}}},
+        "$defs": {**(defs or {}), "record": record},
+    }
+
+
+def schemas() -> dict[str, dict]:
+    """{schema file name: schema} for the four record files: AllSets.schema.json for AllSets.json, and so on."""
+    sets = _source("sets.schema.json")["items"]
+    cards = _source("cards.schema.json")
+    card, defs = cards["properties"]["cards"]["items"], cards["$defs"]
+    number = card["properties"]["number"]
+    set_code = {"type": "string", "pattern": "^[A-Z]{2,3}$"}
+    oracle = {**UUID, "description": "Shared by every card with this name and subtitle: a reprint has its own number "
+                                     "and the same oracleId."}
+
+    card_record = _record("cardRecord", card, ["id", "set", "uuid", "oracleId", "printings"],
+                          id={**number, "description": "The card number, the card's key."}, set=set_code,
+                          oracleId=oracle,
+                          printings={"type": "array", "minItems": 1, "items": defs["printing"]["properties"]["id"]})
+    printing = _record("printingRecord", defs["printing"],
+                       ["number", "set", "language", "uuid", "oracleId", "finishesKnown"],
+                       number=number, set=set_code, oracleId=oracle,
+                       finishesKnown={"type": "boolean", "description": "Whether the printing's finishes are known: "
+                                      "false means unknown (never priced by TCGplayer, or a Korean printing), never "
+                                      "that it has no finish. True with finishesInferred when they were inferred."})
+    product = _source("sealed.schema.json")["properties"]["products"]["items"]
+    return {
+        "AllSets.schema.json": _file(
+            "rbjson AllSets.json", "Every set, keyed by set code.", _record("setRecord", sets, ["uuid"])),
+        "AllCards.schema.json": _file(
+            "rbjson AllCards.json", "Every card, keyed by card number: the facts its printings share.", card_record,
+            {"byLanguage": defs["byLanguage"]}),
+        "AllPrintings.schema.json": _file(
+            "rbjson AllPrintings.json", "Every printing, keyed by printing id, with its card's number and oracleId.",
+            printing),
+        "AllProducts.schema.json": _file(
+            "rbjson AllProducts.json", "Every sealed product, keyed by product id.",
+            _record("productRecord", product, ["uuid"])),
+    }
+
+
+def uuids_schema() -> dict:
+    """AllUuids.json, the registry as it was published before Uuids.json: ``{"meta": {"version", "date"}, "data":
+    {kind: {"keys": {...}, "bridges": {...}}}}`` for the four LEGACY_KINDS, every value a UUID. It keeps its $id and
+    its closed meta, so the file and its schema stay as readers know them."""
+    part = {"type": "object", "additionalProperties": UUID}
+    kind = {"type": "object", "additionalProperties": False, "required": ["keys", "bridges"],
+            "properties": {"keys": part, "bridges": part}}
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": f"{BASE}/AllUuids.schema.json",
+        "title": "rbjson UUID registry",
         "type": "object",
         "additionalProperties": False,
         "required": ["meta", "data"],
@@ -33,53 +118,41 @@ def _release(name: str, title: str, record: dict, defs: dict | None = None) -> d
             "meta": {"type": "object", "additionalProperties": False, "required": ["version", "date"],
                      "properties": {"version": {"type": "string", "minLength": 1},
                                     "date": {"type": "string", "format": "date"}}},
-            "data": {"type": "object", "additionalProperties": record},
+            "data": {"type": "object", "additionalProperties": False, "required": list(LEGACY_KINDS),
+                     "properties": {k: kind for k in LEGACY_KINDS}},
         },
     }
-    if defs:
-        schema["$defs"] = defs
-    return schema
 
 
-def _with(record: dict, required: list[str], **properties: dict) -> dict:
-    out = copy.deepcopy(record)
-    out["properties"].update(properties)
-    out["required"] = list(dict.fromkeys([*out.get("required", []), *required]))
+@functools.cache
+def registry() -> Registry:
+    """The two shared schemas under their file names, which the release schemas' $ref name."""
+    return Registry().with_resources(
+        (name, Resource.from_contents(json.loads((SHARED / name).read_text(encoding="utf-8"))))
+        for name in SHARED_FILES)
+
+
+@functools.cache
+def _validators() -> dict[str, Draft202012Validator]:
+    return {name: Draft202012Validator(schemas()[name.replace(".json", ".schema.json")], registry=registry(),
+                                       format_checker=FormatChecker())
+            for name in RECORD_FILES}
+
+
+def documents(flat: dict[str, dict], meta: dict) -> dict[str, dict]:
+    """{record file name: {"meta": meta plus contractVersion, "data": records}}, from rbjson.flatten's output."""
+    meta = {**meta, "contractVersion": 2}
+    return {name: {"meta": meta, "data": flat[key]} for name, key in RECORD_FILES.items()}
+
+
+def errors(docs: dict[str, dict]) -> list[str]:
+    """A message for each record of the four record files in docs whose id is not its key, then for each place a
+    file breaks its release schema, at most MAX_ERRORS a file. JSON Schema cannot compare an id with its key."""
+    out = [f"{name}: {key}: " + (f"id is {record['id']}, not its key" if "id" in record else "has no id")
+           for name in RECORD_FILES for key, record in docs[name]["data"].items() if record.get("id") != key]
+    for name, validator in _validators().items():
+        found = [f"{name}: {e.json_path}: {e.message}" for e in validator.iter_errors(docs[name])]
+        out += found[:MAX_ERRORS]
+        if len(found) > MAX_ERRORS:
+            out.append(f"{name}: and {len(found) - MAX_ERRORS} more")
     return out
-
-
-def _registry() -> dict:
-    """AllUuids: its data is the registry, the four kinds each with keys and bridges of string -> UUID."""
-    schema = _release("AllUuids", "rbjson UUID registry", {})
-    part = {"type": "object", "additionalProperties": UUID}
-    kind = {"type": "object", "additionalProperties": False, "required": ["keys", "bridges"],
-            "properties": {"keys": part, "bridges": part}}
-    schema["properties"]["data"] = {"type": "object", "additionalProperties": False, "required": list(uuids.KINDS),
-                                    "properties": {k: kind for k in uuids.KINDS}}
-    return schema
-
-
-def schemas() -> dict[str, dict]:
-    """{release file name: its schema}."""
-    sets = _source("sets.schema.json")["items"]
-    cards = _source("cards.schema.json")
-    sealed = _source("sealed.schema.json")["properties"]["products"]["items"]
-    defs = cards["$defs"]
-    set_code = {"type": "string", "pattern": "^[A-Z]{2,3}$"}
-
-    card = _with(cards["properties"]["cards"]["items"], ["set", "oracleId", "uuid"],
-                 set=set_code, oracleId={**UUID, "description": "Shared by every card with this name and subtitle: "
-                                                                "a reprint has its own number and the same oracleId."},
-                 printings={"type": "array", "minItems": 1, "items": defs["printing"]["properties"]["id"]})
-    printing = _with(defs["printing"], ["number", "set", "language", "uuid", "finishesKnown"],
-                     number=cards["properties"]["cards"]["items"]["properties"]["number"], set=set_code,
-                     finishesKnown={"type": "boolean", "description": "Whether the printing's finishes are known: "
-                                    "false means unknown (never priced by TCGplayer, or a Korean printing), never "
-                                    "that it has no finish. True with finishesInferred when they were inferred."})
-    return {
-        "AllSets": _release("AllSets", "rbjson sets", sets),
-        "AllCards": _release("AllCards", "rbjson cards", card, {"byLanguage": defs["byLanguage"]}),
-        "AllPrintings": _release("AllPrintings", "rbjson printings", printing),
-        "AllProducts": _release("AllProducts", "rbjson sealed products", _with(sealed, ["uuid"])),
-        "AllUuids": _registry(),
-    }

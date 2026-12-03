@@ -18,6 +18,11 @@
         "pattern": "^[A-Z]{2,3}$",
         "description": "Riot's set code, the prefix of every card number in the set (OGN-004/298). A promo set takes its TCGplayer abbreviation (OPP, PR, JDG)."
       },
+      "uuid": {
+        "type": "string",
+        "format": "uuid",
+        "description": "The record's UUID: given once, kept for good, recorded in data/uuids.json (see tools/uuids.py)."
+      },
       "type": {
         "enum": [
           "booster",
