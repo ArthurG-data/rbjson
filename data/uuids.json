@@ -1753,6 +1753,7 @@
       "printing:227bdeee-0012-56a9-b948-0405f89c5b5a": "d8d61544-8561-5085-b6df-b7784f9dcaeb",
       "printing:2292aa27-f6ab-5461-9bca-766e79736862": "7a0a14e9-d783-539e-a3bd-ada76fe65900",
       "printing:2295e667-be21-53d9-b7d7-e9123ae2e41d": "a86ecefb-7555-55b1-bfdf-81b081237154",
+      "printing:22f5081f-7269-51aa-a850-07b388219b74": "8cb0cc12-2993-5005-bf2f-005de064a3d5",
       "printing:22fe07cb-37c1-5974-a663-1051fb2e47db": "63afb445-1d16-5476-a7ab-c372c965f0b3",
       "printing:23164215-76a8-5479-ab44-b27a2be26c11": "f25a4fa8-8c6a-5983-b337-e53269e5eca9",
       "printing:23215951-e3b0-52c2-b588-723e2b0eb11e": "7fec6345-a074-5cf0-a98c-46a7531e05fc",
@@ -5800,7 +5801,8 @@
       "tcgplayer:732647": "b5d16b18-9100-5ea9-a152-fc08eced13f6",
       "tcgplayer:732648": "24f25d4d-09bc-554b-af62-a9aae284ffc5",
       "tcgplayer:735152": "7d4ad3b8-3b35-583f-b8b7-fbb1aacc3f38",
-      "tcgplayer:735446": "8470ff93-7e7d-5dd1-8bc1-c41043b293c4"
+      "tcgplayer:735446": "8470ff93-7e7d-5dd1-8bc1-c41043b293c4",
+      "tcgplayer:735907": "22f5081f-7269-51aa-a850-07b388219b74"
     },
     "bridges": {
       "id:JDG-OGN111": "3628a456-34db-5118-921d-3a8663a5eeef",
@@ -5916,6 +5918,7 @@
       "id:OPP-RAD008": "70d1ffce-edf0-51ae-aff3-c1e7501d1274",
       "id:OPP-RAD014": "b907c7ed-5503-552e-9f56-fa5df79973bb",
       "id:OPP-RAD015.champion": "8470ff93-7e7d-5dd1-8bc1-c41043b293c4",
+      "id:OPP-RAD015.top-8": "22f5081f-7269-51aa-a850-07b388219b74",
       "id:OPP-RAD019": "35c8beaa-adfe-5bdf-8659-cd0f0e6e0a46",
       "id:OPP-RAD027": "b36954a6-abcd-5b39-92aa-a5a226a832a3",
       "id:OPP-RAD029": "18b59a6d-89cf-5b72-acea-8b7fb4404d41",

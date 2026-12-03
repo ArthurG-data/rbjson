@@ -55,6 +55,36 @@
       "name": "Legacy - Vault Bundle"
     },
     {
+      "productId": 736008,
+      "groupId": 24832,
+      "group": "LGC",
+      "name": "Legacy - Champion Deck Display"
+    },
+    {
+      "productId": 736053,
+      "groupId": 24832,
+      "group": "LGC",
+      "name": "Legacy - Champion Deck (Tryndamere)"
+    },
+    {
+      "productId": 736054,
+      "groupId": 24832,
+      "group": "LGC",
+      "name": "Legacy - Champion Deck (Ashe)"
+    },
+    {
+      "productId": 736055,
+      "groupId": 24832,
+      "group": "LGC",
+      "name": "Legacy - Champion Deck (Garen)"
+    },
+    {
+      "productId": 736056,
+      "groupId": 24832,
+      "group": "LGC",
+      "name": "Legacy - Champion Deck (Lux)"
+    },
+    {
       "productId": 716007,
       "groupId": 24861,
       "group": "T12025",
