@@ -5299,8 +5299,7 @@
           },
           "finishes": [
             "foil"
-          ],
-          "finishesInferred": true
+          ]
         },
         {
           "id": "OPP-SFD199.metal-prize-wall",
@@ -8315,8 +8314,7 @@
           },
           "finishes": [
             "nonfoil"
-          ],
-          "finishesInferred": true
+          ]
         }
       ]
     },
