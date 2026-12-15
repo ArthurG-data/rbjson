@@ -1,0 +1,1655 @@
+{
+  "origins-champion-deck-jinx": {
+    "set": "OGN",
+    "name": "Origins - Champion Deck (Jinx)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftbound.gg/decks/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-001",
+        "count": 2
+      },
+      {
+        "printing": "OGN-002",
+        "count": 3
+      },
+      {
+        "printing": "OGN-003",
+        "count": 3
+      },
+      {
+        "printing": "OGN-006",
+        "count": 3
+      },
+      {
+        "printing": "OGN-007",
+        "count": 6
+      },
+      {
+        "printing": "OGN-008",
+        "count": 2
+      },
+      {
+        "printing": "OGN-011",
+        "count": 1
+      },
+      {
+        "printing": "OGN-019",
+        "count": 3
+      },
+      {
+        "printing": "OGN-024",
+        "count": 2
+      },
+      {
+        "printing": "OGN-030",
+        "count": 1
+      },
+      {
+        "printing": "OGN-036",
+        "count": 1
+      },
+      {
+        "printing": "OGN-165",
+        "count": 2
+      },
+      {
+        "printing": "OGN-166",
+        "count": 6
+      },
+      {
+        "printing": "OGN-168",
+        "count": 3
+      },
+      {
+        "printing": "OGN-169",
+        "count": 3
+      },
+      {
+        "printing": "OGN-178",
+        "count": 2
+      },
+      {
+        "printing": "OGN-180",
+        "count": 2
+      },
+      {
+        "printing": "OGN-182",
+        "count": 3
+      },
+      {
+        "printing": "OGN-185",
+        "count": 3
+      },
+      {
+        "printing": "OGN-195",
+        "count": 1
+      },
+      {
+        "printing": "OGN-251",
+        "count": 1
+      },
+      {
+        "printing": "OGN-285",
+        "count": 1
+      },
+      {
+        "printing": "OGN-289",
+        "count": 1
+      },
+      {
+        "printing": "OGN-298",
+        "count": 1
+      }
+    ]
+  },
+  "origins-champion-deck-viktor": {
+    "set": "OGN",
+    "name": "Origins - Champion Deck (Viktor)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftbound.gg/decks/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-083",
+        "count": 2
+      },
+      {
+        "printing": "OGN-084",
+        "count": 3
+      },
+      {
+        "printing": "OGN-086",
+        "count": 2
+      },
+      {
+        "printing": "OGN-089",
+        "count": 6
+      },
+      {
+        "printing": "OGN-090",
+        "count": 2
+      },
+      {
+        "printing": "OGN-093",
+        "count": 2
+      },
+      {
+        "printing": "OGN-094",
+        "count": 2
+      },
+      {
+        "printing": "OGN-095",
+        "count": 2
+      },
+      {
+        "printing": "OGN-101",
+        "count": 2
+      },
+      {
+        "printing": "OGN-103",
+        "count": 3
+      },
+      {
+        "printing": "OGN-111",
+        "count": 1
+      },
+      {
+        "printing": "OGN-117",
+        "count": 1
+      },
+      {
+        "printing": "OGN-118",
+        "count": 1
+      },
+      {
+        "printing": "OGN-206",
+        "count": 2
+      },
+      {
+        "printing": "OGN-208",
+        "count": 3
+      },
+      {
+        "printing": "OGN-209",
+        "count": 3
+      },
+      {
+        "printing": "OGN-213",
+        "count": 2
+      },
+      {
+        "printing": "OGN-214",
+        "count": 6
+      },
+      {
+        "printing": "OGN-216",
+        "count": 3
+      },
+      {
+        "printing": "OGN-222",
+        "count": 3
+      },
+      {
+        "printing": "OGN-233",
+        "count": 1
+      },
+      {
+        "printing": "OGN-265",
+        "count": 1
+      },
+      {
+        "printing": "OGN-275",
+        "count": 1
+      },
+      {
+        "printing": "OGN-293",
+        "count": 1
+      },
+      {
+        "printing": "OGN-294",
+        "count": 1
+      }
+    ]
+  },
+  "origins-champion-deck-lee-sin": {
+    "set": "OGN",
+    "name": "Origins - Champion Deck (Lee Sin)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftbound.gg/decks/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-042",
+        "count": 6
+      },
+      {
+        "printing": "OGN-043",
+        "count": 2
+      },
+      {
+        "printing": "OGN-052",
+        "count": 3
+      },
+      {
+        "printing": "OGN-053",
+        "count": 2
+      },
+      {
+        "printing": "OGN-055",
+        "count": 3
+      },
+      {
+        "printing": "OGN-058",
+        "count": 3
+      },
+      {
+        "printing": "OGN-060",
+        "count": 1
+      },
+      {
+        "printing": "OGN-065",
+        "count": 3
+      },
+      {
+        "printing": "OGN-125",
+        "count": 2
+      },
+      {
+        "printing": "OGN-126",
+        "count": 6
+      },
+      {
+        "printing": "OGN-128",
+        "count": 3
+      },
+      {
+        "printing": "OGN-132",
+        "count": 3
+      },
+      {
+        "printing": "OGN-135",
+        "count": 2
+      },
+      {
+        "printing": "OGN-136",
+        "count": 3
+      },
+      {
+        "printing": "OGN-137",
+        "count": 2
+      },
+      {
+        "printing": "OGN-142",
+        "count": 2
+      },
+      {
+        "printing": "OGN-147",
+        "count": 3
+      },
+      {
+        "printing": "OGN-151",
+        "count": 1
+      },
+      {
+        "printing": "OGN-152",
+        "count": 1
+      },
+      {
+        "printing": "OGN-157",
+        "count": 1
+      },
+      {
+        "printing": "OGN-257",
+        "count": 1
+      },
+      {
+        "printing": "OGN-280",
+        "count": 1
+      },
+      {
+        "printing": "OGN-282",
+        "count": 1
+      },
+      {
+        "printing": "OGN-289",
+        "count": 1
+      }
+    ]
+  },
+  "proving-grounds-annie": {
+    "set": "OGS",
+    "name": "Proving Grounds - Annie Deck",
+    "deckSize": 54,
+    "sources": [
+      "https://riftbound.gg/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-005",
+        "count": 3
+      },
+      {
+        "printing": "OGN-007",
+        "count": 6
+      },
+      {
+        "printing": "OGN-013",
+        "count": 2
+      },
+      {
+        "printing": "OGN-166",
+        "count": 6
+      },
+      {
+        "printing": "OGN-169",
+        "count": 3
+      },
+      {
+        "printing": "OGN-170",
+        "count": 3
+      },
+      {
+        "printing": "OGN-171",
+        "count": 3
+      },
+      {
+        "printing": "OGN-174",
+        "count": 3
+      },
+      {
+        "printing": "OGN-176",
+        "count": 3
+      },
+      {
+        "printing": "OGN-185",
+        "count": 3
+      },
+      {
+        "printing": "OGN-191",
+        "count": 3
+      },
+      {
+        "printing": "OGS-001",
+        "count": 2
+      },
+      {
+        "printing": "OGS-002",
+        "count": 3
+      },
+      {
+        "printing": "OGS-003",
+        "count": 3
+      },
+      {
+        "printing": "OGS-010",
+        "count": 2
+      },
+      {
+        "printing": "OGS-011",
+        "count": 2
+      },
+      {
+        "printing": "OGS-017",
+        "count": 1
+      },
+      {
+        "printing": "OGS-018",
+        "count": 2
+      },
+      {
+        "printing": "OGS-296.oversized",
+        "count": 1
+      }
+    ]
+  },
+  "proving-grounds-master-yi": {
+    "set": "OGS",
+    "name": "Proving Grounds - Master Yi Deck",
+    "deckSize": 54,
+    "sources": [
+      "https://riftbound.gg/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-042",
+        "count": 6
+      },
+      {
+        "printing": "OGN-046",
+        "count": 3
+      },
+      {
+        "printing": "OGN-048",
+        "count": 3
+      },
+      {
+        "printing": "OGN-049",
+        "count": 3
+      },
+      {
+        "printing": "OGN-052",
+        "count": 3
+      },
+      {
+        "printing": "OGN-055",
+        "count": 3
+      },
+      {
+        "printing": "OGN-126",
+        "count": 6
+      },
+      {
+        "printing": "OGN-127",
+        "count": 3
+      },
+      {
+        "printing": "OGN-129",
+        "count": 2
+      },
+      {
+        "printing": "OGN-134",
+        "count": 3
+      },
+      {
+        "printing": "OGN-137",
+        "count": 3
+      },
+      {
+        "printing": "OGN-142",
+        "count": 2
+      },
+      {
+        "printing": "OGS-004",
+        "count": 2
+      },
+      {
+        "printing": "OGS-005",
+        "count": 3
+      },
+      {
+        "printing": "OGS-008",
+        "count": 3
+      },
+      {
+        "printing": "OGS-009",
+        "count": 2
+      },
+      {
+        "printing": "OGS-019",
+        "count": 1
+      },
+      {
+        "printing": "OGS-020",
+        "count": 2
+      },
+      {
+        "printing": "OGS-279.oversized",
+        "count": 1
+      }
+    ]
+  },
+  "proving-grounds-lux": {
+    "set": "OGS",
+    "name": "Proving Grounds - Lux Deck",
+    "deckSize": 54,
+    "sources": [
+      "https://riftbound.gg/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-084",
+        "count": 2
+      },
+      {
+        "printing": "OGN-085",
+        "count": 3
+      },
+      {
+        "printing": "OGN-087",
+        "count": 3
+      },
+      {
+        "printing": "OGN-088",
+        "count": 2
+      },
+      {
+        "printing": "OGN-089",
+        "count": 6
+      },
+      {
+        "printing": "OGN-095",
+        "count": 3
+      },
+      {
+        "printing": "OGN-103",
+        "count": 3
+      },
+      {
+        "printing": "OGN-105",
+        "count": 3
+      },
+      {
+        "printing": "OGN-206",
+        "count": 3
+      },
+      {
+        "printing": "OGN-210",
+        "count": 3
+      },
+      {
+        "printing": "OGN-214",
+        "count": 6
+      },
+      {
+        "printing": "OGN-219",
+        "count": 3
+      },
+      {
+        "printing": "OGS-006",
+        "count": 2
+      },
+      {
+        "printing": "OGS-012",
+        "count": 3
+      },
+      {
+        "printing": "OGS-014",
+        "count": 2
+      },
+      {
+        "printing": "OGS-016",
+        "count": 3
+      },
+      {
+        "printing": "OGS-021",
+        "count": 1
+      },
+      {
+        "printing": "OGS-022",
+        "count": 2
+      },
+      {
+        "printing": "OGS-288.oversized",
+        "count": 1
+      }
+    ]
+  },
+  "proving-grounds-garen": {
+    "set": "OGS",
+    "name": "Proving Grounds - Garen Deck",
+    "deckSize": 54,
+    "sources": [
+      "https://riftbound.gg/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-126",
+        "count": 6
+      },
+      {
+        "printing": "OGN-129",
+        "count": 3
+      },
+      {
+        "printing": "OGN-130",
+        "count": 3
+      },
+      {
+        "printing": "OGN-131",
+        "count": 2
+      },
+      {
+        "printing": "OGN-132",
+        "count": 3
+      },
+      {
+        "printing": "OGN-206",
+        "count": 3
+      },
+      {
+        "printing": "OGN-210",
+        "count": 3
+      },
+      {
+        "printing": "OGN-211",
+        "count": 3
+      },
+      {
+        "printing": "OGN-214",
+        "count": 6
+      },
+      {
+        "printing": "OGN-215",
+        "count": 2
+      },
+      {
+        "printing": "OGN-219",
+        "count": 3
+      },
+      {
+        "printing": "OGN-222",
+        "count": 3
+      },
+      {
+        "printing": "OGS-007",
+        "count": 2
+      },
+      {
+        "printing": "OGS-013",
+        "count": 2
+      },
+      {
+        "printing": "OGS-015",
+        "count": 3
+      },
+      {
+        "printing": "OGS-016",
+        "count": 3
+      },
+      {
+        "printing": "OGS-023",
+        "count": 1
+      },
+      {
+        "printing": "OGS-024",
+        "count": 2
+      },
+      {
+        "printing": "OGS-294.oversized",
+        "count": 1
+      }
+    ]
+  },
+  "spiritforged-champion-deck-fiora": {
+    "set": "SFD",
+    "name": "Spiritforged - Champion Deck (Fiora)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftmana.com/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-136",
+        "count": 2
+      },
+      {
+        "printing": "OGN-229",
+        "count": 2
+      },
+      {
+        "printing": "SFD-093",
+        "count": 2
+      },
+      {
+        "printing": "SFD-095",
+        "count": 3
+      },
+      {
+        "printing": "SFD-097",
+        "count": 2
+      },
+      {
+        "printing": "SFD-099",
+        "count": 2
+      },
+      {
+        "printing": "SFD-103",
+        "count": 2
+      },
+      {
+        "printing": "SFD-106",
+        "count": 2
+      },
+      {
+        "printing": "SFD-107",
+        "count": 3
+      },
+      {
+        "printing": "SFD-108",
+        "count": 3
+      },
+      {
+        "printing": "SFD-110",
+        "count": 2
+      },
+      {
+        "printing": "SFD-113",
+        "count": 2
+      },
+      {
+        "printing": "SFD-116",
+        "count": 1
+      },
+      {
+        "printing": "SFD-156",
+        "count": 2
+      },
+      {
+        "printing": "SFD-157",
+        "count": 2
+      },
+      {
+        "printing": "SFD-161",
+        "count": 3
+      },
+      {
+        "printing": "SFD-167",
+        "count": 2
+      },
+      {
+        "printing": "SFD-172",
+        "count": 1
+      },
+      {
+        "printing": "SFD-180",
+        "count": 1
+      },
+      {
+        "printing": "SFD-205",
+        "count": 1
+      },
+      {
+        "printing": "SFD-206",
+        "count": 1
+      },
+      {
+        "printing": "SFD-213",
+        "count": 1
+      },
+      {
+        "printing": "SFD-218",
+        "count": 1
+      },
+      {
+        "printing": "SFD-221",
+        "count": 1
+      },
+      {
+        "printing": "SFD-R04",
+        "count": 6
+      },
+      {
+        "printing": "SFD-R06",
+        "count": 6
+      }
+    ]
+  },
+  "spiritforged-champion-deck-rumble": {
+    "set": "SFD",
+    "name": "Spiritforged - Champion Deck (Rumble)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftatlas.com/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-016",
+        "count": 3
+      },
+      {
+        "printing": "OGN-024",
+        "count": 3
+      },
+      {
+        "printing": "OGN-083",
+        "count": 2
+      },
+      {
+        "printing": "OGN-095",
+        "count": 2
+      },
+      {
+        "printing": "OGN-105",
+        "count": 1
+      },
+      {
+        "printing": "SFD-007",
+        "count": 3
+      },
+      {
+        "printing": "SFD-019",
+        "count": 1
+      },
+      {
+        "printing": "SFD-021",
+        "count": 2
+      },
+      {
+        "printing": "SFD-022",
+        "count": 1
+      },
+      {
+        "printing": "SFD-026",
+        "count": 2
+      },
+      {
+        "printing": "SFD-062",
+        "count": 3
+      },
+      {
+        "printing": "SFD-065",
+        "count": 3
+      },
+      {
+        "printing": "SFD-066",
+        "count": 2
+      },
+      {
+        "printing": "SFD-069",
+        "count": 3
+      },
+      {
+        "printing": "SFD-070",
+        "count": 2
+      },
+      {
+        "printing": "SFD-071",
+        "count": 2
+      },
+      {
+        "printing": "SFD-076",
+        "count": 3
+      },
+      {
+        "printing": "SFD-089",
+        "count": 1
+      },
+      {
+        "printing": "SFD-181",
+        "count": 1
+      },
+      {
+        "printing": "SFD-182",
+        "count": 1
+      },
+      {
+        "printing": "SFD-212",
+        "count": 1
+      },
+      {
+        "printing": "SFD-215",
+        "count": 1
+      },
+      {
+        "printing": "SFD-220",
+        "count": 1
+      },
+      {
+        "printing": "SFD-R01",
+        "count": 6
+      },
+      {
+        "printing": "SFD-R03",
+        "count": 6
+      }
+    ]
+  },
+  "unleashed-champion-deck-vi": {
+    "set": "UNL",
+    "name": "Unleashed - Champion Deck (Vi)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftbinder.com/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-036",
+        "count": 1
+      },
+      {
+        "printing": "SFD-009",
+        "count": 2
+      },
+      {
+        "printing": "UNL-001",
+        "count": 1
+      },
+      {
+        "printing": "UNL-002",
+        "count": 3
+      },
+      {
+        "printing": "UNL-006",
+        "count": 2
+      },
+      {
+        "printing": "UNL-008",
+        "count": 2
+      },
+      {
+        "printing": "UNL-009",
+        "count": 1
+      },
+      {
+        "printing": "UNL-010",
+        "count": 2
+      },
+      {
+        "printing": "UNL-012",
+        "count": 2
+      },
+      {
+        "printing": "UNL-015",
+        "count": 2
+      },
+      {
+        "printing": "UNL-017",
+        "count": 2
+      },
+      {
+        "printing": "UNL-018",
+        "count": 2
+      },
+      {
+        "printing": "UNL-024",
+        "count": 1
+      },
+      {
+        "printing": "UNL-026",
+        "count": 1
+      },
+      {
+        "printing": "UNL-030",
+        "count": 1
+      },
+      {
+        "printing": "UNL-153",
+        "count": 2
+      },
+      {
+        "printing": "UNL-154",
+        "count": 2
+      },
+      {
+        "printing": "UNL-156",
+        "count": 2
+      },
+      {
+        "printing": "UNL-159",
+        "count": 1
+      },
+      {
+        "printing": "UNL-161",
+        "count": 2
+      },
+      {
+        "printing": "UNL-163",
+        "count": 2
+      },
+      {
+        "printing": "UNL-175",
+        "count": 1
+      },
+      {
+        "printing": "UNL-176",
+        "count": 2
+      },
+      {
+        "printing": "UNL-187",
+        "count": 1
+      },
+      {
+        "printing": "UNL-188",
+        "count": 1
+      },
+      {
+        "printing": "UNL-215",
+        "count": 1
+      },
+      {
+        "printing": "UNL-217",
+        "count": 1
+      },
+      {
+        "printing": "UNL-218",
+        "count": 1
+      },
+      {
+        "printing": "UNL-R01",
+        "count": 6
+      },
+      {
+        "printing": "UNL-R06",
+        "count": 6
+      }
+    ]
+  },
+  "unleashed-champion-deck-vex": {
+    "set": "UNL",
+    "name": "Unleashed - Champion Deck (Vex)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftbinder.com/"
+    ],
+    "cards": [
+      {
+        "printing": "SFD-146",
+        "count": 1
+      },
+      {
+        "printing": "UNL-031",
+        "count": 2
+      },
+      {
+        "printing": "UNL-034",
+        "count": 2
+      },
+      {
+        "printing": "UNL-035",
+        "count": 1
+      },
+      {
+        "printing": "UNL-036",
+        "count": 2
+      },
+      {
+        "printing": "UNL-038",
+        "count": 2
+      },
+      {
+        "printing": "UNL-039",
+        "count": 2
+      },
+      {
+        "printing": "UNL-040",
+        "count": 3
+      },
+      {
+        "printing": "UNL-041",
+        "count": 2
+      },
+      {
+        "printing": "UNL-042",
+        "count": 3
+      },
+      {
+        "printing": "UNL-043",
+        "count": 1
+      },
+      {
+        "printing": "UNL-047",
+        "count": 2
+      },
+      {
+        "printing": "UNL-048",
+        "count": 2
+      },
+      {
+        "printing": "UNL-050",
+        "count": 1
+      },
+      {
+        "printing": "UNL-052",
+        "count": 1
+      },
+      {
+        "printing": "UNL-055",
+        "count": 2
+      },
+      {
+        "printing": "UNL-126",
+        "count": 1
+      },
+      {
+        "printing": "UNL-127",
+        "count": 2
+      },
+      {
+        "printing": "UNL-133",
+        "count": 2
+      },
+      {
+        "printing": "UNL-134",
+        "count": 2
+      },
+      {
+        "printing": "UNL-136",
+        "count": 1
+      },
+      {
+        "printing": "UNL-141",
+        "count": 1
+      },
+      {
+        "printing": "UNL-150",
+        "count": 1
+      },
+      {
+        "printing": "UNL-193",
+        "count": 1
+      },
+      {
+        "printing": "UNL-194",
+        "count": 1
+      },
+      {
+        "printing": "UNL-207",
+        "count": 1
+      },
+      {
+        "printing": "UNL-213",
+        "count": 1
+      },
+      {
+        "printing": "UNL-214",
+        "count": 1
+      },
+      {
+        "printing": "UNL-R02",
+        "count": 6
+      },
+      {
+        "printing": "UNL-R05",
+        "count": 6
+      }
+    ]
+  },
+  "vendetta-showdown-zed": {
+    "set": "VEN",
+    "name": "Vendetta - Showdown Deck (Zed)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftmana.com/",
+      "https://riftbinder.com/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-185",
+        "count": 2
+      },
+      {
+        "printing": "OGN-298",
+        "count": 1
+      },
+      {
+        "printing": "VEN-002",
+        "count": 3
+      },
+      {
+        "printing": "VEN-007",
+        "count": 3
+      },
+      {
+        "printing": "VEN-008",
+        "count": 3
+      },
+      {
+        "printing": "VEN-012",
+        "count": 2
+      },
+      {
+        "printing": "VEN-013",
+        "count": 3
+      },
+      {
+        "printing": "VEN-014",
+        "count": 2
+      },
+      {
+        "printing": "VEN-017",
+        "count": 1
+      },
+      {
+        "printing": "VEN-020",
+        "count": 1
+      },
+      {
+        "printing": "VEN-023",
+        "count": 1
+      },
+      {
+        "printing": "VEN-093",
+        "count": 3
+      },
+      {
+        "printing": "VEN-095",
+        "count": 3
+      },
+      {
+        "printing": "VEN-096",
+        "count": 3
+      },
+      {
+        "printing": "VEN-101",
+        "count": 2
+      },
+      {
+        "printing": "VEN-102",
+        "count": 1
+      },
+      {
+        "printing": "VEN-105",
+        "count": 2
+      },
+      {
+        "printing": "VEN-106",
+        "count": 1
+      },
+      {
+        "printing": "VEN-110",
+        "count": 1
+      },
+      {
+        "printing": "VEN-112",
+        "count": 2
+      },
+      {
+        "printing": "VEN-143",
+        "count": 1
+      },
+      {
+        "printing": "VEN-144",
+        "count": 1
+      },
+      {
+        "printing": "VEN-165",
+        "count": 1
+      },
+      {
+        "printing": "VEN-166",
+        "count": 1
+      },
+      {
+        "printing": "VEN-R01",
+        "count": 6
+      },
+      {
+        "printing": "VEN-R05",
+        "count": 6
+      }
+    ]
+  },
+  "vendetta-showdown-shen": {
+    "set": "VEN",
+    "name": "Vendetta - Showdown Deck (Shen)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftbinder.com/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-043",
+        "count": 2
+      },
+      {
+        "printing": "OGN-058",
+        "count": 2
+      },
+      {
+        "printing": "OGN-241",
+        "count": 1
+      },
+      {
+        "printing": "OGN-280",
+        "count": 1
+      },
+      {
+        "printing": "UNL-156",
+        "count": 2
+      },
+      {
+        "printing": "VEN-026",
+        "count": 2
+      },
+      {
+        "printing": "VEN-027",
+        "count": 2
+      },
+      {
+        "printing": "VEN-028",
+        "count": 3
+      },
+      {
+        "printing": "VEN-030",
+        "count": 2
+      },
+      {
+        "printing": "VEN-031",
+        "count": 1
+      },
+      {
+        "printing": "VEN-033",
+        "count": 2
+      },
+      {
+        "printing": "VEN-034",
+        "count": 1
+      },
+      {
+        "printing": "VEN-042",
+        "count": 2
+      },
+      {
+        "printing": "VEN-043",
+        "count": 1
+      },
+      {
+        "printing": "VEN-116",
+        "count": 1
+      },
+      {
+        "printing": "VEN-117",
+        "count": 3
+      },
+      {
+        "printing": "VEN-119",
+        "count": 2
+      },
+      {
+        "printing": "VEN-123",
+        "count": 2
+      },
+      {
+        "printing": "VEN-126",
+        "count": 1
+      },
+      {
+        "printing": "VEN-127",
+        "count": 1
+      },
+      {
+        "printing": "VEN-128",
+        "count": 2
+      },
+      {
+        "printing": "VEN-129",
+        "count": 2
+      },
+      {
+        "printing": "VEN-135",
+        "count": 1
+      },
+      {
+        "printing": "VEN-138",
+        "count": 1
+      },
+      {
+        "printing": "VEN-147",
+        "count": 1
+      },
+      {
+        "printing": "VEN-148",
+        "count": 1
+      },
+      {
+        "printing": "VEN-159",
+        "count": 1
+      },
+      {
+        "printing": "VEN-166",
+        "count": 1
+      },
+      {
+        "printing": "VEN-R02",
+        "count": 6
+      },
+      {
+        "printing": "VEN-R06",
+        "count": 6
+      }
+    ]
+  },
+  "radiance-showdown-evelynn": {
+    "set": "RAD",
+    "name": "Radiance - Showdown Deck (Evelynn)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftmana.com/",
+      "https://riftbinder.com/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-135",
+        "count": 2
+      },
+      {
+        "printing": "OGN-278",
+        "count": 1
+      },
+      {
+        "printing": "RAD-070",
+        "count": 2
+      },
+      {
+        "printing": "RAD-076",
+        "count": 3
+      },
+      {
+        "printing": "RAD-077",
+        "count": 2
+      },
+      {
+        "printing": "RAD-081",
+        "count": 2
+      },
+      {
+        "printing": "RAD-086",
+        "count": 1
+      },
+      {
+        "printing": "RAD-090",
+        "count": 1
+      },
+      {
+        "printing": "RAD-095",
+        "count": 2
+      },
+      {
+        "printing": "RAD-097",
+        "count": 3
+      },
+      {
+        "printing": "RAD-098",
+        "count": 2
+      },
+      {
+        "printing": "RAD-099",
+        "count": 2
+      },
+      {
+        "printing": "RAD-100",
+        "count": 2
+      },
+      {
+        "printing": "RAD-102",
+        "count": 1
+      },
+      {
+        "printing": "RAD-103",
+        "count": 2
+      },
+      {
+        "printing": "RAD-104",
+        "count": 1
+      },
+      {
+        "printing": "RAD-105",
+        "count": 2
+      },
+      {
+        "printing": "RAD-106",
+        "count": 1
+      },
+      {
+        "printing": "RAD-108",
+        "count": 1
+      },
+      {
+        "printing": "RAD-109",
+        "count": 1
+      },
+      {
+        "printing": "RAD-153",
+        "count": 1
+      },
+      {
+        "printing": "RAD-154",
+        "count": 1
+      },
+      {
+        "printing": "RAD-157",
+        "count": 1
+      },
+      {
+        "printing": "RAD-165",
+        "count": 1
+      },
+      {
+        "printing": "RAD-R04",
+        "count": 6
+      },
+      {
+        "printing": "RAD-R05",
+        "count": 6
+      },
+      {
+        "printing": "SFD-121",
+        "count": 2
+      },
+      {
+        "printing": "UNL-141",
+        "count": 2
+      },
+      {
+        "printing": "VEN-106",
+        "count": 2
+      }
+    ]
+  },
+  "radiance-showdown-seraphine": {
+    "set": "RAD",
+    "name": "Radiance - Showdown Deck (Seraphine)",
+    "deckSize": 56,
+    "sources": [
+      "https://riftmana.com/",
+      "https://riftbinder.com/"
+    ],
+    "cards": [
+      {
+        "printing": "OGN-211",
+        "count": 2
+      },
+      {
+        "printing": "RAD-047",
+        "count": 2
+      },
+      {
+        "printing": "RAD-048",
+        "count": 2
+      },
+      {
+        "printing": "RAD-049",
+        "count": 2
+      },
+      {
+        "printing": "RAD-053",
+        "count": 3
+      },
+      {
+        "printing": "RAD-057",
+        "count": 2
+      },
+      {
+        "printing": "RAD-059",
+        "count": 2
+      },
+      {
+        "printing": "RAD-060",
+        "count": 1
+      },
+      {
+        "printing": "RAD-065",
+        "count": 2
+      },
+      {
+        "printing": "RAD-116",
+        "count": 3
+      },
+      {
+        "printing": "RAD-117",
+        "count": 1
+      },
+      {
+        "printing": "RAD-118",
+        "count": 1
+      },
+      {
+        "printing": "RAD-119",
+        "count": 2
+      },
+      {
+        "printing": "RAD-120",
+        "count": 2
+      },
+      {
+        "printing": "RAD-122",
+        "count": 1
+      },
+      {
+        "printing": "RAD-124",
+        "count": 1
+      },
+      {
+        "printing": "RAD-125",
+        "count": 1
+      },
+      {
+        "printing": "RAD-127",
+        "count": 2
+      },
+      {
+        "printing": "RAD-128",
+        "count": 2
+      },
+      {
+        "printing": "RAD-132",
+        "count": 1
+      },
+      {
+        "printing": "RAD-134",
+        "count": 2
+      },
+      {
+        "printing": "RAD-138",
+        "count": 1
+      },
+      {
+        "printing": "RAD-151",
+        "count": 1
+      },
+      {
+        "printing": "RAD-152",
+        "count": 1
+      },
+      {
+        "printing": "RAD-159",
+        "count": 1
+      },
+      {
+        "printing": "RAD-166",
+        "count": 1
+      },
+      {
+        "printing": "RAD-R03",
+        "count": 6
+      },
+      {
+        "printing": "RAD-R06",
+        "count": 6
+      },
+      {
+        "printing": "UNL-066",
+        "count": 1
+      },
+      {
+        "printing": "UNL-218",
+        "count": 1
+      }
+    ]
+  }
+}

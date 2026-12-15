@@ -14,8 +14,42 @@
           873123
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "cards": [
+          {
+            "printing": "OGN-007",
+            "count": 54
+          },
+          {
+            "printing": "OGN-042",
+            "count": 54
+          },
+          {
+            "printing": "OGN-089",
+            "count": 54
+          },
+          {
+            "printing": "OGN-126",
+            "count": 54
+          },
+          {
+            "printing": "OGN-166",
+            "count": 54
+          },
+          {
+            "printing": "OGN-214",
+            "count": 54
+          }
+        ],
+        "other": [
+          {
+            "kind": "storage_box",
+            "description": "Reusable bulk rune storage box",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/678130"
       ],
@@ -32,11 +66,12 @@
           678131
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "riftbound-bulk-runes"
+            "product": "riftbound-bulk-runes",
+            "count": 6
           }
         ]
       },
@@ -59,11 +94,12 @@
           860997
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "spiritforged-booster-pack"
+            "product": "spiritforged-booster-pack",
+            "count": 24
           }
         ]
       },
@@ -86,11 +122,12 @@
           860998
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "spiritforged-booster-display"
+            "product": "spiritforged-booster-display",
+            "count": 6
           }
         ]
       },
@@ -113,11 +150,20 @@
           860999
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "SFD"
+            "set": "SFD",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -140,10 +186,146 @@
           861001
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "spiritforged-booster-pack",
+            "count": 1
+          }
+        ],
+        "cards": [
+          {
+            "printing": "OGN-136",
+            "count": 2
+          },
+          {
+            "printing": "OGN-229",
+            "count": 2
+          },
+          {
+            "printing": "SFD-093",
+            "count": 2
+          },
+          {
+            "printing": "SFD-095",
+            "count": 3
+          },
+          {
+            "printing": "SFD-097",
+            "count": 2
+          },
+          {
+            "printing": "SFD-099",
+            "count": 2
+          },
+          {
+            "printing": "SFD-103",
+            "count": 2
+          },
+          {
+            "printing": "SFD-106",
+            "count": 2
+          },
+          {
+            "printing": "SFD-107",
+            "count": 3
+          },
+          {
+            "printing": "SFD-108",
+            "count": 3
+          },
+          {
+            "printing": "SFD-110",
+            "count": 2
+          },
+          {
+            "printing": "SFD-113",
+            "count": 2
+          },
+          {
+            "printing": "SFD-116",
+            "count": 1
+          },
+          {
+            "printing": "SFD-156",
+            "count": 2
+          },
+          {
+            "printing": "SFD-157",
+            "count": 2
+          },
+          {
+            "printing": "SFD-161",
+            "count": 3
+          },
+          {
+            "printing": "SFD-167",
+            "count": 2
+          },
+          {
+            "printing": "SFD-172",
+            "count": 1
+          },
+          {
+            "printing": "SFD-180",
+            "count": 1
+          },
+          {
+            "printing": "SFD-205",
+            "count": 1
+          },
+          {
+            "printing": "SFD-206",
+            "count": 1
+          },
+          {
+            "printing": "SFD-213",
+            "count": 1
+          },
+          {
+            "printing": "SFD-218",
+            "count": 1
+          },
+          {
+            "printing": "SFD-221",
+            "count": 1
+          },
+          {
+            "printing": "SFD-R04",
+            "count": 6
+          },
+          {
+            "printing": "SFD-R06",
+            "count": 6
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "Sand Soldier double-sided token card",
+            "count": 5
+          },
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/661942"
+        "https://www.tcgplayer.com/product/661942",
+        "https://riftmana.com/"
       ],
       "releaseDate": "2026-02-13"
     },
@@ -158,11 +340,12 @@
           661949
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "spiritforged-champion-deck-fiora"
+            "product": "spiritforged-champion-deck-fiora",
+            "count": 4
           }
         ]
       },
@@ -185,10 +368,142 @@
           861000
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "spiritforged-booster-pack",
+            "count": 1
+          }
+        ],
+        "cards": [
+          {
+            "printing": "OGN-016",
+            "count": 3
+          },
+          {
+            "printing": "OGN-024",
+            "count": 3
+          },
+          {
+            "printing": "OGN-083",
+            "count": 2
+          },
+          {
+            "printing": "OGN-095",
+            "count": 2
+          },
+          {
+            "printing": "OGN-105",
+            "count": 1
+          },
+          {
+            "printing": "SFD-007",
+            "count": 3
+          },
+          {
+            "printing": "SFD-019",
+            "count": 1
+          },
+          {
+            "printing": "SFD-021",
+            "count": 2
+          },
+          {
+            "printing": "SFD-022",
+            "count": 1
+          },
+          {
+            "printing": "SFD-026",
+            "count": 2
+          },
+          {
+            "printing": "SFD-062",
+            "count": 3
+          },
+          {
+            "printing": "SFD-065",
+            "count": 3
+          },
+          {
+            "printing": "SFD-066",
+            "count": 2
+          },
+          {
+            "printing": "SFD-069",
+            "count": 3
+          },
+          {
+            "printing": "SFD-070",
+            "count": 2
+          },
+          {
+            "printing": "SFD-071",
+            "count": 2
+          },
+          {
+            "printing": "SFD-076",
+            "count": 3
+          },
+          {
+            "printing": "SFD-089",
+            "count": 1
+          },
+          {
+            "printing": "SFD-181",
+            "count": 1
+          },
+          {
+            "printing": "SFD-182",
+            "count": 1
+          },
+          {
+            "printing": "SFD-212",
+            "count": 1
+          },
+          {
+            "printing": "SFD-215",
+            "count": 1
+          },
+          {
+            "printing": "SFD-220",
+            "count": 1
+          },
+          {
+            "printing": "SFD-R01",
+            "count": 6
+          },
+          {
+            "printing": "SFD-R03",
+            "count": 6
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "Mech double-sided token card",
+            "count": 7
+          },
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/661939"
+        "https://www.tcgplayer.com/product/661939",
+        "https://riftatlas.com/"
       ],
       "releaseDate": "2026-02-13"
     },
@@ -203,11 +518,12 @@
           661948
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "spiritforged-champion-deck-rumble"
+            "product": "spiritforged-champion-deck-rumble",
+            "count": 4
           }
         ]
       },
@@ -230,8 +546,16 @@
           872892
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "pool": [
+          {
+            "set": "OPP",
+            "count": 3,
+            "description": "3 Nexus Night promo cards (SFD season pool)"
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/680454"
       ],
@@ -251,8 +575,19 @@
           871891
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "spiritforged-booster-display",
+            "count": 1
+          },
+          {
+            "product": "spiritforged-pre-rift-kit",
+            "count": 16
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/678690"
       ],
@@ -269,8 +604,27 @@
           679041
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "spiritforged-booster-pack",
+            "count": 5
+          }
+        ],
+        "other": [
+          {
+            "kind": "mini_deck",
+            "description": "Seeded 15-card Legend mini-preconstructed deck (1 of 6 varieties)",
+            "count": 1
+          },
+          {
+            "kind": "promo_pack",
+            "description": "Pre-Rift stamped participation promo card",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/679041"
       ],
@@ -290,11 +644,20 @@
           897496
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "SFD"
+            "set": "SFD",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -314,11 +677,12 @@
           690174
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "spiritforged-sleeved-booster-pack"
+            "product": "spiritforged-sleeved-booster-pack",
+            "count": 3
           }
         ]
       },

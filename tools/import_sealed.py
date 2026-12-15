@@ -34,10 +34,11 @@ CATEGORY_RULES = [
     (r"\[set of \d+\]|\(set of \d+\)", "display"),
     (r"display$", "display"),
     (r"sleeved booster pack", "sleeved_booster_pack"),
+    (r"arcane box set", "collection"),
     (r"champion deck|showdown decks|box set", "starter_deck"),
     (r"pre-rift event kit", "tournament_kit"),
     (r"nexus night promo pack", "promo_pack"),
-    (r"vault bundle|pre-rift kit", "collection"),
+    (r"vault bundle|pre-rift kit|bundle|collection|garden box", "collection"),
     (r"booster pack", "booster_pack"),
 ]
 _CONTAINER = re.compile(r"\s*(case|display)$", re.I)

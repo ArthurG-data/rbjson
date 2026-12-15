@@ -14,11 +14,12 @@
           845721
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "origins-booster-pack"
+            "product": "origins-booster-pack",
+            "count": 24
           }
         ]
       },
@@ -41,11 +42,12 @@
           848377
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "origins-booster-display"
+            "product": "origins-booster-display",
+            "count": 6
           }
         ]
       },
@@ -68,11 +70,20 @@
           845728
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "OGN"
+            "set": "OGN",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -95,10 +106,133 @@
           845733
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "origins-booster-pack",
+            "count": 1
+          }
+        ],
+        "cards": [
+          {
+            "printing": "OGN-001",
+            "count": 2
+          },
+          {
+            "printing": "OGN-002",
+            "count": 3
+          },
+          {
+            "printing": "OGN-003",
+            "count": 3
+          },
+          {
+            "printing": "OGN-006",
+            "count": 3
+          },
+          {
+            "printing": "OGN-007",
+            "count": 6
+          },
+          {
+            "printing": "OGN-008",
+            "count": 2
+          },
+          {
+            "printing": "OGN-011",
+            "count": 1
+          },
+          {
+            "printing": "OGN-019",
+            "count": 3
+          },
+          {
+            "printing": "OGN-024",
+            "count": 2
+          },
+          {
+            "printing": "OGN-030",
+            "count": 1
+          },
+          {
+            "printing": "OGN-036",
+            "count": 1
+          },
+          {
+            "printing": "OGN-165",
+            "count": 2
+          },
+          {
+            "printing": "OGN-166",
+            "count": 6
+          },
+          {
+            "printing": "OGN-168",
+            "count": 3
+          },
+          {
+            "printing": "OGN-169",
+            "count": 3
+          },
+          {
+            "printing": "OGN-178",
+            "count": 2
+          },
+          {
+            "printing": "OGN-180",
+            "count": 2
+          },
+          {
+            "printing": "OGN-182",
+            "count": 3
+          },
+          {
+            "printing": "OGN-185",
+            "count": 3
+          },
+          {
+            "printing": "OGN-195",
+            "count": 1
+          },
+          {
+            "printing": "OGN-251",
+            "count": 1
+          },
+          {
+            "printing": "OGN-285",
+            "count": 1
+          },
+          {
+            "printing": "OGN-289",
+            "count": 1
+          },
+          {
+            "printing": "OGN-298",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/635371"
+        "https://www.tcgplayer.com/product/635371",
+        "https://riftbound.gg/decks/"
       ],
       "releaseDate": "2025-10-31"
     },
@@ -113,11 +247,12 @@
           635372
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "origins-champion-deck-jinx"
+            "product": "origins-champion-deck-jinx",
+            "count": 4
           }
         ]
       },
@@ -140,10 +275,133 @@
           845734
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "origins-booster-pack",
+            "count": 1
+          }
+        ],
+        "cards": [
+          {
+            "printing": "OGN-042",
+            "count": 6
+          },
+          {
+            "printing": "OGN-043",
+            "count": 2
+          },
+          {
+            "printing": "OGN-052",
+            "count": 3
+          },
+          {
+            "printing": "OGN-053",
+            "count": 2
+          },
+          {
+            "printing": "OGN-055",
+            "count": 3
+          },
+          {
+            "printing": "OGN-058",
+            "count": 3
+          },
+          {
+            "printing": "OGN-060",
+            "count": 1
+          },
+          {
+            "printing": "OGN-065",
+            "count": 3
+          },
+          {
+            "printing": "OGN-125",
+            "count": 2
+          },
+          {
+            "printing": "OGN-126",
+            "count": 6
+          },
+          {
+            "printing": "OGN-128",
+            "count": 3
+          },
+          {
+            "printing": "OGN-132",
+            "count": 3
+          },
+          {
+            "printing": "OGN-135",
+            "count": 2
+          },
+          {
+            "printing": "OGN-136",
+            "count": 3
+          },
+          {
+            "printing": "OGN-137",
+            "count": 2
+          },
+          {
+            "printing": "OGN-142",
+            "count": 2
+          },
+          {
+            "printing": "OGN-147",
+            "count": 3
+          },
+          {
+            "printing": "OGN-151",
+            "count": 1
+          },
+          {
+            "printing": "OGN-152",
+            "count": 1
+          },
+          {
+            "printing": "OGN-157",
+            "count": 1
+          },
+          {
+            "printing": "OGN-257",
+            "count": 1
+          },
+          {
+            "printing": "OGN-280",
+            "count": 1
+          },
+          {
+            "printing": "OGN-282",
+            "count": 1
+          },
+          {
+            "printing": "OGN-289",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/635375"
+        "https://www.tcgplayer.com/product/635375",
+        "https://riftbound.gg/decks/"
       ],
       "releaseDate": "2025-10-31"
     },
@@ -158,11 +416,12 @@
           635458
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "origins-champion-deck-lee-sin"
+            "product": "origins-champion-deck-lee-sin",
+            "count": 4
           }
         ]
       },
@@ -185,10 +444,137 @@
           845735
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "origins-booster-pack",
+            "count": 1
+          }
+        ],
+        "cards": [
+          {
+            "printing": "OGN-083",
+            "count": 2
+          },
+          {
+            "printing": "OGN-084",
+            "count": 3
+          },
+          {
+            "printing": "OGN-086",
+            "count": 2
+          },
+          {
+            "printing": "OGN-089",
+            "count": 6
+          },
+          {
+            "printing": "OGN-090",
+            "count": 2
+          },
+          {
+            "printing": "OGN-093",
+            "count": 2
+          },
+          {
+            "printing": "OGN-094",
+            "count": 2
+          },
+          {
+            "printing": "OGN-095",
+            "count": 2
+          },
+          {
+            "printing": "OGN-101",
+            "count": 2
+          },
+          {
+            "printing": "OGN-103",
+            "count": 3
+          },
+          {
+            "printing": "OGN-111",
+            "count": 1
+          },
+          {
+            "printing": "OGN-117",
+            "count": 1
+          },
+          {
+            "printing": "OGN-118",
+            "count": 1
+          },
+          {
+            "printing": "OGN-206",
+            "count": 2
+          },
+          {
+            "printing": "OGN-208",
+            "count": 3
+          },
+          {
+            "printing": "OGN-209",
+            "count": 3
+          },
+          {
+            "printing": "OGN-213",
+            "count": 2
+          },
+          {
+            "printing": "OGN-214",
+            "count": 6
+          },
+          {
+            "printing": "OGN-216",
+            "count": 3
+          },
+          {
+            "printing": "OGN-222",
+            "count": 3
+          },
+          {
+            "printing": "OGN-233",
+            "count": 1
+          },
+          {
+            "printing": "OGN-265",
+            "count": 1
+          },
+          {
+            "printing": "OGN-275",
+            "count": 1
+          },
+          {
+            "printing": "OGN-293",
+            "count": 1
+          },
+          {
+            "printing": "OGN-294",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/635374"
+        "https://www.tcgplayer.com/product/635374",
+        "https://riftbound.gg/decks/"
       ],
       "releaseDate": "2025-10-31"
     },
@@ -203,11 +589,12 @@
           635373
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "origins-champion-deck-viktor"
+            "product": "origins-champion-deck-viktor",
+            "count": 4
           }
         ]
       },
@@ -230,8 +617,16 @@
           856097
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "pool": [
+          {
+            "set": "OPP",
+            "count": 3,
+            "description": "3 Nexus Night promo cards (OGN season pool)"
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/675404"
       ],
@@ -251,11 +646,20 @@
           847069
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "OGN"
+            "set": "OGN",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -275,11 +679,12 @@
           690173
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "origins-sleeved-booster-pack"
+            "product": "origins-sleeved-booster-pack",
+            "count": 3
           }
         ]
       },

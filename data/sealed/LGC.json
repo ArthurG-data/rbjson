@@ -14,11 +14,12 @@
           917595
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "legacy-booster-pack"
+            "product": "legacy-booster-pack",
+            "count": 24
           }
         ]
       },
@@ -38,11 +39,12 @@
           712808
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "legacy-booster-display"
+            "product": "legacy-booster-display",
+            "count": 6
           }
         ]
       },
@@ -65,11 +67,20 @@
           917597
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "LGC"
+            "set": "LGC",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -92,8 +103,32 @@
           927130
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-pack",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/736054"
       ],
@@ -110,8 +145,27 @@
           736008
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-champion-deck-ashe",
+            "count": 1
+          },
+          {
+            "product": "legacy-champion-deck-garen",
+            "count": 1
+          },
+          {
+            "product": "legacy-champion-deck-lux",
+            "count": 1
+          },
+          {
+            "product": "legacy-champion-deck-tryndamere",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/736008"
       ],
@@ -131,8 +185,32 @@
           927128
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-pack",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/736055"
       ],
@@ -152,8 +230,32 @@
           927129
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-pack",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/736056"
       ],
@@ -173,8 +275,32 @@
           927131
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-pack",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/736053"
       ],
@@ -191,8 +317,19 @@
           712809
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-display",
+            "count": 1
+          },
+          {
+            "product": "legacy-pre-rift-kit",
+            "count": 18
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/712809"
       ],
@@ -209,8 +346,27 @@
           712810
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-pack",
+            "count": 5
+          }
+        ],
+        "other": [
+          {
+            "kind": "mini_deck",
+            "description": "Region-themed Pre-Rift pack with 2 guaranteed Legends (1 of 6 regions)",
+            "count": 1
+          },
+          {
+            "kind": "promo_pack",
+            "description": "Prerelease-stamped promo card",
+            "count": 2
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/712810"
       ],
@@ -230,16 +386,42 @@
           917596
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "legacy-booster-pack"
+            "product": "legacy-booster-pack",
+            "count": 6
+          }
+        ],
+        "pool": [
+          {
+            "set": "LGC",
+            "count": 36,
+            "description": "36 basic Rune cards (6 of each domain)"
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "Full-art foil promo token",
+            "count": 4
+          },
+          {
+            "kind": "dividers",
+            "description": "Punch-out art divider",
+            "count": 2
+          },
+          {
+            "kind": "storage_box",
+            "description": "Reusable custom card storage box",
+            "count": 1
           }
         ]
       },
       "sources": [
-        "https://www.tcgplayer.com/product/712813"
+        "https://www.tcgplayer.com/product/712813",
+        "https://playriftbound.com/en-us/"
       ],
       "releaseDate": "2027-01-29"
     },
@@ -254,11 +436,12 @@
           712812
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "legacy-vault-bundle"
+            "product": "legacy-vault-bundle",
+            "count": 12
           }
         ]
       },

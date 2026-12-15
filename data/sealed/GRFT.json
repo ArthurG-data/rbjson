@@ -4,7 +4,7 @@
       "id": "gift-of-the-rift-bundle",
       "uuid": "fc9d3434-34ee-516b-af7f-e618a68c1153",
       "set": "GRFT",
-      "category": "other",
+      "category": "collection",
       "name": "Gift of the Rift Bundle",
       "identifiers": {
         "tcgplayerProductIds": [
@@ -14,8 +14,73 @@
           917164
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "origins-booster-pack",
+            "count": 3
+          },
+          {
+            "product": "radiance-booster-pack",
+            "count": 4
+          },
+          {
+            "product": "spiritforged-booster-pack",
+            "count": 3
+          },
+          {
+            "product": "unleashed-booster-pack",
+            "count": 3
+          },
+          {
+            "product": "vendetta-booster-pack",
+            "count": 3
+          }
+        ],
+        "cards": [
+          {
+            "printing": "GRFT-R01c",
+            "count": 6
+          },
+          {
+            "printing": "GRFT-R02c",
+            "count": 6
+          },
+          {
+            "printing": "GRFT-R03c",
+            "count": 6
+          },
+          {
+            "printing": "GRFT-R04c",
+            "count": 6
+          },
+          {
+            "printing": "GRFT-R05c",
+            "count": 6
+          },
+          {
+            "printing": "GRFT-R06c",
+            "count": 6
+          },
+          {
+            "printing": "PR-VEN139a",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "sleeves",
+            "description": "Ramen Akali card sleeves",
+            "count": 100
+          },
+          {
+            "kind": "storage_box",
+            "description": "2,000-card storage box with dividers",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/714486"
       ],

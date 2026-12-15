@@ -4,7 +4,7 @@
       "id": "secret-garden-box",
       "uuid": "69df508a-ed9f-5195-a999-e62a5dbf1124",
       "set": "SGN",
-      "category": "other",
+      "category": "collection",
       "name": "Secret Garden Box",
       "identifiers": {
         "tcgplayerProductIds": [
@@ -14,8 +14,51 @@
           898213
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "unleashed-booster-pack",
+            "count": 3
+          }
+        ],
+        "cards": [
+          {
+            "printing": "SGN-001",
+            "count": 1
+          },
+          {
+            "printing": "SGN-002",
+            "count": 1
+          },
+          {
+            "printing": "SGN-003",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "Frameless alt-art double-sided token",
+            "count": 5
+          },
+          {
+            "kind": "sleeves",
+            "description": "Secret Garden landscape art card sleeve pack",
+            "count": 2
+          },
+          {
+            "kind": "postcard",
+            "description": "Full-art Secret Garden postcard",
+            "count": 2
+          },
+          {
+            "kind": "storage_box",
+            "description": "Premium card storage box",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/710238"
       ],

@@ -4,7 +4,7 @@
       "id": "riftbound-worlds-bundle-2025",
       "uuid": "53614eed-519e-525c-ad4d-d15fbaa078bb",
       "set": "RWB",
-      "category": "other",
+      "category": "collection",
       "name": "Riftbound: Worlds Bundle 2025",
       "identifiers": {
         "tcgplayerProductIds": [
@@ -14,8 +14,56 @@
           862801
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "cards": [
+          {
+            "printing": "RWB-263a",
+            "count": 1
+          },
+          {
+            "printing": "RWB-276a",
+            "count": 1
+          },
+          {
+            "printing": "RWB-276a.oversized",
+            "count": 1
+          },
+          {
+            "printing": "RWB-278a",
+            "count": 1
+          },
+          {
+            "printing": "RWB-278a.oversized",
+            "count": 1
+          },
+          {
+            "printing": "RWB-293a",
+            "count": 1
+          },
+          {
+            "printing": "RWB-293a.oversized",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Worlds 2025 gold-foiled playmat with point tracker",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Black-and-gold embossed magnetic deck box",
+            "count": 1
+          },
+          {
+            "kind": "sleeves",
+            "description": "Riftbound Worlds 2025 card sleeve pack",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/658333"
       ],

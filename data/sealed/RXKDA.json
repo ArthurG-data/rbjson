@@ -4,7 +4,7 @@
       "id": "riftbound-x-k-da-couture-collection-sealed-promotional-bundle",
       "uuid": "6e2a8fda-6122-5d62-ac99-63440c9958a7",
       "set": "RXKDA",
-      "category": "other",
+      "category": "collection",
       "name": "Riftbound x K/DA: Couture Collection (Sealed Promotional Bundle)",
       "identifiers": {
         "tcgplayerProductIds": [
@@ -14,8 +14,58 @@
           920098
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "cards": [
+          {
+            "printing": "RXKDA-001*",
+            "count": 1
+          },
+          {
+            "printing": "RXKDA-002*",
+            "count": 1
+          },
+          {
+            "printing": "RXKDA-003*",
+            "count": 1
+          },
+          {
+            "printing": "RXKDA-004*",
+            "count": 1
+          },
+          {
+            "printing": "RXKDA-005*",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Limited-edition K/DA playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Limited-edition K/DA deck box",
+            "count": 1
+          },
+          {
+            "kind": "sleeves",
+            "description": "Limited-edition K/DA card sleeves",
+            "count": 75
+          },
+          {
+            "kind": "dice",
+            "description": "Limited-edition K/DA metal D12 die",
+            "count": 4
+          },
+          {
+            "kind": "other",
+            "description": "FIRESTARTER KiT keychain with user manual",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/732649"
       ],

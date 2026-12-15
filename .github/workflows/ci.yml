@@ -48,6 +48,7 @@ jobs:
         env:
           BASE_REF: ${{ github.base_ref }}
           BEFORE: ${{ github.event.before }}
+      - run: uv run python tools/stats.py --markdown >> "$GITHUB_STEP_SUMMARY"
 
   # The online checks compare the data with the live sources. A source can change at any time (Riot adds a card), which
   # says nothing about a PR, so they run on a schedule, by hand, and before a release, not on every push.

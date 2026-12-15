@@ -14,11 +14,12 @@
           872923
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "unleashed-booster-pack"
+            "product": "unleashed-booster-pack",
+            "count": 24
           }
         ]
       },
@@ -41,11 +42,12 @@
           879290
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "unleashed-booster-display"
+            "product": "unleashed-booster-display",
+            "count": 6
           }
         ]
       },
@@ -68,11 +70,20 @@
           872949
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "UNL"
+            "set": "UNL",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -95,10 +106,167 @@
           877298
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "unleashed-booster-pack",
+            "count": 1
+          }
+        ],
+        "cards": [
+          {
+            "printing": "SFD-146",
+            "count": 1
+          },
+          {
+            "printing": "UNL-031",
+            "count": 2
+          },
+          {
+            "printing": "UNL-034",
+            "count": 2
+          },
+          {
+            "printing": "UNL-035",
+            "count": 1
+          },
+          {
+            "printing": "UNL-036",
+            "count": 2
+          },
+          {
+            "printing": "UNL-038",
+            "count": 2
+          },
+          {
+            "printing": "UNL-039",
+            "count": 2
+          },
+          {
+            "printing": "UNL-040",
+            "count": 3
+          },
+          {
+            "printing": "UNL-041",
+            "count": 2
+          },
+          {
+            "printing": "UNL-042",
+            "count": 3
+          },
+          {
+            "printing": "UNL-043",
+            "count": 1
+          },
+          {
+            "printing": "UNL-047",
+            "count": 2
+          },
+          {
+            "printing": "UNL-048",
+            "count": 2
+          },
+          {
+            "printing": "UNL-050",
+            "count": 1
+          },
+          {
+            "printing": "UNL-052",
+            "count": 1
+          },
+          {
+            "printing": "UNL-055",
+            "count": 2
+          },
+          {
+            "printing": "UNL-126",
+            "count": 1
+          },
+          {
+            "printing": "UNL-127",
+            "count": 2
+          },
+          {
+            "printing": "UNL-133",
+            "count": 2
+          },
+          {
+            "printing": "UNL-134",
+            "count": 2
+          },
+          {
+            "printing": "UNL-136",
+            "count": 1
+          },
+          {
+            "printing": "UNL-141",
+            "count": 1
+          },
+          {
+            "printing": "UNL-150",
+            "count": 1
+          },
+          {
+            "printing": "UNL-193",
+            "count": 1
+          },
+          {
+            "printing": "UNL-194",
+            "count": 1
+          },
+          {
+            "printing": "UNL-207",
+            "count": 1
+          },
+          {
+            "printing": "UNL-213",
+            "count": 1
+          },
+          {
+            "printing": "UNL-214",
+            "count": 1
+          },
+          {
+            "printing": "UNL-R02",
+            "count": 6
+          },
+          {
+            "printing": "UNL-R05",
+            "count": 6
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "XP Tracker // Buff double-sided token card",
+            "count": 1
+          },
+          {
+            "kind": "token",
+            "description": "Sprite // Buff double-sided token card",
+            "count": 3
+          },
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/678155"
+        "https://www.tcgplayer.com/product/678155",
+        "https://riftbinder.com/"
       ],
       "releaseDate": "2026-05-08"
     },
@@ -113,11 +281,12 @@
           678153
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "unleashed-champion-deck-vex"
+            "product": "unleashed-champion-deck-vex",
+            "count": 4
           }
         ]
       },
@@ -140,10 +309,162 @@
           877275
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "unleashed-booster-pack",
+            "count": 1
+          }
+        ],
+        "cards": [
+          {
+            "printing": "OGN-036",
+            "count": 1
+          },
+          {
+            "printing": "SFD-009",
+            "count": 2
+          },
+          {
+            "printing": "UNL-001",
+            "count": 1
+          },
+          {
+            "printing": "UNL-002",
+            "count": 3
+          },
+          {
+            "printing": "UNL-006",
+            "count": 2
+          },
+          {
+            "printing": "UNL-008",
+            "count": 2
+          },
+          {
+            "printing": "UNL-009",
+            "count": 1
+          },
+          {
+            "printing": "UNL-010",
+            "count": 2
+          },
+          {
+            "printing": "UNL-012",
+            "count": 2
+          },
+          {
+            "printing": "UNL-015",
+            "count": 2
+          },
+          {
+            "printing": "UNL-017",
+            "count": 2
+          },
+          {
+            "printing": "UNL-018",
+            "count": 2
+          },
+          {
+            "printing": "UNL-024",
+            "count": 1
+          },
+          {
+            "printing": "UNL-026",
+            "count": 1
+          },
+          {
+            "printing": "UNL-030",
+            "count": 1
+          },
+          {
+            "printing": "UNL-153",
+            "count": 2
+          },
+          {
+            "printing": "UNL-154",
+            "count": 2
+          },
+          {
+            "printing": "UNL-156",
+            "count": 2
+          },
+          {
+            "printing": "UNL-159",
+            "count": 1
+          },
+          {
+            "printing": "UNL-161",
+            "count": 2
+          },
+          {
+            "printing": "UNL-163",
+            "count": 2
+          },
+          {
+            "printing": "UNL-175",
+            "count": 1
+          },
+          {
+            "printing": "UNL-176",
+            "count": 2
+          },
+          {
+            "printing": "UNL-187",
+            "count": 1
+          },
+          {
+            "printing": "UNL-188",
+            "count": 1
+          },
+          {
+            "printing": "UNL-215",
+            "count": 1
+          },
+          {
+            "printing": "UNL-217",
+            "count": 1
+          },
+          {
+            "printing": "UNL-218",
+            "count": 1
+          },
+          {
+            "printing": "UNL-R01",
+            "count": 6
+          },
+          {
+            "printing": "UNL-R06",
+            "count": 6
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "Bird // Gold double-sided token card",
+            "count": 4
+          },
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 1
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/678157"
+        "https://www.tcgplayer.com/product/678157",
+        "https://riftbinder.com/"
       ],
       "releaseDate": "2026-05-08"
     },
@@ -158,11 +479,12 @@
           678154
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "unleashed-champion-deck-vi"
+            "product": "unleashed-champion-deck-vi",
+            "count": 4
           }
         ]
       },
@@ -185,8 +507,16 @@
           889063
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "pool": [
+          {
+            "set": "OPP",
+            "count": 3,
+            "description": "3 Nexus Night promo cards (UNL season pool)"
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/695122"
       ],
@@ -206,8 +536,19 @@
           872934
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "unleashed-booster-display",
+            "count": 1
+          },
+          {
+            "product": "unleashed-pre-rift-kit",
+            "count": 16
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/678159"
       ],
@@ -224,8 +565,27 @@
           678898
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "unleashed-booster-pack",
+            "count": 5
+          }
+        ],
+        "other": [
+          {
+            "kind": "mini_deck",
+            "description": "Seeded 15-card Legend mini-preconstructed deck (1 of 6 varieties)",
+            "count": 1
+          },
+          {
+            "kind": "promo_pack",
+            "description": "Pre-Rift stamped participation promo card",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/678898"
       ],
@@ -245,11 +605,20 @@
           897511
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "UNL"
+            "set": "UNL",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -269,11 +638,12 @@
           690175
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "unleashed-sleeved-booster-pack"
+            "product": "unleashed-sleeved-booster-pack",
+            "count": 3
           }
         ]
       },
@@ -296,16 +666,61 @@
           877300
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "unleashed-booster-pack"
+            "product": "unleashed-booster-pack",
+            "count": 6
+          }
+        ],
+        "cards": [
+          {
+            "printing": "UNL-R01",
+            "count": 6
+          },
+          {
+            "printing": "UNL-R02",
+            "count": 6
+          },
+          {
+            "printing": "UNL-R03",
+            "count": 6
+          },
+          {
+            "printing": "UNL-R04",
+            "count": 6
+          },
+          {
+            "printing": "UNL-R05",
+            "count": 6
+          },
+          {
+            "printing": "UNL-R06",
+            "count": 6
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "Double-sided full-art promo token",
+            "count": 3
+          },
+          {
+            "kind": "dividers",
+            "description": "Punch-out art divider",
+            "count": 2
+          },
+          {
+            "kind": "storage_box",
+            "description": "Reusable custom card storage box",
+            "count": 1
           }
         ]
       },
       "sources": [
-        "https://www.tcgplayer.com/product/678162"
+        "https://www.tcgplayer.com/product/678162",
+        "https://playriftbound.com/en-us/"
       ],
       "releaseDate": "2026-05-08"
     },
@@ -320,11 +735,12 @@
           711445
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "unleashed-vault-bundle"
+            "product": "unleashed-vault-bundle",
+            "count": 12
           }
         ]
       },

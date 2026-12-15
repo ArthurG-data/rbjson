@@ -23,7 +23,13 @@ STEPS = ("import_gallery", "import_tcgcsv", "import_sealed", "import_cardmarket"
 
 def commands(refresh: bool, online: bool) -> list[list[str]]:
     flag = ["--refresh"] if refresh else []
-    steps = [[sys.executable, str(TOOLS / f"{step}.py"), *flag] for step in STEPS]
+    steps = [
+        [sys.executable, str(TOOLS / "import_gallery.py"), *flag],
+        [sys.executable, str(TOOLS / "import_tcgcsv.py"), *flag],
+        [sys.executable, str(TOOLS / "import_sealed.py"), *flag],
+        [sys.executable, str(TOOLS / "enrich_sealed.py")],
+        [sys.executable, str(TOOLS / "import_cardmarket.py"), *flag],
+    ]
     return steps + [[sys.executable, str(TOOLS / "uuids.py")],
                     [sys.executable, str(TOOLS / "import_rules.py"), *flag],
                     [sys.executable, str(TOOLS / "build_translations.py")],

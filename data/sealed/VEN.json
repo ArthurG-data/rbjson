@@ -14,11 +14,12 @@
           888358
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "vendetta-booster-pack"
+            "product": "vendetta-booster-pack",
+            "count": 24
           }
         ]
       },
@@ -41,11 +42,12 @@
           888359
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "vendetta-booster-display"
+            "product": "vendetta-booster-display",
+            "count": 6
           }
         ]
       },
@@ -68,11 +70,20 @@
           888357
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "VEN"
+            "set": "VEN",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -95,8 +106,16 @@
           898171
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "pool": [
+          {
+            "set": "OPP",
+            "count": 3,
+            "description": "3 Nexus Night promo cards (VEN season pool)"
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/711001"
       ],
@@ -116,8 +135,19 @@
           888354
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "vendetta-booster-display",
+            "count": 1
+          },
+          {
+            "product": "vendetta-pre-rift-kit",
+            "count": 16
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/707963"
       ],
@@ -134,8 +164,27 @@
           697969
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "vendetta-booster-pack",
+            "count": 5
+          }
+        ],
+        "other": [
+          {
+            "kind": "mini_deck",
+            "description": "Seeded 15-card Legend mini-preconstructed deck (1 of 9 varieties)",
+            "count": 1
+          },
+          {
+            "kind": "promo_pack",
+            "description": "Pre-Rift stamped participation promo card",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/697969"
       ],
@@ -155,10 +204,258 @@
           888360
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "vendetta-booster-pack",
+            "count": 2
+          }
+        ],
+        "cards": [
+          {
+            "printing": "OGN-043",
+            "count": 2
+          },
+          {
+            "printing": "OGN-058",
+            "count": 2
+          },
+          {
+            "printing": "OGN-185",
+            "count": 2
+          },
+          {
+            "printing": "OGN-241",
+            "count": 1
+          },
+          {
+            "printing": "OGN-280",
+            "count": 1
+          },
+          {
+            "printing": "OGN-298",
+            "count": 1
+          },
+          {
+            "printing": "UNL-156",
+            "count": 2
+          },
+          {
+            "printing": "VEN-002",
+            "count": 3
+          },
+          {
+            "printing": "VEN-007",
+            "count": 3
+          },
+          {
+            "printing": "VEN-008",
+            "count": 3
+          },
+          {
+            "printing": "VEN-012",
+            "count": 2
+          },
+          {
+            "printing": "VEN-013",
+            "count": 3
+          },
+          {
+            "printing": "VEN-014",
+            "count": 2
+          },
+          {
+            "printing": "VEN-017",
+            "count": 1
+          },
+          {
+            "printing": "VEN-020",
+            "count": 1
+          },
+          {
+            "printing": "VEN-023",
+            "count": 1
+          },
+          {
+            "printing": "VEN-026",
+            "count": 2
+          },
+          {
+            "printing": "VEN-027",
+            "count": 2
+          },
+          {
+            "printing": "VEN-028",
+            "count": 3
+          },
+          {
+            "printing": "VEN-030",
+            "count": 2
+          },
+          {
+            "printing": "VEN-031",
+            "count": 1
+          },
+          {
+            "printing": "VEN-033",
+            "count": 2
+          },
+          {
+            "printing": "VEN-034",
+            "count": 1
+          },
+          {
+            "printing": "VEN-042",
+            "count": 2
+          },
+          {
+            "printing": "VEN-043",
+            "count": 1
+          },
+          {
+            "printing": "VEN-093",
+            "count": 3
+          },
+          {
+            "printing": "VEN-095",
+            "count": 3
+          },
+          {
+            "printing": "VEN-096",
+            "count": 3
+          },
+          {
+            "printing": "VEN-101",
+            "count": 2
+          },
+          {
+            "printing": "VEN-102",
+            "count": 1
+          },
+          {
+            "printing": "VEN-105",
+            "count": 2
+          },
+          {
+            "printing": "VEN-106",
+            "count": 1
+          },
+          {
+            "printing": "VEN-110",
+            "count": 1
+          },
+          {
+            "printing": "VEN-112",
+            "count": 2
+          },
+          {
+            "printing": "VEN-116",
+            "count": 1
+          },
+          {
+            "printing": "VEN-117",
+            "count": 3
+          },
+          {
+            "printing": "VEN-119",
+            "count": 2
+          },
+          {
+            "printing": "VEN-123",
+            "count": 2
+          },
+          {
+            "printing": "VEN-126",
+            "count": 1
+          },
+          {
+            "printing": "VEN-127",
+            "count": 1
+          },
+          {
+            "printing": "VEN-128",
+            "count": 2
+          },
+          {
+            "printing": "VEN-129",
+            "count": 2
+          },
+          {
+            "printing": "VEN-135",
+            "count": 1
+          },
+          {
+            "printing": "VEN-138",
+            "count": 1
+          },
+          {
+            "printing": "VEN-143",
+            "count": 1
+          },
+          {
+            "printing": "VEN-144",
+            "count": 1
+          },
+          {
+            "printing": "VEN-147",
+            "count": 1
+          },
+          {
+            "printing": "VEN-148",
+            "count": 1
+          },
+          {
+            "printing": "VEN-159",
+            "count": 1
+          },
+          {
+            "printing": "VEN-165",
+            "count": 1
+          },
+          {
+            "printing": "VEN-166",
+            "count": 2
+          },
+          {
+            "printing": "VEN-R01",
+            "count": 6
+          },
+          {
+            "printing": "VEN-R02",
+            "count": 6
+          },
+          {
+            "printing": "VEN-R05",
+            "count": 6
+          },
+          {
+            "printing": "VEN-R06",
+            "count": 6
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 2
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 2
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/697971"
+        "https://www.tcgplayer.com/product/697971",
+        "https://riftmana.com/",
+        "https://riftbinder.com/"
       ],
       "releaseDate": "2026-07-31"
     },
@@ -173,11 +470,12 @@
           706237
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "vendetta-showdown-decks-zed-vs-shen"
+            "product": "vendetta-showdown-decks-zed-vs-shen",
+            "count": 4
           }
         ]
       },
@@ -200,11 +498,20 @@
           888356
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "VEN"
+            "set": "VEN",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -224,11 +531,12 @@
           710856
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "vendetta-sleeved-booster-pack"
+            "product": "vendetta-sleeved-booster-pack",
+            "count": 3
           }
         ]
       },
@@ -251,16 +559,61 @@
           888355
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "vendetta-booster-pack"
+            "product": "vendetta-booster-pack",
+            "count": 6
+          }
+        ],
+        "cards": [
+          {
+            "printing": "VEN-R01",
+            "count": 6
+          },
+          {
+            "printing": "VEN-R02",
+            "count": 6
+          },
+          {
+            "printing": "VEN-R03",
+            "count": 6
+          },
+          {
+            "printing": "VEN-R04",
+            "count": 6
+          },
+          {
+            "printing": "VEN-R05",
+            "count": 6
+          },
+          {
+            "printing": "VEN-R06",
+            "count": 6
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "Double-sided full-art promo token",
+            "count": 3
+          },
+          {
+            "kind": "dividers",
+            "description": "Punch-out art divider",
+            "count": 2
+          },
+          {
+            "kind": "storage_box",
+            "description": "Reusable custom card storage box",
+            "count": 1
           }
         ]
       },
       "sources": [
-        "https://www.tcgplayer.com/product/697970"
+        "https://www.tcgplayer.com/product/697970",
+        "https://playriftbound.com/en-us/"
       ],
       "releaseDate": "2026-07-31"
     },
@@ -275,11 +628,12 @@
           711444
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "vendetta-vault-bundle"
+            "product": "vendetta-vault-bundle",
+            "count": 12
           }
         ]
       },

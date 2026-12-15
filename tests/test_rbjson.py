@@ -248,10 +248,11 @@ def test_refresh_runs_the_importers_in_the_order_each_needs_then_validates():
     import refresh
     cmds = refresh.commands(refresh=True, online=False)
     steps = [cmd[1].rsplit("/", 1)[1] for cmd in cmds]
-    assert steps == ["import_gallery.py", "import_tcgcsv.py", "import_sealed.py", "import_cardmarket.py", "uuids.py",
-                     "import_rules.py", "build_translations.py", "readme.py", "validate.py"]
-    assert all("--refresh" in cmd for cmd in cmds[:4])
-    assert "--refresh" in cmds[5]
+    assert steps == ["import_gallery.py", "import_tcgcsv.py", "import_sealed.py", "enrich_sealed.py",
+                     "import_cardmarket.py", "uuids.py", "import_rules.py", "build_translations.py",
+                     "readme.py", "validate.py"]
+    assert all("--refresh" in cmd for cmd in (cmds[0], cmds[1], cmds[2], cmds[4], cmds[6]))
+    assert "--refresh" not in cmds[3]
     assert "--online" in refresh.commands(False, True)[-1]
 
 

@@ -14,10 +14,307 @@
           845793
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "cards": [
+          {
+            "printing": "OGN-005",
+            "count": 3
+          },
+          {
+            "printing": "OGN-007",
+            "count": 6
+          },
+          {
+            "printing": "OGN-013",
+            "count": 2
+          },
+          {
+            "printing": "OGN-042",
+            "count": 6
+          },
+          {
+            "printing": "OGN-046",
+            "count": 3
+          },
+          {
+            "printing": "OGN-048",
+            "count": 3
+          },
+          {
+            "printing": "OGN-049",
+            "count": 3
+          },
+          {
+            "printing": "OGN-052",
+            "count": 3
+          },
+          {
+            "printing": "OGN-055",
+            "count": 3
+          },
+          {
+            "printing": "OGN-084",
+            "count": 2
+          },
+          {
+            "printing": "OGN-085",
+            "count": 3
+          },
+          {
+            "printing": "OGN-087",
+            "count": 3
+          },
+          {
+            "printing": "OGN-088",
+            "count": 2
+          },
+          {
+            "printing": "OGN-089",
+            "count": 6
+          },
+          {
+            "printing": "OGN-095",
+            "count": 3
+          },
+          {
+            "printing": "OGN-103",
+            "count": 3
+          },
+          {
+            "printing": "OGN-105",
+            "count": 3
+          },
+          {
+            "printing": "OGN-126",
+            "count": 12
+          },
+          {
+            "printing": "OGN-127",
+            "count": 3
+          },
+          {
+            "printing": "OGN-129",
+            "count": 5
+          },
+          {
+            "printing": "OGN-130",
+            "count": 3
+          },
+          {
+            "printing": "OGN-131",
+            "count": 2
+          },
+          {
+            "printing": "OGN-132",
+            "count": 3
+          },
+          {
+            "printing": "OGN-134",
+            "count": 3
+          },
+          {
+            "printing": "OGN-137",
+            "count": 3
+          },
+          {
+            "printing": "OGN-142",
+            "count": 2
+          },
+          {
+            "printing": "OGN-166",
+            "count": 6
+          },
+          {
+            "printing": "OGN-169",
+            "count": 3
+          },
+          {
+            "printing": "OGN-170",
+            "count": 3
+          },
+          {
+            "printing": "OGN-171",
+            "count": 3
+          },
+          {
+            "printing": "OGN-174",
+            "count": 3
+          },
+          {
+            "printing": "OGN-176",
+            "count": 3
+          },
+          {
+            "printing": "OGN-185",
+            "count": 3
+          },
+          {
+            "printing": "OGN-191",
+            "count": 3
+          },
+          {
+            "printing": "OGN-206",
+            "count": 6
+          },
+          {
+            "printing": "OGN-210",
+            "count": 6
+          },
+          {
+            "printing": "OGN-211",
+            "count": 3
+          },
+          {
+            "printing": "OGN-214",
+            "count": 12
+          },
+          {
+            "printing": "OGN-215",
+            "count": 2
+          },
+          {
+            "printing": "OGN-219",
+            "count": 6
+          },
+          {
+            "printing": "OGN-222",
+            "count": 3
+          },
+          {
+            "printing": "OGS-001",
+            "count": 2
+          },
+          {
+            "printing": "OGS-002",
+            "count": 3
+          },
+          {
+            "printing": "OGS-003",
+            "count": 3
+          },
+          {
+            "printing": "OGS-004",
+            "count": 2
+          },
+          {
+            "printing": "OGS-005",
+            "count": 3
+          },
+          {
+            "printing": "OGS-006",
+            "count": 2
+          },
+          {
+            "printing": "OGS-007",
+            "count": 2
+          },
+          {
+            "printing": "OGS-008",
+            "count": 3
+          },
+          {
+            "printing": "OGS-009",
+            "count": 2
+          },
+          {
+            "printing": "OGS-010",
+            "count": 2
+          },
+          {
+            "printing": "OGS-011",
+            "count": 2
+          },
+          {
+            "printing": "OGS-012",
+            "count": 3
+          },
+          {
+            "printing": "OGS-013",
+            "count": 2
+          },
+          {
+            "printing": "OGS-014",
+            "count": 2
+          },
+          {
+            "printing": "OGS-015",
+            "count": 3
+          },
+          {
+            "printing": "OGS-016",
+            "count": 6
+          },
+          {
+            "printing": "OGS-017",
+            "count": 1
+          },
+          {
+            "printing": "OGS-018",
+            "count": 2
+          },
+          {
+            "printing": "OGS-019",
+            "count": 1
+          },
+          {
+            "printing": "OGS-020",
+            "count": 2
+          },
+          {
+            "printing": "OGS-021",
+            "count": 1
+          },
+          {
+            "printing": "OGS-022",
+            "count": 2
+          },
+          {
+            "printing": "OGS-023",
+            "count": 1
+          },
+          {
+            "printing": "OGS-024",
+            "count": 2
+          },
+          {
+            "printing": "OGS-279.oversized",
+            "count": 1
+          },
+          {
+            "printing": "OGS-288.oversized",
+            "count": 1
+          },
+          {
+            "printing": "OGS-294.oversized",
+            "count": 1
+          },
+          {
+            "printing": "OGS-296.oversized",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Multiplayer paper playmat",
+            "count": 1
+          },
+          {
+            "kind": "tracker",
+            "description": "Custom acrylic champion score tracker",
+            "count": 4
+          },
+          {
+            "kind": "rulebook",
+            "description": "Learn-to-play rulebook",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/635460"
+        "https://www.tcgplayer.com/product/635460",
+        "https://playriftbound.com/en-us/"
       ],
       "releaseDate": "2025-10-31"
     },
@@ -32,11 +329,12 @@
           663920
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "origins-proving-grounds-box-set"
+            "product": "origins-proving-grounds-box-set",
+            "count": 6
           }
         ]
       },

@@ -2,239 +2,396 @@
   {
     "card": "OGN-235",
     "field": "tags",
-    "gallery": ["Vi", "Ionia"],
-    "printed": ["Karma", "Ionia"],
+    "gallery": [
+      "Vi",
+      "Ionia"
+    ],
+    "printed": [
+      "Karma",
+      "Ionia"
+    ],
     "checked": "2026-11-27",
     "note": "Karma, Channeler. The printed card reads CHAMPION UNIT · KARMA · IONIA; the gallery tags it Vi."
   },
   {
     "card": "SFD-237",
     "field": "tags",
-    "gallery": ["Karma"],
-    "printed": ["Karma", "Ionia"],
+    "gallery": [
+      "Karma"
+    ],
+    "printed": [
+      "Karma",
+      "Ionia"
+    ],
     "checked": "2026-11-27",
     "note": "Karma, Channeler (showcase reprint). Both printings read CHAMPION UNIT · KARMA · IONIA; the gallery leaves out Ionia."
   },
   {
     "card": "SFD-227",
     "field": "tags",
-    "gallery": ["Ahri"],
-    "printed": ["Ahri", "Ionia"],
+    "gallery": [
+      "Ahri"
+    ],
+    "printed": [
+      "Ahri",
+      "Ionia"
+    ],
     "checked": "2026-11-27",
     "note": "Ahri, Inquisitive. The printed card reads CHAMPION UNIT · AHRI · IONIA; the gallery leaves out Ionia."
   },
   {
     "card": "SFD-230",
     "field": "tags",
-    "gallery": ["Yordle", "Teemo"],
-    "printed": ["Teemo", "Bandle City", "Yordle"],
+    "gallery": [
+      "Yordle",
+      "Teemo"
+    ],
+    "printed": [
+      "Teemo",
+      "Bandle City",
+      "Yordle"
+    ],
     "checked": "2026-11-27",
     "note": "Teemo, Strategist. The printed card reads CHAMPION UNIT · TEEMO · BANDLE CITY · YORDLE; the gallery leaves out Bandle City."
   },
   {
     "card": "SFD-232",
     "field": "tags",
-    "gallery": ["Sett"],
-    "printed": ["Sett", "Ionia"],
+    "gallery": [
+      "Sett"
+    ],
+    "printed": [
+      "Sett",
+      "Ionia"
+    ],
     "checked": "2026-11-27",
     "note": "Sett, Brawler. The printed card reads CHAMPION UNIT · SETT · IONIA; the gallery leaves out Ionia."
   },
   {
     "card": "VEN-SP4",
     "field": "tags",
-    "gallery": ["Sett"],
-    "printed": ["Sett", "Ionia"],
+    "gallery": [
+      "Sett"
+    ],
+    "printed": [
+      "Sett",
+      "Ionia"
+    ],
     "checked": "2026-11-27",
     "note": "Sett, Brawler. The printed card reads CHAMPION UNIT · SETT · IONIA; the gallery leaves out Ionia."
   },
   {
     "card": "SFD-235",
     "field": "tags",
-    "gallery": ["Yasuo"],
-    "printed": ["Yasuo", "Ionia"],
+    "gallery": [
+      "Yasuo"
+    ],
+    "printed": [
+      "Yasuo",
+      "Ionia"
+    ],
     "checked": "2026-11-27",
     "note": "Yasuo, Windrider. The printed card reads CHAMPION UNIT · YASUO · IONIA; the gallery leaves out Ionia."
   },
   {
     "card": "SFD-236",
     "field": "tags",
-    "gallery": ["Trifarian", "Darius"],
-    "printed": ["Darius", "Noxus", "Trifarian"],
+    "gallery": [
+      "Trifarian",
+      "Darius"
+    ],
+    "printed": [
+      "Darius",
+      "Noxus",
+      "Trifarian"
+    ],
     "checked": "2026-11-27",
     "note": "Darius, Executioner. The printed card reads CHAMPION UNIT · DARIUS · NOXUS · TRIFARIAN; the gallery leaves out Noxus."
   },
   {
     "card": "VEN-SP6",
     "field": "tags",
-    "gallery": ["Lux"],
-    "printed": ["Lux", "Demacia"],
+    "gallery": [
+      "Lux"
+    ],
+    "printed": [
+      "Lux",
+      "Demacia"
+    ],
     "checked": "2026-11-27",
     "note": "Lux, Crownguard. The printed card reads CHAMPION UNIT · LUX · DEMACIA; the gallery leaves out Demacia."
   },
   {
     "card": "VEN-186",
     "field": "tags",
-    "gallery": ["Morgana"],
-    "printed": ["Morgana", "Demacia"],
+    "gallery": [
+      "Morgana"
+    ],
+    "printed": [
+      "Morgana",
+      "Demacia"
+    ],
     "checked": "2026-11-27",
     "note": "Morgana, Vindictive. The printed card reads CHAMPION UNIT · MORGANA · DEMACIA; the gallery leaves out Demacia."
   },
   {
     "card": "VEN-169",
     "field": "tags",
-    "gallery": ["Zed"],
-    "printed": ["Zed", "Ionia"],
+    "gallery": [
+      "Zed"
+    ],
+    "printed": [
+      "Zed",
+      "Ionia"
+    ],
     "checked": "2026-11-27",
     "note": "Zed, From the Shadows. The printed card reads CHAMPION UNIT · ZED · IONIA; the gallery leaves out Ionia."
   },
   {
     "card": "VEN-171",
     "field": "tags",
-    "gallery": ["Riven"],
-    "printed": ["Riven", "Noxus"],
+    "gallery": [
+      "Riven"
+    ],
+    "printed": [
+      "Riven",
+      "Noxus"
+    ],
     "checked": "2026-11-27",
     "note": "Riven, Shattered. The printed card reads CHAMPION UNIT · RIVEN · NOXUS; the gallery leaves out Noxus."
   },
   {
     "card": "VEN-170",
     "field": "tags",
-    "gallery": ["Shen"],
-    "printed": ["Shen", "Ionia"],
+    "gallery": [
+      "Shen"
+    ],
+    "printed": [
+      "Shen",
+      "Ionia"
+    ],
     "checked": "2026-11-27",
     "note": "Shen, Scourge of Shadows. The printed card reads CHAMPION UNIT · SHEN · IONIA; the gallery leaves out Ionia."
   },
   {
     "card": "VEN-178",
     "field": "tags",
-    "gallery": ["Dog", "Nasus"],
-    "printed": ["Nasus", "Shurima", "Dog"],
+    "gallery": [
+      "Dog",
+      "Nasus"
+    ],
+    "printed": [
+      "Nasus",
+      "Shurima",
+      "Dog"
+    ],
     "checked": "2026-11-27",
     "note": "Nasus, Guardian of Knowledge. The printed card reads CHAMPION UNIT · NASUS · SHURIMA · DOG; the gallery leaves out Shurima."
   },
   {
     "card": "VEN-173",
     "field": "tags",
-    "gallery": ["Swain"],
-    "printed": ["Swain", "Noxus", "Demon"],
+    "gallery": [
+      "Swain"
+    ],
+    "printed": [
+      "Swain",
+      "Noxus",
+      "Demon"
+    ],
     "checked": "2026-11-27",
     "note": "Swain, Visionary. The printed card reads CHAMPION UNIT · SWAIN · NOXUS · DEMON; the gallery leaves out Noxus and Demon."
   },
   {
     "card": "VEN-086",
     "field": "tags",
-    "gallery": ["Bilgewater", "Gangplank"],
-    "printed": ["Gangplank", "Bilgewater", "Pirate"],
+    "gallery": [
+      "Bilgewater",
+      "Gangplank"
+    ],
+    "printed": [
+      "Gangplank",
+      "Bilgewater",
+      "Pirate"
+    ],
     "checked": "2026-11-27",
     "note": "Gangplank, Naval. The printed card reads CHAMPION UNIT · GANGPLANK · BILGEWATER · PIRATE; the gallery leaves out Pirate."
   },
   {
     "card": "VEN-181",
     "field": "tags",
-    "gallery": ["Gangplank"],
-    "printed": ["Gangplank", "Bilgewater"],
+    "gallery": [
+      "Gangplank"
+    ],
+    "printed": [
+      "Gangplank",
+      "Bilgewater"
+    ],
     "checked": "2026-11-27",
     "note": "Gangplank, Naval. The printed card reads CHAMPION UNIT · GANGPLANK · BILGEWATER; the gallery leaves out Bilgewater."
   },
   {
     "card": "VEN-177",
     "field": "tags",
-    "gallery": ["Renekton"],
-    "printed": ["Renekton", "Shurima"],
+    "gallery": [
+      "Renekton"
+    ],
+    "printed": [
+      "Renekton",
+      "Shurima"
+    ],
     "checked": "2026-11-27",
     "note": "Renekton, Brute. The printed card reads CHAMPION UNIT · RENEKTON · SHURIMA; the gallery leaves out Shurima."
   },
   {
     "card": "VEN-182",
     "field": "tags",
-    "gallery": ["Illaoi"],
-    "printed": ["Illaoi", "Bilgewater"],
+    "gallery": [
+      "Illaoi"
+    ],
+    "printed": [
+      "Illaoi",
+      "Bilgewater"
+    ],
     "checked": "2026-11-27",
     "note": "Illaoi, Prophet of the Great Kraken. The printed card reads CHAMPION UNIT · ILLAOI · BILGEWATER; the gallery leaves out Bilgewater."
   },
   {
     "card": "VEN-188",
     "field": "tags",
-    "gallery": ["Mel"],
-    "printed": ["Mel", "Noxus"],
+    "gallery": [
+      "Mel"
+    ],
+    "printed": [
+      "Mel",
+      "Noxus"
+    ],
     "checked": "2026-11-27",
     "note": "Mel, Defiant Soul. The printed card reads CHAMPION UNIT · MEL · NOXUS; the gallery leaves out Noxus."
   },
   {
     "card": "VEN-185",
     "field": "tags",
-    "gallery": ["Kayle"],
-    "printed": ["Kayle", "Mount Targon"],
+    "gallery": [
+      "Kayle"
+    ],
+    "printed": [
+      "Kayle",
+      "Mount Targon"
+    ],
     "checked": "2026-11-27",
     "note": "Kayle, Justified. The printed card reads CHAMPION UNIT · KAYLE · MOUNT TARGON; the gallery leaves out Mount Targon."
   },
   {
     "card": "VEN-187",
     "field": "tags",
-    "gallery": ["Ambessa"],
-    "printed": ["Ambessa", "Noxus"],
+    "gallery": [
+      "Ambessa"
+    ],
+    "printed": [
+      "Ambessa",
+      "Noxus"
+    ],
     "checked": "2026-11-27",
     "note": "Ambessa, Respected and Feared. The printed card reads CHAMPION UNIT · AMBESSA · NOXUS; the gallery leaves out Noxus."
   },
   {
     "card": "VEN-167",
     "field": "tags",
-    "gallery": ["Vi"],
-    "printed": ["Vi", "Piltover"],
+    "gallery": [
+      "Vi"
+    ],
+    "printed": [
+      "Vi",
+      "Piltover"
+    ],
     "checked": "2026-11-27",
     "note": "Vi, Destructive. The printed card reads CHAMPION UNIT · VI · PILTOVER; the gallery leaves out Piltover."
   },
   {
     "card": "VEN-168",
     "field": "tags",
-    "gallery": ["Jinx"],
-    "printed": ["Jinx", "Zaun"],
+    "gallery": [
+      "Jinx"
+    ],
+    "printed": [
+      "Jinx",
+      "Zaun"
+    ],
     "checked": "2026-11-27",
     "note": "Jinx, Demolitionist. The printed card reads CHAMPION UNIT · JINX · ZAUN; the gallery leaves out Zaun."
   },
   {
     "card": "VEN-172",
     "field": "tags",
-    "gallery": ["Draven"],
-    "printed": ["Draven", "Noxus"],
+    "gallery": [
+      "Draven"
+    ],
+    "printed": [
+      "Draven",
+      "Noxus"
+    ],
     "checked": "2026-11-27",
     "note": "Draven, Showboat. The printed card reads CHAMPION UNIT · DRAVEN · NOXUS; the gallery leaves out Noxus."
   },
   {
     "card": "VEN-176",
     "field": "tags",
-    "gallery": ["Viktor"],
-    "printed": ["Viktor", "Zaun"],
+    "gallery": [
+      "Viktor"
+    ],
+    "printed": [
+      "Viktor",
+      "Zaun"
+    ],
     "checked": "2026-11-27",
     "note": "Viktor, Innovator. The printed card reads CHAMPION UNIT · VIKTOR · ZAUN; the gallery leaves out Zaun."
   },
   {
     "card": "VEN-184",
     "field": "tags",
-    "gallery": ["Leona"],
-    "printed": ["Leona", "Mount Targon"],
+    "gallery": [
+      "Leona"
+    ],
+    "printed": [
+      "Leona",
+      "Mount Targon"
+    ],
     "checked": "2026-11-27",
     "note": "Leona, Determined. The printed card reads CHAMPION UNIT · LEONA · MOUNT TARGON; the gallery leaves out Mount Targon."
   },
   {
     "card": "VEN-SP1",
     "field": "tags",
-    "gallery": ["Kai'Sa"],
-    "printed": ["Kai'Sa", "The Void"],
+    "gallery": [
+      "Kai'Sa"
+    ],
+    "printed": [
+      "Kai'Sa",
+      "The Void"
+    ],
     "checked": "2026-11-27",
     "note": "Kai'Sa, Survivor. The printed card reads CHAMPION UNIT · KAI'SA · THE VOID; the gallery leaves out The Void."
   },
   {
     "card": "VEN-SP2",
     "field": "tags",
-    "gallery": ["Sona"],
-    "printed": ["Sona", "Demacia"],
+    "gallery": [
+      "Sona"
+    ],
+    "printed": [
+      "Sona",
+      "Demacia"
+    ],
     "checked": "2026-11-27",
     "note": "Sona, Harmonious. The printed card reads CHAMPION UNIT · SONA · DEMACIA; the gallery leaves out Demacia."
   },
   {
     "card": "OGS-017",
     "field": "superTypes",
-    "gallery": ["champion"],
+    "gallery": [
+      "champion"
+    ],
     "printed": null,
     "checked": "2026-12-15",
     "note": "Dark Child. The printed card reads LEGEND · ANNIE (matching every other Legend); the gallery erroneously tags it with superType champion."
@@ -242,7 +399,9 @@
   {
     "card": "OGS-019",
     "field": "superTypes",
-    "gallery": ["champion"],
+    "gallery": [
+      "champion"
+    ],
     "printed": null,
     "checked": "2026-12-15",
     "note": "Wuju Bladesman. The printed card reads LEGEND · MASTER YI (matching every other Legend); the gallery erroneously tags it with superType champion."
@@ -250,7 +409,9 @@
   {
     "card": "OGS-021",
     "field": "superTypes",
-    "gallery": ["champion"],
+    "gallery": [
+      "champion"
+    ],
     "printed": null,
     "checked": "2026-12-15",
     "note": "Lady of Luminosity. The printed card reads LEGEND · LUX (matching every other Legend); the gallery erroneously tags it with superType champion."
@@ -258,7 +419,9 @@
   {
     "card": "OGS-023",
     "field": "superTypes",
-    "gallery": ["champion"],
+    "gallery": [
+      "champion"
+    ],
     "printed": null,
     "checked": "2026-12-15",
     "note": "Might of Demacia. The printed card reads LEGEND · GAREN (matching every other Legend); the gallery erroneously tags it with superType champion."
@@ -275,7 +438,9 @@
     "card": "RAD-006",
     "field": "domains",
     "gallery": null,
-    "printed": ["fury"],
+    "printed": [
+      "fury"
+    ],
     "checked": "2026-12-15",
     "note": "Scorched Earth. The printed card has a Fury domain icon and Fury border; the gallery omits domain."
   },
@@ -291,7 +456,9 @@
     "card": "RAD-009",
     "field": "domains",
     "gallery": null,
-    "printed": ["fury"],
+    "printed": [
+      "fury"
+    ],
     "checked": "2026-12-15",
     "note": "Antagonistic Apparatus. The printed card has a Fury domain icon; the gallery omits domain."
   },
@@ -299,7 +466,11 @@
     "card": "RAD-009",
     "field": "tags",
     "gallery": null,
-    "printed": ["Bandle City", "Yordle", "Mech"],
+    "printed": [
+      "Bandle City",
+      "Yordle",
+      "Mech"
+    ],
     "checked": "2026-12-15",
     "note": "Antagonistic Apparatus. The printed card reads UNIT · BANDLE CITY · YORDLE · MECH; the gallery omits tags."
   },
@@ -315,7 +486,9 @@
     "card": "RAD-022",
     "field": "domains",
     "gallery": null,
-    "printed": ["fury"],
+    "printed": [
+      "fury"
+    ],
     "checked": "2026-12-15",
     "note": "Whirling Twirligig. The printed card has a Fury domain icon; the gallery omits domain."
   },
@@ -331,7 +504,9 @@
     "card": "RAD-026",
     "field": "domains",
     "gallery": null,
-    "printed": ["calm"],
+    "printed": [
+      "calm"
+    ],
     "checked": "2026-12-15",
     "note": "Entrenched Boar. The printed card has a Calm domain icon; the gallery omits domain."
   },
@@ -339,7 +514,9 @@
     "card": "RAD-026",
     "field": "tags",
     "gallery": null,
-    "printed": ["Freljord"],
+    "printed": [
+      "Freljord"
+    ],
     "checked": "2026-12-15",
     "note": "Entrenched Boar. The printed card reads UNIT · FRELJORD; the gallery omits tags."
   },
@@ -363,7 +540,9 @@
     "card": "RAD-041",
     "field": "domains",
     "gallery": null,
-    "printed": ["calm"],
+    "printed": [
+      "calm"
+    ],
     "checked": "2026-12-15",
     "note": "Hush. The printed card has a Calm domain icon; the gallery omits domain."
   },
@@ -379,7 +558,9 @@
     "card": "RAD-047",
     "field": "domains",
     "gallery": null,
-    "printed": ["mind"],
+    "printed": [
+      "mind"
+    ],
     "checked": "2026-12-15",
     "note": "Fanfare. The printed card has a Mind domain icon; the gallery omits domain."
   },
@@ -395,7 +576,9 @@
     "card": "RAD-049",
     "field": "domains",
     "gallery": null,
-    "printed": ["mind"],
+    "printed": [
+      "mind"
+    ],
     "checked": "2026-12-15",
     "note": "Industrious Mechsmith. The printed card has a Mind domain icon; the gallery omits domain."
   },
@@ -403,7 +586,9 @@
     "card": "RAD-049",
     "field": "tags",
     "gallery": null,
-    "printed": ["Zaun"],
+    "printed": [
+      "Zaun"
+    ],
     "checked": "2026-12-15",
     "note": "Industrious Mechsmith. The printed card reads UNIT · ZAUN; the gallery omits tags."
   },
@@ -419,7 +604,9 @@
     "card": "RAD-104",
     "field": "domains",
     "gallery": null,
-    "printed": ["chaos"],
+    "printed": [
+      "chaos"
+    ],
     "checked": "2026-12-15",
     "note": "Pitiless Stalker. The printed card has a Chaos domain icon; the gallery omits domain."
   },
@@ -427,7 +614,10 @@
     "card": "RAD-104",
     "field": "tags",
     "gallery": null,
-    "printed": ["Shadow Isles", "Cat"],
+    "printed": [
+      "Shadow Isles",
+      "Cat"
+    ],
     "checked": "2026-12-15",
     "note": "Pitiless Stalker. The printed card reads UNIT · SHADOW ISLES · CAT; the gallery omits tags."
   },
@@ -443,7 +633,9 @@
     "card": "RAD-121",
     "field": "domains",
     "gallery": null,
-    "printed": ["order"],
+    "printed": [
+      "order"
+    ],
     "checked": "2026-12-15",
     "note": "One-Two Punch. The printed card has an Order domain icon; the gallery omits domain."
   },
@@ -459,7 +651,9 @@
     "card": "RAD-123",
     "field": "domains",
     "gallery": null,
-    "printed": ["order"],
+    "printed": [
+      "order"
+    ],
     "checked": "2026-12-15",
     "note": "Protector's Shield. The printed card has an Order domain icon; the gallery omits domain."
   },
@@ -483,15 +677,24 @@
     "card": "RAD-134",
     "field": "domains",
     "gallery": null,
-    "printed": ["order"],
+    "printed": [
+      "order"
+    ],
     "checked": "2026-12-15",
     "note": "Raucous Anthem. The printed card has an Order domain icon; the gallery omits domain."
   },
   {
     "card": "VEN-113",
     "field": "tags",
-    "gallery": ["Yordle", "Kennen"],
-    "printed": ["Yordle", "Ionia", "Kennen"],
+    "gallery": [
+      "Yordle",
+      "Kennen"
+    ],
+    "printed": [
+      "Yordle",
+      "Ionia",
+      "Kennen"
+    ],
     "checked": "2026-12-15",
     "note": "Kennen, Storm of Shuriken. Both VEN-113 and VEN-113a print CHAMPION UNIT · KENNEN · IONIA · YORDLE; the base gallery entry omits Ionia."
   },
@@ -499,8 +702,13 @@
     "card": "VEN-019",
     "printing": "VEN-019a",
     "field": "tags",
-    "gallery": ["Renekton"],
-    "printed": ["Shurima", "Renekton"],
+    "gallery": [
+      "Renekton"
+    ],
+    "printed": [
+      "Shurima",
+      "Renekton"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Shurima printed on the card."
   },
@@ -508,8 +716,13 @@
     "card": "VEN-021",
     "printing": "VEN-021a",
     "field": "tags",
-    "gallery": ["Akali"],
-    "printed": ["Ionia", "Akali"],
+    "gallery": [
+      "Akali"
+    ],
+    "printed": [
+      "Ionia",
+      "Akali"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
   },
@@ -526,8 +739,13 @@
     "card": "VEN-023",
     "printing": "VEN-023a",
     "field": "tags",
-    "gallery": ["Zed"],
-    "printed": ["Ionia", "Zed"],
+    "gallery": [
+      "Zed"
+    ],
+    "printed": [
+      "Ionia",
+      "Zed"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
   },
@@ -536,7 +754,9 @@
     "printing": "UNL-029a",
     "field": "tags",
     "gallery": null,
-    "printed": ["Ionia"],
+    "printed": [
+      "Ionia"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
   },
@@ -544,8 +764,13 @@
     "card": "VEN-038",
     "printing": "VEN-038a",
     "field": "tags",
-    "gallery": ["Akali"],
-    "printed": ["Ionia", "Akali"],
+    "gallery": [
+      "Akali"
+    ],
+    "printed": [
+      "Ionia",
+      "Akali"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
   },
@@ -553,8 +778,13 @@
     "card": "VEN-042",
     "printing": "VEN-042a",
     "field": "tags",
-    "gallery": ["Shen"],
-    "printed": ["Shen", "Ionia"],
+    "gallery": [
+      "Shen"
+    ],
+    "printed": [
+      "Shen",
+      "Ionia"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
   },
@@ -562,8 +792,15 @@
     "card": "VEN-046",
     "printing": "VEN-046a",
     "field": "tags",
-    "gallery": ["Dog", "Nasus"],
-    "printed": ["Dog", "Shurima", "Nasus"],
+    "gallery": [
+      "Dog",
+      "Nasus"
+    ],
+    "printed": [
+      "Dog",
+      "Shurima",
+      "Nasus"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Shurima printed on the card."
   },
@@ -571,8 +808,15 @@
     "card": "VEN-063",
     "printing": "VEN-063a",
     "field": "tags",
-    "gallery": ["Dog", "Nasus"],
-    "printed": ["Dog", "Shurima", "Nasus"],
+    "gallery": [
+      "Dog",
+      "Nasus"
+    ],
+    "printed": [
+      "Dog",
+      "Shurima",
+      "Nasus"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Shurima printed on the card."
   },
@@ -580,8 +824,13 @@
     "card": "VEN-068",
     "printing": "VEN-068a",
     "field": "tags",
-    "gallery": ["Jayce"],
-    "printed": ["Jayce", "Piltover"],
+    "gallery": [
+      "Jayce"
+    ],
+    "printed": [
+      "Jayce",
+      "Piltover"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Piltover printed on the card."
   },
@@ -589,8 +838,13 @@
     "card": "VEN-069",
     "printing": "VEN-069a",
     "field": "tags",
-    "gallery": ["Mel"],
-    "printed": ["Noxus", "Mel"],
+    "gallery": [
+      "Mel"
+    ],
+    "printed": [
+      "Noxus",
+      "Mel"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Noxus printed on the card."
   },
@@ -598,8 +852,13 @@
     "card": "VEN-084",
     "printing": "VEN-084a",
     "field": "tags",
-    "gallery": ["Ambessa"],
-    "printed": ["Noxus", "Ambessa"],
+    "gallery": [
+      "Ambessa"
+    ],
+    "printed": [
+      "Noxus",
+      "Ambessa"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Noxus printed on the card."
   },
@@ -608,7 +867,9 @@
     "printing": "UNL-087a",
     "field": "tags",
     "gallery": null,
-    "printed": ["Mount Targon"],
+    "printed": [
+      "Mount Targon"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Mount Targon printed on the card."
   },
@@ -616,8 +877,13 @@
     "card": "VEN-088",
     "printing": "VEN-088a",
     "field": "tags",
-    "gallery": ["Jayce"],
-    "printed": ["Jayce", "Piltover"],
+    "gallery": [
+      "Jayce"
+    ],
+    "printed": [
+      "Jayce",
+      "Piltover"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Piltover printed on the card."
   },
@@ -625,8 +891,13 @@
     "card": "VEN-092",
     "printing": "VEN-092a",
     "field": "tags",
-    "gallery": ["Renekton"],
-    "printed": ["Shurima", "Renekton"],
+    "gallery": [
+      "Renekton"
+    ],
+    "printed": [
+      "Shurima",
+      "Renekton"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Shurima printed on the card."
   },
@@ -634,8 +905,13 @@
     "card": "VEN-110",
     "printing": "VEN-110a",
     "field": "tags",
-    "gallery": ["Mel"],
-    "printed": ["Noxus", "Mel"],
+    "gallery": [
+      "Mel"
+    ],
+    "printed": [
+      "Noxus",
+      "Mel"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Noxus printed on the card."
   },
@@ -643,8 +919,13 @@
     "card": "VEN-112",
     "printing": "VEN-112a",
     "field": "tags",
-    "gallery": ["Zed"],
-    "printed": ["Ionia", "Zed"],
+    "gallery": [
+      "Zed"
+    ],
+    "printed": [
+      "Ionia",
+      "Zed"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
   },
@@ -661,8 +942,13 @@
     "card": "UNL-118",
     "printing": "UNL-118a",
     "field": "tags",
-    "gallery": ["Dragon"],
-    "printed": ["Dragon", "Demacia"],
+    "gallery": [
+      "Dragon"
+    ],
+    "printed": [
+      "Dragon",
+      "Demacia"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Demacia printed on the card."
   },
@@ -670,8 +956,15 @@
     "card": "VEN-135",
     "printing": "VEN-135a",
     "field": "tags",
-    "gallery": ["Yordle", "Kennen"],
-    "printed": ["Yordle", "Ionia", "Kennen"],
+    "gallery": [
+      "Yordle",
+      "Kennen"
+    ],
+    "printed": [
+      "Yordle",
+      "Ionia",
+      "Kennen"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
   },
@@ -679,8 +972,13 @@
     "card": "VEN-136",
     "printing": "VEN-136a",
     "field": "tags",
-    "gallery": ["Ambessa"],
-    "printed": ["Noxus", "Ambessa"],
+    "gallery": [
+      "Ambessa"
+    ],
+    "printed": [
+      "Noxus",
+      "Ambessa"
+    ],
     "checked": "2026-12-15",
     "note": "Alt-art gallery entry omits region tag Noxus printed on the card."
   },
@@ -688,9 +986,247 @@
     "card": "VEN-192",
     "printing": "VEN-192*",
     "field": "tags",
-    "gallery": ["Dog", "Shurima", "Nasus"],
-    "printed": ["Nasus"],
+    "gallery": [
+      "Dog",
+      "Shurima",
+      "Nasus"
+    ],
+    "printed": [
+      "Nasus"
+    ],
     "checked": "2026-12-15",
     "note": "Curator of the Sands. Both VEN-192 and VEN-192* print LEGEND · NASUS; the signed gallery entry carries spurious Dog/Shurima tags."
+  },
+  {
+    "card": "RAD-003",
+    "field": "domains",
+    "gallery": [
+      "body"
+    ],
+    "printed": [
+      "fury"
+    ],
+    "checked": "2026-12-15",
+    "note": "RAD-003 sits in Fury range (001-023) and TCGplayer lists Domain=Fury."
+  },
+  {
+    "card": "RAD-007",
+    "field": "type",
+    "gallery": "gear",
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Printed spell (creates tokens); TCGplayer lists Card Type=Spell."
+  },
+  {
+    "card": "RAD-012",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "No might, printed gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-016",
+    "field": "type",
+    "gallery": "spell",
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Has 4 might; TCGplayer lists Card Type=Unit."
+  },
+  {
+    "card": "RAD-025",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "No might, [Reaction] spell; TCGplayer lists Card Type=Spell."
+  },
+  {
+    "card": "RAD-033",
+    "field": "type",
+    "gallery": "gear",
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Modal spell; TCGplayer lists Card Type=Spell."
+  },
+  {
+    "card": "RAD-035",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "No might, printed gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-039",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "No might, printed gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-044",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "No might, [Deploy] gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-046",
+    "field": "type",
+    "gallery": "spell",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "Exhaustable permanent gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-056",
+    "field": "type",
+    "gallery": "gear",
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "[Action] spell; TCGplayer lists Card Type=Spell."
+  },
+  {
+    "card": "RAD-059",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "No might, damage/draw spell; TCGplayer lists Card Type=Spell."
+  },
+  {
+    "card": "RAD-059",
+    "field": "domains",
+    "gallery": [
+      "order"
+    ],
+    "printed": [
+      "mind"
+    ],
+    "checked": "2026-12-15",
+    "note": "RAD-059 sits in Mind range (047-069) and TCGplayer lists Domain=Mind."
+  },
+  {
+    "card": "RAD-064",
+    "field": "type",
+    "gallery": "spell",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "Exhaustable permanent gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-069",
+    "field": "type",
+    "gallery": "spell",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "Permanent triggered gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-071",
+    "field": "domains",
+    "gallery": [
+      "order"
+    ],
+    "printed": [
+      "body"
+    ],
+    "checked": "2026-12-15",
+    "note": "RAD-071 sits in Body range (070-092) and TCGplayer lists Domain=Body."
+  },
+  {
+    "card": "RAD-072",
+    "field": "type",
+    "gallery": "spell",
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Has 2 might; TCGplayer lists Card Type=Unit."
+  },
+  {
+    "card": "RAD-087",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "No might, [Deploy] gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-097",
+    "field": "type",
+    "gallery": "spell",
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Has 1 might, [Disarm]/[Ganking] unit; TCGplayer lists Card Type=Unit."
+  },
+  {
+    "card": "RAD-101",
+    "field": "type",
+    "gallery": "gear",
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "[Action] removal spell; TCGplayer lists Card Type=Spell."
+  },
+  {
+    "card": "RAD-108",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "No might, [Deploy] gear; TCGplayer lists Card Type=Gear."
+  },
+  {
+    "card": "RAD-120",
+    "field": "type",
+    "gallery": "gear",
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Has 2 might; TCGplayer lists Card Type=Unit."
+  },
+  {
+    "card": "RAD-124",
+    "field": "type",
+    "gallery": "gear",
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Removal spell in Seraphine Showdown Deck; TCGplayer lists Card Type=Spell."
+  },
+  {
+    "card": "RAD-124",
+    "field": "domains",
+    "gallery": [
+      "body"
+    ],
+    "printed": [
+      "order"
+    ],
+    "checked": "2026-12-15",
+    "note": "RAD-124 sits in Order range (116-138), is in Mind/Order Seraphine deck, and TCGplayer lists Domain=Order."
+  },
+  {
+    "card": "RAD-130",
+    "field": "type",
+    "gallery": "spell",
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Has 3 might; TCGplayer lists Card Type=Unit."
+  },
+  {
+    "card": "RAD-131",
+    "field": "type",
+    "gallery": "spell",
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Has 3 might; TCGplayer lists Card Type=Unit."
+  },
+  {
+    "card": "RAD-136",
+    "field": "type",
+    "gallery": "unit",
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "No might, [Deploy] gear; TCGplayer lists Card Type=Gear."
   }
 ]
