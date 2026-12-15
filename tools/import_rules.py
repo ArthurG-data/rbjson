@@ -640,7 +640,7 @@ def parse_faq_article(meta: dict, page_data: dict, index: CardIndex) -> tuple[di
         body = body[faq_start.start():]
 
     blocks = re.findall(r"<(h[1-6]|p|ul|ol)[^>]*>(.*?)</\1>|(<hr\s*/?>)", body, re.S | re.I)
-    section: str | None = None
+    section = None
     cur_q: str | None = None
     cur_a: list[str] = []
 

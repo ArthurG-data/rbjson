@@ -110,8 +110,11 @@ def _validators() -> tuple[Draft202012Validator, Draft202012Validator]:
     """The shared schema of the whole file, and its definition of a kind, for the custom kinds it leaves open."""
     schema = json.loads((release_schema.SHARED / "dataset_uuids.schema.json").read_text(encoding="utf-8"))
     kind = {"$ref": "dataset_uuids.schema.json#/$defs/kind"}
-    return tuple(Draft202012Validator(s, registry=release_schema.registry(), format_checker=FormatChecker())
-                 for s in (schema, kind))
+    reg = release_schema.registry()
+    return (
+        Draft202012Validator(schema, registry=reg, format_checker=FormatChecker()),
+        Draft202012Validator(kind, registry=reg, format_checker=FormatChecker()),
+    )
 
 
 def _label(kind: str, entry: dict) -> str:

@@ -32,45 +32,48 @@ https://github.com/ArthurG-data/rbjson/releases/latest/download/AllProducts.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/Legality.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllRules.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllTranslations.json
+https://github.com/ArthurG-data/rbjson/releases/latest/download/Changes.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/Uuids.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllUuids.json
+https://github.com/ArthurG-data/rbjson/releases/latest/download/rbjson.sqlite.gz
 ```
 
-Every file is `{"meta": {"version": "0.7.0", "date": "2026-12-03", "contractVersion": 2}, "data": {...}}`, with no
+Every file is `{"meta": {"version": "0.8.0", "date": "2026-12-15", "contractVersion": 2, "sources": {...}}, "data": {...}}`, with no
 other top-level key. `meta.version` is the release version without its `v`. `meta.date` is the day, in UTC, of the
-last commit that changed `sets/`, `data/` or `legality/`, so a release that changes only code keeps the date before it and
-building the same commit twice gives the same bytes. `meta.contractVersion` is `2` in the four record files: they
+last commit that changed `sets/`, `data/`, `legality/`, `mappings/` or `sources.json`, so a release that changes only code keeps the date before it and
+building the same commit twice gives the same bytes. `meta.sources` summarizes every upstream snapshot from `sources.json`
+(`url`, `fetchedAt`, `counts`). `meta.contractVersion` is `2` in the four record files: they
 follow version 2 of the contract the four datasets share (opjson, pkmjson, ygjson and rbjson). `Uuids.json` has
-`uuidsVersion` in its place, and `AllOracles.json`, `Legality.json`, `AllUuids.json`, `AllRules.json` and `AllTranslations.json` carry `version` and `date`. All the files come
+`uuidsVersion` in its place; `AllOracles.json`, `Legality.json`, `AllRules.json`, `AllTranslations.json` and `Changes.json` carry `version`, `date` and `sources`; and legacy `AllUuids.json` keeps `{version, date}` unchanged. All the files come
 from one build, so a reader that downloads them separately can check that the versions agree. In the four record
 files every record has an `id` equal to its key; in `AllOracles.json` every record has an `oracleId` equal to its key.
 
 | File | Keyed by | Holds |
 |---|---|---|
-| `AllSets.json` | set code (`OGN`) | the set's `id` and `uuid`, type, set size, parent set, TCGplayer group ids (`tcgplayerGroupIds`), Cardmarket expansion ids (`cardmarketExpansionIds`), and per release (`en`, `ko` for Origins / Proving Grounds / Spiritforged, and `zh-cn` for all six gallery sets) the name, date, source page and key art |
-| `AllOracles.json` | `oracleId` (UUID) | Scryfall `oracle_cards` equivalent: one canonical gameplay record per `oracleId` with canonical facts (`name`, `subtitle`, `type`, `superTypes`, `domains`, `energy`, `power`, `might`, `mightBonus`, `tags`, `text`, `effect`, `keywords`, `orientation`), `isTournamentLegal`, Scryfall-style `legalities`, `firstReleasedAt`, `cardIds`, and `printingIds` |
-| `AllCards.json` | card number (`OGN-119`) | the card number again as `id`, the card's `uuid` and `oracleId`, the facts every printing of the card shares (including official `text`, Equipment `effect`, `keywords`, `orientation`, localized `names`/`subtitles`/`texts`/`effects`, `isTournamentLegal`, and `legalities`), its set, and the ids of its printings |
-| `AllPrintings.json` | printing id (`OGN-119a`, `OGN-119a~ko`, `OGN-119a~zh-cn`) | the printing's `id`, `uuid` and `oracleId` (its card's), set, card number, language, collector number, suffix, rarity, image link, artists, finishes, `isTournamentLegal`, `legalities`, gallery, TCGplayer and Cardmarket (`cardmarketProductIds`) identifiers |
-| `AllProducts.json` | product id (`origins-booster-display`) | the sealed products: `id`, `uuid`, set, category, name, release date, TCGplayer product id, and what the product holds |
+| `AllSets.json` | set code (`OGN`) | the set's `id` and `uuid`, type, set size, parent set, TCGplayer group ids (`tcgplayerGroupIds`), Cardmarket expansion ids (`cardmarketExpansionIds`), `cardCount`, `printingCount`, `languages`, and per release (`en`, `ko`, `zh-cn`) the name, date, source page and key art |
+| `AllOracles.json` | `oracleId` (UUID) | Scryfall `oracle_cards` equivalent: one canonical gameplay record per `oracleId` with canonical facts (`name`, `subtitle`, `type`, `superTypes`, `domains`, `energy`, `power`, `might`, `mightBonus`, `tags`, `text`, `effect`, `keywords`, `orientation`, `layout`, `faces`), `isTournamentLegal`, Scryfall-style `legalities`, `firstReleasedAt`, `cardIds`, and `printingIds` |
+| `AllCards.json` | card number (`OGN-119`) | the card number again as `id`, the card's `uuid` and `oracleId`, the facts every printing of the card shares (including official `text`, Equipment `effect`, `keywords`, `orientation`, `layout`, double-faced token `faces`, localized `names`/`subtitles`/`texts`/`effects`, `isTournamentLegal`, and `legalities`), its set, and the ids of its printings |
+| `AllPrintings.json` | printing id (`OGN-119a`, `OGN-119a~ko`, `OGN-119a~zh-cn`) | the printing's `id`, `uuid`, `oracleId`, and `illustrationId`, set, card number, language, collector number, suffix, rarity, image link (`image`, `imageStatus`, `imageUris`), artists, finishes, treatment flags (`isOvernumbered`, `isAlternateArt`, `isSigned`, `isFullArt`, `isOversized`, `promoTypes`), `isTournamentLegal`, `legalities`, gallery, TCGplayer and Cardmarket (`cardmarketProductIds`, `cardmarketMetacardId`) identifiers |
+| `AllProducts.json` | product id (`origins-booster-display`) | the sealed products: `id`, `uuid`, set, category, name, release date, TCGplayer and Cardmarket product ids, `contentsStatus`, and structured `contents` (decklists, nested products, pack pools, and non-card accessories under `other`) |
 | `Legality.json` | `asOf`, `formats`, `rotationSchedule`, `events` | formal definitions for all 5 official formats (`standard`, `two_v_two`, `korea_standard`, `limited`, `ffa`), active `legalSetIds` and `bannedOracleIds` as of `meta.date`, 2028 Standard rotation schedule, and the full chronological banlist history |
 | `AllRules.json` | `rules`, `errata`, `rulings` | Riot's official Core Rules / Tournament Rules / Patch Notes document index, core rules constants, `:rb_*:` inline symbol legend, canonical keywords, structured before/after card errata, and official Rules FAQ & Clarifications rulings mapped to `card` and `oracleId` |
 | `AllTranslations.json` | `languages`, `vocabularies`, `sets`, `oracles` | localized closed-vocabulary labels (`type`, `superTypes`, `domains`, `rarity`, `keywords`, `tags`, etc.), localized set names, and per-`oracleId` localized `names`, `subtitles`, `texts`, `effects` and `tags` across all printed languages (`en`, `ko`, `zh-cn`) |
+| `Changes.json` | `baseline`, `summary`, entity diffs | machine-readable diff against the prior release tag (`sets`, `oracles`, `cards`, `printings`, `products`, `banEvents`) |
 | `Uuids.json` | kind, then UUID | every UUID rbjson has given, live or retired, with the id of its record, the ids it had before and what replaced it (see [UUIDs](#uuids)) |
 | `AllUuids.json` | kind, then `keys` and `bridges` | the registry as rbjson published it before `Uuids.json`: every identity key and the other keys that lead to a UUID. It stays as it is until the readers that use it have moved |
+| `rbjson.sqlite.gz` | SQLite 3 database | deterministic, fully indexed SQLite bundle containing normalized tables (`sets`, `set_releases`, `oracles`, `cards`, `card_names`, `card_texts`, `formats`, `card_legalities`, `printings`, `printing_identifiers`, `products`, `product_contents`, `ban_events`, `errata`, `rulings`, `ruling_oracles`, `uuids`, `meta`), verified with `PRAGMA integrity_check` and `PRAGMA foreign_key_check` |
 
 The release also attaches:
 
 | File | Holds |
 |---|---|
 | `AllSets.schema.json`, `AllCards.schema.json`, `AllPrintings.schema.json`, `AllProducts.schema.json` | the JSON Schema the build checked each record file against. Every field is declared |
-| `AllOracles.schema.json` | the JSON Schema of `AllOracles.json` |
-| `Legality.schema.json` | the JSON Schema of `Legality.json` |
-| `AllRules.schema.json` | the JSON Schema of `AllRules.json` |
-| `AllTranslations.schema.json` | the JSON Schema of `AllTranslations.json` |
+| `AllOracles.schema.json`, `Legality.schema.json`, `AllRules.schema.json`, `AllTranslations.schema.json`, `Changes.schema.json` | the JSON Schemas of the companion release files |
 | `AllUuids.schema.json` | the schema of `AllUuids.json` |
 | `dataset_release.schema.json`, `dataset_uuids.schema.json` | unchanged copies of the two schemas opjson, rbjson, ygjson and pkmjson share (`schema/release/`). The four record schemas extend `dataset_release.schema.json`, and `Uuids.json` is checked against `dataset_uuids.schema.json` |
+| `CHANGES.md` | human-readable release diff summary rendered from `Changes.json` |
 | `<file>.gz`, for each JSON file | a gzip copy, with no time or file name in its header |
-| `SHA256SUMS` | the SHA-256 of every other file: `sha256sum -c SHA256SUMS` checks a download |
+| `SHA256SUMS` | the SHA-256 of every other file (including `rbjson.sqlite.gz` and `CHANGES.md`): `sha256sum -c SHA256SUMS` checks a download |
 
 The record schemas have no `$id` and refer to `dataset_release.schema.json` by its file name. To check a download in
 Python, register the two shared copies under their file names:
@@ -335,7 +338,7 @@ list and every card entry, with its type, domains, costs, stats, tags, rarity, a
    the base's facts. The gallery tags 21 alternate arts differently from their base card today, and nothing
    else differs.
    A fact the gallery gets wrong, checked by hand against the printed card, is corrected from
-   `corrections/gallery.json` on every printing of the card. Each correction states what the gallery says and what
+   `mappings/gallery_corrections.json` on every printing of the card. Each correction states what the gallery says and what
    the card prints: the gallery tags Karma, Channeler (`OGN-235`) `Vi`, and its card reads KARMA · IONIA. When the
    gallery comes to agree with the card, the importer says the correction can go. When the gallery says something
    else again, the importer stops so the card is checked again. Cards of one name and subtitle whose tags differ
@@ -460,18 +463,18 @@ The `category` comes from the name, by ordered rules where the first match wins:
 | `Booster Pack` | `booster_pack` |
 | anything else | `other` (Bulk Runes) |
 
-`contents` is written only where the product's own name or set states it, and never with counts, so
-`contentsStatus` is `partial` or `unknown`, never `complete`:
+`tools/import_sealed.py` writes the baseline structure from TCGCSV, and `tools/enrich_sealed.py` enriches it from
+curated `data/sealed_contents/decks.json` and `data/sealed_contents/products.json` plus standard Riftbound packaging
+counts (`14` cards/booster pack, `24` packs/booster display, `6` displays/case, `4` decks/deck display, `12` packs/sleeved
+art bundle):
 
-- a booster pack or sleeved booster pack has a `pool`: its set, with no odds;
-- a booster display and a vault bundle hold the set's booster pack;
-- a case holds the product its name prefixes (`Origins - Booster Display Case` holds `origins-booster-display`);
-- a Champion Deck display or Showdown Decks display holds the deck of the same name;
-- a sleeved art bundle holds the set's sleeved booster pack;
-- everything else is `unknown` with empty `contents`.
+- all **15 released preconstructed decks** carry their full verified cardlists (`contents.cards` with exact counts and
+  printing IDs), plus accessories under `contents.other`;
+- all collector box sets, Vault Bundles, Pre-Rift kits, and Bulk Runes carry exact card, pack, and accessory contents;
+- unreleased products (Legacy Champion Decks, Vault Bundle, Pre-Rift kits) and unenumerated mystery packs stay `partial`
+  until Riot publishes their contents (`76/85` `complete`, `9` `partial`, `0` `unknown`).
 
-The products of a group that is not a set (the promotional group, the Worlds bundles, Secret Garden, and a set
-rbjson does not list yet) are not written. `review/sealed.json` lists them with their group and name.
+The products of a group that is not a set are listed in `review/sealed.json` with their group and name.
 
 Riot also publishes a licensed [Content API](https://developer.riotgames.com/apis#riftbound-content-v1). It is
 in beta and English only, and rbjson does not use it yet. When it leaves beta it is the better source, and
@@ -479,84 +482,93 @@ the gallery import stays as the cross-check.
 
 ## Known gaps
 
-- **Finishes** come from TCGplayer's price sub-types, so a printing TCGplayer has never priced has none, and a
-  finish the rule of rarity would predict but TCGplayer has never priced is not claimed.
 - **Minted printings.** A printing the gallery omits comes from TCGplayer's product list, so it has no artist and
   no gallery id, its rarity is TCGplayer's or the reprinted card's, and its image is TCGplayer's (`imageStatus:
   "highres_scan"` when served, `"missing"` when TCGplayer's CDN answers 403).
-- **Untyped cards.** 13 Radiance and 2 Unleashed entries carry no type or domain in the gallery at the time of
-  writing. Their `type` and `domains` are absent until Riot fills them in.
 - **Non-English TCGplayer/Cardmarket coverage.** Korean and Simplified Chinese printings have no TCGplayer or
   Cardmarket ids because those catalogs list English products. The Korean overnumbered Ahri that Riot's launch
   article announces is not in the gallery and is not in the data.
 - **CardTrader.** CardTrader's API requires authentication (`401` unauthenticated), so CardTrader blueprint ids are
   outside `rbjson`'s public catalog scope.
-- **Sealed contents.** Deck lists and counts are not stated: a case or display names what it holds without how many, and a deck has no card list.
+- **Unreleased sealed products.** 9 sealed products remain `partial` (unreleased Legacy decks/kits and mystery promo
+  packs whose exact pools Riot has not published yet).
 
 ## Layout
 
 - `sets/sets.json` lists every set, with its UUID, type, set size, parent and releases (with their key art). Hand-kept, and `tools/uuids.py` writes the UUIDs.
+- `sources.json` records machine-readable upstream snapshot provenance (`schema/sources.schema.json`), stamped into `meta.sources` on release files.
 - `legality/{formats,events}.json` holds formal definitions for all 5 official Riftbound formats (`standard`, `two_v_two`, `korea_standard`, `limited`, `ffa`), the 2028 Standard rotation schedule, and the append-only chronological ban/unban event ledger keyed by `oracleId`.
-- `mappings/` holds curated deterministic lookup tables: `translations.json` (localized closed vocabularies), `illustrations.json` (verified same-art links for `illustrationId` clustering), and `cardmarket_overrides.json` (promo/sealed/disambiguation overrides for Cardmarket game 22).
+- `mappings/` holds curated editorial decisions validated by `tools/decisions.py`: `gallery_corrections.json` (verified Riot Gallery CMS fixes checked against printed cards), `print_overrides.json` (TCGplayer stamp finish rules & misprinted TCGCSV product number overrides), `cardmarket_overrides.json` (promo/sealed/disambiguation overrides for Cardmarket game 22), `illustrations.json` (verified same-art links for `illustrationId` clustering), and `translations.json` (localized closed vocabularies).
 - `data/cards/<set>.json` holds the cards of one set, each with every printing of it. Written by the importer.
 - `review/gallery.json` lists the variants whose gallery entry disagrees with their base. Written by the importer.
 - `review/gallery-tags.json` lists the cards of one name and subtitle whose tags differ. Written by the same importer.
-- `corrections/gallery.json` corrects the facts the gallery states wrongly, each checked against the printed card. Hand-kept.
 - `review/tcgplayer-89.json` lists the TCGplayer singles no printing matched and the groups that were not matched.
 - `review/cardmarket-22.json` lists the Cardmarket singles/sealed products left unmatched and the expansions no set claims. Written by `tools/import_cardmarket.py`.
-- `data/sealed/<set>.json` holds the sealed products of a set. Written by `tools/import_sealed.py` (and enriched with Cardmarket product ids by `tools/import_cardmarket.py`).
+- `data/sealed/<set>.json` holds the sealed products of a set. Written by `tools/import_sealed.py`, enriched by `tools/enrich_sealed.py` from `data/sealed_contents/{decks,products}.json`, and linked to Cardmarket by `tools/import_cardmarket.py`.
 - `data/rules/{rules,errata,rulings}.json` holds Riot's official Core/Tournament Rules metadata, symbol legend, canonical keywords, card errata, and Rules FAQ & Clarifications rulings. Written by `tools/import_rules.py`.
 - `data/translations.json` holds localized closed vocabularies, set names, and per-`oracleId` card text across all printed languages (`en`, `ko`, `zh-cn`). Written by `tools/build_translations.py` from `mappings/translations.json`, `sets/sets.json` and `data/cards/*.json`.
-- `review/sealed.json` lists the sealed products of groups that are not a set. Written by the same importer.
+- `review/sealed.json` lists the sealed products of groups that are not a set. Written by the sealed importer.
 - `data/tcgplayer_finishes.json` records every finish TCGplayer has priced each product in, across runs.
 - `data/tcgplayer_images.json` records the TCGplayer products whose image TCGplayer's CDN serves.
 - `data/uuids.json` maps the identity key of every set, card, printing, sealed product, oracle and illustration ever seen to its UUID,
   and records what replaced each UUID that left (see [UUIDs](#uuids)). Written only by `tools/uuids.py`, after the
   import chain; never edited by hand.
-- `schema/{sets,cards,sealed,rules,errata,rulings,translations,legality}.schema.json` define the file shapes.
+- `schema/{sets,cards,sealed,rules,errata,rulings,translations,legality,sources}.schema.json` define the file shapes.
 - `schema/release/` holds unchanged copies of `dataset_release.schema.json` and `dataset_uuids.schema.json`, the two
   schemas the four datasets share. They come from AutoMana's `docs/architecture/`. `tools/release_schema.py` builds
   the schema of each release file on them.
-- `tools/` holds the importers (gallery, TCGCSV, sealed, Cardmarket, rules), `illustrations.py` (offline `illustrationId`
-  clustering + optional Pillow `--scan`), `keywords.py` (text cleaning & keyword extraction), `build_translations.py`,
-  `legality.py` (format legality replay, `AllOracles.json` & `Legality.json` builder, and live Riot Rules Hub banlist
-  drift check), the validator, the build script (with `release_schema.py` and `uuids_file.py`, which write the release
-  schemas and `Uuids.json`), and the gallery, TCGCSV and Cardmarket fetchers.
-- `tests/` checks the tools against a small gallery fixture and the committed data against the schemas.
+- `tools/` holds the importers (gallery, TCGCSV, sealed, Cardmarket, rules), `enrich_sealed.py`, `illustrations.py`,
+  `keywords.py`, `build_translations.py`, `legality.py`, `decisions.py` (curated override drift validator), `sources.py`
+  (upstream provenance), `package.py` (deterministic indexed `rbjson.sqlite.gz`), `changelog.py` (`Changes.json` &
+  `CHANGES.md`), `check_losses.py` (CI shrink/regression guard), `stats.py` (dataset quality dashboard), `validate.py`,
+  and `build.py` (with `release_schema.py` and `uuids_file.py`).
+- `tests/` checks the tools against fixtures and the committed data against the schemas, provenance, governance, and packaging invariants.
 
 ## Building
 
 ```
 uv sync --group dev
-uv run python tools/refresh.py [--refresh]     # every importer below in order, uuids.py, import_rules.py, build_translations.py, readme.py, then validate.py
+uv run python tools/refresh.py [--refresh]     # importers in order, uuids.py, import_rules.py, build_translations.py, sources.py, readme.py, validate.py
 uv run python tools/readme.py [--check]        # write the README's counts and set table from the data
 uv run python tools/import_gallery.py          # rebuild data/cards from the gallery (en-us, ko-kr, zh-cn), cached in .cache/ (--refresh to fetch again)
 uv run python tools/import_tcgcsv.py           # TCGplayer product ids, finishes and imageUris, cached in .cache/tcgcsv
 uv run python tools/import_sealed.py           # sealed products, after import_tcgcsv
+uv run python tools/enrich_sealed.py           # apply verified decklists, product contents, and packaging counts
 uv run python tools/import_cardmarket.py       # Cardmarket singles, metacards and sealed product ids, cached in .cache/cardmarket
 uv run python tools/illustrations.py           # summarize illustrationId clusters (add --scan --write with Pillow to refresh mappings/illustrations.json)
 uv run python tools/uuids.py                   # stamp every set, card, printing, oracle, illustration and sealed product UUID once, after the import chain
 uv run python tools/import_rules.py            # official rules, errata, and FAQ rulings into data/rules/, cached in .cache/rules
 uv run python tools/build_translations.py      # localized vocabularies, set names, and per-oracleId text into data/translations.json
+uv run python tools/sources.py [--check]       # update or verify sources.json upstream provenance
+uv run python tools/decisions.py [--check]     # audit curated editorial overrides under mappings/ and data/sealed_contents/
 uv run python tools/legality.py [--online]     # validate legality/{formats,events}.json and optionally verify live EN/KO Rules Hub ban lists
+uv run python tools/stats.py [--json|--markdown] # dataset quality & coverage dashboard
 uv run python tools/validate.py [--online [--images]] [--since main]
-uv run python tools/build.py --version 0.7.0   # dist/: the release files, their schemas, gzip copies, SHA256SUMS
+uv run python tools/check_losses.py --since main # fail if any entity or coverage count regresses
+uv run python tools/changelog.py --since v0.7.0  # generate release diff (Changes.json / CHANGES.md)
+uv run python tools/build.py --version 0.8.0   # dist/: JSON files, schemas, gzip copies, rbjson.sqlite.gz, Changes.json, CHANGES.md, SHA256SUMS
+uv run ruff check tools tests
+uv run mypy tools
 uv run pytest -q
 ```
 
-`validate.py` checks the schemas and the cross-references: every printing is filed under its own number, no
-id or gallery entry appears twice, every printing's language has a release, a `~ko` printing has an English twin, `names` and `subtitles` only name languages the card has printings in, a TCGplayer product sits on one
-printing or sealed product, a Cardmarket product sits on one English printing or sealed product, a Cardmarket expansion on one set, and a sealed product's contents name products, sets and printings that exist. `--online` fetches the gallery again (and the Korean one, for the Korean printings) and reports any printing whose entry is gone and any entry the
-data lacks, and asks TCGCSV whether every TCGplayer product id, on a printing or a sealed product, still exists, and Cardmarket whether every Cardmarket product id is still in its singles or non-singles list. `--images` also asks Riot whether
-every card image is still served, about 1,800 requests, so CI runs it only for a release tag.
+`validate.py` checks the schemas, cross-references, curated editorial decisions (`decisions.py`), and upstream provenance
+(`sources.py`): every printing is filed under its own number, no id or gallery entry appears twice, every printing's
+language has a release, a non-English printing has an English twin, `names` and `subtitles` only name languages the card
+has printings in, a TCGplayer product sits on one printing or sealed product, a Cardmarket product sits on one English
+printing or sealed product, a Cardmarket expansion on one set, and a sealed product's contents name products, sets and
+printings that exist. `--online` fetches the gallery again (and each localized gallery) and reports any printing whose
+entry is gone and any entry the data lacks, asks TCGCSV whether every TCGplayer product id still exists, asks Cardmarket
+whether every Cardmarket product id is still in its singles or non-singles list, and checks live Riot Rules Hub ban lists.
+`--images` also asks Riot whether every card image is still served, so CI runs it only for a release tag.
 
 Every record must carry the UUID `data/uuids.json` gives its id. `--since <ref>` also checks that no id has changed
 or lost its UUID since that git ref.
 
-`validate.py` also builds the four record files and `Uuids.json` in memory and checks them as `build.py` would: every
-record's `id` is its key, each file matches its release schema (`tools/release_schema.py`), and `Uuids.json` matches
-`dataset_uuids.schema.json` and holds every live record once, with its `id`. So a pull request catches what a release
-would refuse. It also checks that a TCGplayer group sits on one set.
+`validate.py` also builds the four record files, companion files (`AllOracles.json`, `Legality.json`, `AllRules.json`,
+`AllTranslations.json`) and `Uuids.json` in memory and checks them as `build.py` would: every record's `id` is its key,
+each file matches its release schema (`tools/release_schema.py`), and `Uuids.json` matches `dataset_uuids.schema.json`
+and holds every live record once, with its `id`. So a pull request catches what a release would refuse.
 
 `build.py` refuses to write `dist/` while the data is invalid, or a record file its release schema does not describe.
 It dates the release from git, so it needs the whole history and refuses a shallow clone (`--date` sets the date
@@ -565,10 +577,11 @@ instead).
 ## Releasing
 
 Tag `vX.Y.Z` on `main`. CI validates the data, builds `dist/` and attaches every file `dist/SHA256SUMS` lists, and
-`SHA256SUMS` itself, to a GitHub release named after the tag: the four record files, `Uuids.json`, `AllUuids.json`
-(the old registry, so a reader can find the UUID of an id it stored that rbjson no longer uses), the schemas, the two
-shared schemas and a gzip copy of each. Readers follow `releases/latest/download/<file>`, so a new tag is all a
-release takes. The release needs the whole git history to date its files, which the CI checkout fetches.
+`SHA256SUMS` itself, to a GitHub release named after the tag: the four Contract v2 record files, `AllOracles.json`,
+`Legality.json`, `AllRules.json`, `AllTranslations.json`, `Changes.json`, `CHANGES.md`, `rbjson.sqlite.gz`, `Uuids.json`,
+`AllUuids.json` (the old registry), the schemas, the two shared schemas, and a gzip copy of each JSON/schema file.
+Readers follow `releases/latest/download/<file>`, so a new tag is all a release takes. The release needs the whole git
+history to date its files and generate `Changes.json` / `CHANGES.md` against the prior tag, which the CI checkout fetches.
 
 You can also publish a release from the GitHub web or app: choose a new tag `vX.Y.Z` on `main` and publish it.
 CI runs the same checks and attaches the files to that release, usually within ten minutes. If a check
@@ -576,17 +589,16 @@ fails, CI turns the release back into a draft, so readers keep getting the previ
 
 ## Adding a set or refreshing the data
 
-`.github/workflows/refresh.yml` does this every day: it runs `tools/refresh.py --refresh`, checks the result
-(validator with the UUID history against `main`, lint, tests) and, when the sources hold anything new, opens a pull
+`.github/workflows/refresh.yml` runs `tools/refresh.py --refresh`, checks the result
+(validator with the UUID history against `main`, loss guard, ruff, mypy, pytest) and, when the sources hold anything new, opens a pull
 request from the branch `data/refresh`, or updates the one already open. A person reads the `review/` diffs and
 merges it. A run that fails is the notice that something needs a person: a new set to add to `sets/sets.json`, a
 UUID conflict, a correction the gallery now contradicts. It needs Settings > Actions > General > "Allow GitHub Actions
 to create and approve pull requests". By hand:
 
-1. Run `uv run python tools/refresh.py --refresh`. It runs `import_gallery`, `import_tcgcsv`, `import_sealed`
-   and `import_cardmarket` in that order, each fetching its source again, then `tools/uuids.py` once to stamp every
-   UUID, then `readme.py` and `validate.py`. Each importer rebuilds what the one before it wrote without UUIDs, so
-   run the whole chain, not one importer alone.
+1. Run `uv run python tools/refresh.py --refresh`. It runs `import_gallery`, `import_tcgcsv`, `import_sealed`,
+   `enrich_sealed` and `import_cardmarket` in that order, each fetching its source again, then `tools/uuids.py` once to
+   stamp every UUID, then `import_rules.py`, `build_translations.py`, `sources.py`, `readme.py` and `validate.py`.
 2. If the gallery names a new set, the run stops there: add the set to `sets/sets.json` with its code, type, set
    size and English name, and its `cardmarketExpansionIds`, then run step 1 again. `refresh.py` runs `tools/uuids.py`
    after the importers, which stamps the new set and every other record's UUID once.
@@ -595,8 +607,8 @@ to create and approve pull requests". By hand:
 4. If the gallery stops listing a set, `import_gallery` removes that set's gallery printings and says so. A set
    the gallery still lists but sends no entry for is kept as it is.
 5. Read `review/gallery.json`, `review/gallery-tags.json`, `review/tcgplayer-89.json`, `review/cardmarket-22.json` and `review/sealed.json` for anything new.
-6. Run `uv run python tools/validate.py --online` and `uv run pytest -q`.
-7. Commit `sets/`, `corrections/`, `data/` (with `data/uuids.json`) and `review/` together, so a release never mixes two snapshots.
+6. Run `uv run python tools/validate.py --online`, `uv run python tools/check_losses.py --since main`, `uv run mypy tools`, and `uv run pytest -q`.
+7. Commit `sets/`, `mappings/`, `sources.json`, `data/` (with `data/uuids.json`), `review/`, and `README.md` together, so a release never mixes two snapshots.
 
 ## Licence
 

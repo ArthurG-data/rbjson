@@ -34,8 +34,8 @@ def outputs() -> dict[str, dict]:
 def test_a_build_writes_every_release_asset(tmp_path):
     build.write(build.assets(outputs()), tmp_path)
     assert sorted(p.name for p in tmp_path.iterdir()) == sorted(
-        JSON_ASSETS + [f"{name}.gz" for name in JSON_ASSETS] + ["SHA256SUMS"])
-    assert len(list(tmp_path.iterdir())) == 35
+        JSON_ASSETS + [f"{name}.gz" for name in JSON_ASSETS] + ["rbjson.sqlite.gz", "SHA256SUMS"])
+    assert len(list(tmp_path.iterdir())) == 36
 
 
 def test_the_four_record_files_carry_contract_version_2_and_the_registries_do_not():
@@ -137,4 +137,7 @@ def test_the_date_flag_overrides_git_and_the_files_are_the_documents_written(tmp
     monkeypatch.setattr("sys.argv", ["build.py", "--version", "0.0.0-test", "--date", "2026-11-27"])
     build.main()
     doc = json.loads((tmp_path / "AllSets.json").read_text(encoding="utf-8"))
-    assert doc["meta"] == {"version": "0.0.0-test", "date": "2026-11-27", "contractVersion": 2}
+    assert doc["meta"]["version"] == "0.0.0-test"
+    assert doc["meta"]["date"] == "2026-11-27"
+    assert doc["meta"]["contractVersion"] == 2
+    assert "sources" in doc["meta"] and "riot-gallery-en-us" in doc["meta"]["sources"]

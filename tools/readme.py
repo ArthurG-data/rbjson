@@ -80,7 +80,9 @@ def update(text: str, sets: list[dict], files: dict[str, dict], sealed: dict[str
         pattern = re.compile(rf"(<!-- {block}:start -->\n).*?(\n<!-- {block}:end -->)", re.S)
         if not pattern.search(text):
             raise ValueError(f"README.md has no <!-- {block}:start --> ... <!-- {block}:end --> block")
-        text = pattern.sub(lambda m, body=body: m[1] + body + m[2], text)
+        def _replace(m: re.Match[str], replacement: str = body) -> str:
+            return m[1] + replacement + m[2]
+        text = pattern.sub(_replace, text)
     return text
 
 

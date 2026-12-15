@@ -384,7 +384,7 @@ def validate(
             oid = card.get("oracleId") or rbjson.oracle_id(card)
             oracle_names[oid].add(_canonical_display_name(card))
 
-    event_ids = collections.Counter()
+    event_ids: collections.Counter[str] = collections.Counter()
     prev_date = ""
     for event in events_doc["events"]:
         eid = event["id"]

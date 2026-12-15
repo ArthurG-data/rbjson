@@ -37,6 +37,7 @@ import json
 import re
 from typing import NamedTuple
 
+import decisions
 import net
 import rbjson
 import tcgcsv
@@ -54,20 +55,9 @@ MINTED = "minted"
 SOURCE = "tcgplayer"
 RARITIES = frozenset({"common", "uncommon", "rare", "epic", "showcase"})
 FALLBACK_RARITY = "showcase"
-# TCGplayer lists all 37 Metal Best Of products and has priced none. Face to Face Games sells them as Foil, and its
-# non-foil Metal listings are the Prize Wall copies, which TCGplayer prices as Normal.
-STAMP_FINISHES = {"metal-best-of": {"foil"}}
-
-# Verified overrides for the 3 TCGplayer products whose number field is missing or misprinted in TCGCSV.
-PRODUCT_OVERRIDES: dict[int, dict[str, str]] = {
-    # TCGplayer lists Jarvan IV, Exemplar of Demacia (Signature) with typo 179*/167 (Aphelios's number);
-    # Exemplar of Demacia is RAD-176 and RAD-176* is the only missing signature in RAD-168..176.
-    724641: {"number": "176*/167"},
-    # TCGplayer lists Origins Buff token with number=null.
-    653117: {"number": "T01"},
-    # TCGplayer lists Fist Bump Promo double-sided Buff token with number=null.
-    663004: {"number": "T01", "variant": "fist-bump-promo"},
-}
+# Curated editorial overrides loaded from mappings/print_overrides.json (tools/decisions.py).
+STAMP_FINISHES = decisions.stamp_finishes()
+PRODUCT_OVERRIDES: dict[int, dict[str, str]] = decisions.product_overrides()
 
 # Official token face definitions for faces that do not appear as standalone single-sided gallery tokens
 # (verified against official Riot card reminder text in data/cards/).
@@ -175,10 +165,14 @@ def plan_product(product, set_entry: dict, set_of_size: dict[int, str], set_of_n
     number = (override.get("number") or product.number or "").strip()
     pair = _TOKEN_PAIR.match(number)
     m = _NUMBER.match(number)
-    if not pair and not m:
+    if pair:
+        core = "+".join(sorted(pair.groups()))
+        suffix = ""
+    elif m:
+        core = re.sub(r"\s+", "", m["core"])
+        suffix = m["suffix"]
+    else:
         return None
-    core = "+".join(sorted(pair.groups())) if pair else re.sub(r"\s+", "", m["core"])
-    suffix = "" if pair else m["suffix"]
     tags = _TAG.findall(product.name)
     name = _TAG.sub("", product.name).strip()
     code, prefix, variant, base = set_entry["id"], "", override.get("variant", ""), None

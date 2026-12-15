@@ -136,7 +136,7 @@ def validate_rules(rules: dict[str, dict], cards: dict[str, dict], sets: list[di
                     errors.append(f"rules/{name}.json: document {d['id']} references unknown set {d['set']}")
 
     errata_doc_ids = {d["id"] for d in rules["errata"]["documents"]}
-    errata_ids = collections.Counter()
+    errata_ids: collections.Counter[str] = collections.Counter()
     for e in rules["errata"]["entries"]:
         errata_ids[e["id"]] += 1
         if e["document"] not in errata_doc_ids:
@@ -153,7 +153,7 @@ def validate_rules(rules: dict[str, dict], cards: dict[str, dict], sets: list[di
     errors += [f"rules/errata.json: entry id {eid} is listed {n} times" for eid, n in errata_ids.items() if n > 1]
 
     ruling_doc_ids = {d["id"] for d in rules["rulings"]["documents"]}
-    ruling_ids = collections.Counter()
+    ruling_ids: collections.Counter[str] = collections.Counter()
     for r in rules["rulings"]["rulings"]:
         ruling_ids[r["id"]] += 1
         if r["document"] not in ruling_doc_ids:
@@ -262,7 +262,7 @@ def _set_errors(sets: list[dict], set_ids: collections.Counter) -> list[str]:
 def _card_errors(files: dict[str, dict], set_ids: collections.Counter) -> list[str]:
     """Where each card is filed, and its names and subtitles in each language."""
     errors = [f"cards/{stem}.json: {stem} is not a set in sets.json" for stem in files if stem not in set_ids]
-    numbers = collections.Counter()
+    numbers: collections.Counter[str] = collections.Counter()
     for stem, card in _cards(files):
         number = card["number"]
         numbers[number] += 1

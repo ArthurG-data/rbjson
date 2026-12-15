@@ -91,7 +91,7 @@ def build(sets: list[dict], groups: list[dict], products_of) -> tuple[dict[str, 
 def _link_contents(products: list[dict]) -> None:
     """Name the product a container holds, when its name says so. The count stays unstated."""
     by_name = {p["name"].casefold(): p for p in products}
-    by_category = {}
+    by_category: dict[str, dict] = {}
     for p in products:
         by_category.setdefault(p["category"], p)  # at most one booster pack and sleeved pack per set
     for p in products:
@@ -112,7 +112,7 @@ def _link_contents(products: list[dict]) -> None:
 
 
 def _dedupe_ids(products: list[dict]) -> None:
-    seen = collections.Counter()
+    seen: collections.Counter[str] = collections.Counter()
     for p in products:
         seen[p["id"]] += 1
         if seen[p["id"]] > 1:

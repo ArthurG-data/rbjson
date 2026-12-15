@@ -326,20 +326,20 @@ def apply(files: dict[str, dict], sets: list[dict], products: list[cardmarket.Pr
             elif stem in target_prefixes and "//" in card["name"]:
                 scoped.append((stem, card, p))
 
-        by_loose: dict[str, list[tuple[str, dict, dict]]] = collections.defaultdict(list)
+        promo_by_loose: dict[str, list[tuple[str, dict, dict]]] = collections.defaultdict(list)
         for item in scoped:
             _, card, _ = item
             for nm in candidates(card, champion_names):
-                by_loose[_fold_loose(nm)].append(item)
+                promo_by_loose[_fold_loose(nm)].append(item)
 
         sold = [p for p in sorted(products, key=lambda x: x.product_id)
                 if p.expansion_id == exp_id and p.product_id not in used_products]
-        of_name: dict[str, list[cardmarket.Product]] = collections.defaultdict(list)
+        promo_of_name: dict[str, list[cardmarket.Product]] = collections.defaultdict(list)
         for p in sold:
-            of_name[_fold_loose(p.name)].append(p)
+            promo_of_name[_fold_loose(p.name)].append(p)
 
-        for nm, group in sorted(of_name.items()):
-            cands = list({p["id"]: (stem, card, p) for stem, card, p in by_loose.get(nm, [])}.values())
+        for nm, group in sorted(promo_of_name.items()):
+            cands = list({p["id"]: (stem, card, p) for stem, card, p in promo_by_loose.get(nm, [])}.values())
             if len(group) == 1 and len(cands) == 1:
                 stem, _, printing = cands[0]
                 _attach(printing, group[0])

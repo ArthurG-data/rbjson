@@ -32,9 +32,11 @@ jobs:
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - run: uv sync --group dev
       - run: uv run ruff check tools tests
+      - run: uv run mypy tools
       - run: uv run pytest -q
       # A UUID, once given, never changes: compare data/uuids.json with the branch a PR targets, or with where the
-      # branch was before a push (every commit of the push at once), else with the commit before.
+      # branch was before a push (every commit of the push at once), else with the commit before. Also guard against
+      # unintended dataset shrinkage via tools/check_losses.py.
       - run: |
           if [ -n "$BASE_REF" ]; then
             git fetch --depth=1 origin "$BASE_REF" && since=FETCH_HEAD
@@ -45,6 +47,9 @@ jobs:
             since=HEAD^
           fi
           uv run python tools/validate.py ${since:+--since "$since"}
+          if [ -n "$since" ]; then
+            uv run python tools/check_losses.py --since "$since"
+          fi
         env:
           BASE_REF: ${{ github.base_ref }}
           BEFORE: ${{ github.event.before }}
@@ -86,6 +91,8 @@ jobs:
           done < dist/SHA256SUMS
           if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
             gh release upload "$GITHUB_REF_NAME" "${files[@]}" --clobber
+          elif [ -f dist/CHANGES.md ]; then
+            gh release create "$GITHUB_REF_NAME" "${files[@]}" --notes-file dist/CHANGES.md
           else
             gh release create "$GITHUB_REF_NAME" "${files[@]}" --generate-notes
           fi

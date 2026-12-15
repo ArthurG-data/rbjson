@@ -1,0 +1,23 @@
+{
+  "description": "Curated editorial overrides for TCGplayer (category 89) printing import: stamp finishes that TCGplayer has never priced, and product number/variant fixes for misprinted TCGCSV entries.",
+  "stampFinishes": {
+    "metal-best-of": [
+      "foil"
+    ]
+  },
+  "productOverrides": {
+    "653117": {
+      "number": "T01",
+      "note": "TCGplayer lists Origins Buff token with number=null."
+    },
+    "663004": {
+      "number": "T01",
+      "variant": "fist-bump-promo",
+      "note": "TCGplayer lists Fist Bump Promo double-sided Buff token with number=null."
+    },
+    "724641": {
+      "number": "176*/167",
+      "note": "TCGplayer lists Jarvan IV, Exemplar of Demacia (Signature) with typo 179*/167 (Aphelios's number); Exemplar of Demacia is RAD-176."
+    }
+  }
+}
