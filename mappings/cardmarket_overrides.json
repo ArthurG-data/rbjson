@@ -75,8 +75,7 @@
     907588,
     916878,
     917605,
-    917606,
-    917619
+    917606
   ],
   "productToPrinting": {
     "847455": "OGN-255",
@@ -87,6 +86,7 @@
     "847508": "OGN-303*",
     "850075": "PR-OGN197",
     "855686": "OPP-OGN263",
+    "855694": "PR-T01.fist-bump-promo",
     "856006": "OPP-OGN246",
     "856008": "OPP-OGN202",
     "856102": "OPP-OGN197b.gg-ez",
@@ -151,6 +151,7 @@
     "917611": "RAD-R04b",
     "917612": "RAD-R05b",
     "917613": "RAD-R06b",
+    "917619": "RAD-176*",
     "922498": "OPP-OGN247.metal-best-of",
     "922499": "OPP-OGN249.metal-best-of",
     "922500": "OPP-OGN251.metal-best-of",
@@ -241,6 +242,12 @@
   "sealedProductToId": {
     "845793": "origins-proving-grounds-box-set",
     "858985": "riftbound-league-of-legends-arcane-box-set",
-    "873123": "riftbound-bulk-runes"
+    "862801": "riftbound-worlds-bundle-2025",
+    "873123": "riftbound-bulk-runes",
+    "898213": "secret-garden-box",
+    "904026": "t1-worlds-champion-signature-edition-bundle",
+    "917164": "gift-of-the-rift-bundle",
+    "920098": "riftbound-x-k-da-couture-collection-sealed-promotional-bundle",
+    "923937": "t1-worlds-champion-player-bundle"
   }
 }

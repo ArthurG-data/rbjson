@@ -125,12 +125,14 @@ def _sort_key(printing_id: str) -> tuple:
 
 
 def load_corrections(path: Path = CORRECTIONS) -> dict[str, dict[str, dict]]:
-    """{card number: {field: correction}} from corrections/gallery.json."""
+    """{target: {field: correction}} from corrections/gallery.json, where target is printing id when ``printing`` is
+    given, else card number."""
     if not path.exists():
         return {}
     out: dict[str, dict[str, dict]] = collections.defaultdict(dict)
     for c in json.loads(path.read_text(encoding="utf-8")):
-        out[c["card"]][c["field"]] = c
+        target = c.get("printing") or c["card"]
+        out[target][c["field"]] = c
     return dict(out)
 
 
@@ -156,31 +158,52 @@ def _corrected(facts: dict, fixes: dict[str, dict]) -> dict:
 def correction_notes(entries: list[dict], corrections: dict[str, dict[str, dict]]) -> tuple[list[str], list[str]]:
     """(notes, problems) about the corrections themselves: one the gallery now agrees with is a note (remove it), one
     whose card the gallery now states otherwise, or no longer lists, is a problem (look at the card again)."""
-    facts = {}
+    card_facts_by_key: dict[str, dict] = {}
     for entry in entries:
         _, number, suffix = parse_code(entry["publicCode"])
-        if number in corrections and (not suffix or number not in facts):
-            facts[number] = card_facts(entry)
+        pid = f"{number}{suffix}"
+        if pid in corrections:
+            card_facts_by_key[pid] = card_facts(entry)
+        if number in corrections and (not suffix or number not in card_facts_by_key):
+            card_facts_by_key[number] = card_facts(entry)
     notes, problems = [], []
-    for number, fixes in sorted(corrections.items()):
+    for target, fixes in sorted(corrections.items()):
         for field, fix in sorted(fixes.items()):
-            if number not in facts:
-                problems.append(f"corrections/gallery.json: the gallery no longer lists {number}")
+            if target not in card_facts_by_key:
+                problems.append(f"corrections/gallery.json: the gallery no longer lists {target}")
                 continue
-            said = facts[number].get(field)
+            said = card_facts_by_key[target].get(field)
             if _same(field, said, fix["printed"]):
-                notes.append(f"corrections/gallery.json: the gallery now gives {number} its printed {field}; remove the correction")
+                notes.append(f"corrections/gallery.json: the gallery now gives {target} its printed {field}; remove the correction")
             elif said != fix["gallery"]:
-                problems.append(f"corrections/gallery.json: the gallery now gives {number} {field} {said!r}, neither "
+                problems.append(f"corrections/gallery.json: the gallery now gives {target} {field} {said!r}, neither "
                                 f"{fix['gallery']!r} nor the printed {fix['printed']!r}: check the card again")
     return notes, problems
+
+
+def _normalize_facts(number: str, facts: dict) -> dict:
+    """Ensure untyped gallery marker tokens carry type='token', and every card carries its canonical layout."""
+    out = dict(facts)
+    if "type" not in out and ("token" in out.get("superTypes", []) or "-T" in number):
+        rebuilt: dict = {}
+        placed = False
+        for k, v in out.items():
+            if not placed and k in ("superTypes", "domains", "energy", "power", "might", "mightBonus", "tags", "text", "orientation"):
+                rebuilt["type"] = "token"
+                placed = True
+            rebuilt[k] = v
+        if not placed:
+            rebuilt["type"] = "token"
+        out = rebuilt
+    out["layout"] = rbjson.card_layout({"number": number, **out})
+    return out
 
 
 def build_files(entries: list[dict], known_sets: set[str], language: str = "en",
                 corrections: dict[str, dict[str, dict]] | None = None) -> tuple[dict[str, dict], list[str], list[dict]]:
     """data/cards file bodies by set, the problems met on the way (unknown sets), and the variants that disagree
     with their base entry on a card fact, one record per differing field. ``corrections`` (load_corrections) fix
-    what the gallery states wrongly, on every entry of the card."""
+    what the gallery states wrongly, on the card or on a specific printing."""
     corrections = corrections or {}
     problems: list[str] = []
     disagreements: list[dict] = []
@@ -195,19 +218,21 @@ def build_files(entries: list[dict], known_sets: set[str], language: str = "en",
     files: dict[str, dict] = collections.defaultdict(lambda: {"cards": []})
     for number in sorted(by_card, key=_sort_key):
         variants = sorted(by_card[number], key=lambda v: _sort_key(v[0]))
-        base = next((e for pid, suffix, e in variants if not suffix), variants[0][2])
-        fixes = corrections.get(number, {})
-        facts = _corrected(card_facts(base), fixes)
+        base_pid, _, base = next(((pid, suffix, e) for pid, suffix, e in variants if not suffix), variants[0])
+        card_fixes = corrections.get(number, {})
+        base_fixes = {**card_fixes, **corrections.get(base_pid, {})}
+        facts = _normalize_facts(number, _corrected(card_facts(base), base_fixes))
         for pid, _, entry in variants:
             if entry is base:
                 continue
-            other = _corrected(card_facts(entry), fixes)
+            var_fixes = {**card_fixes, **corrections.get(pid, {})}
+            other = _normalize_facts(number, _corrected(card_facts(entry), var_fixes))
             for field in sorted(set(facts) | set(other)):
                 a, b = facts.get(field), other.get(field)
                 if field in ("text", "effect"):
                     same = keywords.strip_reminder(a) == keywords.strip_reminder(b)
                 else:
-                    same = a == b
+                    same = _same(field, a, b)
                 if not same:
                     disagreements.append({"printing": pid, "base": base["publicCode"], "field": field,
                                           "printing_value": b, "base_value": a})

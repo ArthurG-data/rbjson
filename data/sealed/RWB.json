@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": "riftbound-worlds-bundle-2025",
+      "uuid": "53614eed-519e-525c-ad4d-d15fbaa078bb",
+      "set": "RWB",
+      "category": "other",
+      "name": "Riftbound: Worlds Bundle 2025",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          658333
+        ],
+        "cardmarketProductIds": [
+          862801
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/658333"
+      ],
+      "releaseDate": "2025-10-28"
+    }
+  ]
+}

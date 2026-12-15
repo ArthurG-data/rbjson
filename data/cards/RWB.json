@@ -1,0 +1,322 @@
+{
+  "cards": [
+    {
+      "number": "RWB-263",
+      "uuid": "16af2e68-efcf-5e67-baca-1130fca42a3c",
+      "oracleId": "50ba2129-74a7-59fe-a621-9f8e77352725",
+      "name": "Swift Scout",
+      "type": "legend",
+      "domains": [
+        "mind",
+        "chaos"
+      ],
+      "tags": [
+        "Teemo"
+      ],
+      "text": "You may pay :rb_energy_1: to hide a card with [Hidden] instead of :rb_rune_rainbow:.\n:rb_energy_1:, :rb_exhaust:: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "RWB-263a",
+          "uuid": "cae1d76a-2840-5501-82cd-8d280587655a",
+          "illustrationId": "8deff00b-5463-5d27-ae1d-fd480c6d2e75",
+          "collectorNumber": 263,
+          "suffix": "a",
+          "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/670598_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/670598_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              670598
+            ]
+          },
+          "tcgplayer": {
+            "name": "Teemo, Swift Scout",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
+        }
+      ]
+    },
+    {
+      "number": "RWB-276",
+      "uuid": "39e70171-3ae8-5218-9aaf-3f3404c3e168",
+      "oracleId": "73070004-b8a1-5dec-98ef-6da1ef694cdf",
+      "name": "Aspirant's Climb",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "Increase the points needed to win the game by 1.",
+      "orientation": "landscape",
+      "layout": "battlefield",
+      "printings": [
+        {
+          "id": "RWB-276a",
+          "uuid": "61194c79-544e-53b0-b16a-b230d7e4dba2",
+          "illustrationId": "3be01daa-eacb-5dbd-aace-d1cd08a3f3d3",
+          "collectorNumber": 276,
+          "suffix": "a",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/672088_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/672088_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              672088
+            ]
+          },
+          "tcgplayer": {
+            "name": "Aspirant's Climb",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
+        },
+        {
+          "id": "RWB-276a.oversized",
+          "uuid": "fe49875d-8eda-58b5-9d3d-34bf5d976aee",
+          "illustrationId": "3be01daa-eacb-5dbd-aace-d1cd08a3f3d3",
+          "collectorNumber": 276,
+          "suffix": "a",
+          "variant": "oversized",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/722660_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/722660_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              722660
+            ]
+          },
+          "tcgplayer": {
+            "name": "Aspirant's Climb (Oversized)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "oversized",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": true
+        }
+      ]
+    },
+    {
+      "number": "RWB-278",
+      "uuid": "96ffc50e-488a-5269-a377-045e3884af5b",
+      "oracleId": "76f24e88-3af1-5200-8871-1a9dc4a2332a",
+      "name": "Bandle Tree",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "You may hide an additional card here.",
+      "orientation": "landscape",
+      "layout": "battlefield",
+      "printings": [
+        {
+          "id": "RWB-278a",
+          "uuid": "d0c99ef5-a1e8-5413-ab2c-f35a475f376f",
+          "illustrationId": "b3ba4b34-4052-5b62-86e0-a6705442bb22",
+          "collectorNumber": 278,
+          "suffix": "a",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/672073_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/672073_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              672073
+            ]
+          },
+          "tcgplayer": {
+            "name": "Bandle Tree",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
+        },
+        {
+          "id": "RWB-278a.oversized",
+          "uuid": "165c12c3-b94f-59b5-b473-fe00eba2ad6d",
+          "illustrationId": "b3ba4b34-4052-5b62-86e0-a6705442bb22",
+          "collectorNumber": 278,
+          "suffix": "a",
+          "variant": "oversized",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/722659_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/722659_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              722659
+            ]
+          },
+          "tcgplayer": {
+            "name": "Bandle Tree (Oversized)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "oversized",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": true
+        }
+      ]
+    },
+    {
+      "number": "RWB-293",
+      "uuid": "e0039c5c-bd6a-5357-9f05-c9280e9e241d",
+      "oracleId": "8bf61ab1-3756-5ef2-8887-b2e3029fa878",
+      "name": "The Grand Plaza",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "When you hold here, if you have 7+ units here, you win the game.",
+      "orientation": "landscape",
+      "layout": "battlefield",
+      "printings": [
+        {
+          "id": "RWB-293a",
+          "uuid": "77aac5bf-faaa-52ea-823c-3ca0bf885b28",
+          "illustrationId": "7a634364-d120-59e2-8a28-d493e3514198",
+          "collectorNumber": 293,
+          "suffix": "a",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/672083_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/672083_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              672083
+            ]
+          },
+          "tcgplayer": {
+            "name": "The Grand Plaza",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
+        },
+        {
+          "id": "RWB-293a.oversized",
+          "uuid": "3c567841-b185-5f37-b238-f2e45fe4dcd2",
+          "illustrationId": "7a634364-d120-59e2-8a28-d493e3514198",
+          "collectorNumber": 293,
+          "suffix": "a",
+          "variant": "oversized",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/722662_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/722662_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              722662
+            ]
+          },
+          "tcgplayer": {
+            "name": "The Grand Plaza (Oversized)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "oversized",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": true
+        }
+      ]
+    }
+  ]
+}

@@ -58,12 +58,90 @@ FALLBACK_RARITY = "showcase"
 # non-foil Metal listings are the Prize Wall copies, which TCGplayer prices as Normal.
 STAMP_FINISHES = {"metal-best-of": {"foil"}}
 
-_NUMBER = re.compile(r"^(?P<core>[0-9]{3}|SP[0-9]+|R[0-9]{2}|T[0-9]{2})(?P<suffix>[a-z*]?)(?:/(?P<total>[0-9]+))?$")
+# Verified overrides for the 3 TCGplayer products whose number field is missing or misprinted in TCGCSV.
+PRODUCT_OVERRIDES: dict[int, dict[str, str]] = {
+    # TCGplayer lists Jarvan IV, Exemplar of Demacia (Signature) with typo 179*/167 (Aphelios's number);
+    # Exemplar of Demacia is RAD-176 and RAD-176* is the only missing signature in RAD-168..176.
+    724641: {"number": "176*/167"},
+    # TCGplayer lists Origins Buff token with number=null.
+    653117: {"number": "T01"},
+    # TCGplayer lists Fist Bump Promo double-sided Buff token with number=null.
+    663004: {"number": "T01", "variant": "fist-bump-promo"},
+}
+
+# Official token face definitions for faces that do not appear as standalone single-sided gallery tokens
+# (verified against official Riot card reminder text in data/cards/).
+EXTRA_TOKEN_FACES: dict[str, dict] = {
+    "Bomb": {
+        "name": "Bomb",
+        "type": "gear",
+        "superTypes": ["token"],
+        "domains": ["colorless"],
+        "text": "[Deploy]\nWhen I die, deal 2 to an enemy here and kill your other Bombs here.",
+        "keywords": ["Deploy"],
+        "orientation": "portrait",
+    },
+    "Empowered": {
+        "name": "Empowered",
+        "type": "token",
+        "superTypes": ["token"],
+        "domains": ["colorless"],
+        "orientation": "portrait",
+    },
+    "Mech": {
+        "name": "Mech",
+        "type": "unit",
+        "superTypes": ["token"],
+        "domains": ["colorless"],
+        "might": 3,
+        "tags": ["Mech"],
+        "orientation": "portrait",
+    },
+    "Sand Soldier": {
+        "name": "Sand Soldier",
+        "type": "unit",
+        "superTypes": ["token"],
+        "domains": ["colorless"],
+        "might": 2,
+        "tags": ["Sand Soldier"],
+        "orientation": "portrait",
+    },
+    "Shadow Clone": {
+        "name": "Shadow Clone",
+        "type": "unit",
+        "superTypes": ["token"],
+        "domains": ["colorless"],
+        "might": 0,
+        "text": 'When I attack, you may banish a unit from your trash. If you do, give me [Assault 4] this turn.',
+        "keywords": ["Assault"],
+        "orientation": "portrait",
+    },
+    "Tentacle": {
+        "name": "Tentacle",
+        "type": "unit",
+        "superTypes": ["token"],
+        "domains": ["colorless"],
+        "might": 1,
+        "tags": ["Bilgewater"],
+        "orientation": "portrait",
+    },
+}
+
+_NUMBER = re.compile(
+    r"^(?P<core>[0-9]{3}|SP[0-9]+|T1[AS]\s*[0-9]{3}|R[0-9]{2}|T[0-9]{2})(?P<suffix>[a-z*]?)(?:/(?P<total>[0-9]+))?$"
+)
 _TOKEN_PAIR = re.compile(r"^(T[0-9]{2}) // (T[0-9]{2})$")
+_TOKEN_CORE = re.compile(r"^T[0-9]{2}(?:\+T[0-9]{2})?$")
 _TAG = re.compile(r"\s*\(([^()]*)\)")
-# Tags that say nothing about which printing this is: the number's own suffix already tells an alternate art apart.
-_NOTE_TAGS = frozenset({"alternate art"})
-_REFUSED_TAG = "oversized"
+# Tags that say nothing about which printing this is: the number's own prefix/suffix already tells them apart.
+_NOTE_TAGS = frozenset({
+    "alternate art",
+    "signature",
+    "t1 worlds champion player bundle",
+    "t1 worlds champion signature edition bundle",
+})
+# Parenthetical tags on non-promo sets (booster, starter, box) that distinguish a separate printing variant.
+_NON_PROMO_VARIANT_TAGS = frozenset({"oversized", "serial numbered"})
 
 
 class Plan(NamedTuple):
@@ -84,27 +162,29 @@ def _folded(text: str) -> str:
 
 
 def _digits(core: str) -> int:
-    return int(re.sub(r"[^0-9]", "", core.split("+")[0]))
+    head = core.split("+")[0]
+    if head.startswith(("T1A", "T1S")):
+        head = head[3:]
+    return int(re.sub(r"[^0-9]", "", head))
 
 
 def plan_product(product, set_entry: dict, set_of_size: dict[int, str], set_of_name: dict[str, str]) -> Plan | None:
-    """The printing a product names, or None when its number or tags do not say (no number, oversized, a promo whose
-    total is no set's size)."""
-    number = (product.number or "").strip()
+    """The printing a product names, or None when its number or tags do not say (no number, a promo whose total is
+    no set's size)."""
+    override = PRODUCT_OVERRIDES.get(product.product_id, {})
+    number = (override.get("number") or product.number or "").strip()
     pair = _TOKEN_PAIR.match(number)
     m = _NUMBER.match(number)
     if not pair and not m:
         return None
-    core = "+".join(sorted(pair.groups())) if pair else m["core"]
+    core = "+".join(sorted(pair.groups())) if pair else re.sub(r"\s+", "", m["core"])
     suffix = "" if pair else m["suffix"]
     tags = _TAG.findall(product.name)
-    if any(t.casefold() == _REFUSED_TAG for t in tags):
-        return None
     name = _TAG.sub("", product.name).strip()
-    code, prefix, variant, base = set_entry["id"], "", "", None
+    code, prefix, variant, base = set_entry["id"], "", override.get("variant", ""), None
+    total = int(m["total"]) if m and m["total"] else None
     if set_entry["type"] == "promo":
         named = [set_of_name[t] for t in tags if t in set_of_name]
-        total = int(m["total"]) if m and m["total"] else None
         if named and core.startswith("R"):
             # "Calm Rune (Vendetta) (Metal)" is a stamp on the rune, which is not the set's own printing.
             if [t for t in tags if t not in set_of_name and t != f"{core}{suffix}"]:
@@ -118,7 +198,14 @@ def plan_product(product, set_entry: dict, set_of_size: dict[int, str], set_of_n
                 base = f"{prefix}-{core}"
             elif core[0].isdigit():
                 return None
-            kept = [t for t in tags if t.casefold() not in _NOTE_TAGS and t != f"{core}{suffix}" and t not in set_of_name]
+            if not variant:
+                kept = [t for t in tags if t.casefold() not in _NOTE_TAGS and t != f"{core}{suffix}" and t not in set_of_name]
+                variant = rbjson.slug(" ".join(kept))
+    else:
+        if total is not None and total in set_of_size and set_of_size[total] != code:
+            base = f"{set_of_size[total]}-{core}"
+        if not variant:
+            kept = [t for t in tags if t.casefold() in _NON_PROMO_VARIANT_TAGS]
             variant = rbjson.slug(" ".join(kept))
     tail = f".{variant}" if variant else ""
     return Plan(f"{code}-{prefix}{core}{suffix}{tail}", f"{code}-{prefix}{core}", code, _digits(core), suffix, variant, base, name)
@@ -149,6 +236,74 @@ def _infer_stamp_finishes(printings: dict[str, dict]) -> int:
     return inferred
 
 
+def _infer_remaining_finishes(files: dict[str, dict], sets: list[dict]) -> int:
+    """Infer finishes for unpriced booster tokens, unpriced suffix-consensus promos, and non-English twins.
+
+    All inferred finishes are marked ``finishesInferred: True``. Returns how many printings gained finishes.
+    """
+    sets_by_id = {s["id"]: s for s in sets}
+    inferred = 0
+
+    # 1. Single-sided gallery tokens (e.g. UNL-T01..T08, VEN-T04) are printed as faces of their set's double-sided
+    #    token cards (e.g. UNL-T01+T05, VEN-T01+T04); infer their finishes from the priced DFCs carrying that face.
+    for body in files.values():
+        face_finishes: dict[str, set[str]] = collections.defaultdict(set)
+        for card in body["cards"]:
+            core = card["number"].split("-", 1)[1]
+            if "+" not in core:
+                continue
+            parts = core.split("+")
+            for p in card["printings"]:
+                if rbjson.language(p) == "en" and p.get("finishes"):
+                    for part in parts:
+                        face_finishes[part].update(p["finishes"])
+        for card in body["cards"]:
+            core = card["number"].split("-", 1)[1]
+            if core not in face_finishes:
+                continue
+            for p in card["printings"]:
+                if rbjson.language(p) == "en" and not p.get("finishes") and not p.get("variant"):
+                    p["finishes"] = sorted(face_finishes[core])
+                    p["finishesInferred"] = True
+                    inferred += 1
+
+    # 2. Unpriced promo printings without a variant slug whose (set, suffix) peers all share one finish (e.g. PR *a).
+    promo_suffix_finishes: dict[tuple[str, str], set[str]] = collections.defaultdict(set)
+    for stem, body in files.items():
+        if sets_by_id.get(stem, {}).get("type") != "promo":
+            continue
+        for card in body["cards"]:
+            for p in card["printings"]:
+                if rbjson.language(p) == "en" and p.get("finishes") and p.get("suffix") and not p.get("variant"):
+                    promo_suffix_finishes[(stem, p["suffix"])].update(p["finishes"])
+    for stem, body in files.items():
+        if sets_by_id.get(stem, {}).get("type") != "promo":
+            continue
+        for card in body["cards"]:
+            for p in card["printings"]:
+                if rbjson.language(p) == "en" and not p.get("finishes") and p.get("suffix") and not p.get("variant"):
+                    found = promo_suffix_finishes.get((stem, p["suffix"]), set())
+                    if len(found) == 1:
+                        p["finishes"] = sorted(found)
+                        p["finishesInferred"] = True
+                        inferred += 1
+
+    # 3. Non-English printings inherit their English twin's finishes with finishesInferred: True.
+    for body in files.values():
+        for card in body["cards"]:
+            en_by_id = {p["id"]: p for p in card["printings"] if rbjson.language(p) == "en"}
+            for p in card["printings"]:
+                if rbjson.language(p) == "en" or p.get("finishes"):
+                    continue
+                twin = en_by_id.get(p["id"].partition("~")[0])
+                if twin and twin.get("finishes"):
+                    p["finishes"] = list(twin["finishes"])
+                    p["finishesInferred"] = True
+                    inferred += 1
+
+    return inferred
+
+
 def _remove_minted(files: dict[str, dict]) -> None:
     """Drop the printings an earlier run minted, and any card or file left with none."""
     for stem in list(files):
@@ -160,6 +315,17 @@ def _remove_minted(files: dict[str, dict]) -> None:
             del files[stem]
 
 
+def _token_face_from_card(card: dict) -> dict:
+    face: dict = {"name": card["name"], "type": card.get("type", "token")}
+    for k in ("superTypes", "domains", "might", "tags", "text", "keywords", "orientation"):
+        if k in card:
+            face[k] = card[k]
+    face.setdefault("superTypes", ["token"])
+    face.setdefault("domains", ["colorless"])
+    face.setdefault("orientation", "landscape" if face["type"] == "battlefield" else "portrait")
+    return face
+
+
 class Minter:
     """Adds printings for products the gallery does not list, and the cards that hold them."""
 
@@ -167,8 +333,15 @@ class Minter:
         self.files = files
         self.cards = {c["number"]: c for body in files.values() for c in body["cards"]}
         self.by_name: dict[tuple[str, str | None], dict] = {}
+        self.by_legend_tag: dict[tuple[str, str], dict] = {}
+        self.token_faces: dict[str, dict] = {k.casefold(): dict(v) for k, v in EXTRA_TOKEN_FACES.items()}
         for card in self.cards.values():
             self.by_name.setdefault((card["name"], card.get("subtitle")), card)
+            if card.get("type") == "legend":
+                for tag in card.get("tags", []):
+                    self.by_legend_tag.setdefault((rbjson.fold(tag), rbjson.fold(card["name"])), card)
+            if rbjson.card_layout(card) == "token" and "//" not in card["name"]:
+                self.token_faces[card["name"].casefold()] = _token_face_from_card(card)
 
     def names_the_card(self, plan: Plan) -> bool:
         """False when the plan's card number already holds a card this product's name is not. "Jarvan IV, Exemplar of
@@ -183,6 +356,23 @@ class Minter:
         known |= {_folded(t) for t in card.get("tags", [])}
         return bool(parts & known)
 
+    def _build_token_faces(self, name: str) -> list[dict]:
+        faces: list[dict] = []
+        for raw in name.split("//"):
+            part = raw.strip()
+            known = self.token_faces.get(part.casefold())
+            if known is not None:
+                faces.append(dict(known))
+            else:
+                faces.append({
+                    "name": part,
+                    "type": "token",
+                    "superTypes": ["token"],
+                    "domains": ["colorless"],
+                    "orientation": "portrait",
+                })
+        return faces
+
     def _card(self, plan: Plan) -> dict:
         found = self.cards.get(plan.card_number)
         if found is not None:
@@ -190,10 +380,28 @@ class Minter:
         name, subtitle = _split_name(plan.name)
         source = self.cards.get(plan.base_number) if plan.base_number else None
         source = source or self.by_name.get((name, subtitle))
+        if source is None and subtitle:
+            source = self.by_legend_tag.get((rbjson.fold(name), rbjson.fold(subtitle)))
         facts = {k: v for k, v in (source or {}).items()
                  if k not in ("number", "uuid", "oracleId", "printings", "names", "subtitles", "texts", "effects")}
         if not source:
             facts = {"name": name, **({"subtitle": subtitle} if subtitle else {})}
+            core = plan.card_number.split("-", 1)[1]
+            if "//" in name:
+                faces = self._build_token_faces(name)
+                facts["type"] = "token"
+                facts["superTypes"] = ["token"]
+                facts["domains"] = ["colorless"]
+                facts["orientation"] = "landscape" if all(f.get("orientation") == "landscape" for f in faces) else "portrait"
+                facts["layout"] = "double_faced_token"
+                facts["faces"] = faces
+            elif _TOKEN_CORE.match(core):
+                facts["type"] = "token"
+                facts["superTypes"] = ["token"]
+                facts["domains"] = ["colorless"]
+                facts["orientation"] = "portrait"
+                facts["layout"] = "token"
+        facts.setdefault("layout", rbjson.card_layout({"number": plan.card_number, **facts}))
         card = {"number": plan.card_number, **facts, "printings": []}
         self.cards[plan.card_number] = card
         self.files.setdefault(plan.set_code, {"cards": []})["cards"].append(card)
@@ -203,6 +411,9 @@ class Minter:
         rarity = (product.rarity or "").casefold()
         if rarity in RARITIES:
             return rarity
+        core = plan.card_number.split("-", 1)[1]
+        if _TOKEN_CORE.match(core) or "//" in plan.name:
+            return "common"
         base = self.cards.get(plan.base_number) if plan.base_number else None
         return base["printings"][0]["rarity"] if base else FALLBACK_RARITY
 
@@ -314,18 +525,27 @@ def image_check(record: set[int], probe: bool):
 
 def apply(files: dict[str, dict], sets: list[dict], groups: list[dict], products_of, finishes: dict[int, set[str]],
           has_image=lambda pid: False) -> dict:
-    """Write the product ids, finishes, images and group ids into ``files`` and ``sets`` in place; returns the review
-    document and counts. ``products_of(group_id)`` lists a group's products; ``has_image(product id)`` says whether
-    TCGplayer serves its image."""
+    """Write the product ids, finishes, images, treatments and group ids into ``files`` and ``sets`` in place; returns
+    the review document and counts. ``products_of(group_id)`` lists a group's products; ``has_image(product id)`` says
+    whether TCGplayer serves its image."""
     _remove_minted(files)
+    # Clear finishes/finishesInferred across ALL printings (including non-EN) for clean idempotent reruns.
+    for body in files.values():
+        for c in body["cards"]:
+            for p in c["printings"]:
+                p.pop("finishes", None)
+                p.pop("finishesInferred", None)
     # English printings only: TCGplayer sells no other language, and a ~ko id is not a key a product can name
     by_key = {p["id"]: p for body in files.values() for c in body["cards"] for p in c["printings"]
               if rbjson.language(p) == "en"}
     set_codes = {s["id"]: s for s in sets}
-    sizes = collections.Counter(s.get("collectorNumberMax") for s in sets)
+    for s in sets:
+        if s.get("tcgplayerAbbreviation"):
+            set_codes[s["tcgplayerAbbreviation"]] = s
+    sizes = collections.Counter(s.get("collectorNumberMax") for s in sets if s.get("type") not in ("promo", "box"))
     # A size two sets share cannot place a promo, so it is left out and the promo goes to review.
     set_of_size = {s["collectorNumberMax"]: s["id"] for s in sets
-                   if "collectorNumberMax" in s and sizes[s["collectorNumberMax"]] == 1}
+                   if s.get("type") not in ("promo", "box") and "collectorNumberMax" in s and sizes[s["collectorNumberMax"]] == 1}
     set_of_name = {r["name"]: s["id"] for s in sets for r in s.get("releases", []) if r.get("language", "en") == "en"}
     minter = Minter(files)
     counts: collections.Counter = collections.Counter()
@@ -339,8 +559,6 @@ def apply(files: dict[str, dict], sets: list[dict], groups: list[dict], products
     for p in by_key.values():
         p.get("identifiers", {}).pop("tcgplayerProductIds", None)
         p.pop("tcgplayer", None)
-        p.pop("finishes", None)
-        p.pop("finishesInferred", None)
     for s in sets:
         s.pop("tcgplayerGroupIds", None)
     for group in sorted(groups, key=lambda g: g["groupId"]):
@@ -383,11 +601,13 @@ def apply(files: dict[str, dict], sets: list[dict], groups: list[dict], products
             if found:
                 printing["finishes"] = sorted(set(printing.get("finishes", [])) | found)
             counts["matched"] += 1
-    counts["finishes_inferred"] = _infer_stamp_finishes(by_key)
+    counts["finishes_inferred"] = _infer_stamp_finishes(by_key) + _infer_remaining_finishes(files, sets)
     counts["images_from_tcgplayer"] = add_images(by_key.values(), has_image)
     minter.sort()
+    rbjson.stamp_treatments(files, sets)
+    all_printings = [p for body in files.values() for c in body["cards"] for p in c["printings"]]
     counts["printings_with_product"] = sum(1 for p in by_key.values() if p.get("identifiers", {}).get("tcgplayerProductIds"))
-    counts["printings_with_finishes"] = sum(1 for p in by_key.values() if p.get("finishes"))
+    counts["printings_with_finishes"] = sum(1 for p in all_printings if p.get("finishes"))
     return {"review": review, "counts": dict(counts)}
 
 

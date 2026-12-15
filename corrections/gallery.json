@@ -230,5 +230,467 @@
     "printed": ["Sona", "Demacia"],
     "checked": "2026-11-27",
     "note": "Sona, Harmonious. The printed card reads CHAMPION UNIT · SONA · DEMACIA; the gallery leaves out Demacia."
+  },
+  {
+    "card": "OGS-017",
+    "field": "superTypes",
+    "gallery": ["champion"],
+    "printed": null,
+    "checked": "2026-12-15",
+    "note": "Dark Child. The printed card reads LEGEND · ANNIE (matching every other Legend); the gallery erroneously tags it with superType champion."
+  },
+  {
+    "card": "OGS-019",
+    "field": "superTypes",
+    "gallery": ["champion"],
+    "printed": null,
+    "checked": "2026-12-15",
+    "note": "Wuju Bladesman. The printed card reads LEGEND · MASTER YI (matching every other Legend); the gallery erroneously tags it with superType champion."
+  },
+  {
+    "card": "OGS-021",
+    "field": "superTypes",
+    "gallery": ["champion"],
+    "printed": null,
+    "checked": "2026-12-15",
+    "note": "Lady of Luminosity. The printed card reads LEGEND · LUX (matching every other Legend); the gallery erroneously tags it with superType champion."
+  },
+  {
+    "card": "OGS-023",
+    "field": "superTypes",
+    "gallery": ["champion"],
+    "printed": null,
+    "checked": "2026-12-15",
+    "note": "Might of Demacia. The printed card reads LEGEND · GAREN (matching every other Legend); the gallery erroneously tags it with superType champion."
+  },
+  {
+    "card": "RAD-006",
+    "field": "type",
+    "gallery": null,
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Scorched Earth. The printed card reads SPELL; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-006",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["fury"],
+    "checked": "2026-12-15",
+    "note": "Scorched Earth. The printed card has a Fury domain icon and Fury border; the gallery omits domain."
+  },
+  {
+    "card": "RAD-009",
+    "field": "type",
+    "gallery": null,
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Antagonistic Apparatus. The printed card reads UNIT · BANDLE CITY · YORDLE · MECH; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-009",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["fury"],
+    "checked": "2026-12-15",
+    "note": "Antagonistic Apparatus. The printed card has a Fury domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-009",
+    "field": "tags",
+    "gallery": null,
+    "printed": ["Bandle City", "Yordle", "Mech"],
+    "checked": "2026-12-15",
+    "note": "Antagonistic Apparatus. The printed card reads UNIT · BANDLE CITY · YORDLE · MECH; the gallery omits tags."
+  },
+  {
+    "card": "RAD-022",
+    "field": "type",
+    "gallery": null,
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "Whirling Twirligig. The printed card reads GEAR; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-022",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["fury"],
+    "checked": "2026-12-15",
+    "note": "Whirling Twirligig. The printed card has a Fury domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-026",
+    "field": "type",
+    "gallery": null,
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Entrenched Boar. The printed card reads UNIT · FRELJORD; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-026",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["calm"],
+    "checked": "2026-12-15",
+    "note": "Entrenched Boar. The printed card has a Calm domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-026",
+    "field": "tags",
+    "gallery": null,
+    "printed": ["Freljord"],
+    "checked": "2026-12-15",
+    "note": "Entrenched Boar. The printed card reads UNIT · FRELJORD; the gallery omits tags."
+  },
+  {
+    "card": "RAD-034",
+    "field": "type",
+    "gallery": null,
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Hunker Down. The printed card reads SPELL; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-041",
+    "field": "type",
+    "gallery": null,
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Hush. The printed card reads SPELL; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-041",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["calm"],
+    "checked": "2026-12-15",
+    "note": "Hush. The printed card has a Calm domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-047",
+    "field": "type",
+    "gallery": null,
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Fanfare. The printed card reads SPELL; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-047",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["mind"],
+    "checked": "2026-12-15",
+    "note": "Fanfare. The printed card has a Mind domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-049",
+    "field": "type",
+    "gallery": null,
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Industrious Mechsmith. The printed card reads UNIT · ZAUN; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-049",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["mind"],
+    "checked": "2026-12-15",
+    "note": "Industrious Mechsmith. The printed card has a Mind domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-049",
+    "field": "tags",
+    "gallery": null,
+    "printed": ["Zaun"],
+    "checked": "2026-12-15",
+    "note": "Industrious Mechsmith. The printed card reads UNIT · ZAUN; the gallery omits tags."
+  },
+  {
+    "card": "RAD-104",
+    "field": "type",
+    "gallery": null,
+    "printed": "unit",
+    "checked": "2026-12-15",
+    "note": "Pitiless Stalker. The printed card reads UNIT · SHADOW ISLES · CAT; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-104",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["chaos"],
+    "checked": "2026-12-15",
+    "note": "Pitiless Stalker. The printed card has a Chaos domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-104",
+    "field": "tags",
+    "gallery": null,
+    "printed": ["Shadow Isles", "Cat"],
+    "checked": "2026-12-15",
+    "note": "Pitiless Stalker. The printed card reads UNIT · SHADOW ISLES · CAT; the gallery omits tags."
+  },
+  {
+    "card": "RAD-121",
+    "field": "type",
+    "gallery": null,
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "One-Two Punch. The printed card reads SPELL; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-121",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["order"],
+    "checked": "2026-12-15",
+    "note": "One-Two Punch. The printed card has an Order domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-123",
+    "field": "type",
+    "gallery": null,
+    "printed": "gear",
+    "checked": "2026-12-15",
+    "note": "Protector's Shield. The printed card reads GEAR · EQUIPMENT (Equipment uses type gear in rbjson); the gallery omits cardType."
+  },
+  {
+    "card": "RAD-123",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["order"],
+    "checked": "2026-12-15",
+    "note": "Protector's Shield. The printed card has an Order domain icon; the gallery omits domain."
+  },
+  {
+    "card": "RAD-127",
+    "field": "type",
+    "gallery": null,
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Rousing Display. The printed card reads SPELL; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-134",
+    "field": "type",
+    "gallery": null,
+    "printed": "spell",
+    "checked": "2026-12-15",
+    "note": "Raucous Anthem. The printed card reads SPELL; the gallery omits cardType."
+  },
+  {
+    "card": "RAD-134",
+    "field": "domains",
+    "gallery": null,
+    "printed": ["order"],
+    "checked": "2026-12-15",
+    "note": "Raucous Anthem. The printed card has an Order domain icon; the gallery omits domain."
+  },
+  {
+    "card": "VEN-113",
+    "field": "tags",
+    "gallery": ["Yordle", "Kennen"],
+    "printed": ["Yordle", "Ionia", "Kennen"],
+    "checked": "2026-12-15",
+    "note": "Kennen, Storm of Shuriken. Both VEN-113 and VEN-113a print CHAMPION UNIT · KENNEN · IONIA · YORDLE; the base gallery entry omits Ionia."
+  },
+  {
+    "card": "VEN-019",
+    "printing": "VEN-019a",
+    "field": "tags",
+    "gallery": ["Renekton"],
+    "printed": ["Shurima", "Renekton"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Shurima printed on the card."
+  },
+  {
+    "card": "VEN-021",
+    "printing": "VEN-021a",
+    "field": "tags",
+    "gallery": ["Akali"],
+    "printed": ["Ionia", "Akali"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
+  },
+  {
+    "card": "VEN-021",
+    "printing": "VEN-021a",
+    "field": "text",
+    "gallery": "[Empower] :rb_energy_2::rb_rune_fury:\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 :rb_might:..",
+    "printed": "[Empower] :rb_energy_2::rb_rune_fury:\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 :rb_might:.",
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry has a stray double period '..' at the end of rules text."
+  },
+  {
+    "card": "VEN-023",
+    "printing": "VEN-023a",
+    "field": "tags",
+    "gallery": ["Zed"],
+    "printed": ["Ionia", "Zed"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
+  },
+  {
+    "card": "UNL-029",
+    "printing": "UNL-029a",
+    "field": "tags",
+    "gallery": null,
+    "printed": ["Ionia"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
+  },
+  {
+    "card": "VEN-038",
+    "printing": "VEN-038a",
+    "field": "tags",
+    "gallery": ["Akali"],
+    "printed": ["Ionia", "Akali"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
+  },
+  {
+    "card": "VEN-042",
+    "printing": "VEN-042a",
+    "field": "tags",
+    "gallery": ["Shen"],
+    "printed": ["Shen", "Ionia"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
+  },
+  {
+    "card": "VEN-046",
+    "printing": "VEN-046a",
+    "field": "tags",
+    "gallery": ["Dog", "Nasus"],
+    "printed": ["Dog", "Shurima", "Nasus"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Shurima printed on the card."
+  },
+  {
+    "card": "VEN-063",
+    "printing": "VEN-063a",
+    "field": "tags",
+    "gallery": ["Dog", "Nasus"],
+    "printed": ["Dog", "Shurima", "Nasus"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Shurima printed on the card."
+  },
+  {
+    "card": "VEN-068",
+    "printing": "VEN-068a",
+    "field": "tags",
+    "gallery": ["Jayce"],
+    "printed": ["Jayce", "Piltover"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Piltover printed on the card."
+  },
+  {
+    "card": "VEN-069",
+    "printing": "VEN-069a",
+    "field": "tags",
+    "gallery": ["Mel"],
+    "printed": ["Noxus", "Mel"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Noxus printed on the card."
+  },
+  {
+    "card": "VEN-084",
+    "printing": "VEN-084a",
+    "field": "tags",
+    "gallery": ["Ambessa"],
+    "printed": ["Noxus", "Ambessa"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Noxus printed on the card."
+  },
+  {
+    "card": "UNL-087",
+    "printing": "UNL-087a",
+    "field": "tags",
+    "gallery": null,
+    "printed": ["Mount Targon"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Mount Targon printed on the card."
+  },
+  {
+    "card": "VEN-088",
+    "printing": "VEN-088a",
+    "field": "tags",
+    "gallery": ["Jayce"],
+    "printed": ["Jayce", "Piltover"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Piltover printed on the card."
+  },
+  {
+    "card": "VEN-092",
+    "printing": "VEN-092a",
+    "field": "tags",
+    "gallery": ["Renekton"],
+    "printed": ["Shurima", "Renekton"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Shurima printed on the card."
+  },
+  {
+    "card": "VEN-110",
+    "printing": "VEN-110a",
+    "field": "tags",
+    "gallery": ["Mel"],
+    "printed": ["Noxus", "Mel"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Noxus printed on the card."
+  },
+  {
+    "card": "VEN-112",
+    "printing": "VEN-112a",
+    "field": "tags",
+    "gallery": ["Zed"],
+    "printed": ["Ionia", "Zed"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
+  },
+  {
+    "card": "RAD-114",
+    "printing": "RAD-114a",
+    "field": "text",
+    "gallery": "When another friendly unit is exhausted, give me +1 :rb_might: this turn.\nExhaust a friendly unit: Ready a unit. Use this ability only once each turn.",
+    "printed": "When another friendly unit becomes exhausted, give me +1 :rb_might: this turn.\nExhaust a friendly unit: Ready a unit. Use this ability only once each turn.",
+    "checked": "2026-12-15",
+    "note": "Riven, Deserter. Both printings read 'becomes exhausted'; the alt-art gallery entry says 'is exhausted'."
+  },
+  {
+    "card": "UNL-118",
+    "printing": "UNL-118a",
+    "field": "tags",
+    "gallery": ["Dragon"],
+    "printed": ["Dragon", "Demacia"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Demacia printed on the card."
+  },
+  {
+    "card": "VEN-135",
+    "printing": "VEN-135a",
+    "field": "tags",
+    "gallery": ["Yordle", "Kennen"],
+    "printed": ["Yordle", "Ionia", "Kennen"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Ionia printed on the card."
+  },
+  {
+    "card": "VEN-136",
+    "printing": "VEN-136a",
+    "field": "tags",
+    "gallery": ["Ambessa"],
+    "printed": ["Noxus", "Ambessa"],
+    "checked": "2026-12-15",
+    "note": "Alt-art gallery entry omits region tag Noxus printed on the card."
+  },
+  {
+    "card": "VEN-192",
+    "printing": "VEN-192*",
+    "field": "tags",
+    "gallery": ["Dog", "Shurima", "Nasus"],
+    "printed": ["Nasus"],
+    "checked": "2026-12-15",
+    "note": "Curator of the Sands. Both VEN-192 and VEN-192* print LEGEND · NASUS; the signed gallery entry carries spurious Dog/Shurima tags."
   }
 ]

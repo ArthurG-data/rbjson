@@ -71,7 +71,7 @@ def schemas() -> dict[str, dict]:
     legality_defs = _source("legality.schema.json")["$defs"]
     card, defs = cards["properties"]["cards"]["items"], cards["$defs"]
     number = card["properties"]["number"]
-    set_code = {"type": "string", "pattern": "^[A-Z]{2,3}$"}
+    set_code = {"type": "string", "pattern": "^[A-Z0-9]{2,6}$"}
     oracle = {**UUID, "description": "Shared by every card with this name and subtitle: a reprint has its own number "
                                      "and the same oracleId."}
     is_tl = {"type": "boolean",
@@ -84,27 +84,40 @@ def schemas() -> dict[str, dict]:
         "legalitiesMap": legality_defs["legalitiesMap"],
     }
 
+    set_record = _record(
+        "setRecord", sets, ["uuid", "cardCount", "printingCount", "languages"],
+        cardCount={"type": "integer", "minimum": 0, "description": "Number of distinct cards filed under this set."},
+        printingCount={"type": "integer", "minimum": 0, "description": "Total number of printings across all languages filed under this set."},
+        languages={
+            "type": "array",
+            "uniqueItems": True,
+            "items": {"enum": ["en", "fr", "de", "ja", "ko", "zh-cn"]},
+            "description": "Languages with printings in this set (or declared releases for sealed_only sets).",
+        },
+    )
     card_record = _record("cardRecord", card,
-                          ["id", "set", "uuid", "oracleId", "printings", "isTournamentLegal", "legalities"],
+                          ["id", "set", "uuid", "oracleId", "layout", "printings", "isTournamentLegal", "legalities"],
                           id={**number, "description": "The card number, the card's key."}, set=set_code,
                           oracleId=oracle,
                           printings={"type": "array", "minItems": 1, "items": defs["printing"]["properties"]["id"]},
                           isTournamentLegal=is_tl, legalities=legalities_ref)
     printing = _record("printingRecord", defs["printing"],
                        ["number", "set", "language", "uuid", "illustrationId", "oracleId",
-                        "imageStatus", "finishesKnown", "isTournamentLegal", "legalities"],
+                        "imageStatus", "finishesKnown",
+                        "isOvernumbered", "isAlternateArt", "isSigned", "isFullArt", "isOversized",
+                        "isTournamentLegal", "legalities"],
                        number=number, set=set_code, oracleId=oracle,
                        finishesKnown={"type": "boolean", "description": "Whether the printing's finishes are known: "
-                                      "false means unknown (never priced by TCGplayer, or a non-English printing), never "
+                                      "false means unknown (never priced by TCGplayer and not inferable), never "
                                       "that it has no finish. True with finishesInferred when they were inferred."},
                        isTournamentLegal=is_tl, legalities=legalities_ref)
     product = _source("sealed.schema.json")["properties"]["products"]["items"]
     return {
         "AllSets.schema.json": _file(
-            "rbjson AllSets.json", "Every set, keyed by set code.", _record("setRecord", sets, ["uuid"])),
+            "rbjson AllSets.json", "Every set, keyed by set code.", set_record),
         "AllCards.schema.json": _file(
             "rbjson AllCards.json", "Every card, keyed by card number: the facts its printings share.", card_record,
-            {"byLanguage": defs["byLanguage"], **leg_shared_defs}),
+            {"byLanguage": defs["byLanguage"], "face": defs["face"], **leg_shared_defs}),
         "AllPrintings.schema.json": _file(
             "rbjson AllPrintings.json", "Every printing, keyed by printing id, with its card's number and oracleId.",
             printing, leg_shared_defs),
@@ -226,6 +239,7 @@ def oracles_schema() -> dict:
     gameplay_fields = (
         "name", "subtitle", "type", "superTypes", "domains", "energy", "power",
         "might", "mightBonus", "tags", "text", "effect", "keywords", "orientation",
+        "layout", "faces",
     )
     oracle_props = {
         "oracleId": {**UUID, "description": "The oracle's UUID, matching its key in data."},
@@ -280,6 +294,7 @@ def oracles_schema() -> dict:
             },
         },
         "$defs": {
+            "face": copy.deepcopy(cards["$defs"]["face"]),
             "legalityStatus": copy.deepcopy(legality_defs["legalityStatus"]),
             "legalitiesMap": copy.deepcopy(legality_defs["legalitiesMap"]),
             "oracle": oracle_record,

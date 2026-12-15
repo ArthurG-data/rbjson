@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": "gift-of-the-rift-bundle",
+      "uuid": "fc9d3434-34ee-516b-af7f-e618a68c1153",
+      "set": "GRFT",
+      "category": "other",
+      "name": "Gift of the Rift Bundle",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          714486
+        ],
+        "cardmarketProductIds": [
+          917164
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/714486"
+      ],
+      "releaseDate": "2026-12-04"
+    }
+  ]
+}

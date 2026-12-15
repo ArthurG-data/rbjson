@@ -2,13 +2,6 @@
   "ambiguous_name": [],
   "no_print": [
     {
-      "set": "OGN",
-      "name": "Buff",
-      "products": [
-        847547
-      ]
-    },
-    {
       "set": "SFD",
       "name": "Mech",
       "products": [
@@ -91,6 +84,41 @@
       "products": [
         917617
       ]
+    },
+    {
+      "set": "SGN",
+      "name": "Bird // Gold",
+      "products": [
+        900392
+      ]
+    },
+    {
+      "set": "SGN",
+      "name": "Bird // Sprite",
+      "products": [
+        900393
+      ]
+    },
+    {
+      "set": "SGN",
+      "name": "Brush // Bird",
+      "products": [
+        900394
+      ]
+    },
+    {
+      "set": "SGN",
+      "name": "Brush // Gold",
+      "products": [
+        900395
+      ]
+    },
+    {
+      "set": "SGN",
+      "name": "Sprite // Bird",
+      "products": [
+        900396
+      ]
     }
   ],
   "promo_unmatched": [
@@ -116,14 +144,6 @@
       "name": "Bandle Tree",
       "products": [
         865381
-      ],
-      "candidates": []
-    },
-    {
-      "expansionId": 6322,
-      "name": "Buff",
-      "products": [
-        855694
       ],
       "candidates": []
     },
@@ -637,18 +657,6 @@
       "products": 84
     },
     {
-      "expansionId": 6681,
-      "products": 8
-    },
-    {
-      "expansionId": 6705,
-      "products": 15
-    },
-    {
-      "expansionId": 6938,
-      "products": 5
-    },
-    {
       "expansionId": 6959,
       "products": 4
     },
@@ -658,13 +666,6 @@
     }
   ],
   "sealed_unmatched": [
-    {
-      "set": "OGN",
-      "expansionId": 6322,
-      "productId": 862801,
-      "category": "Riftbound Riftbound Box Sets",
-      "name": "Worlds Bundle 2025"
-    },
     {
       "set": "OGN",
       "expansionId": 6286,
@@ -729,11 +730,53 @@
       "name": "Unleashed: Prize Wall Rune Bundle"
     },
     {
-      "set": "VEN",
-      "expansionId": 6588,
-      "productId": 917164,
+      "set": "LGC",
+      "expansionId": 6924,
+      "productId": 917598,
+      "category": "Riftbound Booster",
+      "name": "Legacy Sleeved Booster"
+    },
+    {
+      "set": "LGC",
+      "expansionId": 6924,
+      "productId": 927122,
       "category": "Riftbound Riftbound Box Sets",
-      "name": "Gift of the Rift Bundle"
+      "name": "Legacy Pre-Rift Kit: Noxus"
+    },
+    {
+      "set": "LGC",
+      "expansionId": 6924,
+      "productId": 927123,
+      "category": "Riftbound Riftbound Box Sets",
+      "name": "Legacy Pre-Rift Kit: Ionia"
+    },
+    {
+      "set": "LGC",
+      "expansionId": 6924,
+      "productId": 927124,
+      "category": "Riftbound Riftbound Box Sets",
+      "name": "Legacy Pre-Rift Kit: Freljord"
+    },
+    {
+      "set": "LGC",
+      "expansionId": 6924,
+      "productId": 927125,
+      "category": "Riftbound Riftbound Box Sets",
+      "name": "Legacy Pre-Rift Kit: Bilgewater"
+    },
+    {
+      "set": "LGC",
+      "expansionId": 6924,
+      "productId": 927126,
+      "category": "Riftbound Riftbound Box Sets",
+      "name": "Legacy Pre-Rift Kit: Piltover & Zaun"
+    },
+    {
+      "set": "LGC",
+      "expansionId": 6924,
+      "productId": 927127,
+      "category": "Riftbound Riftbound Box Sets",
+      "name": "Legacy Pre-Rift Kit: Demacia"
     },
     {
       "set": "RAD",

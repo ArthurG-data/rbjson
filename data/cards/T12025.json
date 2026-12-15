@@ -1,0 +1,933 @@
+{
+  "cards": [
+    {
+      "number": "T12025-T1A001",
+      "uuid": "a3d9b9e5-5078-5dea-9ce7-8eb7dcc1ffac",
+      "oracleId": "209f30e0-d581-5cae-aa25-8904cf7ebb46",
+      "name": "Ambessa",
+      "subtitle": "The Wolf",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "body"
+      ],
+      "energy": 4,
+      "might": 4,
+      "tags": [
+        "Noxus",
+        "Ambessa"
+      ],
+      "text": "[Empower] :rb_energy_3::rb_rune_body: (:rb_energy_3::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +3 :rb_might: and can't be dealt damage unless I'm in combat.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1A001",
+          "uuid": "8c074c23-3348-5f54-a46f-1fa93bd4ae9c",
+          "illustrationId": "3c3c115c-9c23-5e89-b359-46ac7248dff7",
+          "collectorNumber": 1,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716010_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716010_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716010
+            ],
+            "cardmarketProductIds": [
+              904070
+            ],
+            "cardmarketMetacardId": 465827
+          },
+          "tcgplayer": {
+            "name": "Ambessa, The Wolf (T1 Worlds Champion Player Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1A002",
+      "uuid": "5ba66bfd-c3a0-58fb-9be4-365d8ab18569",
+      "oracleId": "2d1c4dfe-965f-54f9-a5ee-8be0ae48492d",
+      "name": "Xin Zhao",
+      "subtitle": "Vigilant",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "order"
+      ],
+      "energy": 3,
+      "power": 1,
+      "might": 4,
+      "tags": [
+        "Demacia",
+        "Xin Zhao"
+      ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nI enter ready if you have two or more other units in your base.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1A002",
+          "uuid": "2a17d5e1-8e0a-5e10-89bf-21c21d1efd6d",
+          "illustrationId": "204d8b12-4535-51f0-a330-724323ce6ed6",
+          "collectorNumber": 2,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716015_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716015_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716015
+            ],
+            "cardmarketProductIds": [
+              904072
+            ],
+            "cardmarketMetacardId": 458473
+          },
+          "tcgplayer": {
+            "name": "Xin Zhao, Vigilant (T1 Worlds Champion Player Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1A003",
+      "uuid": "2d6c90b1-34a0-52ea-9a36-6ba79ceab5bd",
+      "oracleId": "128b9f9f-09d7-5562-9923-a65a9885488c",
+      "name": "Galio",
+      "subtitle": "Indefatigable",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "order"
+      ],
+      "energy": 3,
+      "power": 1,
+      "might": 6,
+      "tags": [
+        "Demacia",
+        "Galio"
+      ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Tank] (I must be assigned combat damage first.)\nI don't deal combat damage.",
+      "keywords": [
+        "Deflect",
+        "Tank"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1A003",
+          "uuid": "2e5be38b-c8ed-52e7-8a99-e47b5f53abe8",
+          "illustrationId": "50cd2ca1-1e90-5a77-8658-d378a84942a8",
+          "collectorNumber": 3,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716020_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716020_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716020
+            ],
+            "cardmarketProductIds": [
+              904074
+            ],
+            "cardmarketMetacardId": 462337
+          },
+          "tcgplayer": {
+            "name": "Galio, Indefatigable (T1 Worlds Champion Player Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1A004",
+      "uuid": "fe040224-0299-58c0-a1c8-7792c7f897bd",
+      "oracleId": "d910ef7c-d9a4-5f2c-b1f2-82d4ea1525ed",
+      "name": "Miss Fortune",
+      "subtitle": "Buccaneer",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "chaos"
+      ],
+      "energy": 4,
+      "power": 1,
+      "might": 4,
+      "tags": [
+        "Pirate",
+        "Miss Fortune",
+        "Bilgewater"
+      ],
+      "text": "You may play me to an open battlefield.\nFriendly units may be played to open battlefields.",
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1A004",
+          "uuid": "c476c23e-eb26-5eb6-9e90-f024225ae7fd",
+          "illustrationId": "1fe4e3b9-18c8-5420-9e2e-e4d92376312e",
+          "collectorNumber": 4,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716024_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716024_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716024
+            ],
+            "cardmarketProductIds": [
+              904076
+            ],
+            "cardmarketMetacardId": 453817
+          },
+          "tcgplayer": {
+            "name": "Miss Fortune, Buccaneer (T1 Worlds Champion Player Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1A005",
+      "uuid": "ec3b94d8-48b7-5e55-a337-4adc930cf227",
+      "oracleId": "acbca0dc-110b-517c-a233-8e7eb95a30b7",
+      "name": "Seraphine",
+      "subtitle": "Not Alone",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "order"
+      ],
+      "energy": 5,
+      "power": 1,
+      "might": 1,
+      "tags": [
+        "Piltover",
+        "Seraphine"
+      ],
+      "text": "When you play me or when I become exhausted, play a 1 :rb_might: Recruit unit token to your base.\nI have +1 :rb_might: for each other exhausted unit you control.",
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1A005",
+          "uuid": "6fabe5da-34a3-5014-bf69-e8671e390ae1",
+          "illustrationId": "c7500f63-cbd3-558f-96c8-ef5f138533ae",
+          "collectorNumber": 5,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716034_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716034_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716034
+            ],
+            "cardmarketProductIds": [
+              904078
+            ],
+            "cardmarketMetacardId": 467083
+          },
+          "tcgplayer": {
+            "name": "Seraphine, Not Alone (T1 Worlds Champion Player Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1S001",
+      "uuid": "b2d2dc8d-e2b4-5693-b7b2-6777c7aabc25",
+      "oracleId": "209f30e0-d581-5cae-aa25-8904cf7ebb46",
+      "name": "Ambessa",
+      "subtitle": "The Wolf",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "body"
+      ],
+      "energy": 4,
+      "might": 4,
+      "tags": [
+        "Noxus",
+        "Ambessa"
+      ],
+      "text": "[Empower] :rb_energy_3::rb_rune_body: (:rb_energy_3::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +3 :rb_might: and can't be dealt damage unless I'm in combat.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1S001",
+          "uuid": "889d2f4c-5ff0-50c6-bbdf-250025ec77f9",
+          "illustrationId": "152c8ab1-e64d-5a19-8be8-c7f8826a012a",
+          "collectorNumber": 1,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716012_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716012_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716012
+            ],
+            "cardmarketProductIds": [
+              904071
+            ],
+            "cardmarketMetacardId": 465827
+          },
+          "tcgplayer": {
+            "name": "Ambessa, The Wolf (T1 Worlds Champion Signature Edition Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        },
+        {
+          "id": "T12025-T1S001.serial-numbered",
+          "uuid": "15e11cd2-d321-5016-ada4-68e83baae54e",
+          "illustrationId": "152c8ab1-e64d-5a19-8be8-c7f8826a012a",
+          "collectorNumber": 1,
+          "variant": "serial-numbered",
+          "rarity": "showcase",
+          "imageStatus": "missing",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716013
+            ],
+            "cardmarketProductIds": [
+              923947
+            ],
+            "cardmarketMetacardId": 465827
+          },
+          "tcgplayer": {
+            "name": "Ambessa, The Wolf (T1 Worlds Champion Signature Edition Bundle) (Serial Numbered)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "serialized",
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "serialized",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1S002",
+      "uuid": "4fbe5ece-737a-575f-a0dd-d519e56aaf78",
+      "oracleId": "2d1c4dfe-965f-54f9-a5ee-8be0ae48492d",
+      "name": "Xin Zhao",
+      "subtitle": "Vigilant",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "order"
+      ],
+      "energy": 3,
+      "power": 1,
+      "might": 4,
+      "tags": [
+        "Demacia",
+        "Xin Zhao"
+      ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nI enter ready if you have two or more other units in your base.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1S002",
+          "uuid": "5de700c7-88bd-518f-8e3b-83bf28436d44",
+          "illustrationId": "22791f27-caae-5855-83e3-0c89967eaaa5",
+          "collectorNumber": 2,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716016_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716016_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716016
+            ],
+            "cardmarketProductIds": [
+              904073
+            ],
+            "cardmarketMetacardId": 458473
+          },
+          "tcgplayer": {
+            "name": "Xin Zhao, Vigilant (T1 Worlds Champion Signature Edition Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        },
+        {
+          "id": "T12025-T1S002.serial-numbered",
+          "uuid": "fbd30e4c-6c1a-52e5-87c1-c81a74f22db1",
+          "illustrationId": "22791f27-caae-5855-83e3-0c89967eaaa5",
+          "collectorNumber": 2,
+          "variant": "serial-numbered",
+          "rarity": "showcase",
+          "imageStatus": "missing",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716018
+            ],
+            "cardmarketProductIds": [
+              923946
+            ],
+            "cardmarketMetacardId": 458473
+          },
+          "tcgplayer": {
+            "name": "Xin Zhao, Vigilant (T1 Worlds Champion Signature Edition Bundle) (Serial Numbered)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "finishesInferred": true,
+          "promoTypes": [
+            "serialized",
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "serialized",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1S003",
+      "uuid": "8f8ff296-31d1-5bdc-ad6c-1bfe27600e08",
+      "oracleId": "128b9f9f-09d7-5562-9923-a65a9885488c",
+      "name": "Galio",
+      "subtitle": "Indefatigable",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "order"
+      ],
+      "energy": 3,
+      "power": 1,
+      "might": 6,
+      "tags": [
+        "Demacia",
+        "Galio"
+      ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Tank] (I must be assigned combat damage first.)\nI don't deal combat damage.",
+      "keywords": [
+        "Deflect",
+        "Tank"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1S003",
+          "uuid": "151fdc4c-332e-5081-bd6f-e7761ee58e20",
+          "illustrationId": "22b23c9c-5715-5f8c-b362-03753a662d97",
+          "collectorNumber": 3,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716021_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716021_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716021
+            ],
+            "cardmarketProductIds": [
+              904075
+            ],
+            "cardmarketMetacardId": 462337
+          },
+          "tcgplayer": {
+            "name": "Galio, Indefatigable (T1 Worlds Champion Signature Edition Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        },
+        {
+          "id": "T12025-T1S003.serial-numbered",
+          "uuid": "b0b07b9e-6f6f-5d68-b5e1-a3520f9fb1b8",
+          "illustrationId": "22b23c9c-5715-5f8c-b362-03753a662d97",
+          "collectorNumber": 3,
+          "variant": "serial-numbered",
+          "rarity": "showcase",
+          "imageStatus": "missing",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716022
+            ],
+            "cardmarketProductIds": [
+              923945
+            ],
+            "cardmarketMetacardId": 462337
+          },
+          "tcgplayer": {
+            "name": "Galio, Indefatigable (T1 Worlds Champion Signature Edition Bundle) (Serial Numbered)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "serialized",
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "serialized",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1S004",
+      "uuid": "22cf2bc7-47f3-5f16-995e-46b264702457",
+      "oracleId": "d910ef7c-d9a4-5f2c-b1f2-82d4ea1525ed",
+      "name": "Miss Fortune",
+      "subtitle": "Buccaneer",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "chaos"
+      ],
+      "energy": 4,
+      "power": 1,
+      "might": 4,
+      "tags": [
+        "Pirate",
+        "Miss Fortune",
+        "Bilgewater"
+      ],
+      "text": "You may play me to an open battlefield.\nFriendly units may be played to open battlefields.",
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1S004",
+          "uuid": "0c6a6da2-c8b8-5fca-992e-09862d10b73c",
+          "illustrationId": "bafc106e-234c-5394-bd28-de2c5ec20ea8",
+          "collectorNumber": 4,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716026_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716026_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716026
+            ],
+            "cardmarketProductIds": [
+              904077
+            ],
+            "cardmarketMetacardId": 453817
+          },
+          "tcgplayer": {
+            "name": "Miss Fortune, Buccaneer (T1 Worlds Champion Signature Edition Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        },
+        {
+          "id": "T12025-T1S004.serial-numbered",
+          "uuid": "7dec207e-0af0-54b9-ab0f-795ec6800d94",
+          "illustrationId": "bafc106e-234c-5394-bd28-de2c5ec20ea8",
+          "collectorNumber": 4,
+          "variant": "serial-numbered",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716028_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716028_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716028
+            ],
+            "cardmarketProductIds": [
+              923944
+            ],
+            "cardmarketMetacardId": 453817
+          },
+          "tcgplayer": {
+            "name": "Miss Fortune, Buccaneer (T1 Worlds Champion Signature Edition Bundle) (Serial Numbered)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "serialized",
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "serialized",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "T12025-T1S005",
+      "uuid": "8378b233-c5f4-500b-af95-120e246017d0",
+      "oracleId": "acbca0dc-110b-517c-a233-8e7eb95a30b7",
+      "name": "Seraphine",
+      "subtitle": "Not Alone",
+      "type": "unit",
+      "superTypes": [
+        "champion"
+      ],
+      "domains": [
+        "order"
+      ],
+      "energy": 5,
+      "power": 1,
+      "might": 1,
+      "tags": [
+        "Piltover",
+        "Seraphine"
+      ],
+      "text": "When you play me or when I become exhausted, play a 1 :rb_might: Recruit unit token to your base.\nI have +1 :rb_might: for each other exhausted unit you control.",
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "T12025-T1S005",
+          "uuid": "bf751d95-df21-527f-8787-cdf8cd62d43a",
+          "illustrationId": "50cd1a79-a07a-59e1-9453-557473297dd0",
+          "collectorNumber": 5,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/716035_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/716035_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716035
+            ],
+            "cardmarketProductIds": [
+              904080
+            ],
+            "cardmarketMetacardId": 467083
+          },
+          "tcgplayer": {
+            "name": "Seraphine, Not Alone (T1 Worlds Champion Signature Edition Bundle)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        },
+        {
+          "id": "T12025-T1S005.serial-numbered",
+          "uuid": "9da7040c-f887-5b7d-8c02-585a13c56b1d",
+          "illustrationId": "50cd1a79-a07a-59e1-9453-557473297dd0",
+          "collectorNumber": 5,
+          "variant": "serial-numbered",
+          "rarity": "showcase",
+          "imageStatus": "missing",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              716036
+            ],
+            "cardmarketProductIds": [
+              923943
+            ],
+            "cardmarketMetacardId": 467083
+          },
+          "tcgplayer": {
+            "name": "Seraphine, Not Alone (T1 Worlds Champion Signature Edition Bundle) (Serial Numbered)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "finishesInferred": true,
+          "promoTypes": [
+            "serialized",
+            "signed",
+            "worlds"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "serialized",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "cards": [
+    {
+      "number": "RXKDA-001",
+      "uuid": "6f043200-1bb4-55ec-8396-27977ca508ab",
+      "oracleId": "7557fdac-78fa-5761-a824-ed5e1b4266c2",
+      "name": "Nine-Tailed Fox",
+      "type": "legend",
+      "domains": [
+        "calm",
+        "mind"
+      ],
+      "tags": [
+        "Ahri"
+      ],
+      "text": "When an enemy unit attacks a battlefield you control, give it -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "RXKDA-001*",
+          "uuid": "a415481b-b82f-5d82-bb5f-6ebcc83d76e4",
+          "illustrationId": "759d068d-8eb3-5c28-a956-589c30fcddb1",
+          "collectorNumber": 1,
+          "suffix": "*",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/732651_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/732651_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              732651
+            ],
+            "cardmarketProductIds": [
+              920105
+            ],
+            "cardmarketMetacardId": 453879
+          },
+          "tcgplayer": {
+            "name": "Ahri, Nine-Tailed Fox",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "collector_box",
+            "signed"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "RXKDA-002",
+      "uuid": "caefb847-310f-5d2a-b9eb-0c0724ab01d6",
+      "oracleId": "dc8795ca-82db-502b-a875-4b28739513bd",
+      "name": "Agony's Embrace",
+      "type": "legend",
+      "domains": [
+        "body",
+        "chaos"
+      ],
+      "tags": [
+        "Evelynn"
+      ],
+      "text": "Once each turn, when you play a card from face down, draw 1. Then, if it's not your turn, discard 1.",
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "RXKDA-002*",
+          "uuid": "1f876349-7a18-5ccd-99d4-436ec92e1af0",
+          "illustrationId": "7805da95-5c72-5cc1-8136-ca7db3dd8181",
+          "collectorNumber": 2,
+          "suffix": "*",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/732653_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/732653_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              732653
+            ],
+            "cardmarketProductIds": [
+              920108
+            ],
+            "cardmarketMetacardId": 471548
+          },
+          "tcgplayer": {
+            "name": "Evelynn, Agony's Embrace",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "collector_box",
+            "signed"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "RXKDA-003",
+      "uuid": "e9a5bf05-d6be-54f5-9324-a564da5fa5c7",
+      "oracleId": "90232b66-d213-55d3-b1a9-9d72cf6a5271",
+      "name": "Daughter of the Void",
+      "type": "legend",
+      "domains": [
+        "fury",
+        "mind"
+      ],
+      "tags": [
+        "Kai'Sa"
+      ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "RXKDA-003*",
+          "uuid": "2df65be9-392c-5fa2-85e5-579e7cfdd15d",
+          "illustrationId": "3d47d8b2-0781-51a2-ba37-2ff41524d421",
+          "collectorNumber": 3,
+          "suffix": "*",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/732652_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/732652_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              732652
+            ],
+            "cardmarketProductIds": [
+              920109
+            ],
+            "cardmarketMetacardId": 453871
+          },
+          "tcgplayer": {
+            "name": "Kai'Sa, Daughter of the Void",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "collector_box",
+            "signed"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "RXKDA-004",
+      "uuid": "c5f743d1-48a7-51cc-b14e-e118462c5860",
+      "oracleId": "417e5cfd-312b-5967-a852-751f4370fa78",
+      "name": "Rogue Assassin",
+      "type": "legend",
+      "domains": [
+        "fury",
+        "calm"
+      ],
+      "tags": [
+        "Akali"
+      ],
+      "text": "[Empower] :rb_energy_3::rb_rune_rainbow: (:rb_energy_3::rb_rune_rainbow:: Empower this. Use only if not Empowered.)\n[Action][>] :rb_exhaust:: If it's your turn, move a friendly unit in a showdown to base and if I'm [Empowered], ready it.",
+      "keywords": [
+        "Action",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "RXKDA-004*",
+          "uuid": "fc89d450-36eb-50fb-b469-d6f8250768d9",
+          "illustrationId": "482ce0a6-3985-58b2-9046-01daa65f2894",
+          "collectorNumber": 4,
+          "suffix": "*",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/732654_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/732654_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              732654
+            ],
+            "cardmarketProductIds": [
+              920110
+            ],
+            "cardmarketMetacardId": 465882
+          },
+          "tcgplayer": {
+            "name": "Akali, Rogue Assassin",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "collector_box",
+            "signed"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "RXKDA-005",
+      "uuid": "b76d41d6-4511-544d-978d-c0755146ae08",
+      "oracleId": "eb8365b4-0f9a-5549-8d63-cd20e7967cce",
+      "name": "Packed Amphitheater",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "Champion units here have +1 :rb_might:.",
+      "orientation": "landscape",
+      "layout": "battlefield",
+      "printings": [
+        {
+          "id": "RXKDA-005*",
+          "uuid": "cc423aa0-2866-5755-ad70-8508109fcfeb",
+          "illustrationId": "0e66c200-a557-57d0-9b5d-a29e26fe8213",
+          "collectorNumber": 5,
+          "suffix": "*",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/732655_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/732655_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              732655
+            ],
+            "cardmarketProductIds": [
+              920112
+            ],
+            "cardmarketMetacardId": 471559
+          },
+          "tcgplayer": {
+            "name": "Packed Amphitheater",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "collector_box",
+            "signed"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": true,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase",
+            "signed"
+          ]
+        }
+      ]
+    }
+  ]
+}

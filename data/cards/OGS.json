@@ -37,6 +37,7 @@
         "zh-cn": "你的法术和技能造成的伤害+1（每段伤害都+1）。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-001",
@@ -71,7 +72,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-001~ko",
@@ -92,7 +98,16 @@
           "identifiers": {
             "galleryId": "ogs-001-024",
             "publicCode": "OGS-001/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-001~zh-cn",
@@ -113,7 +128,16 @@
           "identifiers": {
             "galleryId": "ogs-001-024",
             "publicCode": "OGS-001/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -140,6 +164,7 @@
         "zh-cn": "对一处战场的所有敌方单位各造成3点伤害。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-002",
@@ -174,7 +199,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-002~ko",
@@ -195,7 +225,16 @@
           "identifiers": {
             "galleryId": "ogs-002-024",
             "publicCode": "OGS-002/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-002~zh-cn",
@@ -216,7 +255,16 @@
           "identifiers": {
             "galleryId": "ogs-002-024",
             "publicCode": "OGS-002/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -245,6 +293,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-003",
@@ -279,7 +328,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-003~ko",
@@ -300,7 +354,16 @@
           "identifiers": {
             "galleryId": "ogs-003-024",
             "publicCode": "OGS-003/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-003~zh-cn",
@@ -321,7 +384,16 @@
           "identifiers": {
             "galleryId": "ogs-003-024",
             "publicCode": "OGS-003/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -362,6 +434,7 @@
         "zh-cn": "如果你拥有不少于八枚符文，则我获得:rb_might:+4。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-004",
@@ -396,7 +469,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-004~ko",
@@ -417,7 +495,16 @@
           "identifiers": {
             "galleryId": "ogs-004-024",
             "publicCode": "OGS-004/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-004~zh-cn",
@@ -438,7 +525,16 @@
           "identifiers": {
             "galleryId": "ogs-004-024",
             "publicCode": "OGS-004/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -473,6 +569,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-005",
@@ -507,7 +604,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-005~ko",
@@ -528,7 +630,16 @@
           "identifiers": {
             "galleryId": "ogs-005-024",
             "publicCode": "OGS-005/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-005~zh-cn",
@@ -549,7 +660,16 @@
           "identifiers": {
             "galleryId": "ogs-005-024",
             "publicCode": "OGS-005/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -590,6 +710,7 @@
         "zh-cn": "每当你打出费用不低于:rb_energy_5:的法术时，让我本回合内:rb_might:+3。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-006",
@@ -624,7 +745,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-006~ko",
@@ -645,7 +771,16 @@
           "identifiers": {
             "galleryId": "ogs-006-024",
             "publicCode": "OGS-006/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-006~zh-cn",
@@ -666,7 +801,16 @@
           "identifiers": {
             "galleryId": "ogs-006-024",
             "publicCode": "OGS-006/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -712,6 +856,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-007",
@@ -746,7 +891,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-007~ko",
@@ -767,7 +917,16 @@
           "identifiers": {
             "galleryId": "ogs-007-024",
             "publicCode": "OGS-007/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-007~zh-cn",
@@ -788,7 +947,16 @@
           "identifiers": {
             "galleryId": "ogs-007-024",
             "publicCode": "OGS-007/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -818,6 +986,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-008",
@@ -852,7 +1021,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-008~ko",
@@ -873,7 +1047,16 @@
           "identifiers": {
             "galleryId": "ogs-008-024",
             "publicCode": "OGS-008/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-008~zh-cn",
@@ -894,7 +1077,16 @@
           "identifiers": {
             "galleryId": "ogs-008-024",
             "publicCode": "OGS-008/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -938,6 +1130,7 @@
         "Ganking"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-009",
@@ -972,7 +1165,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-009~ko",
@@ -993,7 +1191,16 @@
           "identifiers": {
             "galleryId": "ogs-009-024",
             "publicCode": "OGS-009/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-009~zh-cn",
@@ -1014,7 +1221,16 @@
           "identifiers": {
             "galleryId": "ogs-009-024",
             "publicCode": "OGS-009/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1055,6 +1271,7 @@
         "zh-cn": "当你打出我时，让一个法术牌从你的废牌堆返回你的手牌。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-010",
@@ -1089,7 +1306,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-010~ko",
@@ -1110,7 +1332,16 @@
           "identifiers": {
             "galleryId": "ogs-010-024",
             "publicCode": "OGS-010/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-010~zh-cn",
@@ -1131,7 +1362,16 @@
           "identifiers": {
             "galleryId": "ogs-010-024",
             "publicCode": "OGS-010/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1160,6 +1400,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-011",
@@ -1194,7 +1435,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-011~ko",
@@ -1215,7 +1461,16 @@
           "identifiers": {
             "galleryId": "ogs-011-024",
             "publicCode": "OGS-011/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-011~zh-cn",
@@ -1236,7 +1491,16 @@
           "identifiers": {
             "galleryId": "ogs-011-024",
             "publicCode": "OGS-011/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1266,6 +1530,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-012",
@@ -1300,7 +1565,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-012~ko",
@@ -1321,7 +1591,16 @@
           "identifiers": {
             "galleryId": "ogs-012-024",
             "publicCode": "OGS-012/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-012~zh-cn",
@@ -1342,7 +1621,16 @@
           "identifiers": {
             "galleryId": "ogs-012-024",
             "publicCode": "OGS-012/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1384,6 +1672,7 @@
         "zh-cn": "此处的其他友方单位获得:rb_might:+1。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-013",
@@ -1418,7 +1707,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-013~ko",
@@ -1439,7 +1733,16 @@
           "identifiers": {
             "galleryId": "ogs-013-024",
             "publicCode": "OGS-013/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-013~zh-cn",
@@ -1460,7 +1763,16 @@
           "identifiers": {
             "galleryId": "ogs-013-024",
             "publicCode": "OGS-013/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1504,6 +1816,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-014",
@@ -1538,7 +1851,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-014~ko",
@@ -1559,7 +1877,16 @@
           "identifiers": {
             "galleryId": "ogs-014-024",
             "publicCode": "OGS-014/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-014~zh-cn",
@@ -1580,7 +1907,16 @@
           "identifiers": {
             "galleryId": "ogs-014-024",
             "publicCode": "OGS-014/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1609,6 +1945,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-015",
@@ -1643,7 +1980,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-015~ko",
@@ -1664,7 +2006,16 @@
           "identifiers": {
             "galleryId": "ogs-015-024",
             "publicCode": "OGS-015/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-015~zh-cn",
@@ -1685,7 +2036,16 @@
           "identifiers": {
             "galleryId": "ogs-015-024",
             "publicCode": "OGS-015/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1717,6 +2077,7 @@
         "zh-cn": "我以活跃状态进场。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-016",
@@ -1751,7 +2112,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-016~ko",
@@ -1772,7 +2138,16 @@
           "identifiers": {
             "galleryId": "ogs-016-024",
             "publicCode": "OGS-016/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-016~zh-cn",
@@ -1793,7 +2168,16 @@
           "identifiers": {
             "galleryId": "ogs-016-024",
             "publicCode": "OGS-016/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1814,9 +2198,6 @@
         "zh-cn": "入门"
       },
       "type": "legend",
-      "superTypes": [
-        "champion"
-      ],
       "domains": [
         "fury",
         "chaos"
@@ -1831,6 +2212,7 @@
         "zh-cn": "在你回合结束时，让两枚符文变为活跃状态。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-017",
@@ -1865,7 +2247,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-017~ko",
@@ -1886,7 +2273,16 @@
           "identifiers": {
             "galleryId": "ogs-017-024",
             "publicCode": "OGS-017/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-017~zh-cn",
@@ -1907,7 +2303,16 @@
           "identifiers": {
             "galleryId": "ogs-017-024",
             "publicCode": "OGS-017/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1948,6 +2353,7 @@
         "zh-cn": "当你打出我时，对所有战场上的单位各造成3点伤害。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-018",
@@ -1982,7 +2388,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-018~ko",
@@ -2003,7 +2414,16 @@
           "identifiers": {
             "galleryId": "ogs-018-024",
             "publicCode": "OGS-018/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-018~zh-cn",
@@ -2024,7 +2444,16 @@
           "identifiers": {
             "galleryId": "ogs-018-024",
             "publicCode": "OGS-018/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2045,9 +2474,6 @@
         "zh-cn": "入门"
       },
       "type": "legend",
-      "superTypes": [
-        "champion"
-      ],
       "domains": [
         "calm",
         "body"
@@ -2062,6 +2488,7 @@
         "zh-cn": "如果你只有一名友方单位防守一处战场，则该单位:rb_might:+2。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-019",
@@ -2096,7 +2523,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-019~ko",
@@ -2117,7 +2549,16 @@
           "identifiers": {
             "galleryId": "ogs-019-024",
             "publicCode": "OGS-019/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-019~zh-cn",
@@ -2138,7 +2579,16 @@
           "identifiers": {
             "galleryId": "ogs-019-024",
             "publicCode": "OGS-019/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2180,6 +2630,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-020",
@@ -2214,7 +2665,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-020~ko",
@@ -2235,7 +2691,16 @@
           "identifiers": {
             "galleryId": "ogs-020-024",
             "publicCode": "OGS-020/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-020~zh-cn",
@@ -2256,7 +2721,16 @@
           "identifiers": {
             "galleryId": "ogs-020-024",
             "publicCode": "OGS-020/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2277,9 +2751,6 @@
         "zh-cn": "入门"
       },
       "type": "legend",
-      "superTypes": [
-        "champion"
-      ],
       "domains": [
         "mind",
         "order"
@@ -2294,6 +2765,7 @@
         "zh-cn": "每当你打出一张费用不低于:rb_energy_5:的法术时，抽一张牌。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-021",
@@ -2328,7 +2800,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-021~ko",
@@ -2349,7 +2826,16 @@
           "identifiers": {
             "galleryId": "ogs-021-024",
             "publicCode": "OGS-021/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-021~zh-cn",
@@ -2370,7 +2856,16 @@
           "identifiers": {
             "galleryId": "ogs-021-024",
             "publicCode": "OGS-021/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2412,6 +2907,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-022",
@@ -2446,7 +2942,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-022~ko",
@@ -2467,7 +2968,16 @@
           "identifiers": {
             "galleryId": "ogs-022-024",
             "publicCode": "OGS-022/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-022~zh-cn",
@@ -2488,7 +2998,16 @@
           "identifiers": {
             "galleryId": "ogs-022-024",
             "publicCode": "OGS-022/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2509,9 +3028,6 @@
         "zh-cn": "入门"
       },
       "type": "legend",
-      "superTypes": [
-        "champion"
-      ],
       "domains": [
         "body",
         "order"
@@ -2526,6 +3042,7 @@
         "zh-cn": "当你征服一处战场时，如果你在该战场上拥有不少于四名单位，则抽两张牌。"
       },
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-023",
@@ -2560,7 +3077,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-023~ko",
@@ -2581,7 +3103,16 @@
           "identifiers": {
             "galleryId": "ogs-023-024",
             "publicCode": "OGS-023/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-023~zh-cn",
@@ -2602,7 +3133,16 @@
           "identifiers": {
             "galleryId": "ogs-023-024",
             "publicCode": "OGS-023/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2645,6 +3185,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OGS-024",
@@ -2679,7 +3220,12 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-024~ko",
@@ -2700,7 +3246,16 @@
           "identifiers": {
             "galleryId": "ogs-024-024",
             "publicCode": "OGS-024/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OGS-024~zh-cn",
@@ -2721,7 +3276,219 @@
           "identifiers": {
             "galleryId": "ogs-024-024",
             "publicCode": "OGS-024/024"
-          }
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "finishesInferred": true,
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
+        }
+      ]
+    },
+    {
+      "number": "OGS-279",
+      "uuid": "6cef9a93-7502-53e9-b9c2-894bf8093835",
+      "oracleId": "644a0521-a36b-5805-bfe5-e73ac716ef06",
+      "name": "Fortified Position",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "When you defend here, choose a unit. It gains [Shield 2] this combat. (+2 :rb_might: while it's a defender.)",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "landscape",
+      "layout": "battlefield",
+      "printings": [
+        {
+          "id": "OGS-279.oversized",
+          "uuid": "c2247e34-150e-5464-b7af-2466482e7f44",
+          "illustrationId": "dd34b72c-8e64-5176-8eb3-543abc93e23b",
+          "collectorNumber": 279,
+          "variant": "oversized",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/664567_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/664567_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              664567
+            ]
+          },
+          "tcgplayer": {
+            "name": "Fortified Position (Oversized)",
+            "match": "minted"
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "promoTypes": [
+            "oversized"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": true
+        }
+      ]
+    },
+    {
+      "number": "OGS-288",
+      "uuid": "760bbd97-075e-5f55-9f10-420d0f174c70",
+      "oracleId": "fe436df6-6fba-562a-bd5e-4988f8657469",
+      "name": "Startipped Peak",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "When you hold here, you may channel 1 rune exhausted.",
+      "orientation": "landscape",
+      "layout": "battlefield",
+      "printings": [
+        {
+          "id": "OGS-288.oversized",
+          "uuid": "9fe70e39-2323-58b7-8a0e-2aa7687973c4",
+          "illustrationId": "a508048f-ae70-5dba-b5bb-1099fa9d0c5b",
+          "collectorNumber": 288,
+          "variant": "oversized",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/664569_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/664569_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              664569
+            ]
+          },
+          "tcgplayer": {
+            "name": "Startipped Peak (Oversized)",
+            "match": "minted"
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "promoTypes": [
+            "oversized"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": true
+        }
+      ]
+    },
+    {
+      "number": "OGS-294",
+      "uuid": "8bc03218-a278-55fe-ab93-c2d62498ff1f",
+      "oracleId": "99b3171a-03bc-5e05-bb36-3af80dc37c78",
+      "name": "Trifarian War Camp",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "Units here have +1 :rb_might:. (This includes attackers.)",
+      "orientation": "landscape",
+      "layout": "battlefield",
+      "printings": [
+        {
+          "id": "OGS-294.oversized",
+          "uuid": "c8b62695-a9de-549f-8e3d-5cb3ec4cc511",
+          "illustrationId": "3cdfacf6-1ba3-5ab7-b988-9dd940c1cdc7",
+          "collectorNumber": 294,
+          "variant": "oversized",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/664570_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/664570_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              664570
+            ]
+          },
+          "tcgplayer": {
+            "name": "Trifarian War Camp (Oversized)",
+            "match": "minted"
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "promoTypes": [
+            "oversized"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": true
+        }
+      ]
+    },
+    {
+      "number": "OGS-296",
+      "uuid": "c942aac0-5c15-5735-83be-09060c9e6b28",
+      "oracleId": "fffb554a-7bbf-5b35-8852-afb75a338245",
+      "name": "Void Gate",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "Spells and abilities affecting units here each deal 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)",
+      "orientation": "landscape",
+      "layout": "battlefield",
+      "printings": [
+        {
+          "id": "OGS-296.oversized",
+          "uuid": "823531af-33eb-5696-b671-0cdedbd52847",
+          "illustrationId": "56fd4af1-7885-53b4-b763-f0452957aa3d",
+          "collectorNumber": 296,
+          "variant": "oversized",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/664571_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/664571_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              664571
+            ]
+          },
+          "tcgplayer": {
+            "name": "Void Gate (Oversized)",
+            "match": "minted"
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "promoTypes": [
+            "oversized"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": true
         }
       ]
     }

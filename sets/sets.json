@@ -4,6 +4,8 @@
     "uuid": "a909b5d6-5949-5b5c-a773-98134f91d94c",
     "type": "booster",
     "collectorNumberMax": 298,
+    "rotationBlock": "block-1",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
@@ -45,6 +47,8 @@
     "type": "starter",
     "parent": "OGN",
     "collectorNumberMax": 24,
+    "rotationBlock": "block-1",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
@@ -77,10 +81,13 @@
     "uuid": "db548d5f-4ae7-5931-a4e5-3b1f45c756ec",
     "type": "booster",
     "collectorNumberMax": 221,
+    "rotationBlock": "block-1",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
         "name": "Spiritforged",
+        "releaseDate": "2026-02-13",
         "source": "https://playriftbound.com/en-us/card-gallery?set=SFD",
         "keyArt": {
           "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9edf0a9439d3c6b4ab1c93154ba8e013b69ea237-1920x1080.jpg?accountingTag=RB",
@@ -116,10 +123,13 @@
     "uuid": "4119c580-1f67-58e2-9b80-e0d647a38a20",
     "type": "booster",
     "collectorNumberMax": 219,
+    "rotationBlock": "block-1",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
         "name": "Unleashed",
+        "releaseDate": "2026-05-08",
         "source": "https://playriftbound.com/en-us/card-gallery?set=UNL",
         "keyArt": {
           "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/01041c2bd763532d6091ee7b2a8fe7d7c6ae9ff3-1920x1080.jpg?accountingTag=RB",
@@ -149,10 +159,13 @@
     "uuid": "f96d98d3-e91d-5c0f-b62b-85ed9934a851",
     "type": "booster",
     "collectorNumberMax": 166,
+    "rotationBlock": "block-1",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
         "name": "Vendetta",
+        "releaseDate": "2026-07-31",
         "source": "https://playriftbound.com/en-us/card-gallery?set=VEN",
         "keyArt": {
           "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2e739864ab92f78f14a32968283ea66669a6c6a9-4800x2700.jpg?accountingTag=RB",
@@ -182,10 +195,13 @@
     "uuid": "4199f1b2-1e20-5eae-84e9-e83743418901",
     "type": "booster",
     "collectorNumberMax": 167,
+    "rotationBlock": "block-1",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
         "name": "Radiance",
+        "releaseDate": "2026-10-23",
         "source": "https://playriftbound.com/en-us/card-gallery?set=RAD",
         "keyArt": {
           "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/08da730c513dd6d217dc71e5ae37193f46ebcadf-4623x2600.jpg?accountingTag=RB",
@@ -211,13 +227,36 @@
     ]
   },
   {
+    "id": "LGC",
+    "uuid": "3795c35c-f04d-5478-b009-0b0e90eb262b",
+    "type": "booster",
+    "rotationBlock": "block-2",
+    "cardDataStatus": "sealed_only",
+    "releases": [
+      {
+        "language": "en",
+        "name": "Legacy",
+        "releaseDate": "2027-01-29",
+        "source": "https://tcgcsv.com/tcgplayer/89/24832/products"
+      }
+    ],
+    "cardmarketExpansionIds": [
+      6924
+    ],
+    "tcgplayerGroupIds": [
+      24832
+    ]
+  },
+  {
     "id": "OPP",
     "uuid": "bb9ec0f9-2577-546f-956d-0c5dc006a5e4",
     "type": "promo",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
         "name": "Riftbound Organized Play Promotional Cards",
+        "releaseDate": "2025-10-31",
         "source": "https://tcgcsv.com/tcgplayer/89/24528/products"
       }
     ],
@@ -229,10 +268,12 @@
     "id": "PR",
     "uuid": "4665767d-6cd1-5f24-869a-44e177a2a2c9",
     "type": "promo",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
         "name": "Riftbound Promotional Cards",
+        "releaseDate": "2025-10-31",
         "source": "https://tcgcsv.com/tcgplayer/89/24343/products"
       }
     ],
@@ -244,15 +285,116 @@
     "id": "JDG",
     "uuid": "568fb055-f3cf-571e-a28e-603b9fabbc0c",
     "type": "promo",
+    "cardDataStatus": "complete",
     "releases": [
       {
         "language": "en",
         "name": "Riftbound Judge Promotional Cards",
+        "releaseDate": "2025-12-01",
         "source": "https://tcgcsv.com/tcgplayer/89/24552/products"
       }
     ],
     "tcgplayerGroupIds": [
       24552
+    ]
+  },
+  {
+    "id": "RWB",
+    "uuid": "c1b4cf3b-a3d4-557b-b684-de88d81d23db",
+    "type": "box",
+    "parent": "OGN",
+    "cardDataStatus": "complete",
+    "releases": [
+      {
+        "language": "en",
+        "name": "Riftbound Worlds Bundle 2025",
+        "releaseDate": "2025-10-28",
+        "source": "https://tcgcsv.com/tcgplayer/89/24502/products"
+      }
+    ],
+    "tcgplayerGroupIds": [
+      24502
+    ]
+  },
+  {
+    "id": "SGN",
+    "uuid": "1f0191fc-7ee5-5e5c-a522-22c2f03dc2fd",
+    "type": "box",
+    "collectorNumberMax": 3,
+    "cardDataStatus": "complete",
+    "releases": [
+      {
+        "language": "en",
+        "name": "Secret Garden",
+        "releaseDate": "2025-07-30",
+        "source": "https://tcgcsv.com/tcgplayer/89/24797/products"
+      }
+    ],
+    "cardmarketExpansionIds": [
+      6681
+    ],
+    "tcgplayerGroupIds": [
+      24797
+    ]
+  },
+  {
+    "id": "T12025",
+    "uuid": "cedc658b-6575-5024-b8de-4a10524567e3",
+    "type": "box",
+    "collectorNumberMax": 5,
+    "cardDataStatus": "complete",
+    "releases": [
+      {
+        "language": "en",
+        "name": "T1 2025 Worlds Champion Bundles",
+        "releaseDate": "2026-08-01",
+        "source": "https://tcgcsv.com/tcgplayer/89/24861/products"
+      }
+    ],
+    "cardmarketExpansionIds": [
+      6705
+    ],
+    "tcgplayerGroupIds": [
+      24861
+    ]
+  },
+  {
+    "id": "GRFT",
+    "uuid": "e933ad0c-bea7-511a-9f27-07c471bb5303",
+    "type": "box",
+    "cardDataStatus": "complete",
+    "releases": [
+      {
+        "language": "en",
+        "name": "Gift of the Rift Bundle",
+        "releaseDate": "2026-12-04",
+        "source": "https://tcgcsv.com/tcgplayer/89/24901/products"
+      }
+    ],
+    "tcgplayerGroupIds": [
+      24901
+    ]
+  },
+  {
+    "id": "RXKDA",
+    "uuid": "f8de1698-b714-5022-8b30-6f2458a57c89",
+    "type": "box",
+    "collectorNumberMax": 5,
+    "cardDataStatus": "complete",
+    "tcgplayerAbbreviation": "RXK/DA",
+    "releases": [
+      {
+        "language": "en",
+        "name": "Riftbound x K/DA: Couture Collection",
+        "releaseDate": "2026-11-11",
+        "source": "https://tcgcsv.com/tcgplayer/89/24943/products"
+      }
+    ],
+    "cardmarketExpansionIds": [
+      6938
+    ],
+    "tcgplayerGroupIds": [
+      24943
     ]
   }
 ]
