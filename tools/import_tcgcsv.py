@@ -40,7 +40,6 @@ from typing import NamedTuple
 import net
 import rbjson
 import tcgcsv
-import uuids
 
 CACHE = rbjson.ROOT / ".cache" / "tcgcsv"
 FINISH_RECORD = rbjson.ROOT / "data" / "tcgplayer_finishes.json"
@@ -191,7 +190,8 @@ class Minter:
         name, subtitle = _split_name(plan.name)
         source = self.cards.get(plan.base_number) if plan.base_number else None
         source = source or self.by_name.get((name, subtitle))
-        facts = {k: v for k, v in (source or {}).items() if k not in ("number", "printings", "names", "subtitles")}
+        facts = {k: v for k, v in (source or {}).items()
+                 if k not in ("number", "uuid", "oracleId", "printings", "names", "subtitles")}
         if not source:
             facts = {"name": name, **({"subtitle": subtitle} if subtitle else {})}
         card = {"number": plan.card_number, **facts, "printings": []}
@@ -369,12 +369,9 @@ def main() -> None:
     images = set(json.loads(IMAGE_RECORD.read_text(encoding="utf-8"))) if IMAGE_RECORD.exists() else set()
     result = apply(files, sets, groups, lambda gid: tcgcsv.products(gid, CACHE, args.refresh), finishes,
                    image_check(images, args.refresh or args.probe_images))
-    registry = uuids.load()
-    uuids.assign_cards(files, registry)
     for stem, body in files.items():
         rbjson.dump(rbjson.CARDS / f"{stem}.json", body)
     rbjson.dump(rbjson.SETS, sets)
-    uuids.save(registry)
     FINISH_RECORD.write_text(finish_record_text(finishes), encoding="utf-8")
     IMAGE_RECORD.write_text("[\n" + ",\n".join(f"  {pid}" for pid in sorted(images)) + "\n]\n", encoding="utf-8")
     rbjson.dump(REVIEW, result["review"])

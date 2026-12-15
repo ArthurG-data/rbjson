@@ -27,7 +27,6 @@ from pathlib import Path
 
 import gallery
 import rbjson
-import uuids
 
 CODE = re.compile(r"^(?P<set>[A-Z]{3})-(?P<core>[A-Z]*[0-9]+)(?P<suffix>[a*]?)(?:/[0-9]+)?$")
 SCALARS = ("energy", "power", "might", "mightBonus")
@@ -290,15 +289,11 @@ def main() -> None:
         problems += found
     rest = others(rbjson.load_cards(), files, {s["id"] for s in gallery.sets(g)})
     kept = {stem: body for stem, body in rest.items() if body is not None}
-    registry = uuids.load()
-    # the files this run does not rebuild (a promo set's) are live too, so their records keep their place
-    uuids.assign_cards({**kept, **files}, registry)
     for stem, body in {**kept, **files}.items():
         rbjson.dump(rbjson.CARDS / f"{stem}.json", body)
     for stem in sorted(set(rest) - set(kept)):
         (rbjson.CARDS / f"{stem}.json").unlink()
         print(f"removed cards/{stem}.json: the gallery no longer lists set {stem}")
-    uuids.save(registry)
     rbjson.dump(rbjson.ROOT / "review" / "gallery.json", disagreements)
     rbjson.dump(TAG_REVIEW, reprint_tags(files))
     n = sum(len(b["cards"]) for b in files.values())

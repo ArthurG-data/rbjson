@@ -149,8 +149,10 @@ sealed id can pass to another product when the one holding it is delisted. So ea
 | set | `id:<code>` |
 | oracle (a card and its reprints, see below) | `name:<name>\|<subtitle>`, both folded |
 
-`data/uuids.json` maps every identity key ever seen to its UUID, and the importers stamp it on the cards, printings
-and sealed products they write. `tools/uuids.py` runs after them and stamps the sets, which are kept by hand:
+`data/uuids.json` maps every identity key ever seen to its UUID. None of the importers stamps UUIDs: running an
+importer alone leaves its records without them, because a later importer may still attach the alias (such as a
+TCGplayer product id) that bridges a record to an existing UUID. `tools/uuids.py` runs once, after the whole import
+chain, and stamps every set, card, printing, oracle and sealed product:
 
 - A key seen for the first time gets `uuid5(NAMESPACE, "<kind>:<id>")`, where `NAMESPACE` is
   `uuid5(NAMESPACE_URL, "https://github.com/ArthurG-data/rbjson")` and the kind is `cards`, `printings`, `products`
@@ -465,8 +467,8 @@ the gallery import stays as the cross-check.
 - `data/tcgplayer_finishes.json` records every finish TCGplayer has priced each product in, across runs.
 - `data/tcgplayer_images.json` records the TCGplayer products whose image TCGplayer's CDN serves.
 - `data/uuids.json` maps the identity key of every set, card, printing, sealed product and oracle ever seen to its UUID,
-  and records what replaced each UUID that left (see [UUIDs](#uuids)). Written by the importers and `tools/uuids.py`;
-  never edited by hand.
+  and records what replaced each UUID that left (see [UUIDs](#uuids)). Written only by `tools/uuids.py`, after the
+  import chain; never edited by hand.
 - `schema/sets.schema.json`, `schema/cards.schema.json` and `schema/sealed.schema.json` define the file shapes.
 - `schema/release/` holds unchanged copies of `dataset_release.schema.json` and `dataset_uuids.schema.json`, the two
   schemas the four datasets share. They come from AutoMana's `docs/architecture/`. `tools/release_schema.py` builds
@@ -486,7 +488,7 @@ uv run python tools/import_gallery.py          # rebuild data/cards from the gal
 uv run python tools/import_tcgcsv.py           # TCGplayer product ids and finishes, cached in .cache/tcgcsv
 uv run python tools/import_sealed.py           # sealed products, after import_tcgcsv
 uv run python tools/import_cardmarket.py       # Cardmarket product ids, cached in .cache/cardmarket
-uv run python tools/uuids.py                   # stamp UUIDs, the sets' too (the importers stamp the rest; this repairs a hand edit)
+uv run python tools/uuids.py                   # stamp every set, card, printing, oracle and sealed product UUID once, after the import chain
 uv run python tools/validate.py [--online [--images]] [--since main]
 uv run python tools/build.py --version 0.7.0   # dist/: the release files, their schemas, gzip copies, SHA256SUMS
 uv run pytest -q
@@ -532,12 +534,13 @@ UUID conflict, a correction the gallery now contradicts. It needs Settings > Act
 to create and approve pull requests". By hand:
 
 1. Run `uv run python tools/refresh.py --refresh`. It runs `import_gallery`, `import_tcgcsv`, `import_sealed`
-   and `import_cardmarket` in that order, each fetching its source again, then `validate.py`. Each importer
-   rebuilds what the one before it wrote, so run them all, not one alone.
+   and `import_cardmarket` in that order, each fetching its source again, then `tools/uuids.py` once to stamp every
+   UUID, then `readme.py` and `validate.py`. Each importer rebuilds what the one before it wrote without UUIDs, so
+   run the whole chain, not one importer alone.
 2. If the gallery names a new set, the run stops there: add the set to `sets/sets.json` with its code, type, set
    size and English name, and its `cardmarketExpansionIds`, then run step 1 again. `refresh.py` runs `tools/uuids.py`
-   after the importers, which gives the new set its UUID.
-3. If two records claim one UUID (a record came back after another took its UUID), the importer stops with a
+   after the importers, which stamps the new set and every other record's UUID once.
+3. If two records claim one UUID (a record came back after another took its UUID), `tools/uuids.py` stops with a
    conflict and writes nothing: decide which record it is.
 4. If the gallery stops listing a set, `import_gallery` removes that set's gallery printings and says so. A set
    the gallery still lists but sends no entry for is kept as it is.
