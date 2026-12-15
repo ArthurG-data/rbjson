@@ -52,13 +52,19 @@ def test_a_tag_that_is_no_champion_names_nothing():
     assert im.candidates(cards[0], im.champions({"OGN": {"cards": cards}})) == {"fox"}
 
 
-def test_two_products_of_one_name_stay_unmatched_and_are_listed():
+def test_two_products_of_one_name_disambiguate_base_and_alt_art_while_mismatched_counts_stay_unmatched():
     cards = [_card("OGN-001", "Ahri", "Inquisitive", suffixes=("", "a"))]
     result, ids = _run(cards, [Product(10, 1, "Ahri, Inquisitive"), Product(11, 1, "Ahri, Inquisitive")])
-    assert ids == {"OGN-001": None, "OGN-001a": None}
-    assert result["review"]["ambiguous_name"] == [
+    assert ids == {"OGN-001": [10], "OGN-001a": [11]}
+    assert result["review"]["ambiguous_name"] == []
+    assert "ambiguous" not in result["counts"]
+
+    cards2 = [_card("OGN-001", "Ahri", "Inquisitive", suffixes=("",))]
+    result2, ids2 = _run(cards2, [Product(10, 1, "Ahri, Inquisitive"), Product(11, 1, "Ahri, Inquisitive")])
+    assert ids2 == {"OGN-001": None}
+    assert result2["review"]["ambiguous_name"] == [
         {"set": "OGN", "name": "Ahri, Inquisitive", "products": [10, 11], "prints": ["OGN-001"]}]
-    assert result["counts"]["ambiguous"] == 2
+    assert result2["counts"]["ambiguous"] == 2
 
 
 def test_two_prints_of_one_name_stay_unmatched():

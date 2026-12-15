@@ -200,6 +200,11 @@
           "format": "uuid",
           "description": "The record's UUID: given once, kept for good, recorded in data/uuids.json (see tools/uuids.py)."
         },
+        "illustrationId": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Shared by every printing depicting the same artwork (across languages, reprints, stamped promos, and signed variants), as Scryfall's illustration_id: persisted in data/uuids.json (see tools/illustrations.py and tools/uuids.py)."
+        },
         "language": {
           "enum": [
             "en",
@@ -239,6 +244,31 @@
             "tcgplayer"
           ],
           "description": "Whose image `image` is, when it is not Riot's: tcgplayer for TCGplayer's product image, given to a printing the gallery has no image for. The image belongs to TCGplayer; credit it when showing it. Absent means the image is Riot's, from the gallery."
+        },
+        "imageStatus": {
+          "enum": [
+            "official",
+            "highres_scan",
+            "placeholder",
+            "missing"
+          ],
+          "description": "Scryfall-style image quality/availability status: official (Riot gallery asset), highres_scan (verified TCGplayer 1000x1000 scan), placeholder, or missing."
+        },
+        "imageUris": {
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "description": "Available image URLs by provider (riot for official Riot CDN artwork, tcgplayer for verified TCGplayer CDN scans).",
+          "properties": {
+            "riot": {
+              "type": "string",
+              "format": "uri"
+            },
+            "tcgplayer": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
         },
         "artists": {
           "type": "array",
@@ -286,6 +316,10 @@
                 "type": "integer"
               },
               "description": "The Cardmarket products that sell the printing, from Cardmarket's Riftbound product list (tools/import_cardmarket.py). English printings only."
+            },
+            "cardmarketMetacardId": {
+              "type": "integer",
+              "description": "Cardmarket's idMetacard grouping variants/reprints of a card on Cardmarket (tools/import_cardmarket.py)."
             }
           }
         },

@@ -1,0 +1,246 @@
+{
+  "description": "Verified Cardmarket (idGame=22) overrides for multi-version anomalies, promo disambiguation, Nexus Night Runes, Metal Legends (exp 6947), and cross-expansion sealed SKUs.",
+  "promoExpansions": {
+    "6322": {
+      "sets": [
+        "OPP",
+        "PR",
+        "JDG"
+      ],
+      "prefixes": [
+        "OGN",
+        "OGS",
+        "OTHER"
+      ]
+    },
+    "6483": {
+      "sets": [
+        "OPP",
+        "JDG"
+      ],
+      "prefixes": [
+        "SFD"
+      ]
+    },
+    "6567": {
+      "sets": [
+        "OPP",
+        "JDG"
+      ],
+      "prefixes": [
+        "UNL"
+      ]
+    },
+    "6588": {
+      "sets": [
+        "OPP",
+        "PR",
+        "JDG"
+      ],
+      "prefixes": [
+        "VEN"
+      ]
+    },
+    "6921": {
+      "sets": [
+        "OPP",
+        "PR"
+      ],
+      "prefixes": [
+        "RAD"
+      ]
+    },
+    "6947": {
+      "sets": [
+        "OPP"
+      ],
+      "prefixes": [
+        "OGN",
+        "OGS",
+        "SFD",
+        "UNL",
+        "VEN",
+        "RAD"
+      ]
+    }
+  },
+  "sealedExpansions": {
+    "6322": "OGN",
+    "6483": "SFD",
+    "6567": "UNL",
+    "6588": "VEN",
+    "6921": "RAD"
+  },
+  "ignoreProducts": [
+    907588,
+    916878,
+    917605,
+    917606,
+    917619
+  ],
+  "productToPrinting": {
+    "847455": "OGN-255",
+    "847471": "OGN-271",
+    "847472": "OGN-272",
+    "847473": "OGN-273",
+    "847507": "OGN-303",
+    "847508": "OGN-303*",
+    "850075": "PR-OGN197",
+    "855686": "OPP-OGN263",
+    "856006": "OPP-OGN246",
+    "856008": "OPP-OGN202",
+    "856102": "OPP-OGN197b.gg-ez",
+    "856117": "OGN-126b",
+    "856118": "OGN-042b",
+    "856119": "OGN-166b",
+    "856120": "OGN-007b",
+    "856121": "OGN-089b",
+    "856122": "OGN-214b",
+    "858986": "PR-OGN111a",
+    "858990": "PR-OGN246b",
+    "858991": "PR-OGN202",
+    "862206": "JDG-OGN111",
+    "874107": "SFD-R01b",
+    "874108": "SFD-R02b",
+    "874109": "SFD-R03b",
+    "874110": "SFD-R04b",
+    "874111": "SFD-R05b",
+    "874112": "SFD-R06b",
+    "878280": "OPP-SFD139.top-8",
+    "878281": "OPP-SFD139.champion",
+    "883249": "OPP-SFD051.top-8",
+    "883250": "OPP-SFD051.champion",
+    "890058": "OPP-UNL120",
+    "890059": "OPP-UNL120.champion",
+    "890062": "OPP-UNL058",
+    "890063": "OPP-UNL058.champion",
+    "891436": "UNL-R01b",
+    "891437": "UNL-R02b",
+    "891438": "UNL-R03b",
+    "891439": "UNL-R04b",
+    "891440": "UNL-R05b",
+    "891441": "UNL-R06b",
+    "897168": "OPP-VEN041",
+    "898170": "PR-VEN041a",
+    "898187": "VEN-R01b",
+    "898188": "VEN-R02b",
+    "898189": "VEN-R03b",
+    "898190": "VEN-R04b",
+    "898191": "VEN-R05b",
+    "898192": "VEN-R06b",
+    "904248": "OPP-VEN109.top-8",
+    "904249": "OPP-VEN109.champion",
+    "904314": "UNL-R01c",
+    "904315": "UNL-R02c",
+    "904316": "UNL-R03c",
+    "904317": "UNL-R04c",
+    "904318": "UNL-R05c",
+    "904319": "UNL-R06c",
+    "905991": "OPP-VEN134.top-8",
+    "906095": "OPP-VEN134.champion",
+    "917352": "RAD-151",
+    "917356": "RAD-155",
+    "917374": "RAD-174",
+    "917376": "RAD-176",
+    "917404": "OPP-RAD015.top-8",
+    "917405": "OPP-RAD015.champion",
+    "917490": "RAD-174*",
+    "917608": "RAD-R01b",
+    "917609": "RAD-R02b",
+    "917610": "RAD-R03b",
+    "917611": "RAD-R04b",
+    "917612": "RAD-R05b",
+    "917613": "RAD-R06b",
+    "922498": "OPP-OGN247.metal-best-of",
+    "922499": "OPP-OGN249.metal-best-of",
+    "922500": "OPP-OGN251.metal-best-of",
+    "922501": "OPP-OGN253.metal-best-of",
+    "922502": "OPP-OGN255.metal-best-of",
+    "922503": "OPP-OGN257.metal-best-of",
+    "922504": "OPP-OGN259.metal-best-of",
+    "922505": "OPP-OGN261.metal-best-of",
+    "922506": "OPP-OGN263.metal-best-of",
+    "922507": "OPP-OGN265.metal-best-of",
+    "922508": "OPP-OGN267.metal-best-of",
+    "922509": "OPP-OGN269.metal-best-of",
+    "922520": "OPP-SFD181.metal-best-of",
+    "922521": "OPP-SFD185.metal-best-of",
+    "922522": "OPP-SFD187.metal-best-of",
+    "922523": "OPP-SFD189.metal-best-of",
+    "922524": "OPP-SFD193.metal-best-of",
+    "922525": "OPP-SFD195.metal-best-of",
+    "922526": "OPP-SFD197.metal-best-of",
+    "922527": "OPP-SFD199.metal-best-of",
+    "922528": "OPP-SFD201.metal-best-of",
+    "922529": "OPP-SFD203.metal-best-of",
+    "922530": "OPP-SFD205.metal-best-of",
+    "922543": "OPP-VEN139.metal-best-of",
+    "922544": "OPP-VEN141.metal-best-of",
+    "922545": "OPP-VEN143.metal-best-of",
+    "922546": "OPP-VEN145.metal-best-of",
+    "922547": "OPP-VEN147.metal-best-of",
+    "922548": "OPP-VEN149.metal-best-of",
+    "922549": "OPP-VEN151.metal-best-of",
+    "922550": "OPP-VEN153.metal-best-of",
+    "922551": "OPP-VEN155.metal-best-of",
+    "922555": "OPP-OGN255.metal-prize-wall",
+    "922556": "OPP-OGN253.metal-prize-wall",
+    "922557": "OPP-OGN251.metal-prize-wall",
+    "922558": "OPP-OGN247.metal-prize-wall",
+    "922560": "OPP-OGN257.metal-prize-wall",
+    "922564": "OPP-OGN261.metal-prize-wall",
+    "922572": "OPP-OGN267.metal-prize-wall",
+    "922576": "OPP-OGN269.metal-prize-wall",
+    "922580": "OPP-OGN263.metal-prize-wall",
+    "922588": "OPP-OGN265.metal-prize-wall",
+    "922592": "OPP-OGN249.metal-prize-wall",
+    "922597": "OPP-OGN259.metal-prize-wall",
+    "922607": "OPP-SFD185.metal-prize-wall",
+    "922610": "OPP-SFD181.metal-prize-wall",
+    "922611": "OPP-SFD183.metal-prize-wall",
+    "922612": "OPP-SFD187.metal-prize-wall",
+    "922613": "OPP-SFD189.metal-prize-wall",
+    "922615": "OPP-SFD193.metal-prize-wall",
+    "922616": "OPP-SFD195.metal-prize-wall",
+    "922617": "OPP-SFD197.metal-prize-wall",
+    "922618": "OPP-SFD199.metal-prize-wall",
+    "922619": "OPP-SFD201.metal-prize-wall",
+    "922620": "OPP-SFD203.metal-prize-wall",
+    "922621": "OPP-SFD205.metal-prize-wall",
+    "922622": "OPP-UNL181.metal-prize-wall",
+    "922623": "OPP-UNL183.metal-prize-wall",
+    "922624": "OPP-UNL185.metal-prize-wall",
+    "922625": "OPP-UNL187.metal-prize-wall",
+    "922626": "OPP-UNL189.metal-prize-wall",
+    "922627": "OPP-UNL191.metal-prize-wall",
+    "922628": "OPP-UNL193.metal-prize-wall",
+    "922629": "OPP-UNL195.metal-prize-wall",
+    "922630": "OPP-UNL197.metal-prize-wall",
+    "922631": "OPP-UNL199.metal-prize-wall",
+    "922632": "OPP-UNL201.metal-prize-wall",
+    "922633": "OPP-UNL203.metal-prize-wall",
+    "922634": "OPP-VEN139.metal-prize-wall",
+    "922635": "OPP-VEN141.metal-prize-wall",
+    "922636": "OPP-VEN143.metal-prize-wall",
+    "922637": "OPP-VEN145.metal-prize-wall",
+    "922638": "OPP-VEN147.metal-prize-wall",
+    "922639": "OPP-VEN149.metal-prize-wall",
+    "922640": "OPP-VEN155.metal-prize-wall",
+    "922641": "OPP-VEN151.metal-prize-wall",
+    "922642": "OPP-VEN153.metal-prize-wall",
+    "922643": "OPP-OGS017.metal-best-of",
+    "922644": "OPP-OGS017.metal-prize-wall",
+    "922645": "OPP-OGS023.metal-prize-wall",
+    "922646": "OPP-OGS021.metal-prize-wall",
+    "922647": "OPP-OGS019.metal-prize-wall",
+    "922648": "OPP-OGS019.metal-best-of",
+    "922649": "OPP-OGS021.metal-best-of",
+    "922650": "OPP-OGS023.metal-best-of",
+    "922651": "OPP-SFD183.metal-best-of"
+  },
+  "sealedProductToId": {
+    "845793": "origins-proving-grounds-box-set",
+    "858985": "riftbound-league-of-legends-arcane-box-set",
+    "873123": "riftbound-bulk-runes"
+  }
+}

@@ -27,15 +27,24 @@
         {
           "id": "JDG-OGN111",
           "uuid": "3628a456-34db-5118-921d-3a8663a5eeef",
+          "illustrationId": "35dc0771-d306-5ba8-a405-14d46e382d9b",
           "collectorNumber": 111,
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/668439_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/668439_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               668439
-            ]
+            ],
+            "cardmarketProductIds": [
+              862206
+            ],
+            "cardmarketMetacardId": 453735
           },
           "tcgplayer": {
             "name": "Heimerdinger, Inventor",
@@ -72,15 +81,24 @@
         {
           "id": "JDG-SFD059",
           "uuid": "4416d3d3-1c49-5cc1-856f-578aa8442eab",
+          "illustrationId": "124ed459-cbf1-5b3d-bd45-900176883513",
           "collectorNumber": 59,
           "rarity": "epic",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/692372_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/692372_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               692372
-            ]
+            ],
+            "cardmarketProductIds": [
+              876871
+            ],
+            "cardmarketMetacardId": 458356
           },
           "tcgplayer": {
             "name": "Svellsongur",
@@ -117,15 +135,24 @@
         {
           "id": "JDG-UNL087",
           "uuid": "b058faf7-6ca0-5551-8610-7b99eadf14fd",
+          "illustrationId": "1737d52d-987b-5ea3-bf77-e82ed7eaad55",
           "collectorNumber": 87,
           "rarity": "epic",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/702632_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/702632_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               702632
-            ]
+            ],
+            "cardmarketProductIds": [
+              895478
+            ],
+            "cardmarketMetacardId": 462253
           },
           "tcgplayer": {
             "name": "Blue Sentinel",
@@ -167,15 +194,24 @@
         {
           "id": "JDG-VEN086",
           "uuid": "261ff780-e882-5691-901b-85c9f1b043a3",
+          "illustrationId": "f905d52c-afc7-55a3-b13d-250e7534010d",
           "collectorNumber": 86,
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/721871_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/721871_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               721871
-            ]
+            ],
+            "cardmarketProductIds": [
+              906114
+            ],
+            "cardmarketMetacardId": 465829
           },
           "tcgplayer": {
             "name": "Gangplank, Naval",

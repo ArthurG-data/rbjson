@@ -105,7 +105,10 @@ def printing(entry: dict, printing_id: str, suffix: str, language: str) -> dict:
     if suffix:
         p["suffix"] = suffix
     p["rarity"] = entry["rarity"]["value"]["id"]
-    p["image"] = entry["cardImage"]["url"]
+    url = entry["cardImage"]["url"]
+    p["image"] = url
+    p["imageStatus"] = "official"
+    p["imageUris"] = {"riot": url}
     artists = [v["label"] for v in (entry.get("illustrator") or {}).get("values", [])]
     if artists:
         p["artists"] = artists

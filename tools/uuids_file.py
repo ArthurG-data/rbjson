@@ -24,10 +24,11 @@ import json
 
 from jsonschema import Draft202012Validator, FormatChecker
 
+import illustrations
 import rbjson
 import release_schema
 
-KINDS = ("printings", "oracles", "sets", "products", "cards")
+KINDS = ("printings", "oracles", "sets", "products", "cards", "illustrations")
 MAX_ERRORS = release_schema.MAX_ERRORS
 # {kind: its key in rbjson.flatten}
 RECORDS = {"printings": "printings", "sets": "sets", "products": "products", "cards": "cards"}
@@ -44,6 +45,14 @@ def live(flat: dict[str, dict]) -> dict[str, dict[str, dict]]:
         out[kind] = {r["uuid"]: {"id": rid, **({"oracleId": r["oracleId"]} if kind == "printings" else {})}
                      for rid, r in flat[key].items() if "uuid" in r}
     out["oracles"] = {c["oracleId"]: {"id": rbjson.oracle_key(c)} for c in flat["cards"].values()}
+    by_illust: dict[str, list[dict]] = collections.defaultdict(list)
+    for p in flat["printings"].values():
+        if "illustrationId" in p:
+            by_illust[p["illustrationId"]].append(p)
+    out["illustrations"] = {
+        uid: {"id": min(members, key=illustrations._canon_key)["id"]}
+        for uid, members in by_illust.items()
+    }
     return out
 
 
@@ -98,7 +107,7 @@ def document(flat: dict[str, dict], registry: dict, meta: dict) -> dict:
 
 @functools.cache
 def _validators() -> tuple[Draft202012Validator, Draft202012Validator]:
-    """The shared schema of the whole file, and its definition of a kind, for the cards kind it leaves open."""
+    """The shared schema of the whole file, and its definition of a kind, for the custom kinds it leaves open."""
     schema = json.loads((release_schema.SHARED / "dataset_uuids.schema.json").read_text(encoding="utf-8"))
     kind = {"$ref": "dataset_uuids.schema.json#/$defs/kind"}
     return tuple(Draft202012Validator(s, registry=release_schema.registry(), format_checker=FormatChecker())
@@ -111,13 +120,14 @@ def _label(kind: str, entry: dict) -> str:
 
 def errors(doc: dict, flat: dict[str, dict]) -> list[str]:
     """What is wrong with ``doc``, the Uuids.json built from ``flat``: the document against dataset_uuids.schema.json
-    and its cards kind against the schema's kind, each live record not in it once, live, under its kind, with its id
-    (and a printing its oracleId), a UUID in two kinds, a successor that is not a UUID of the same kind, and an id
-    two entries of a kind share. At most MAX_ERRORS of each sort."""
+    and its custom kinds (cards, illustrations) against the schema's kind, each live record not in it once, live,
+    under its kind, with its id (and a printing its oracleId), a UUID in two kinds, a successor that is not a UUID of
+    the same kind, and an id two entries of a kind share. At most MAX_ERRORS of each sort."""
     schema, kind_schema = _validators()
     found = [f"Uuids.json: {e.json_path}: {e.message}" for e in schema.iter_errors(doc)]
-    found += [f"Uuids.json: $.data.cards{e.json_path[1:]}: {e.message}"
-              for e in kind_schema.iter_errors(doc.get("data", {}).get("cards", {}))]
+    for custom in ("cards", "illustrations"):
+        found += [f"Uuids.json: $.data.{custom}{e.json_path[1:]}: {e.message}"
+                  for e in kind_schema.iter_errors(doc.get("data", {}).get(custom, {}))]
     data = doc.get("data", {})
     out = list(found[:MAX_ERRORS]) + ([f"Uuids.json: and {len(found) - MAX_ERRORS} more"] if len(found) > MAX_ERRORS else [])
     if found:

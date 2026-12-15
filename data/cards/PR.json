@@ -29,16 +29,25 @@
         {
           "id": "PR-OGN036a",
           "uuid": "ba76c0ce-0041-55fb-b28a-6c1724c7e624",
+          "illustrationId": "ff682086-51a1-58e3-81ce-d07440930c11",
           "collectorNumber": 36,
           "suffix": "a",
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/678053_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/678053_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               678053
-            ]
+            ],
+            "cardmarketProductIds": [
+              858987
+            ],
+            "cardmarketMetacardId": 453660
           },
           "tcgplayer": {
             "name": "Vi, Destructive",
@@ -76,16 +85,25 @@
         {
           "id": "PR-OGN066.launch-exclusive",
           "uuid": "d2d0db53-d462-5599-8143-4cd55bc684e3",
+          "illustrationId": "56edf207-db5d-55c8-889d-39f2668b3d6d",
           "collectorNumber": 66,
           "variant": "launch-exclusive",
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/659765_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/659765_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               659765
-            ]
+            ],
+            "cardmarketProductIds": [
+              850076
+            ],
+            "cardmarketMetacardId": 453690
           },
           "tcgplayer": {
             "name": "Ahri, Alluring (Launch Exclusive)",
@@ -123,16 +141,25 @@
         {
           "id": "PR-OGN068a",
           "uuid": "2ca3e70d-0c6b-5882-96cd-b410959fde71",
+          "illustrationId": "b1a2c550-8301-5afb-96f3-d229b30dd3ca",
           "collectorNumber": 68,
           "suffix": "a",
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/678050_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/678050_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               678050
-            ]
+            ],
+            "cardmarketProductIds": [
+              858988
+            ],
+            "cardmarketMetacardId": 453692
           },
           "tcgplayer": {
             "name": "Caitlyn, Patrolling",
@@ -171,16 +198,25 @@
         {
           "id": "PR-OGN111a",
           "uuid": "aaf5f322-c087-5c38-9d95-92cde2503cb1",
+          "illustrationId": "80d9246c-ab4c-5bbc-aa7e-e4ac63a2268c",
           "collectorNumber": 111,
           "suffix": "a",
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/678051_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/678051_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               678051
-            ]
+            ],
+            "cardmarketProductIds": [
+              858986
+            ],
+            "cardmarketMetacardId": 453735
           },
           "tcgplayer": {
             "name": "Heimerdinger, Inventor",
@@ -219,16 +255,25 @@
         {
           "id": "PR-OGN159a",
           "uuid": "0b5121d1-17be-59c3-b2e5-3e9238252b2b",
+          "illustrationId": "6e684371-dd99-51de-aeb2-e3d3a7e552d9",
           "collectorNumber": 159,
           "suffix": "a",
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/678049_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/678049_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               678049
-            ]
+            ],
+            "cardmarketProductIds": [
+              858989
+            ],
+            "cardmarketMetacardId": 453783
           },
           "tcgplayer": {
             "name": "Warwick, Hunter",
@@ -269,15 +314,24 @@
         {
           "id": "PR-OGN197",
           "uuid": "a5be2dcd-9d6b-54c5-ae21-e9f749e1a580",
+          "illustrationId": "36a77ff1-3e69-5510-b2b0-3e38007119e1",
           "collectorNumber": 197,
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/659766_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/659766_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               659766
-            ]
+            ],
+            "cardmarketProductIds": [
+              850075
+            ],
+            "cardmarketMetacardId": 453821
           },
           "tcgplayer": {
             "name": "Teemo, Scout",
@@ -315,15 +369,24 @@
         {
           "id": "PR-OGN202",
           "uuid": "f988be68-954e-53f1-804f-4c83947ab497",
+          "illustrationId": "30d97e0a-25c4-56d9-bc16-8651c853b043",
           "collectorNumber": 202,
           "rarity": "epic",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/678052_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/678052_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               678052
-            ]
+            ],
+            "cardmarketProductIds": [
+              858991
+            ],
+            "cardmarketMetacardId": 453826
           },
           "tcgplayer": {
             "name": "Jinx, Rebel",
@@ -361,16 +424,25 @@
         {
           "id": "PR-OGN246b",
           "uuid": "aaadb2d4-208e-5431-8b24-a7ec1702d031",
+          "illustrationId": "37f95b61-ebcb-5dd1-94ee-51085894283a",
           "collectorNumber": 246,
           "suffix": "b",
           "rarity": "epic",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/678054_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/678054_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               678054
-            ]
+            ],
+            "cardmarketProductIds": [
+              858990
+            ],
+            "cardmarketMetacardId": 453870
           },
           "tcgplayer": {
             "name": "Viktor, Leader",
@@ -408,11 +480,16 @@
         {
           "id": "PR-RAD110a",
           "uuid": "d3428ea5-05e6-5d84-b24e-d699bf4cf8e3",
+          "illustrationId": "d176172e-d513-5583-951d-deb0e8f0be34",
           "collectorNumber": 110,
           "suffix": "a",
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/726827_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/726827_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -456,15 +533,24 @@
         {
           "id": "PR-RAD132",
           "uuid": "7960e78a-e0aa-5bfb-9192-40e3ced10722",
+          "illustrationId": "f6ebd32b-0947-564f-8810-e637ba7109fc",
           "collectorNumber": 132,
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/724468_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/724468_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               724468
-            ]
+            ],
+            "cardmarketProductIds": [
+              917392
+            ],
+            "cardmarketMetacardId": 471531
           },
           "tcgplayer": {
             "name": "Heimerdinger, Academy Instructor",
@@ -491,16 +577,25 @@
         {
           "id": "PR-RAD164a",
           "uuid": "7f838c1d-78b2-5832-a47d-7b6d55ecc738",
+          "illustrationId": "b5238dff-eb39-578c-b519-04475bfd0ddb",
           "collectorNumber": 164,
           "suffix": "a",
           "rarity": "uncommon",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/738931_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/738931_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               738931
-            ]
+            ],
+            "cardmarketProductIds": [
+              924004
+            ],
+            "cardmarketMetacardId": 471559
           },
           "tcgplayer": {
             "name": "Packed Amphitheater",
@@ -518,8 +613,10 @@
         {
           "id": "PR-T02+T03",
           "uuid": "eb456060-e998-5c4a-b2ed-ed03c6896710",
+          "illustrationId": "651455a2-d788-5b96-8d2a-8240e845e9bf",
           "collectorNumber": 2,
           "rarity": "showcase",
+          "imageStatus": "missing",
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -545,11 +642,16 @@
         {
           "id": "PR-T02+T05.full-art",
           "uuid": "7d4ad3b8-3b35-583f-b8b7-fbb1aacc3f38",
+          "illustrationId": "428756c2-808d-5687-8ddc-e1b2e9909cd9",
           "collectorNumber": 2,
           "variant": "full-art",
           "rarity": "common",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/735152_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/735152_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
@@ -595,16 +697,25 @@
         {
           "id": "PR-VEN041a",
           "uuid": "99051cdb-6962-5338-9397-32705fdfa4aa",
+          "illustrationId": "daccbf99-c0f9-5b0e-af49-4135459feaa1",
           "collectorNumber": 41,
           "suffix": "a",
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/710699_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/710699_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               710699
-            ]
+            ],
+            "cardmarketProductIds": [
+              898170
+            ],
+            "cardmarketMetacardId": 465528
           },
           "tcgplayer": {
             "name": "Riven, Shattered",
@@ -640,16 +751,25 @@
         {
           "id": "PR-VEN139a",
           "uuid": "ba7cc6d0-c39a-5ad5-be71-565467efab52",
+          "illustrationId": "5fdaf99d-3fa7-51b2-907d-153f42525f40",
           "collectorNumber": 139,
           "suffix": "a",
           "rarity": "rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/737234_in_1000x1000.jpg",
           "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/737234_in_1000x1000.jpg"
+          },
           "source": "tcgplayer",
           "identifiers": {
             "tcgplayerProductIds": [
               737234
-            ]
+            ],
+            "cardmarketProductIds": [
+              917165
+            ],
+            "cardmarketMetacardId": 465882
           },
           "tcgplayer": {
             "name": "Akali, Rogue Assassin",

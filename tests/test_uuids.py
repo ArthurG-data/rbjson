@@ -268,8 +268,9 @@ def test_a_registry_from_before_sets_and_successors_reads_with_none():
     old = {k: {"keys": {"id:X": "u"}, "bridges": {}} for k in ("cards", "printings", "products", "oracles")}
     registry = uuids.parse(json.dumps(old))
     assert registry["sets"] == {"keys": {}, "bridges": {}, "successors": {}}
+    assert registry["illustrations"] == {"keys": {}, "bridges": {}, "successors": {}}
     assert registry["cards"]["successors"] == {} and registry["cards"]["keys"] == {"id:X": "u"}
-    assert uuids.KINDS[-1] == "sets"
+    assert "sets" in uuids.KINDS and uuids.KINDS[-1] == "illustrations"
 
 
 # sets

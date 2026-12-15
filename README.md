@@ -10,7 +10,7 @@ Every gallery entry is one printing. The variants of one collector number (`OGN-
 came from, so a reader can always get back to Riot's own record.
 
 <!-- counts:start -->
-The data holds 9 sets, 1,480 cards, 3,808 printings and 67 sealed products. 1,780 printings are English, 652 are Korean and 1,376 are Simplified Chinese, each non-English printing beside its English twin on the same card, which carries its localized names and rules text. 3,436 printings come from the gallery and 372 from TCGplayer's catalogue: the runes, signatures, tokens and promos the gallery leaves out, 259 of them with TCGplayer's image. 1,771 English printings carry the TCGplayer product that sells them, and 941 carry the Cardmarket product that sells them. Every set, card, printing and sealed product has a UUID that never changes.
+The data holds 9 sets, 1,480 cards, 3,808 printings and 67 sealed products. 1,780 printings are English, 652 are Korean and 1,376 are Simplified Chinese, each non-English printing beside its English twin on the same card, which carries its localized names and rules text. 3,436 printings come from the gallery and 372 from TCGplayer's catalogue: the runes, signatures, tokens and promos the gallery leaves out, 259 of them with TCGplayer's image. 1,771 English printings carry the TCGplayer product that sells them, and 1,750 carry the Cardmarket product that sells them. Every set, card, printing and sealed product has a UUID that never changes.
 <!-- counts:end -->
 The starter set names its parent, and each booster set carries its key art.
 
@@ -160,15 +160,16 @@ sealed id can pass to another product when the one holding it is delisted. So ea
 | card | `id:<number>` |
 | set | `id:<code>` |
 | oracle (a card and its reprints, see below) | `name:<name>\|<subtitle>`, both folded |
+| illustration (distinct artwork cluster) | `id:<canonical printing id>` |
 
 `data/uuids.json` maps every identity key ever seen to its UUID. None of the importers stamps UUIDs: running an
 importer alone leaves its records without them, because a later importer may still attach the alias (such as a
 TCGplayer product id) that bridges a record to an existing UUID. `tools/uuids.py` runs once, after the whole import
-chain, and stamps every set, card, printing, oracle and sealed product:
+chain, and stamps every set, card, printing, oracle, illustration and sealed product:
 
 - A key seen for the first time gets `uuid5(NAMESPACE, "<kind>:<id>")`, where `NAMESPACE` is
   `uuid5(NAMESPACE_URL, "https://github.com/ArthurG-data/rbjson")` and the kind is `cards`, `printings`, `products`
-  or `sets` (`oracle` for an oracle). A rebuild from nothing gives every record the UUID it had.
+  or `sets` (`oracle` for an oracle, `illustration` for an artwork cluster). A rebuild from nothing gives every record the UUID it had.
 - A known key keeps its UUID, however often the importers run and whatever id the record has now. Two promo
   printings whose names TCGplayer swaps keep their own UUIDs.
 - A record with a new key that replaces one that left takes its UUID. The records' other ids, their TCGplayer
@@ -197,12 +198,19 @@ refuses an `oracleId` that changed. `validate.py` refuses two cards of one `orac
 state different types, domains, costs or might. Tags are not compared: a reprint can print other tags than its
 first printing (Vayne, Hunter gains SENTINEL in Spiritforged).
 
-A printing carries its card's `oracleId` as well as its own `uuid`, so a reader that wants a printing's oracle does
-not have to go through the card. A card carries its number as `id`, like every other record.
+Every printing also carries an `illustrationId` (Scryfall's `illustration_id` equivalent): printings that depict the
+same illustration — across languages (`en`, `ko`, `zh-cn`), reprints, stamped promos, and unsigned/signed (`*`)
+showcase pairs — share one UUIDv5. `tools/illustrations.py` computes clusters deterministically from
+`mappings/illustrations.json` (built with perceptual hashing via `--scan`, with zero Pillow/network dependency in
+offline builds and CI), and `tools/uuids.py` stamps each cluster's UUID using its member printings' UUIDs as bridges.
+
+A printing carries its card's `oracleId` as well as its own `uuid` and `illustrationId`, so a reader that wants a
+printing's oracle or artwork group does not have to join through another file. A card carries its number as `id`,
+like every other record.
 
 #### Resolving a UUID or an old id
 
-`Uuids.json` lists the UUIDs of each kind (`printings`, `oracles`, `sets`, `products`, and rbjson's own `cards`):
+`Uuids.json` lists the UUIDs of each kind (`printings`, `oracles`, `sets`, `products`, `illustrations`, and rbjson's own `cards`):
 
 ```json
 {"meta": {"version": "0.7.0", "date": "2026-12-03", "uuidsVersion": 1},
@@ -377,10 +385,14 @@ name and subtitle, and a minted printing has no gallery id.
 
 A minted printing has no gallery image, so it takes its TCGplayer product's image from TCGplayer's CDN
 (`https://tcgplayer-cdn.tcgplayer.com/product/<id>_in_1000x1000.jpg`), with `imageSource: "tcgplayer"` to credit
-it. The image belongs to TCGplayer; a reader showing it should credit TCGplayer. Many products have no image: the
-CDN answers 403 at every size whatever TCGCSV's `imageCount` says. So `data/tcgplayer_images.json` records the
-products whose image the CDN was seen to serve, `--refresh` (or `--probe-images`) asks about the rest, and a run
-from the cache reads only the record. [The counts](#rbjson) say how many minted printings have an image.
+it. The image belongs to TCGplayer; a reader showing it should credit TCGplayer. Every printing also carries a
+Scryfall-style `imageStatus` (`"official"`, `"highres_scan"`, `"placeholder"`, or `"missing"`) and provider-keyed
+`imageUris` (`{"riot"?: ..., "tcgplayer"?: ...}`): gallery printings carry `imageStatus: "official"` with their Riot
+image plus `imageUris.tcgplayer` whenever TCGplayer serves a verified scan, while minted printings carry
+`"highres_scan"` when TCGplayer serves one and `"missing"` when TCGplayer's CDN answers 403 (many products have no
+image whatever TCGCSV's `imageCount` says). `data/tcgplayer_images.json` records every product whose image the CDN
+was seen to serve; `--refresh` (or `--probe-images`) asks about the rest, and a run from the cache reads only the
+record. [The counts](#rbjson) say how many minted printings have an image.
 
 A stamped printing TCGplayer has never priced takes the finish every priced printing of that stamp has. TCGplayer has
 priced none of the 37 Metal Best Of products, so `STAMP_FINISHES` states them as foil, as Face to Face Games lists them.
@@ -392,23 +404,30 @@ that are not sets (the bundles, Legacy, Secret Garden).
 
 ### Cardmarket products
 
-`tools/import_cardmarket.py` reads Cardmarket's public product list for Riftbound (game 22),
-`products_singles_22.json` under `downloads.s3.cardmarket.com/productCatalog/productList`, cached in
-`.cache/cardmarket`. A product has an id, a name and an expansion, and no collector number, so it joins a card by
-name alone. Each set lists its Cardmarket expansions in `cardmarketExpansionIds`; that field is kept by hand
-(paired by name overlap and Riftcodex's set records), where the importer writes `tcgplayerGroupIds`.
+`tools/import_cardmarket.py` reads Cardmarket's public product lists for Riftbound (game 22),
+`products_singles_22.json` and `products_nonsingles_22.json` under
+`downloads.s3.cardmarket.com/productCatalog/productList`, cached in `.cache/cardmarket`. Each set lists its
+Cardmarket expansions in `cardmarketExpansionIds`; promotional and sealed expansions are configured in
+`mappings/cardmarket_overrides.json` alongside verified per-product overrides (`productToPrinting`,
+`sealedProductToId`, and `ignoreProducts`).
 
-A card's candidate names are `<name>, <subtitle>` and `<name>`, and for a Legend `<champion>, <name>` for each tag
-that is a champion's name. Names compare casefolded, without accents or punctuation other than commas and
-apostrophes. A product gets its card when exactly one card of the set has that name among its candidates and the
-set's expansions list that name once; the id goes on the card's English printing without a suffix, under
-`identifiers.cardmarketProductIds`. Korean printings get none.
+- **Singles (`products_singles_22.json`)**: a product has an id, `idMetacard`, name, and expansion (no collector
+  number). Candidate names cover `<name>, <subtitle>`, `<name>`, and for Legends `<champion>, <name>`. When a set
+  lists multiple versions of the same card (`(V.1)`, `(V.2)`, `(V.3)`), Cardmarket consistently orders versions in
+  ascending showcase tier (base -> alt-art `a` -> overnumbered -> signed `*`, verified against `price_guide_22.json`).
+  Runes, Nexus Night `b`/`c` promos, promo expansions (`6322`, `6483`, `6567`, `6588`, `6921`, `6947`), and
+  all 86 `OPP` Metal Legends (`metal-prize-wall` vs `metal-best-of`) are disambiguated deterministically via
+  `mappings/cardmarket_overrides.json`. Every matched English printing receives `identifiers.cardmarketProductIds`
+  and `identifiers.cardmarketMetacardId`. Non-English printings receive none.
+- **Sealed (`products_nonsingles_22.json`)**: English sealed products in `data/sealed/<set>.json` are matched to
+  Cardmarket non-singles by expansion, SKU type, and deck/character tokens (plus `sealedProductToId` overrides),
+  recording `identifiers.cardmarketProductIds`.
+- **CardTrader boundary**: CardTrader's catalog API (`https://api.cardtrader.com/api/v2/games`) requires an
+  authenticated API token (HTTP `401 Unauthorized` unauthenticated), so `rbjson` does not scrape CardTrader
+  blueprint IDs in public CI; downstream consumers with API credentials retain authenticated CardTrader matching.
 
-Cardmarket lists an alternate art or an overnumbered print under its base card's name (Origins has two `Ahri,
-Inquisitive`), and nothing on the product says which is which. Rather than order or guess them, every product of
-such a name stays unmatched, as does a name two cards share (the runes). `review/cardmarket-22.json` lists these
-by name with their products and cards (`ambiguous_name`), the products no card carries (`no_print`), and the
-promotional expansions the data does not cover, with their product counts.
+`review/cardmarket-22.json` lists any remaining ambiguous groups, unmapped singles/sealed SKUs, and unclaimed
+expansions.
 
 ### Sealed products
 
@@ -457,47 +476,46 @@ the gallery import stays as the cross-check.
 - **Finishes** come from TCGplayer's price sub-types, so a printing TCGplayer has never priced has none, and a
   finish the rule of rarity would predict but TCGplayer has never priced is not claimed.
 - **Minted printings.** A printing the gallery omits comes from TCGplayer's product list, so it has no artist and
-  no gallery id, its rarity is TCGplayer's or the reprinted card's, and its image is TCGplayer's, so one TCGplayer has no image for
-  has none.
+  no gallery id, its rarity is TCGplayer's or the reprinted card's, and its image is TCGplayer's (`imageStatus:
+  "highres_scan"` when served, `"missing"` when TCGplayer's CDN answers 403).
 - **Untyped cards.** 13 Radiance and 2 Unleashed entries carry no type or domain in the gallery at the time of
   writing. Their `type` and `domains` are absent until Riot fills them in.
-- **Korean for Origins and Proving Grounds only.** Korean printings have no TCGplayer data, because TCGplayer
-  sells the English cards, and no finishes. Other sets have no Korean printings until the Korean gallery shows
-  Korean images for them. The Korean overnumbered Ahri that Riot's launch article announces is not in the
-  gallery and is not in the data. No other language is imported (see [Where the data comes from](#where-the-data-comes-from)).
-- **Cardmarket ids.** Alternate arts and overnumbered prints have no Cardmarket id, because Cardmarket lists them
-  under the base card's name and the base card's own product is left unmatched with them. Cardmarket's promotional
-  expansions are not covered. Cardmarket's sealed products are not imported.
+- **Non-English TCGplayer/Cardmarket coverage.** Korean and Simplified Chinese printings have no TCGplayer or
+  Cardmarket ids because those catalogs list English products. The Korean overnumbered Ahri that Riot's launch
+  article announces is not in the gallery and is not in the data.
+- **CardTrader.** CardTrader's API requires authentication (`401` unauthenticated), so CardTrader blueprint ids are
+  outside `rbjson`'s public catalog scope.
 - **Sealed contents.** Deck lists and counts are not stated: a case or display names what it holds without how many, and a deck has no card list.
-- **No reprint links.** A champion reprinted with the same subtitle in a later set is a separate card.
 
 ## Layout
 
 - `sets/sets.json` lists every set, with its UUID, type, set size, parent and releases (with their key art). Hand-kept, and `tools/uuids.py` writes the UUIDs.
 - `legality/{formats,events}.json` holds formal definitions for all 5 official Riftbound formats (`standard`, `two_v_two`, `korea_standard`, `limited`, `ffa`), the 2028 Standard rotation schedule, and the append-only chronological ban/unban event ledger keyed by `oracleId`.
+- `mappings/` holds curated deterministic lookup tables: `translations.json` (localized closed vocabularies), `illustrations.json` (verified same-art links for `illustrationId` clustering), and `cardmarket_overrides.json` (promo/sealed/disambiguation overrides for Cardmarket game 22).
 - `data/cards/<set>.json` holds the cards of one set, each with every printing of it. Written by the importer.
 - `review/gallery.json` lists the variants whose gallery entry disagrees with their base. Written by the importer.
 - `review/gallery-tags.json` lists the cards of one name and subtitle whose tags differ. Written by the same importer.
 - `corrections/gallery.json` corrects the facts the gallery states wrongly, each checked against the printed card. Hand-kept.
 - `review/tcgplayer-89.json` lists the TCGplayer singles no printing matched and the groups that were not matched.
-- `review/cardmarket-22.json` lists the Cardmarket products left unmatched and the expansions no set claims. Written by `tools/import_cardmarket.py`.
-- `data/sealed/<set>.json` holds the sealed products of a set. Written by `tools/import_sealed.py`.
+- `review/cardmarket-22.json` lists the Cardmarket singles/sealed products left unmatched and the expansions no set claims. Written by `tools/import_cardmarket.py`.
+- `data/sealed/<set>.json` holds the sealed products of a set. Written by `tools/import_sealed.py` (and enriched with Cardmarket product ids by `tools/import_cardmarket.py`).
 - `data/rules/{rules,errata,rulings}.json` holds Riot's official Core/Tournament Rules metadata, symbol legend, canonical keywords, card errata, and Rules FAQ & Clarifications rulings. Written by `tools/import_rules.py`.
 - `data/translations.json` holds localized closed vocabularies, set names, and per-`oracleId` card text across all printed languages (`en`, `ko`, `zh-cn`). Written by `tools/build_translations.py` from `mappings/translations.json`, `sets/sets.json` and `data/cards/*.json`.
 - `review/sealed.json` lists the sealed products of groups that are not a set. Written by the same importer.
 - `data/tcgplayer_finishes.json` records every finish TCGplayer has priced each product in, across runs.
 - `data/tcgplayer_images.json` records the TCGplayer products whose image TCGplayer's CDN serves.
-- `data/uuids.json` maps the identity key of every set, card, printing, sealed product and oracle ever seen to its UUID,
+- `data/uuids.json` maps the identity key of every set, card, printing, sealed product, oracle and illustration ever seen to its UUID,
   and records what replaced each UUID that left (see [UUIDs](#uuids)). Written only by `tools/uuids.py`, after the
   import chain; never edited by hand.
 - `schema/{sets,cards,sealed,rules,errata,rulings,translations,legality}.schema.json` define the file shapes.
 - `schema/release/` holds unchanged copies of `dataset_release.schema.json` and `dataset_uuids.schema.json`, the two
   schemas the four datasets share. They come from AutoMana's `docs/architecture/`. `tools/release_schema.py` builds
   the schema of each release file on them.
-- `tools/` holds the importers (gallery, TCGCSV, sealed, Cardmarket, rules), `keywords.py` (text cleaning & keyword
-  extraction), `build_translations.py`, `legality.py` (format legality replay, `AllOracles.json` & `Legality.json`
-  builder, and live Riot Rules Hub banlist drift check), the validator, the build script (with `release_schema.py` and
-  `uuids_file.py`, which write the release schemas and `Uuids.json`), and the gallery, TCGCSV and Cardmarket fetchers.
+- `tools/` holds the importers (gallery, TCGCSV, sealed, Cardmarket, rules), `illustrations.py` (offline `illustrationId`
+  clustering + optional Pillow `--scan`), `keywords.py` (text cleaning & keyword extraction), `build_translations.py`,
+  `legality.py` (format legality replay, `AllOracles.json` & `Legality.json` builder, and live Riot Rules Hub banlist
+  drift check), the validator, the build script (with `release_schema.py` and `uuids_file.py`, which write the release
+  schemas and `Uuids.json`), and the gallery, TCGCSV and Cardmarket fetchers.
 - `tests/` checks the tools against a small gallery fixture and the committed data against the schemas.
 
 ## Building
@@ -507,10 +525,11 @@ uv sync --group dev
 uv run python tools/refresh.py [--refresh]     # every importer below in order, uuids.py, import_rules.py, build_translations.py, readme.py, then validate.py
 uv run python tools/readme.py [--check]        # write the README's counts and set table from the data
 uv run python tools/import_gallery.py          # rebuild data/cards from the gallery (en-us, ko-kr, zh-cn), cached in .cache/ (--refresh to fetch again)
-uv run python tools/import_tcgcsv.py           # TCGplayer product ids and finishes, cached in .cache/tcgcsv
+uv run python tools/import_tcgcsv.py           # TCGplayer product ids, finishes and imageUris, cached in .cache/tcgcsv
 uv run python tools/import_sealed.py           # sealed products, after import_tcgcsv
-uv run python tools/import_cardmarket.py       # Cardmarket product ids, cached in .cache/cardmarket
-uv run python tools/uuids.py                   # stamp every set, card, printing, oracle and sealed product UUID once, after the import chain
+uv run python tools/import_cardmarket.py       # Cardmarket singles, metacards and sealed product ids, cached in .cache/cardmarket
+uv run python tools/illustrations.py           # summarize illustrationId clusters (add --scan --write with Pillow to refresh mappings/illustrations.json)
+uv run python tools/uuids.py                   # stamp every set, card, printing, oracle, illustration and sealed product UUID once, after the import chain
 uv run python tools/import_rules.py            # official rules, errata, and FAQ rulings into data/rules/, cached in .cache/rules
 uv run python tools/build_translations.py      # localized vocabularies, set names, and per-oracleId text into data/translations.json
 uv run python tools/legality.py [--online]     # validate legality/{formats,events}.json and optionally verify live EN/KO Rules Hub ban lists
@@ -521,8 +540,8 @@ uv run pytest -q
 
 `validate.py` checks the schemas and the cross-references: every printing is filed under its own number, no
 id or gallery entry appears twice, every printing's language has a release, a `~ko` printing has an English twin, `names` and `subtitles` only name languages the card has printings in, a TCGplayer product sits on one
-printing or sealed product, a Cardmarket product sits on one English printing, a Cardmarket expansion on one set, and a sealed product's contents name products, sets and printings that exist. `--online` fetches the gallery again (and the Korean one, for the Korean printings) and reports any printing whose entry is gone and any entry the
-data lacks, and asks TCGCSV whether every TCGplayer product id, on a printing or a sealed product, still exists, and Cardmarket whether every Cardmarket product id is still in its singles list. `--images` also asks Riot whether
+printing or sealed product, a Cardmarket product sits on one English printing or sealed product, a Cardmarket expansion on one set, and a sealed product's contents name products, sets and printings that exist. `--online` fetches the gallery again (and the Korean one, for the Korean printings) and reports any printing whose entry is gone and any entry the
+data lacks, and asks TCGCSV whether every TCGplayer product id, on a printing or a sealed product, still exists, and Cardmarket whether every Cardmarket product id is still in its singles or non-singles list. `--images` also asks Riot whether
 every card image is still served, about 1,800 requests, so CI runs it only for a release tag.
 
 Every record must carry the UUID `data/uuids.json` gives its id. `--since <ref>` also checks that no id has changed

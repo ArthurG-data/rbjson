@@ -37,7 +37,7 @@ def test_the_document_validates_and_every_live_record_is_in_it_with_its_id():
     doc, flat = _doc(sets, files, sealed, registry)
     assert uuids_file.errors(doc, flat) == []
     assert doc["meta"] == {**META, "uuidsVersion": 1}
-    assert set(doc["data"]) == {"printings", "oracles", "sets", "products", "cards"}
+    assert set(doc["data"]) == {"printings", "oracles", "sets", "products", "cards", "illustrations"}
     assert doc["data"]["sets"][sets[0]["uuid"]] == {"id": "OGN"}
     p = doc["data"]["printings"][_uuid_of(files, "OGN-001a")]
     assert p == {"id": "OGN-001a", "oracleId": files["OGN"]["cards"][0]["oracleId"]}

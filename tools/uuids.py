@@ -47,15 +47,16 @@ import subprocess
 import uuid
 from pathlib import Path
 
+import illustrations
 import rbjson
 
 NAMESPACE = rbjson.NAMESPACE
 REGISTRY = rbjson.ROOT / "data" / "uuids.json"
-KINDS = ("cards", "printings", "products", "oracles", "sets")
+KINDS = ("cards", "printings", "products", "oracles", "sets", "illustrations")
 PARTS = ("keys", "bridges", "successors")
 # The prefix of a first UUID's name, where it is not the kind: an oracleId was uuid5("oracle:...") before the registry
 # held oracles, and stays so.
-PREFIX = {"oracles": "oracle"}
+PREFIX = {"oracles": "oracle", "illustrations": "illustration"}
 
 
 class Conflict(Exception):
@@ -109,7 +110,7 @@ def identity(kind: str, record: dict) -> str:
         return f"id:{record['number']}"
     if kind == "oracles":
         return f"name:{record['id']}"
-    if kind == "sets":
+    if kind in ("sets", "illustrations"):
         return f"id:{record['id']}"
     products = _products(record)
     if products and (kind == "products" or record.get("source") == "tcgplayer"):
@@ -119,11 +120,13 @@ def identity(kind: str, record: dict) -> str:
 
 def _aliases(kind: str, record: dict) -> list[str]:
     """Every key the record answers to: its identity, its id, its TCGplayer products, a card's printings, an oracle's
-    cards, a set's TCGplayer groups."""
+    cards, an illustration's printings, a set's TCGplayer groups."""
     if kind == "oracles":
         return [identity(kind, record), *sorted(f"card:{c['uuid']}" for c in record["cards"])]
     if kind == "cards":
         return [f"id:{record['number']}", *sorted(f"printing:{p['uuid']}" for p in record["printings"])]
+    if kind == "illustrations":
+        return [f"id:{record['id']}", *sorted(f"printing:{p['uuid']}" for p in record["printings"] if "uuid" in p)]
     if kind == "sets":
         return [f"id:{record['id']}", *(f"tcgplayerGroup:{g}" for g in sorted(record.get("tcgplayerGroupIds", [])))]
     return list(dict.fromkeys([identity(kind, record), f"id:{record['id']}",
@@ -214,11 +217,21 @@ def _oracles(files: dict[str, dict]) -> dict[str, dict]:
     return out
 
 
-def assign_cards(files: dict[str, dict], registry: dict) -> None:
-    """Stamp a UUID on every card and printing of ``files`` and an oracleId on every card, and record them in
-    ``registry``. Printings go first, then cards, then oracles: each one's alias keys are the UUIDs of the one
-    before."""
+def _illustrations(files: dict[str, dict], mapping: dict | None = None) -> dict[str, dict]:
+    """{canon printing id: {"id": canon, "printings": [...]}}: printings sharing one illustration."""
+    return illustrations.clusters(files, mapping)
+
+
+def assign_cards(files: dict[str, dict], registry: dict, *, illustration_mapping: dict | None = None) -> None:
+    """Stamp a UUID on every card and printing of ``files``, an illustrationId on every printing, and an oracleId on
+    every card, and record them in ``registry``. Printings go first, then illustrations and cards, then oracles: each
+    one's alias keys are the UUIDs of the one before."""
     _run(registry, "printings", {p["id"]: p for b in files.values() for c in b["cards"] for p in c["printings"]}, "id")
+    illust = _illustrations(files, illustration_mapping)
+    out_illust = _assign(registry, "illustrations", illust)
+    for key, cluster in illust.items():
+        for printing in cluster["printings"]:
+            _stamp(printing, "uuid", out_illust[key], "illustrationId")
     _run(registry, "cards", {c["number"]: c for b in files.values() for c in b["cards"]}, "number")
     oracles = _oracles(files)
     out = _assign(registry, "oracles", oracles)
@@ -237,28 +250,35 @@ def assign_products(sealed: dict[str, dict], registry: dict) -> None:
     _run(registry, "products", {p["id"]: p for b in sealed.values() for p in b["products"]}, "id")
 
 
-def _live(files: dict[str, dict], sealed: dict[str, dict], sets: list[dict] | None = None) -> dict[str, dict[str, dict]]:
+def _live(files: dict[str, dict], sealed: dict[str, dict], sets: list[dict] | None = None,
+          *, illustration_mapping: dict | None = None) -> dict[str, dict[str, dict]]:
     return {"sets": {s["id"]: s for s in sets or []},
             "cards": {c["number"]: c for b in files.values() for c in b["cards"]},
             "printings": {p["id"]: p for b in files.values() for c in b["cards"] for p in c["printings"]},
             "products": {p["id"]: p for b in sealed.values() for p in b["products"]},
-            "oracles": _oracles(files)}
+            "oracles": _oracles(files),
+            "illustrations": _illustrations(files, illustration_mapping)}
 
 
 def _held(kind: str, record: dict) -> set[str]:
-    """The UUIDs a live record holds: its own, or for an oracle the oracleId its cards carry."""
+    """The UUIDs a live record holds: its own, for an oracle the oracleId its cards carry, or for an illustration the
+    illustrationId its printings carry."""
     if kind == "oracles":
         return {c["oracleId"] for c in record["cards"] if "oracleId" in c}
+    if kind == "illustrations":
+        return {p["illustrationId"] for p in record["printings"] if "illustrationId" in p}
     return {record["uuid"]} if "uuid" in record else set()
 
 
-def errors(files: dict[str, dict], sealed: dict[str, dict], registry: dict, sets: list[dict] | None = None) -> list[str]:
+def errors(files: dict[str, dict], sealed: dict[str, dict], registry: dict, sets: list[dict] | None = None,
+           *, illustration_mapping: dict | None = None) -> list[str]:
     """The records whose UUID is missing or is not the one data/uuids.json gives their identity, and any UUID two
     records share. Sets are checked when ``sets`` is given."""
     found: list[str] = []
     every: collections.Counter = collections.Counter()
     oracles: collections.Counter = collections.Counter()
-    for kind, records in _live(files, sealed, sets).items():
+    illusts: collections.Counter = collections.Counter()
+    for kind, records in _live(files, sealed, sets, illustration_mapping=illustration_mapping).items():
         keys = registry[kind]["keys"]
         for rid, record in sorted(records.items()):
             key = identity(kind, record)
@@ -271,6 +291,15 @@ def errors(files: dict[str, dict], sealed: dict[str, dict], registry: dict, sets
                                      f"data/uuids.json gives {key}, {keys.get(key)}: run tools/uuids.py")
                 oracles.update(_held(kind, record))
                 continue
+            if kind == "illustrations":
+                for printing in record["printings"]:
+                    if "illustrationId" not in printing:
+                        found.append(f"printing {printing['id']} has no illustrationId: run the import chain, then tools/uuids.py")
+                    elif printing["illustrationId"] != keys.get(key):
+                        found.append(f"printing {printing['id']}: illustrationId {printing.get('illustrationId')} is not the one "
+                                     f"data/uuids.json gives {key}, {keys.get(key)}: run tools/uuids.py")
+                illusts.update(_held(kind, record))
+                continue
             if "uuid" not in record:
                 found.append(f"{kind[:-1]} {rid} has no uuid: run the import chain, then tools/uuids.py")
                 continue
@@ -280,6 +309,7 @@ def errors(files: dict[str, dict], sealed: dict[str, dict], registry: dict, sets
             every[record["uuid"]] += 1
     found += [f"uuid {u} is on {n} records" for u, n in sorted(every.items()) if n > 1]
     found += [f"oracleId {u} is on the cards of {n} names" for u, n in sorted(oracles.items()) if n > 1]
+    found += [f"illustrationId {u} is on the printings of {n} clusters" for u, n in sorted(illusts.items()) if n > 1]
     return found
 
 
