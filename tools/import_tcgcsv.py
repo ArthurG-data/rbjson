@@ -243,27 +243,62 @@ def finish_record_text(finishes: dict[int, set[str]]) -> str:
     return "{\n" + ",\n".join(lines) + "\n}\n"
 
 
-def _with_image(printing: dict, url: str) -> None:
-    """Give the printing TCGplayer's image, after its rarity as a gallery printing has its own, in place."""
-    rest = {k: v for k, v in printing.items() if k not in ("image", "imageSource")}
+def _with_image(printing: dict, url: str | None, *, status: str, uris: dict[str, str] | None) -> None:
+    """Place image metadata right after rarity (preserving legacy image/imageSource order), in place."""
+    rest = {k: v for k, v in printing.items() if k not in ("image", "imageSource", "imageStatus", "imageUris")}
+    is_minted = rest.get("source") == SOURCE
     printing.clear()
+    placed = False
     for k, v in rest.items():
         printing[k] = v
         if k == "rarity":
-            printing["image"], printing["imageSource"] = url, IMAGE_SOURCE
+            if url is not None:
+                printing["image"] = url
+                if is_minted:
+                    printing["imageSource"] = IMAGE_SOURCE
+            printing["imageStatus"] = status
+            if uris:
+                printing["imageUris"] = uris
+            placed = True
+    if not placed:
+        if url is not None:
+            printing["image"] = url
+            if is_minted:
+                printing["imageSource"] = IMAGE_SOURCE
+        printing["imageStatus"] = status
+        if uris:
+            printing["imageUris"] = uris
 
 
 def add_images(printings, has_image) -> int:
-    """Give each printing the gallery has no image for (one rbjson minted) the image of its first TCGplayer product
-    that has one, credited to TCGplayer in ``imageSource``. Returns how many gained one."""
+    """Attach TCGplayer image URLs, ``imageStatus`` and ``imageUris`` across all English printings.
+
+    Minted printings (no gallery image) take their first served TCGplayer product image with
+    ``imageSource: "tcgplayer"``, ``imageStatus: "highres_scan"`` and ``imageUris: {"tcgplayer": ...}``, or
+    ``imageStatus: "missing"`` when no TCGplayer image is served. Gallery printings keep their Riot ``image``
+    and ``imageStatus: "official"``, adding ``imageUris.tcgplayer`` whenever TCGplayer also serves a scan.
+    Returns how many minted printings gained an image.
+    """
     added = 0
     for p in printings:
-        if p.get("source") != SOURCE or "image" in p:
-            continue
-        pid = next((pid for pid in sorted(p["identifiers"].get("tcgplayerProductIds", [])) if has_image(pid)), None)
-        if pid is not None:
-            _with_image(p, IMAGE_URL.format(pid))
-            added += 1
+        pids = sorted(p.get("identifiers", {}).get("tcgplayerProductIds", []))
+        tcg_pid = next((pid for pid in pids if has_image(pid)), None)
+        tcg_url = IMAGE_URL.format(tcg_pid) if tcg_pid is not None else None
+        if p.get("source") == SOURCE:
+            if "image" in p and p.get("imageSource") != IMAGE_SOURCE:
+                continue
+            if tcg_url is not None:
+                _with_image(p, tcg_url, status="highres_scan", uris={"tcgplayer": tcg_url})
+                added += 1
+            else:
+                _with_image(p, None, status="missing", uris=None)
+        elif "image" in p:
+            uris = {"riot": p["image"]}
+            if tcg_url is not None:
+                uris["tcgplayer"] = tcg_url
+            _with_image(p, p["image"], status="official", uris=uris)
+        else:
+            _with_image(p, None, status="missing", uris=None)
     return added
 
 

@@ -91,8 +91,8 @@ def schemas() -> dict[str, dict]:
                           printings={"type": "array", "minItems": 1, "items": defs["printing"]["properties"]["id"]},
                           isTournamentLegal=is_tl, legalities=legalities_ref)
     printing = _record("printingRecord", defs["printing"],
-                       ["number", "set", "language", "uuid", "oracleId", "finishesKnown",
-                        "isTournamentLegal", "legalities"],
+                       ["number", "set", "language", "uuid", "illustrationId", "oracleId",
+                        "imageStatus", "finishesKnown", "isTournamentLegal", "legalities"],
                        number=number, set=set_code, oracleId=oracle,
                        finishesKnown={"type": "boolean", "description": "Whether the printing's finishes are known: "
                                       "false means unknown (never priced by TCGplayer, or a non-English printing), never "

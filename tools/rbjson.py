@@ -206,12 +206,13 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
     releases = {s["id"]: {r["language"] for r in s["releases"]} for s in sets}
     printing_ids: dict[str, str] = {}
     product_owner: dict[int, str] = {}
+    cardmarket_owner: dict[int, str] = {}
     errors += _set_errors(sets, set_ids)
     errors += _card_errors(files, set_ids)
     errors += _printing_errors(files, releases, printing_ids)
-    errors += _owner_errors(files, sets, product_owner)
+    errors += _owner_errors(files, sets, product_owner, cardmarket_owner)
     errors += _oracle_errors(files)
-    errors += _sealed_errors(sealed, set_ids, set(printing_ids), product_owner)
+    errors += _sealed_errors(sealed, set_ids, set(printing_ids), product_owner, cardmarket_owner)
     return errors
 
 
@@ -303,14 +304,28 @@ def _printing_errors(files: dict[str, dict], releases: dict[str, set[str]], prin
                 errors.append(f"printing {pid}: its English printing {pid.partition('~')[0]} does not exist")
             if stem in releases and lang not in releases[stem]:
                 errors.append(f"printing {pid}: set {stem} has no {lang} release")
-            if lang != "en" and p["identifiers"].get("cardmarketProductIds"):
+            if lang != "en" and (p["identifiers"].get("cardmarketProductIds") or "cardmarketMetacardId" in p["identifiers"]):
                 errors.append(f"printing {pid}: Cardmarket products are matched to English printings, so a {lang} printing has none")
+            if "cardmarketMetacardId" in p["identifiers"] and not p["identifiers"].get("cardmarketProductIds"):
+                errors.append(f"printing {pid}: cardmarketMetacardId requires cardmarketProductIds")
             if lang != "en" and ("tcgplayer" in p or "finishes" in p or p["identifiers"].get("tcgplayerProductIds")):
                 errors.append(f"printing {pid}: TCGplayer sells English cards, so a {lang} printing has no TCGplayer data")
             if p.get("finishesInferred") and "finishes" not in p:
                 errors.append(f"printing {pid}: finishesInferred says how finishes were found, and it has none")
             if "imageSource" in p and ("image" not in p or p["source"] == "riot-gallery"):
                 errors.append(f"printing {pid}: imageSource credits an image the printing does not borrow: a gallery printing shows Riot's")
+            if "image" not in p:
+                if p.get("imageStatus", "missing") != "missing":
+                    errors.append(f"printing {pid}: imageStatus must be 'missing' when image is absent")
+                if "imageUris" in p:
+                    errors.append(f"printing {pid}: imageUris cannot be present when image is absent")
+            else:
+                if p.get("imageStatus") == "missing":
+                    errors.append(f"printing {pid}: imageStatus cannot be 'missing' when image is present")
+                if "imageUris" in p:
+                    primary_key = "tcgplayer" if p.get("imageSource") == "tcgplayer" else "riot"
+                    if p["imageUris"].get(primary_key) != p["image"]:
+                        errors.append(f"printing {pid}: imageUris.{primary_key} must match image")
             if ("tcgplayer" in p) != bool(p["identifiers"].get("tcgplayerProductIds")):
                 errors.append(f"printing {pid}: tcgplayer and identifiers.tcgplayerProductIds come together")
             if p["source"] != "riot-gallery":
@@ -326,11 +341,13 @@ def _printing_errors(files: dict[str, dict], releases: dict[str, set[str]], prin
     return errors
 
 
-def _owner_errors(files: dict[str, dict], sets: list[dict], product_owner: dict[int, str]) -> list[str]:
+def _owner_errors(files: dict[str, dict], sets: list[dict], product_owner: dict[int, str],
+                  cardmarket_owner: dict[int, str] | None = None) -> list[str]:
     """A TCGplayer or Cardmarket product on one printing only, and a Cardmarket expansion or TCGplayer group on one set. Fills
-    ``product_owner`` with {TCGplayer product id: printing id}, for the sealed check."""
+    ``product_owner`` and ``cardmarket_owner`` for the sealed check."""
     errors: list[str] = []
-    cardmarket_owner: dict[int, str] = {}
+    if cardmarket_owner is None:
+        cardmarket_owner = {}
     for _, card in _cards(files):
         for p in card["printings"]:
             for owners, key, shop in ((product_owner, "tcgplayerProductIds", "TCGplayer"),
@@ -349,8 +366,11 @@ def _owner_errors(files: dict[str, dict], sets: list[dict], product_owner: dict[
     return errors
 
 
-def _sealed_errors(sealed: dict[str, dict], set_ids, printing_ids: set[str], product_owner: dict[int, str]) -> list[str]:
+def _sealed_errors(sealed: dict[str, dict], set_ids, printing_ids: set[str], product_owner: dict[int, str],
+                   cardmarket_owner: dict[int, str] | None = None) -> list[str]:
     errors = []
+    if cardmarket_owner is None:
+        cardmarket_owner = {}
     products = collections.Counter(p["id"] for body in sealed.values() for p in body["products"])
     errors += [f"sealed product id {i} is used {n} times" for i, n in products.items() if n > 1]
     for stem, body in sealed.items():
@@ -360,10 +380,12 @@ def _sealed_errors(sealed: dict[str, dict], set_ids, printing_ids: set[str], pro
                 errors.append(f"{where}: filed under {stem} but its set is {p['set']}")
             if p["set"] not in set_ids:
                 errors.append(f"{where}: set {p['set']} is not in sets.json")
-            for product_id in p.get("identifiers", {}).get("tcgplayerProductIds", []):
-                if product_id in product_owner:
-                    errors.append(f"TCGplayer product {product_id} is on {product_owner[product_id]} and {p['id']}")
-                product_owner[product_id] = p["id"]
+            for owners, key, shop in ((product_owner, "tcgplayerProductIds", "TCGplayer"),
+                                      (cardmarket_owner, "cardmarketProductIds", "Cardmarket")):
+                for product_id in p.get("identifiers", {}).get(key, []):
+                    if product_id in owners:
+                        errors.append(f"{shop} product {product_id} is on {owners[product_id]} and {p['id']}")
+                    owners[product_id] = p["id"]
             contents = p["contents"]
             for item in contents.get("sealed", []):
                 if item["product"] not in products or item["product"] == p["id"]:
@@ -380,6 +402,28 @@ def _sealed_errors(sealed: dict[str, dict], set_ids, printing_ids: set[str], pro
                                                        for i in contents.get(k, [])):
                 errors.append(f"{where}: complete contents need a count on every item")
     return errors
+
+
+def image_status(printing: dict) -> str:
+    """Scryfall-style image status for a printing: official, highres_scan, placeholder, or missing."""
+    if "imageStatus" in printing:
+        return printing["imageStatus"]
+    if "image" not in printing:
+        return "missing"
+    if printing.get("imageSource") == "tcgplayer":
+        return "highres_scan"
+    return "official"
+
+
+def image_uris(printing: dict) -> dict[str, str] | None:
+    """Provider-keyed image URIs for a printing, or None when no image exists."""
+    if "imageUris" in printing:
+        return dict(printing["imageUris"])
+    if "image" not in printing:
+        return None
+    if printing.get("imageSource") == "tcgplayer":
+        return {"tcgplayer": printing["image"]}
+    return {"riot": printing["image"]}
 
 
 def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None, *,
@@ -415,7 +459,11 @@ def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | 
                 rec = {"number": card["number"], "set": facts["set"], "language": language(p),
                        "oracleId": facts["oracleId"],
                        **{k: v for k, v in p.items() if k != "language"},
+                       "imageStatus": image_status(p),
                        "finishesKnown": "finishes" in p}
+                uris = image_uris(p)
+                if uris is not None:
+                    rec["imageUris"] = uris
                 if p["id"] in printing_leg:
                     rec["isTournamentLegal"], rec["legalities"] = printing_leg[p["id"]]
                 printings[p["id"]] = rec

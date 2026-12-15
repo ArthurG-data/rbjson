@@ -128,7 +128,8 @@ def _with_korean_ahri():
     twin = ahri["printings"][1]
     ko = {"id": "OGN-119a~ko", "language": "ko", "collectorNumber": twin["collectorNumber"], "suffix": "a",
           "rarity": twin["rarity"], "image": "https://r/ko.png", "source": "riot-gallery",
-          "identifiers": {k: v for k, v in twin["identifiers"].items() if k != "tcgplayerProductIds"}}
+          "identifiers": {k: v for k, v in twin["identifiers"].items()
+                          if k not in ("tcgplayerProductIds", "cardmarketProductIds", "cardmarketMetacardId")}}
     ahri["printings"].append(ko)
     return sets, files, ahri, ko
 

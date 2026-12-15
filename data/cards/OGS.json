@@ -41,9 +41,15 @@
         {
           "id": "OGS-001",
           "uuid": "08241ae1-45a5-5814-acc0-55839a04bf15",
+          "illustrationId": "fcf419d0-7e7b-5249-9fa7-b8168f24219c",
           "collectorNumber": 1,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/532d75dc36a16eb5954253a77366fcceac7aec62-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/532d75dc36a16eb5954253a77366fcceac7aec62-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653136_in_1000x1000.jpg"
+          },
           "artists": [
             "Polar Engine Studio"
           ],
@@ -56,7 +62,8 @@
             ],
             "cardmarketProductIds": [
               847523
-            ]
+            ],
+            "cardmarketMetacardId": 453921
           },
           "tcgplayer": {
             "name": "Annie, Fiery",
@@ -69,10 +76,15 @@
         {
           "id": "OGS-001~ko",
           "uuid": "5b656e97-6c4e-52a3-beb3-3939c2c4b531",
+          "illustrationId": "fcf419d0-7e7b-5249-9fa7-b8168f24219c",
           "language": "ko",
           "collectorNumber": 1,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0b51be1115566c95c9f6db88c65084d8e1f32272-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0b51be1115566c95c9f6db88c65084d8e1f32272-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Polar Engine Studio"
           ],
@@ -85,10 +97,15 @@
         {
           "id": "OGS-001~zh-cn",
           "uuid": "67076e5b-a755-5eed-b304-528d3a3b4a13",
+          "illustrationId": "fcf419d0-7e7b-5249-9fa7-b8168f24219c",
           "language": "zh-cn",
           "collectorNumber": 1,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/21bb738c5d9cc9ef9af712e8b0b57173a360ea43-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/21bb738c5d9cc9ef9af712e8b0b57173a360ea43-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Polar Engine Studio"
           ],
@@ -127,9 +144,15 @@
         {
           "id": "OGS-002",
           "uuid": "b4633a30-eab9-5dd2-b2ae-bd364be3a887",
+          "illustrationId": "d4ec0591-ae04-5925-be7d-44ea2a29b5b7",
           "collectorNumber": 2,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a7a34129e64f0296bf2da166c2b06ed156d568db-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a7a34129e64f0296bf2da166c2b06ed156d568db-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653137_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -142,7 +165,8 @@
             ],
             "cardmarketProductIds": [
               847524
-            ]
+            ],
+            "cardmarketMetacardId": 453922
           },
           "tcgplayer": {
             "name": "Firestorm",
@@ -155,10 +179,15 @@
         {
           "id": "OGS-002~ko",
           "uuid": "0bbc3b22-58c3-51fd-ad48-5c1a6fcb3a5c",
+          "illustrationId": "d4ec0591-ae04-5925-be7d-44ea2a29b5b7",
           "language": "ko",
           "collectorNumber": 2,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/066fb1059173e0ded464daa2f5efc67dfbaf96d8-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/066fb1059173e0ded464daa2f5efc67dfbaf96d8-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -171,10 +200,15 @@
         {
           "id": "OGS-002~zh-cn",
           "uuid": "7976d2c1-a757-53bf-893c-660de1c52e04",
+          "illustrationId": "d4ec0591-ae04-5925-be7d-44ea2a29b5b7",
           "language": "zh-cn",
           "collectorNumber": 2,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8c77b60ecbc6c0f424e77080560a9e71dcbd1959-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8c77b60ecbc6c0f424e77080560a9e71dcbd1959-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -215,9 +249,15 @@
         {
           "id": "OGS-003",
           "uuid": "012ef317-0446-58ec-a80f-0837da1f8fab",
+          "illustrationId": "7b60a910-9c7e-59c4-b96c-fbc1a77af442",
           "collectorNumber": 3,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/46e4eaada1412f9b6c24751bdb3932c6a51e905f-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/46e4eaada1412f9b6c24751bdb3932c6a51e905f-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653138_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -230,7 +270,8 @@
             ],
             "cardmarketProductIds": [
               847525
-            ]
+            ],
+            "cardmarketMetacardId": 453923
           },
           "tcgplayer": {
             "name": "Incinerate",
@@ -243,10 +284,15 @@
         {
           "id": "OGS-003~ko",
           "uuid": "db68d136-227e-5f9d-8a49-4873b1f4cfe7",
+          "illustrationId": "7b60a910-9c7e-59c4-b96c-fbc1a77af442",
           "language": "ko",
           "collectorNumber": 3,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/28b4fe191934caa094e120248d5f3a8c4dedb20b-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/28b4fe191934caa094e120248d5f3a8c4dedb20b-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -259,10 +305,15 @@
         {
           "id": "OGS-003~zh-cn",
           "uuid": "7365e2f1-a7fb-51f9-9863-1e9f01ae61f9",
+          "illustrationId": "7b60a910-9c7e-59c4-b96c-fbc1a77af442",
           "language": "zh-cn",
           "collectorNumber": 3,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6458f9b61c5c0dc6049542465624e3fb0e158129-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6458f9b61c5c0dc6049542465624e3fb0e158129-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -315,9 +366,15 @@
         {
           "id": "OGS-004",
           "uuid": "92681550-8ca8-5ca6-a178-6e61a9846e3a",
+          "illustrationId": "1b8cb2c0-9fa2-5dce-8002-fa880c9e93bf",
           "collectorNumber": 4,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5508566c8f05f09492148faa803332a731095eb7-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5508566c8f05f09492148faa803332a731095eb7-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653139_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -330,7 +387,8 @@
             ],
             "cardmarketProductIds": [
               847526
-            ]
+            ],
+            "cardmarketMetacardId": 453924
           },
           "tcgplayer": {
             "name": "Master Yi, Meditative",
@@ -343,10 +401,15 @@
         {
           "id": "OGS-004~ko",
           "uuid": "689dc908-981c-5922-b5cb-67a48362de8a",
+          "illustrationId": "1b8cb2c0-9fa2-5dce-8002-fa880c9e93bf",
           "language": "ko",
           "collectorNumber": 4,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/86903817144ff282fcad8765771255d64fda3ddd-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/86903817144ff282fcad8765771255d64fda3ddd-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -359,10 +422,15 @@
         {
           "id": "OGS-004~zh-cn",
           "uuid": "5dfb30fa-8b04-5050-a98e-0ff8f478c643",
+          "illustrationId": "1b8cb2c0-9fa2-5dce-8002-fa880c9e93bf",
           "language": "zh-cn",
           "collectorNumber": 4,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f0fe48d803e3f2f14ee77f72c0a0cfa3b0f06fc-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f0fe48d803e3f2f14ee77f72c0a0cfa3b0f06fc-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -409,9 +477,15 @@
         {
           "id": "OGS-005",
           "uuid": "3d9fff6a-e688-5aa3-9c09-494f4dc463f4",
+          "illustrationId": "bdb6e78a-85fa-56d7-b19e-b7a21171d71f",
           "collectorNumber": 5,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7664b03bb107954195153d9f2f86c5d63682fa4b-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7664b03bb107954195153d9f2f86c5d63682fa4b-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653140_in_1000x1000.jpg"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -424,7 +498,8 @@
             ],
             "cardmarketProductIds": [
               847527
-            ]
+            ],
+            "cardmarketMetacardId": 453925
           },
           "tcgplayer": {
             "name": "Zephyr Sage",
@@ -437,10 +512,15 @@
         {
           "id": "OGS-005~ko",
           "uuid": "dc9d52b7-f333-5c51-98bf-573e5891ca00",
+          "illustrationId": "bdb6e78a-85fa-56d7-b19e-b7a21171d71f",
           "language": "ko",
           "collectorNumber": 5,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e88d992c7c3baf64c550c540ca7c07bb68ef691-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e88d992c7c3baf64c550c540ca7c07bb68ef691-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -453,10 +533,15 @@
         {
           "id": "OGS-005~zh-cn",
           "uuid": "2e69e9ab-8637-5174-a615-c692aa734545",
+          "illustrationId": "bdb6e78a-85fa-56d7-b19e-b7a21171d71f",
           "language": "zh-cn",
           "collectorNumber": 5,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eca4c7aab791576d376607108c7d6d6156a4a031-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eca4c7aab791576d376607108c7d6d6156a4a031-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -509,9 +594,15 @@
         {
           "id": "OGS-006",
           "uuid": "4a439087-74ea-521f-a340-e10ac55f9ef5",
+          "illustrationId": "75ecfce0-e7a9-573c-82d2-d4b682c994a4",
           "collectorNumber": 6,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0d10edf30abb6fde21f5d386e9a7db3c1b0a098-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0d10edf30abb6fde21f5d386e9a7db3c1b0a098-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653141_in_1000x1000.jpg"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -524,7 +615,8 @@
             ],
             "cardmarketProductIds": [
               847528
-            ]
+            ],
+            "cardmarketMetacardId": 453926
           },
           "tcgplayer": {
             "name": "Lux, Illuminated",
@@ -537,10 +629,15 @@
         {
           "id": "OGS-006~ko",
           "uuid": "6496163f-6714-59ed-a947-9afcdd7a6a47",
+          "illustrationId": "75ecfce0-e7a9-573c-82d2-d4b682c994a4",
           "language": "ko",
           "collectorNumber": 6,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8b342c3c7df143afef4f91da4358cf48a8994d3e-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8b342c3c7df143afef4f91da4358cf48a8994d3e-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -553,10 +650,15 @@
         {
           "id": "OGS-006~zh-cn",
           "uuid": "7290d4b2-2496-5eb4-99a0-db99707ae0b3",
+          "illustrationId": "75ecfce0-e7a9-573c-82d2-d4b682c994a4",
           "language": "zh-cn",
           "collectorNumber": 6,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec09b2fe7de0694950cb1c6056e9a0dd828c58e3-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec09b2fe7de0694950cb1c6056e9a0dd828c58e3-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -614,9 +716,15 @@
         {
           "id": "OGS-007",
           "uuid": "f4025ecb-1983-5c39-a522-cdaa9c26dc55",
+          "illustrationId": "0b5f82ba-0a25-5456-97f9-0555a1df3417",
           "collectorNumber": 7,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/67c22dc29a7a28dabe0f169a7848c25bef1fbda4-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/67c22dc29a7a28dabe0f169a7848c25bef1fbda4-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653142_in_1000x1000.jpg"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -629,7 +737,8 @@
             ],
             "cardmarketProductIds": [
               847529
-            ]
+            ],
+            "cardmarketMetacardId": 453927
           },
           "tcgplayer": {
             "name": "Garen, Rugged",
@@ -642,10 +751,15 @@
         {
           "id": "OGS-007~ko",
           "uuid": "27f4e3e5-8048-5d35-bffa-7baac2702b27",
+          "illustrationId": "0b5f82ba-0a25-5456-97f9-0555a1df3417",
           "language": "ko",
           "collectorNumber": 7,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e1be041f7ad167d27b0ceab95a42c87218257ae5-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e1be041f7ad167d27b0ceab95a42c87218257ae5-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -658,10 +772,15 @@
         {
           "id": "OGS-007~zh-cn",
           "uuid": "948bc488-e9c6-5c7f-8815-b7cb13255ebb",
+          "illustrationId": "0b5f82ba-0a25-5456-97f9-0555a1df3417",
           "language": "zh-cn",
           "collectorNumber": 7,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/06629d2aa193a90ef7f92068a85fc1706bd241ce-745x1041.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/06629d2aa193a90ef7f92068a85fc1706bd241ce-745x1041.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -703,9 +822,15 @@
         {
           "id": "OGS-008",
           "uuid": "9b079708-a2ee-5a6d-935b-83901ebd5764",
+          "illustrationId": "2a503d03-80f8-51d1-a8ae-be927cafa9a7",
           "collectorNumber": 8,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4568ab827fdcd42d6bb86b1c2de6182e286c9ee9-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4568ab827fdcd42d6bb86b1c2de6182e286c9ee9-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653143_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -718,7 +843,8 @@
             ],
             "cardmarketProductIds": [
               847530
-            ]
+            ],
+            "cardmarketMetacardId": 453928
           },
           "tcgplayer": {
             "name": "Gentlemen's Duel",
@@ -731,10 +857,15 @@
         {
           "id": "OGS-008~ko",
           "uuid": "18e8756d-c188-57ee-9473-4c4e0dd937cc",
+          "illustrationId": "2a503d03-80f8-51d1-a8ae-be927cafa9a7",
           "language": "ko",
           "collectorNumber": 8,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7dd990e9adf4252dc43169613a58671fddfde09c-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7dd990e9adf4252dc43169613a58671fddfde09c-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -747,10 +878,15 @@
         {
           "id": "OGS-008~zh-cn",
           "uuid": "b9c93190-2e1b-50fa-8277-bfee9bf93787",
+          "illustrationId": "2a503d03-80f8-51d1-a8ae-be927cafa9a7",
           "language": "zh-cn",
           "collectorNumber": 8,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/17e328765d8a426683918895232de91ec14cff92-745x1041.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/17e328765d8a426683918895232de91ec14cff92-745x1041.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -806,9 +942,15 @@
         {
           "id": "OGS-009",
           "uuid": "68b667bc-90b1-5b18-a1f5-795d2e7474cd",
+          "illustrationId": "6f6e5858-2e5f-56a7-8293-662f033396d3",
           "collectorNumber": 9,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0e16976cd6d7ee5a874be9351b428671990fbd25-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0e16976cd6d7ee5a874be9351b428671990fbd25-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653144_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -821,7 +963,8 @@
             ],
             "cardmarketProductIds": [
               847531
-            ]
+            ],
+            "cardmarketMetacardId": 453929
           },
           "tcgplayer": {
             "name": "Master Yi, Honed",
@@ -834,10 +977,15 @@
         {
           "id": "OGS-009~ko",
           "uuid": "82897ca2-07d9-5c93-b49f-61b8cbcfbc8c",
+          "illustrationId": "6f6e5858-2e5f-56a7-8293-662f033396d3",
           "language": "ko",
           "collectorNumber": 9,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2766836ba9052d71f8538cde35a7b721d23507e7-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2766836ba9052d71f8538cde35a7b721d23507e7-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -850,10 +998,15 @@
         {
           "id": "OGS-009~zh-cn",
           "uuid": "5ba7b6c9-c28a-5da6-b8c9-0f5b47d502c5",
+          "illustrationId": "6f6e5858-2e5f-56a7-8293-662f033396d3",
           "language": "zh-cn",
           "collectorNumber": 9,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f2f88b40e75561e3f3fe85e39475e0cf06a0feb5-745x1041.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f2f88b40e75561e3f3fe85e39475e0cf06a0feb5-745x1041.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -906,9 +1059,15 @@
         {
           "id": "OGS-010",
           "uuid": "18affa28-01e2-55fa-a1d4-cb9b7b760fc6",
+          "illustrationId": "abd67cad-9dbf-5997-8909-bb615dee7b61",
           "collectorNumber": 10,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44eb968cf0c54e75970588b69eef5c5f5ccc9b24-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44eb968cf0c54e75970588b69eef5c5f5ccc9b24-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653145_in_1000x1000.jpg"
+          },
           "artists": [
             "League Splash Team"
           ],
@@ -921,7 +1080,8 @@
             ],
             "cardmarketProductIds": [
               847532
-            ]
+            ],
+            "cardmarketMetacardId": 453930
           },
           "tcgplayer": {
             "name": "Annie, Stubborn",
@@ -934,10 +1094,15 @@
         {
           "id": "OGS-010~ko",
           "uuid": "451deffe-a628-5dc7-95bc-c79836362370",
+          "illustrationId": "abd67cad-9dbf-5997-8909-bb615dee7b61",
           "language": "ko",
           "collectorNumber": 10,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b91353bdb93aad6ce221172e15de0d1b138f8c57-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b91353bdb93aad6ce221172e15de0d1b138f8c57-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "리그 오브 레전드 일러스트 팀"
           ],
@@ -950,10 +1115,15 @@
         {
           "id": "OGS-010~zh-cn",
           "uuid": "fbf330b2-c78f-5af8-8acf-01e938849210",
+          "illustrationId": "abd67cad-9dbf-5997-8909-bb615dee7b61",
           "language": "zh-cn",
           "collectorNumber": 10,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35b912877b14e6876d0c602a950322648312b5e4-745x1041.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35b912877b14e6876d0c602a950322648312b5e4-745x1041.png?accountingTag=RB"
+          },
           "artists": [
             "League Splash Team"
           ],
@@ -994,9 +1164,15 @@
         {
           "id": "OGS-011",
           "uuid": "d3d7f5a1-02e4-5e74-9678-13570e7bba09",
+          "illustrationId": "eee9dbce-2230-5da8-9410-5051c2003289",
           "collectorNumber": 11,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653146_in_1000x1000.jpg"
+          },
           "artists": [
             "Sugar Free"
           ],
@@ -1009,7 +1185,8 @@
             ],
             "cardmarketProductIds": [
               847533
-            ]
+            ],
+            "cardmarketMetacardId": 453931
           },
           "tcgplayer": {
             "name": "Flash",
@@ -1022,10 +1199,15 @@
         {
           "id": "OGS-011~ko",
           "uuid": "8dba4fdd-020a-5108-afc7-ab60d63fb34e",
+          "illustrationId": "eee9dbce-2230-5da8-9410-5051c2003289",
           "language": "ko",
           "collectorNumber": 11,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d145cd6940b0e9c17e0625918e77eebd0807b8f2-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d145cd6940b0e9c17e0625918e77eebd0807b8f2-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Sugar Free"
           ],
@@ -1038,10 +1220,15 @@
         {
           "id": "OGS-011~zh-cn",
           "uuid": "c06491b5-1f1d-5622-a700-0fe38e889cf0",
+          "illustrationId": "eee9dbce-2230-5da8-9410-5051c2003289",
           "language": "zh-cn",
           "collectorNumber": 11,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/79b1c0e52b78a9a235dacfb1951c505b405e9451-745x1041.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/79b1c0e52b78a9a235dacfb1951c505b405e9451-745x1041.png?accountingTag=RB"
+          },
           "artists": [
             "Sugar Free"
           ],
@@ -1083,9 +1270,15 @@
         {
           "id": "OGS-012",
           "uuid": "61865851-d66f-5aaf-8f46-22d9e4909ea8",
+          "illustrationId": "f19aa2ed-d795-580e-8e5a-4fcaf4df0e65",
           "collectorNumber": 12,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/026f851a703601fce4142c0791e913377c170b47-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/026f851a703601fce4142c0791e913377c170b47-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653147_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1098,7 +1291,8 @@
             ],
             "cardmarketProductIds": [
               847534
-            ]
+            ],
+            "cardmarketMetacardId": 453932
           },
           "tcgplayer": {
             "name": "Blast of Power",
@@ -1111,10 +1305,15 @@
         {
           "id": "OGS-012~ko",
           "uuid": "215375e7-313b-54a8-a876-8026ee0a62db",
+          "illustrationId": "f19aa2ed-d795-580e-8e5a-4fcaf4df0e65",
           "language": "ko",
           "collectorNumber": 12,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3b476de48c216576d1b59c858b8a1c4961f99fa4-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3b476de48c216576d1b59c858b8a1c4961f99fa4-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1127,10 +1326,15 @@
         {
           "id": "OGS-012~zh-cn",
           "uuid": "9c2cb5e1-9e96-55ab-afce-c57f8d6dd071",
+          "illustrationId": "f19aa2ed-d795-580e-8e5a-4fcaf4df0e65",
           "language": "zh-cn",
           "collectorNumber": 12,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dc116a1ae3de1b82581d90ccd3b548fc4316ec12-745x1041.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dc116a1ae3de1b82581d90ccd3b548fc4316ec12-745x1041.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1184,9 +1388,15 @@
         {
           "id": "OGS-013",
           "uuid": "a0e38d21-422a-5c7e-9cc7-98df92bf9757",
+          "illustrationId": "75423a12-7fbd-5151-a314-3da38adba0f3",
           "collectorNumber": 13,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cbf2c12d69a86566e4cda07050b2d4495e40187e-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cbf2c12d69a86566e4cda07050b2d4495e40187e-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653148_in_1000x1000.jpg"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1199,7 +1409,8 @@
             ],
             "cardmarketProductIds": [
               847535
-            ]
+            ],
+            "cardmarketMetacardId": 453933
           },
           "tcgplayer": {
             "name": "Garen, Commander",
@@ -1212,10 +1423,15 @@
         {
           "id": "OGS-013~ko",
           "uuid": "ccf43f6b-ab30-5179-a3aa-483744b41003",
+          "illustrationId": "75423a12-7fbd-5151-a314-3da38adba0f3",
           "language": "ko",
           "collectorNumber": 13,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c090a31f9be220a8a17eab57f9b8b1f5c5c37d51-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c090a31f9be220a8a17eab57f9b8b1f5c5c37d51-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1228,10 +1444,15 @@
         {
           "id": "OGS-013~zh-cn",
           "uuid": "bf7fc1b7-a4ae-5f43-a220-8f395ccb50dd",
+          "illustrationId": "75423a12-7fbd-5151-a314-3da38adba0f3",
           "language": "zh-cn",
           "collectorNumber": 13,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/786d3a8041f4f2093ab1cc506030d5364ec55d8b-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/786d3a8041f4f2093ab1cc506030d5364ec55d8b-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1287,9 +1508,15 @@
         {
           "id": "OGS-014",
           "uuid": "86d0031a-fe00-5544-bfa7-7a0c40a4486c",
+          "illustrationId": "a58f4bf2-11f8-5f59-a62e-242fad5f900d",
           "collectorNumber": 14,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/17d0793ad495727e67bb1c94ae0e11cd4705870f-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/17d0793ad495727e67bb1c94ae0e11cd4705870f-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653149_in_1000x1000.jpg"
+          },
           "artists": [
             "Envar Studio"
           ],
@@ -1302,7 +1529,8 @@
             ],
             "cardmarketProductIds": [
               847536
-            ]
+            ],
+            "cardmarketMetacardId": 453934
           },
           "tcgplayer": {
             "name": "Lux, Crownguard",
@@ -1315,10 +1543,15 @@
         {
           "id": "OGS-014~ko",
           "uuid": "1ea325b6-fd4d-58a7-bc28-169d14aa7c2d",
+          "illustrationId": "a58f4bf2-11f8-5f59-a62e-242fad5f900d",
           "language": "ko",
           "collectorNumber": 14,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6ef34f90b917e7a2f49d382ad14ffea2fabcb9e3-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6ef34f90b917e7a2f49d382ad14ffea2fabcb9e3-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Envar Studio"
           ],
@@ -1331,10 +1564,15 @@
         {
           "id": "OGS-014~zh-cn",
           "uuid": "66777db8-dc0f-56a7-9a06-b59895235816",
+          "illustrationId": "a58f4bf2-11f8-5f59-a62e-242fad5f900d",
           "language": "zh-cn",
           "collectorNumber": 14,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5aaff5906130fd80f639a188509c2ff500f41d59-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5aaff5906130fd80f639a188509c2ff500f41d59-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Envar Studio"
           ],
@@ -1375,9 +1613,15 @@
         {
           "id": "OGS-015",
           "uuid": "c156ce48-52f9-5769-b353-c065291589a9",
+          "illustrationId": "ff021384-abfb-5236-a16b-c93f35f9ecb5",
           "collectorNumber": 15,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/81d1c47459606f7b627778cce9b5f0e44d80f7fa-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/81d1c47459606f7b627778cce9b5f0e44d80f7fa-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653150_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1390,7 +1634,8 @@
             ],
             "cardmarketProductIds": [
               847537
-            ]
+            ],
+            "cardmarketMetacardId": 453935
           },
           "tcgplayer": {
             "name": "Recruit the Vanguard",
@@ -1403,10 +1648,15 @@
         {
           "id": "OGS-015~ko",
           "uuid": "5f9f9820-d087-5a77-8c98-2595fb50e958",
+          "illustrationId": "ff021384-abfb-5236-a16b-c93f35f9ecb5",
           "language": "ko",
           "collectorNumber": 15,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/15e8ff1c53d3c27f255e8432f196941fa1b46126-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/15e8ff1c53d3c27f255e8432f196941fa1b46126-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1419,10 +1669,15 @@
         {
           "id": "OGS-015~zh-cn",
           "uuid": "7e03085e-7e02-58f7-b2c2-10acc9cec708",
+          "illustrationId": "ff021384-abfb-5236-a16b-c93f35f9ecb5",
           "language": "zh-cn",
           "collectorNumber": 15,
           "rarity": "uncommon",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fa65b61ef37772658d2bed462ea03d6d3ada33f6-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fa65b61ef37772658d2bed462ea03d6d3ada33f6-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1466,9 +1721,15 @@
         {
           "id": "OGS-016",
           "uuid": "304d38ae-78fe-5f38-8bf5-51ebe99abf59",
+          "illustrationId": "2d7fee88-427a-538d-82c1-334fbcfca0ce",
           "collectorNumber": 16,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4ce467c1d51a65ab4fbae918dca38ae90b510844-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4ce467c1d51a65ab4fbae918dca38ae90b510844-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653151_in_1000x1000.jpg"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1481,7 +1742,8 @@
             ],
             "cardmarketProductIds": [
               847538
-            ]
+            ],
+            "cardmarketMetacardId": 453936
           },
           "tcgplayer": {
             "name": "Vanguard Attendant",
@@ -1494,10 +1756,15 @@
         {
           "id": "OGS-016~ko",
           "uuid": "3aab4596-903a-51d7-94b9-f15667217663",
+          "illustrationId": "2d7fee88-427a-538d-82c1-334fbcfca0ce",
           "language": "ko",
           "collectorNumber": 16,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6309a90d8bd7d4eba899dedb80a649e3dfa9bec8-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6309a90d8bd7d4eba899dedb80a649e3dfa9bec8-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1510,10 +1777,15 @@
         {
           "id": "OGS-016~zh-cn",
           "uuid": "0c689db9-3d82-5319-abc5-bf6cf1a08af3",
+          "illustrationId": "2d7fee88-427a-538d-82c1-334fbcfca0ce",
           "language": "zh-cn",
           "collectorNumber": 16,
           "rarity": "common",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4f2171777036d13f99517bcfc0c9cbfc745ca1da-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4f2171777036d13f99517bcfc0c9cbfc745ca1da-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1563,9 +1835,15 @@
         {
           "id": "OGS-017",
           "uuid": "8bfd21b4-13b0-59ba-9d48-2f4c9c705933",
+          "illustrationId": "7852b333-4f87-5fde-8294-74131ae28a3a",
           "collectorNumber": 17,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/89963e1d1cffd69c620fb5d6b037f50d5c334463-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/89963e1d1cffd69c620fb5d6b037f50d5c334463-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653152_in_1000x1000.jpg"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1578,7 +1856,8 @@
             ],
             "cardmarketProductIds": [
               847539
-            ]
+            ],
+            "cardmarketMetacardId": 453937
           },
           "tcgplayer": {
             "name": "Annie, Dark Child (Starter)",
@@ -1591,10 +1870,15 @@
         {
           "id": "OGS-017~ko",
           "uuid": "8fed037a-c2f0-5bdb-a8a5-6febe44ffdbc",
+          "illustrationId": "7852b333-4f87-5fde-8294-74131ae28a3a",
           "language": "ko",
           "collectorNumber": 17,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/05b50a7d54badaa7c435750d469fc769a2c2e895-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/05b50a7d54badaa7c435750d469fc769a2c2e895-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1607,10 +1891,15 @@
         {
           "id": "OGS-017~zh-cn",
           "uuid": "9e6c9759-acff-5ac6-b6c7-3cfc8a557a2e",
+          "illustrationId": "7852b333-4f87-5fde-8294-74131ae28a3a",
           "language": "zh-cn",
           "collectorNumber": 17,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e4fd59d60767bbb66c1c33c4b6bd89ea55bafd9-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e4fd59d60767bbb66c1c33c4b6bd89ea55bafd9-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -1663,9 +1952,15 @@
         {
           "id": "OGS-018",
           "uuid": "bbd7cc88-4f50-5bff-b2e7-d4f43ad214f4",
+          "illustrationId": "b2a56138-f395-5cb4-9ef6-8ef81c78001a",
           "collectorNumber": 18,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/74f8bc78573b33d9979b0e9c121b858d770a490c-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/74f8bc78573b33d9979b0e9c121b858d770a490c-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653153_in_1000x1000.jpg"
+          },
           "artists": [
             "Polar Engine Studio"
           ],
@@ -1678,7 +1973,8 @@
             ],
             "cardmarketProductIds": [
               847540
-            ]
+            ],
+            "cardmarketMetacardId": 453938
           },
           "tcgplayer": {
             "name": "Tibbers",
@@ -1691,10 +1987,15 @@
         {
           "id": "OGS-018~ko",
           "uuid": "814f9f3c-8c5e-5b2a-a567-f1fc8ddbb638",
+          "illustrationId": "b2a56138-f395-5cb4-9ef6-8ef81c78001a",
           "language": "ko",
           "collectorNumber": 18,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1fae5d6c2471298910d69db0937d52f268d03909-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1fae5d6c2471298910d69db0937d52f268d03909-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Polar Engine Studio"
           ],
@@ -1707,10 +2008,15 @@
         {
           "id": "OGS-018~zh-cn",
           "uuid": "68cca602-7176-5432-a910-547c70c4ea9e",
+          "illustrationId": "b2a56138-f395-5cb4-9ef6-8ef81c78001a",
           "language": "zh-cn",
           "collectorNumber": 18,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5a098e07e711f629efd10e8655376db06c03a640-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5a098e07e711f629efd10e8655376db06c03a640-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Polar Engine Studio"
           ],
@@ -1760,9 +2066,15 @@
         {
           "id": "OGS-019",
           "uuid": "3f9c3fc9-57f7-551e-9873-295ddb0ae1fc",
+          "illustrationId": "3b501912-713e-5706-a0d8-09311b5dd584",
           "collectorNumber": 19,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653154_in_1000x1000.jpg"
+          },
           "artists": [
             "Grafit Studio/Quy Ho"
           ],
@@ -1775,7 +2087,8 @@
             ],
             "cardmarketProductIds": [
               847541
-            ]
+            ],
+            "cardmarketMetacardId": 453939
           },
           "tcgplayer": {
             "name": "Master Yi, Wuju Bladesman (Starter)",
@@ -1788,10 +2101,15 @@
         {
           "id": "OGS-019~ko",
           "uuid": "c42971e4-bde7-5e21-8aab-78ba9dc5a82c",
+          "illustrationId": "3b501912-713e-5706-a0d8-09311b5dd584",
           "language": "ko",
           "collectorNumber": 19,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/23d01a0635846eda4a042d2f80b02a38c61a2ce2-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/23d01a0635846eda4a042d2f80b02a38c61a2ce2-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Grafit Studio/꾸이 호"
           ],
@@ -1804,10 +2122,15 @@
         {
           "id": "OGS-019~zh-cn",
           "uuid": "1a7779aa-a70b-5314-9f18-8a6bbefcbb56",
+          "illustrationId": "3b501912-713e-5706-a0d8-09311b5dd584",
           "language": "zh-cn",
           "collectorNumber": 19,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b91458b354565f2d8adfb1aeb77747948f7497c8-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b91458b354565f2d8adfb1aeb77747948f7497c8-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Grafit Studio/Quy Ho"
           ],
@@ -1861,9 +2184,15 @@
         {
           "id": "OGS-020",
           "uuid": "20f9536e-fa6b-5808-85e1-2a9818d64fad",
+          "illustrationId": "a918238f-7f43-5892-aaaa-8847a861bea4",
           "collectorNumber": 20,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/18c0818cbbfdf26a1237b4f7703b1f035f47b014-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/18c0818cbbfdf26a1237b4f7703b1f035f47b014-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653155_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1876,7 +2205,8 @@
             ],
             "cardmarketProductIds": [
               847542
-            ]
+            ],
+            "cardmarketMetacardId": 453940
           },
           "tcgplayer": {
             "name": "Highlander",
@@ -1889,10 +2219,15 @@
         {
           "id": "OGS-020~ko",
           "uuid": "c29290c4-f99e-5102-a333-6cb69567636b",
+          "illustrationId": "a918238f-7f43-5892-aaaa-8847a861bea4",
           "language": "ko",
           "collectorNumber": 20,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e8ed7a58964bda37a94bef9511337ea1919cb282-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e8ed7a58964bda37a94bef9511337ea1919cb282-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1905,10 +2240,15 @@
         {
           "id": "OGS-020~zh-cn",
           "uuid": "646d9af0-aa34-591d-b343-35e3f463a3c3",
+          "illustrationId": "a918238f-7f43-5892-aaaa-8847a861bea4",
           "language": "zh-cn",
           "collectorNumber": 20,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7ca1b3c2b246b0990d2fc5f5d889618056f9af3c-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7ca1b3c2b246b0990d2fc5f5d889618056f9af3c-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -1958,9 +2298,15 @@
         {
           "id": "OGS-021",
           "uuid": "75aa7280-c2be-55c0-b631-cd89ae6345b1",
+          "illustrationId": "1f9e55ae-489d-562d-adf7-b231de8a9823",
           "collectorNumber": 21,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653156_in_1000x1000.jpg"
+          },
           "artists": [
             "Grafit Studio/Maki Planas Mata"
           ],
@@ -1973,7 +2319,8 @@
             ],
             "cardmarketProductIds": [
               847543
-            ]
+            ],
+            "cardmarketMetacardId": 453941
           },
           "tcgplayer": {
             "name": "Lux, Lady of Luminosity (Starter)",
@@ -1986,10 +2333,15 @@
         {
           "id": "OGS-021~ko",
           "uuid": "9934c034-9645-5611-97a1-6a31978cd9ff",
+          "illustrationId": "1f9e55ae-489d-562d-adf7-b231de8a9823",
           "language": "ko",
           "collectorNumber": 21,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bfa20ac4fd5419a9ab7c173aae4a43d33604aa22-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bfa20ac4fd5419a9ab7c173aae4a43d33604aa22-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Grafit Studio/마키 플라나스 마타"
           ],
@@ -2002,10 +2354,15 @@
         {
           "id": "OGS-021~zh-cn",
           "uuid": "761027b7-d568-5b23-8929-2abfade48a56",
+          "illustrationId": "1f9e55ae-489d-562d-adf7-b231de8a9823",
           "language": "zh-cn",
           "collectorNumber": 21,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/571c3522ef5e12c71afcc7a8e54160a3feec5218-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/571c3522ef5e12c71afcc7a8e54160a3feec5218-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Grafit Studio/Maki Planas Mata"
           ],
@@ -2059,9 +2416,15 @@
         {
           "id": "OGS-022",
           "uuid": "2a3b1491-c512-568b-8771-71c326aefbd3",
+          "illustrationId": "87b55bbb-e3b0-5e4e-b68c-d760722986eb",
           "collectorNumber": 22,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4558a2dc1bb1f1b8a73ec0d82244654e84b12687-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4558a2dc1bb1f1b8a73ec0d82244654e84b12687-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653157_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -2074,7 +2437,8 @@
             ],
             "cardmarketProductIds": [
               847544
-            ]
+            ],
+            "cardmarketMetacardId": 453942
           },
           "tcgplayer": {
             "name": "Final Spark",
@@ -2087,10 +2451,15 @@
         {
           "id": "OGS-022~ko",
           "uuid": "40fee7c9-0251-5d54-b151-67749b728aba",
+          "illustrationId": "87b55bbb-e3b0-5e4e-b68c-d760722986eb",
           "language": "ko",
           "collectorNumber": 22,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3d2b2a6516912d10c6eecea20441bc313181b1ce-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3d2b2a6516912d10c6eecea20441bc313181b1ce-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -2103,10 +2472,15 @@
         {
           "id": "OGS-022~zh-cn",
           "uuid": "1cc3bbba-5fe1-5f08-a987-d7d90e60140c",
+          "illustrationId": "87b55bbb-e3b0-5e4e-b68c-d760722986eb",
           "language": "zh-cn",
           "collectorNumber": 22,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b83617ae4a7c459fd1b95f21171b82f3d8284d75-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b83617ae4a7c459fd1b95f21171b82f3d8284d75-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -2156,9 +2530,15 @@
         {
           "id": "OGS-023",
           "uuid": "e856ae86-0447-5c7d-ab28-579da79b512f",
+          "illustrationId": "3b4eb699-c00b-5cb8-8a17-5f208a8c39f4",
           "collectorNumber": 23,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653158_in_1000x1000.jpg"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -2171,7 +2551,8 @@
             ],
             "cardmarketProductIds": [
               847545
-            ]
+            ],
+            "cardmarketMetacardId": 453943
           },
           "tcgplayer": {
             "name": "Garen, Might of Demacia (Starter)",
@@ -2184,10 +2565,15 @@
         {
           "id": "OGS-023~ko",
           "uuid": "342e9b81-9e89-54d7-ab04-333b96b467c0",
+          "illustrationId": "3b4eb699-c00b-5cb8-8a17-5f208a8c39f4",
           "language": "ko",
           "collectorNumber": 23,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3141aa88890207a91c27f562e826efd63521330f-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3141aa88890207a91c27f562e826efd63521330f-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -2200,10 +2586,15 @@
         {
           "id": "OGS-023~zh-cn",
           "uuid": "25fa46a5-b072-5743-8b92-d23291e590e9",
+          "illustrationId": "3b4eb699-c00b-5cb8-8a17-5f208a8c39f4",
           "language": "zh-cn",
           "collectorNumber": 23,
           "rarity": "rare",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0517622dc117117b94cc458b058ee59134f3331-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0517622dc117117b94cc458b058ee59134f3331-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Six More Vodka"
           ],
@@ -2258,9 +2649,15 @@
         {
           "id": "OGS-024",
           "uuid": "3995374f-c7a4-5459-9694-e0aa93a144e7",
+          "illustrationId": "8a591303-0f7c-5308-bd02-e94e13e42eb2",
           "collectorNumber": 24,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/986782271be078c184a8d1c196e375106459c6c5-744x1039.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/986782271be078c184a8d1c196e375106459c6c5-744x1039.png?accountingTag=RB",
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/653159_in_1000x1000.jpg"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -2273,7 +2670,8 @@
             ],
             "cardmarketProductIds": [
               847546
-            ]
+            ],
+            "cardmarketMetacardId": 453944
           },
           "tcgplayer": {
             "name": "Decisive Strike",
@@ -2286,10 +2684,15 @@
         {
           "id": "OGS-024~ko",
           "uuid": "39004c21-402d-5c14-adf6-3e8ec26cd1e6",
+          "illustrationId": "8a591303-0f7c-5308-bd02-e94e13e42eb2",
           "language": "ko",
           "collectorNumber": 24,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8fe0144d244f6055444cf213ff69ac2008758a5c-1488x2079.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8fe0144d244f6055444cf213ff69ac2008758a5c-1488x2079.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],
@@ -2302,10 +2705,15 @@
         {
           "id": "OGS-024~zh-cn",
           "uuid": "5273cb02-8688-5c10-a869-83e06f1c5040",
+          "illustrationId": "8a591303-0f7c-5308-bd02-e94e13e42eb2",
           "language": "zh-cn",
           "collectorNumber": 24,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3ddbda71848c4f284d6b57be65d9c21fe5a2ed80-745x1040.png?accountingTag=RB",
+          "imageStatus": "official",
+          "imageUris": {
+            "riot": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3ddbda71848c4f284d6b57be65d9c21fe5a2ed80-745x1040.png?accountingTag=RB"
+          },
           "artists": [
             "Kudos Productions"
           ],

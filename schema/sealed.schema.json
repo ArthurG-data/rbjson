@@ -27,7 +27,13 @@
             "additionalProperties": false,
             "properties": {
               "tcgplayerProductIds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer"}},
-              "cardkingdomId": {"type": "integer"}
+              "cardmarketProductIds": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {"type": "integer"},
+                "description": "The Cardmarket non-single products that sell this sealed product (tools/import_cardmarket.py)."
+              }
             }
           },
           "contentsStatus": {"enum": ["complete", "partial", "unknown"],

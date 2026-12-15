@@ -53,8 +53,9 @@ def online_errors(sets: list[dict], files: dict[str, dict], images: bool = False
         wanted = {gid for gid, e in entries.items()
                   if lang == "en" or (gid in english and e["cardImage"]["url"] != english[gid]["cardImage"]["url"])}
         errors += [f"{tag}gallery entry {gid} is not in the data: run tools/import_gallery.py" for gid in sorted(wanted - by_gallery.keys())]
-    errors += product_errors(printings, rbjson.flatten(sets, files, sealed)["products"])
-    errors += cardmarket_errors(printings)
+    products = rbjson.flatten(sets, files, sealed)["products"]
+    errors += product_errors(printings, products)
+    errors += cardmarket_errors(printings, products)
     errors += set_art_errors(sets)
     if legality_data is not None:
         errors += legality.online_errors(sets, files, *legality_data)
@@ -74,13 +75,29 @@ def product_errors(printings: dict[str, dict], products: dict[str, dict] | None 
             for product_id in p.get("identifiers", {}).get("tcgplayerProductIds", []) if product_id not in sold]
 
 
-def cardmarket_errors(printings: dict[str, dict]) -> list[str]:
-    """Each Cardmarket product id the data names that Cardmarket's singles list no longer holds."""
+def cardmarket_errors(printings: dict[str, dict], products: dict[str, dict] | None = None) -> list[str]:
+    """Each Cardmarket product id the data names, on a printing or a sealed product, that Cardmarket's singles or
+    non-singles list no longer holds."""
+    has_singles = any(p.get("identifiers", {}).get("cardmarketProductIds") for p in printings.values())
+    has_sealed = any(p.get("identifiers", {}).get("cardmarketProductIds") for p in (products or {}).values())
+    if not has_singles and not has_sealed:
+        return []
+    errors: list[str] = []
     with tempfile.TemporaryDirectory(prefix="rbjson-online-") as tmp:
-        sold = {p.product_id for p in cardmarket.singles(Path(tmp))}
-    return [f"printing {key}: Cardmarket product {product_id} is gone from the singles list"
-            for key, p in sorted(printings.items())
-            for product_id in p.get("identifiers", {}).get("cardmarketProductIds", []) if product_id not in sold]
+        cache = Path(tmp)
+        if has_singles:
+            sold_singles = {p.product_id for p in cardmarket.singles(cache)}
+            errors += [f"printing {key}: Cardmarket product {product_id} is gone from the singles list"
+                       for key, p in sorted(printings.items())
+                       for product_id in p.get("identifiers", {}).get("cardmarketProductIds", [])
+                       if product_id not in sold_singles]
+        if has_sealed:
+            sold_sealed = {p.product_id for p in cardmarket.nonsingles(cache)}
+            errors += [f"sealed product {key}: Cardmarket product {product_id} is gone from the non-singles list"
+                       for key, p in sorted((products or {}).items())
+                       for product_id in p.get("identifiers", {}).get("cardmarketProductIds", [])
+                       if product_id not in sold_sealed]
+    return errors
 
 
 def set_art_errors(sets: list[dict], head=net.head_status) -> list[str]:

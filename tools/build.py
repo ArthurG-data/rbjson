@@ -33,7 +33,7 @@ import uuids
 import uuids_file
 
 DIST = rbjson.ROOT / "dist"
-DATA_PATHS = ("sets", "data", "legality")
+DATA_PATHS = ("sets", "data", "legality", "mappings")
 
 
 class Invalid(Exception):
