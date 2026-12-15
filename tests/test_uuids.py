@@ -440,3 +440,65 @@ def test_a_backfill_from_an_earlier_registry_records_what_the_rule_would_have():
     again = copy.deepcopy(registry)
     uuids.backfill_successors(registry, prior, [], second, {})
     assert registry == again
+
+
+def test_chain_stamping_once_gives_a_bridged_record_its_inherited_uuid():
+    import import_gallery
+    import import_tcgcsv
+    import tcgcsv
+
+    sets = [{"id": "OGN", "type": "booster", "collectorNumberMax": 298,
+             "releases": [{"language": "en", "name": "Origins", "source": "https://playriftbound.com/en-us/card-gallery?set=OGN"}]}]
+    groups = [{"groupId": 24344, "abbreviation": "OGN", "name": "Origins"}]
+    product = tcgcsv.Product(product_id=777, group_id=24344, name="Fury Rune",
+                             extended={"Number": "R01", "Rarity": "Common"})
+
+    # First run: gallery omits OGN-R01, so import_tcgcsv mints it and uuids.py stamps it once at the end.
+    registry = uuids.empty()
+    files_v1 = {}
+    import_tcgcsv.apply(files_v1, sets, groups, lambda gid: [product], {777: {"nonfoil"}})
+    uuids.assign_cards(files_v1, registry)
+    original_uuid = files_v1["OGN"]["cards"][0]["printings"][0]["uuid"]
+
+    # Second run: Riot's gallery starts listing OGN-R01 (without TCGplayer product id yet).
+    gallery_entry = {
+        "id": "ogn-r01", "publicCode": "OGN-R01", "collectorNumber": 1, "name": "Fury Rune",
+        "cardType": {"type": [{"id": "rune"}]}, "domain": {"values": [{"id": "fury"}]},
+        "rarity": {"value": {"id": "common"}}, "cardImage": {"url": "https://cdn/ogn-r01.png"},
+    }
+    files_v2, problems, _ = import_gallery.build_files([gallery_entry], {"OGN"})
+    assert problems == []
+    # Mid-chain: gallery printing has no uuid yet and no tcgplayer bridge yet.
+    assert "uuid" not in files_v2["OGN"]["cards"][0]["printings"][0]
+    import_tcgcsv.apply(files_v2, sets, groups, lambda gid: [product], {777: {"nonfoil"}})
+    assert "uuid" not in files_v2["OGN"]["cards"][0]["printings"][0]
+    # End-of-chain: tools/uuids.py stamps once after import_tcgcsv has attached the bridge.
+    uuids.assign_cards(files_v2, registry)
+    printing = files_v2["OGN"]["cards"][0]["printings"][0]
+    assert printing["source"] == "riot-gallery"
+    assert printing["identifiers"]["tcgplayerProductIds"] == [777]
+    assert printing["uuid"] == original_uuid
+
+
+def test_import_tools_do_not_import_or_stamp_uuids():
+    import ast
+    from pathlib import Path
+
+    tools_dir = Path(uuids.__file__).resolve().parent
+    for name in ("import_gallery.py", "import_tcgcsv.py", "import_sealed.py", "import_cardmarket.py"):
+        tree = ast.parse((tools_dir / name).read_text(encoding="utf-8"))
+        imported = {alias.name for node in ast.walk(tree) if isinstance(node, ast.Import) for alias in node.names}
+        imported |= {node.module for node in ast.walk(tree) if isinstance(node, ast.ImportFrom) and node.module}
+        assert "uuids" not in imported, f"{name} must not import uuids; only tools/uuids.py stamps UUIDs"
+
+
+def test_missing_uuid_error_names_the_import_chain_and_uuids_py():
+    registry = uuids.empty()
+    files = _deck(_card("OGN-001", "Ahri", "Inquisitive"))
+    sets = _sets(("OGN", []))
+    sealed = _sealed(("origins-booster-pack", 100))
+    found = uuids.errors(files, sealed, registry, sets)
+    assert found
+    for err in found:
+        assert "run the import chain, then tools/uuids.py" in err
+

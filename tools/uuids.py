@@ -264,13 +264,15 @@ def errors(files: dict[str, dict], sealed: dict[str, dict], registry: dict, sets
             key = identity(kind, record)
             if kind == "oracles":
                 for card in record["cards"]:
-                    if card.get("oracleId") != keys.get(key):
+                    if "oracleId" not in card:
+                        found.append(f"card {card['number']} has no oracleId: run the import chain, then tools/uuids.py")
+                    elif card["oracleId"] != keys.get(key):
                         found.append(f"card {card['number']}: oracleId {card.get('oracleId')} is not the one "
                                      f"data/uuids.json gives {key}, {keys.get(key)}: run tools/uuids.py")
                 oracles.update(_held(kind, record))
                 continue
             if "uuid" not in record:
-                found.append(f"{kind[:-1]} {rid} has no uuid: run tools/uuids.py")
+                found.append(f"{kind[:-1]} {rid} has no uuid: run the import chain, then tools/uuids.py")
                 continue
             if keys.get(key) != record["uuid"]:
                 found.append(f"{kind[:-1]} {rid}: uuid {record['uuid']} is not the one data/uuids.json gives {key}, "

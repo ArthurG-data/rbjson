@@ -13,8 +13,10 @@ name: refresh
 # requests".
 
 on:
-  schedule:
-    - cron: "41 5 * * *"
+  # Paused during Epic #33 (Scryfall-grade revamp) so daily runs do not collide with schema/data work on main.
+  # Re-enable after the coordinated AutoMana cutover release.
+  # schedule:
+  #   - cron: "41 5 * * *"
   workflow_dispatch:
 
 permissions:

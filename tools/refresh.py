@@ -3,10 +3,12 @@
     uv run python tools/refresh.py [--refresh] [--online]
 
 The importers share data/cards, so the order matters: import_gallery rebuilds the gallery's sets from scratch (no
-TCGplayer or Cardmarket ids, no minted printings), import_tcgcsv adds TCGplayer's products and mints what the gallery
-lacks, import_sealed needs the group ids import_tcgcsv writes into sets.json, and import_cardmarket puts its ids on
-the result. Running one alone leaves the data half rebuilt; this runs them all, then stamps the UUIDs (uuids.py, which
-gives a set added by hand its UUID), then writes the README's counts (readme.py). --refresh fetches every source again instead of reading .cache/. It stops at the first step that fails.
+TCGplayer or Cardmarket ids, no minted printings, no UUIDs), import_tcgcsv adds TCGplayer's products and mints what the
+gallery lacks, import_sealed needs the group ids import_tcgcsv writes into sets.json, and import_cardmarket puts its ids
+on the result. None of the importers stamps UUIDs; running one alone leaves records without them. This runs the whole
+chain, then stamps every set, card, printing, oracle and sealed product UUID once (uuids.py), then writes the README's
+counts (readme.py). --refresh fetches every source again instead of reading .cache/. It stops at the first step that
+fails.
 """
 from __future__ import annotations
 
