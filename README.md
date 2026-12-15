@@ -10,7 +10,7 @@ Every gallery entry is one printing. The variants of one collector number (`OGN-
 came from, so a reader can always get back to Riot's own record.
 
 <!-- counts:start -->
-The data holds 9 sets, 1,480 cards, 3,808 printings and 67 sealed products. 1,780 printings are English, 652 are Korean and 1,376 are Simplified Chinese, each non-English printing beside its English twin on the same card, which carries its localized names and rules text. 3,436 printings come from the gallery and 372 from TCGplayer's catalogue: the runes, signatures, tokens and promos the gallery leaves out, 259 of them with TCGplayer's image. 1,771 English printings carry the TCGplayer product that sells them, and 1,750 carry the Cardmarket product that sells them. Every set, card, printing and sealed product has a UUID that never changes.
+The data holds 15 sets, 1,514 cards, 3,851 printings and 85 sealed products. 1,823 printings are English, 652 are Korean and 1,376 are Simplified Chinese, each non-English printing beside its English twin on the same card, which carries its localized names and rules text. 3,436 printings come from the gallery and 415 from TCGplayer's catalogue: the runes, signatures, tokens and promos the gallery leaves out, 296 of them with TCGplayer's image. 1,814 English printings carry the TCGplayer product that sells them, and 1,776 carry the Cardmarket product that sells them. Every set, card, printing and sealed product has a UUID that never changes.
 <!-- counts:end -->
 The starter set names its parent, and each booster set carries its key art.
 
@@ -102,15 +102,21 @@ set can read `data/cards/<set>.json` straight from a checkout instead.
 <!-- sets:start -->
 | Code | Name | Type | Set size | Cards | Printings |
 |---|---|---|---|---|---|
-| OGN | Origins | booster | 298 | 310 | 1057 |
-| OGS | Proving Grounds | starter | 24 | 24 | 72 |
+| OGN | Origins | booster | 298 | 311 | 1058 |
+| OGS | Proving Grounds | starter | 24 | 28 | 76 |
 | SFD | Spiritforged | booster | 221 | 261 | 855 |
 | UNL | Unleashed | booster | 219 | 262 | 602 |
 | VEN | Vendetta | booster | 166 | 215 | 490 |
-| RAD | Radiance | booster | 167 | 201 | 464 |
+| RAD | Radiance | booster | 167 | 201 | 465 |
+| LGC | Legacy | booster |  | 0 | 0 |
 | OPP | Riftbound Organized Play Promotional Cards | promo |  | 188 | 249 |
-| PR | Riftbound Promotional Cards | promo |  | 15 | 15 |
+| PR | Riftbound Promotional Cards | promo |  | 16 | 16 |
 | JDG | Riftbound Judge Promotional Cards | promo |  | 4 | 4 |
+| RWB | Riftbound Worlds Bundle 2025 | box |  | 4 | 7 |
+| SGN | Secret Garden | box | 3 | 3 | 3 |
+| T12025 | T1 2025 Worlds Champion Bundles | box | 5 | 10 | 15 |
+| GRFT | Gift of the Rift Bundle | box |  | 6 | 6 |
+| RXKDA | Riftbound x K/DA: Couture Collection | box | 5 | 5 | 5 |
 <!-- sets:end -->
 
 Origins, Proving Grounds and Spiritforged count their Korean printings (`352`, `24` and `276`), and all six

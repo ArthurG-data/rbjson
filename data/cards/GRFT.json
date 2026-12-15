@@ -1,0 +1,340 @@
+{
+  "cards": [
+    {
+      "number": "GRFT-R01",
+      "uuid": "3745883d-e157-5d8a-8757-313240b636ac",
+      "oracleId": "04afaa80-12d3-567c-bac5-d7c7c4e16a77",
+      "name": "Fury Rune",
+      "type": "rune",
+      "superTypes": [
+        "basic"
+      ],
+      "domains": [
+        "fury"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "GRFT-R01c",
+          "uuid": "88bc61e8-669a-5d08-b4c4-9c71cee825c5",
+          "illustrationId": "f59efa03-8acc-5548-8d3e-58713fc59247",
+          "collectorNumber": 1,
+          "suffix": "c",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737989_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/737989_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              737989
+            ]
+          },
+          "tcgplayer": {
+            "name": "Fury Rune (R01c)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "bundle"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "GRFT-R02",
+      "uuid": "dce63fe6-c553-5c94-9866-e8e6e3e5b655",
+      "oracleId": "31ef2663-b4b3-5611-8116-31ed677858ad",
+      "name": "Calm Rune",
+      "type": "rune",
+      "superTypes": [
+        "basic"
+      ],
+      "domains": [
+        "calm"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "GRFT-R02c",
+          "uuid": "c2971ff6-7a52-5875-95da-20cdd69c6102",
+          "illustrationId": "81904806-39b9-53cc-b622-d5bca08dd364",
+          "collectorNumber": 2,
+          "suffix": "c",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737988_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/737988_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              737988
+            ]
+          },
+          "tcgplayer": {
+            "name": "Calm Rune (R02c)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "bundle"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "GRFT-R03",
+      "uuid": "56cd6dc3-261a-5998-9326-0fe85b0e8658",
+      "oracleId": "88deb364-a292-5509-8e62-aa404211c7be",
+      "name": "Mind Rune",
+      "type": "rune",
+      "superTypes": [
+        "basic"
+      ],
+      "domains": [
+        "mind"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "GRFT-R03c",
+          "uuid": "54e3a283-98b3-50f2-a380-f803569a53a1",
+          "illustrationId": "a83d9d33-e78a-5305-aa0a-27f8563d0018",
+          "collectorNumber": 3,
+          "suffix": "c",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737990_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/737990_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              737990
+            ]
+          },
+          "tcgplayer": {
+            "name": "Mind Rune (R03c)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "bundle"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "GRFT-R04",
+      "uuid": "53d9dbb9-163e-5455-9d95-5b794c97aa38",
+      "oracleId": "73d37a68-acf4-541e-8dbf-3012c570ec7e",
+      "name": "Body Rune",
+      "type": "rune",
+      "superTypes": [
+        "basic"
+      ],
+      "domains": [
+        "body"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "GRFT-R04c",
+          "uuid": "0a62e58f-085e-5862-b7d2-a5963252a0a6",
+          "illustrationId": "2f89f454-40b4-5ba8-806f-8da970bc5ae7",
+          "collectorNumber": 4,
+          "suffix": "c",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737987_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/737987_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              737987
+            ]
+          },
+          "tcgplayer": {
+            "name": "Body Rune (R04c)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "bundle"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "GRFT-R05",
+      "uuid": "2248cf24-beb8-5929-adae-e2618b3d2625",
+      "oracleId": "60945555-e885-55c8-80d8-f9d0eca67412",
+      "name": "Chaos Rune",
+      "type": "rune",
+      "superTypes": [
+        "basic"
+      ],
+      "domains": [
+        "chaos"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "GRFT-R05c",
+          "uuid": "40b8ceee-4bc9-5b3a-84bb-d59efecf2350",
+          "illustrationId": "cdc75323-5886-5741-b470-4a6ea4d5157d",
+          "collectorNumber": 5,
+          "suffix": "c",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737991_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/737991_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              737991
+            ]
+          },
+          "tcgplayer": {
+            "name": "Chaos Rune (R05c)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "bundle"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "GRFT-R06",
+      "uuid": "08167566-cce4-505e-84ac-6aaa21f446ee",
+      "oracleId": "9a4e86fb-39ce-5353-a021-d7fa0056293f",
+      "name": "Order Rune",
+      "type": "rune",
+      "superTypes": [
+        "basic"
+      ],
+      "domains": [
+        "order"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "GRFT-R06c",
+          "uuid": "c8a4f50c-8fce-59ae-8d5e-96f0e7b0b0ef",
+          "illustrationId": "7de2111a-2822-5429-b79b-20b9b43485b8",
+          "collectorNumber": 6,
+          "suffix": "c",
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737992_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/737992_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              737992
+            ]
+          },
+          "tcgplayer": {
+            "name": "Order Rune (R06c)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "bundle"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    }
+  ]
+}

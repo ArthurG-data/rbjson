@@ -1,0 +1,271 @@
+{
+  "products": [
+    {
+      "id": "legacy-booster-display",
+      "uuid": "93669258-806d-5ce4-a43a-ee85517465cd",
+      "set": "LGC",
+      "category": "booster_box",
+      "name": "Legacy - Booster Display",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          712806
+        ],
+        "cardmarketProductIds": [
+          917595
+        ]
+      },
+      "contentsStatus": "partial",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-pack"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.tcgplayer.com/product/712806"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-booster-display-case",
+      "uuid": "24e16902-a498-5560-b973-41bd6e76238c",
+      "set": "LGC",
+      "category": "case",
+      "name": "Legacy - Booster Display Case",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          712808
+        ]
+      },
+      "contentsStatus": "partial",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-display"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.tcgplayer.com/product/712808"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-booster-pack",
+      "uuid": "5c146149-028c-54f3-b265-40fc39ce8b58",
+      "set": "LGC",
+      "category": "booster_pack",
+      "name": "Legacy - Booster Pack",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          712807
+        ],
+        "cardmarketProductIds": [
+          917597
+        ]
+      },
+      "contentsStatus": "partial",
+      "contents": {
+        "pool": [
+          {
+            "set": "LGC"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.tcgplayer.com/product/712807"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-champion-deck-ashe",
+      "uuid": "5374998d-e37b-5729-9d74-f3729c27a83a",
+      "set": "LGC",
+      "category": "starter_deck",
+      "name": "Legacy - Champion Deck (Ashe)",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          736054
+        ],
+        "cardmarketProductIds": [
+          927130
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/736054"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-champion-deck-display",
+      "uuid": "0b6a062f-0c1e-51ec-9abd-e2e01da7b68d",
+      "set": "LGC",
+      "category": "display",
+      "name": "Legacy - Champion Deck Display",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          736008
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/736008"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-champion-deck-garen",
+      "uuid": "570b1fca-4e64-5225-9a39-e246d3e9d26d",
+      "set": "LGC",
+      "category": "starter_deck",
+      "name": "Legacy - Champion Deck (Garen)",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          736055
+        ],
+        "cardmarketProductIds": [
+          927128
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/736055"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-champion-deck-lux",
+      "uuid": "719c62ae-7066-58b5-864f-e60f39986aee",
+      "set": "LGC",
+      "category": "starter_deck",
+      "name": "Legacy - Champion Deck (Lux)",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          736056
+        ],
+        "cardmarketProductIds": [
+          927129
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/736056"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-champion-deck-tryndamere",
+      "uuid": "6e78dbe1-0880-5160-be47-7ca2f418613f",
+      "set": "LGC",
+      "category": "starter_deck",
+      "name": "Legacy - Champion Deck (Tryndamere)",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          736053
+        ],
+        "cardmarketProductIds": [
+          927131
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/736053"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-pre-rift-event-kit",
+      "uuid": "f7e1ef4e-0b16-5499-b05b-277daaaecd4d",
+      "set": "LGC",
+      "category": "tournament_kit",
+      "name": "Legacy - Pre-Rift Event Kit",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          712809
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/712809"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-pre-rift-kit",
+      "uuid": "c1230882-07c1-5fde-a639-ce7b56a7acf7",
+      "set": "LGC",
+      "category": "collection",
+      "name": "Legacy - Pre-Rift Kit",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          712810
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/712810"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-vault-bundle",
+      "uuid": "bef91fe4-951c-554b-8819-4c243a0a49dd",
+      "set": "LGC",
+      "category": "collection",
+      "name": "Legacy - Vault Bundle",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          712813
+        ],
+        "cardmarketProductIds": [
+          917596
+        ]
+      },
+      "contentsStatus": "partial",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-booster-pack"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.tcgplayer.com/product/712813"
+      ],
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "id": "legacy-vault-bundle-case",
+      "uuid": "65e1ff7d-2f26-50aa-9d37-c457a86d0a7e",
+      "set": "LGC",
+      "category": "case",
+      "name": "Legacy - Vault Bundle Case",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          712812
+        ]
+      },
+      "contentsStatus": "partial",
+      "contents": {
+        "sealed": [
+          {
+            "product": "legacy-vault-bundle"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.tcgplayer.com/product/712812"
+      ],
+      "releaseDate": "2027-01-29"
+    }
+  ]
+}

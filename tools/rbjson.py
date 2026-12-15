@@ -22,12 +22,14 @@ SCHEMAS = ROOT / "schema"
 NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/ArthurG-data/rbjson")
 # The facts the cards of one oracleId share: a reprint has its own number and printings, and the same rules. Tags are
 # left out: the gallery tags a showcase reprint more sparely than its first printing (no region).
-ORACLE_FACTS = ("type", "superTypes", "domains", "energy", "power", "might", "mightBonus", "orientation")
+ORACLE_FACTS = ("type", "superTypes", "domains", "energy", "power", "might", "mightBonus", "orientation", "layout")
 
 # A promo set's number names the set it reprints (OPP-VEN134 is 134/166), and a stamped version adds a variant
-# (OPP-OGN269.metal-best-of). T06+T07 is a double-sided token.
-NUMBER = re.compile(r"^(?P<set>[A-Z]{2,3})-(?P<core>(?:[A-Z]{3})?[0-9]{3}|(?:[A-Z]{3})?SP[0-9]+|R[0-9]{2}|T[0-9]{2}(?:\+T[0-9]{2})?)"
-                    r"(?P<suffix>[a-z*]?)(?:\.(?P<variant>[a-z0-9-]+))?(?:~(?P<lang>[a-z]{2}(?:-[a-z]{2})?))?$")
+# (OPP-OGN269.metal-best-of). T06+T07 is a double-sided token; T1A001/T1S001 are T1 Worlds champion cards.
+NUMBER = re.compile(
+    r"^(?P<set>[A-Z0-9]{2,6})-(?P<core>(?:[A-Z]{3})?[0-9]{3}|(?:[A-Z]{3})?SP[0-9]+|T1[AS][0-9]{3}|R[0-9]{2}|T[0-9]{2}(?:\+T[0-9]{2})?)"
+    r"(?P<suffix>[a-z*]?)(?:\.(?P<variant>[a-z0-9-]+))?(?:~(?P<lang>[a-z]{2}(?:-[a-z]{2})?))?$"
+)
 
 
 _NOT_SLUG = re.compile(r"[^a-z0-9]+")
@@ -250,8 +252,8 @@ def _set_errors(sets: list[dict], set_ids: collections.Counter) -> list[str]:
     for s in sets:
         langs = collections.Counter(r["language"] for r in s["releases"])
         errors += [f"sets.json: set {s['id']} has {n} {lang} releases" for lang, n in langs.items() if n > 1]
-        if s["type"] != "promo" and "collectorNumberMax" not in s:
-            errors.append(f"sets.json: set {s['id']} needs collectorNumberMax: only a promo set has no size of its own")
+        if s["type"] not in ("promo", "box") and s.get("cardDataStatus") != "sealed_only" and "collectorNumberMax" not in s:
+            errors.append(f"sets.json: set {s['id']} needs collectorNumberMax: only a promo, box, or sealed_only set has no size of its own")
         if "parent" in s and (s["parent"] == s["id"] or s["parent"] not in set_ids):
             errors.append(f"sets.json: set {s['id']}: parent {s['parent']} is not a set")
     return errors
@@ -308,8 +310,10 @@ def _printing_errors(files: dict[str, dict], releases: dict[str, set[str]], prin
                 errors.append(f"printing {pid}: Cardmarket products are matched to English printings, so a {lang} printing has none")
             if "cardmarketMetacardId" in p["identifiers"] and not p["identifiers"].get("cardmarketProductIds"):
                 errors.append(f"printing {pid}: cardmarketMetacardId requires cardmarketProductIds")
-            if lang != "en" and ("tcgplayer" in p or "finishes" in p or p["identifiers"].get("tcgplayerProductIds")):
+            if lang != "en" and ("tcgplayer" in p or p["identifiers"].get("tcgplayerProductIds")):
                 errors.append(f"printing {pid}: TCGplayer sells English cards, so a {lang} printing has no TCGplayer data")
+            if lang != "en" and "finishes" in p and not p.get("finishesInferred"):
+                errors.append(f"printing {pid}: a {lang} printing's finishes must be marked finishesInferred")
             if p.get("finishesInferred") and "finishes" not in p:
                 errors.append(f"printing {pid}: finishesInferred says how finishes were found, and it has none")
             if "imageSource" in p and ("image" not in p or p["source"] == "riot-gallery"):
@@ -404,6 +408,42 @@ def _sealed_errors(sealed: dict[str, dict], set_ids, printing_ids: set[str], pro
     return errors
 
 
+_VARIANT_PROMO_TYPES: dict[str, tuple[str, ...]] = {
+    "metal-best-of": ("metal", "best_of"),
+    "metal-prize-wall": ("metal", "prize_wall"),
+    "champion": ("champion",),
+    "top-8": ("top_8",),
+    "gg-ez": ("gg_ez",),
+    "full-art": ("full_art",),
+    "launch-exclusive": ("launch_exclusive",),
+    "fist-bump-promo": ("fist_bump",),
+    "oversized": ("oversized",),
+    "serial-numbered": ("serialized",),
+}
+
+_SET_PROMO_TYPES: dict[str, tuple[str, ...]] = {
+    "OPP": ("organized_play",),
+    "PR": ("promo",),
+    "JDG": ("judge",),
+    "RWB": ("worlds",),
+    "SGN": ("collector_box",),
+    "T12025": ("worlds",),
+    "GRFT": ("bundle",),
+    "RXKDA": ("collector_box",),
+}
+
+_TOKEN_CORE = re.compile(r"^T\d+(?:\+T\d+)?$")
+_TREATMENT_FIELDS = (
+    "promoTypes",
+    "isOvernumbered",
+    "isAlternateArt",
+    "isSigned",
+    "isFullArt",
+    "isOversized",
+    "frameEffects",
+)
+
+
 def image_status(printing: dict) -> str:
     """Scryfall-style image status for a printing: official, highres_scan, placeholder, or missing."""
     if "imageStatus" in printing:
@@ -426,6 +466,107 @@ def image_uris(printing: dict) -> dict[str, str] | None:
     return {"riot": printing["image"]}
 
 
+def card_layout(card: dict) -> str:
+    """Scryfall-style layout classification for a card."""
+    if "layout" in card:
+        return card["layout"]
+    if "//" in card.get("name", "") or card.get("faces"):
+        return "double_faced_token"
+    core = card["number"].split("-", 1)[1] if "-" in card.get("number", "") else ""
+    if card.get("type") == "token" or "token" in card.get("superTypes", []) or _TOKEN_CORE.match(core):
+        return "token"
+    if card.get("type") == "battlefield":
+        return "battlefield"
+    return "normal"
+
+
+def printing_treatments(set_entry: dict | None, card: dict, printing: dict) -> dict:
+    """Compute canonical Scryfall-style visual and promo treatment fields for one printing."""
+    set_id = set_entry["id"] if set_entry is not None else card["number"].split("-", 1)[0]
+    core = card["number"].split("-", 1)[1] if "-" in card["number"] else ""
+    suffix = printing.get("suffix", "")
+    variant = printing.get("variant", "")
+    cmax = set_entry.get("collectorNumberMax") if set_entry is not None else None
+    is_token = card_layout(card) in ("token", "double_faced_token")
+
+    is_overnumbered = (
+        set_entry is not None
+        and set_entry.get("type") == "booster"
+        and cmax is not None
+        and core.isdigit()
+        and printing["collectorNumber"] > cmax
+    )
+    is_alternate_art = bool(suffix) and suffix.isalpha()
+    is_signed = suffix == "*" or (set_id == "T12025" and core.startswith("T1S"))
+    is_oversized = variant == "oversized" or "oversized" in variant.split("-")
+    is_full_art = (
+        variant == "full-art"
+        or is_overnumbered
+        or is_signed
+        or (not is_token and printing.get("rarity") == "showcase")
+    )
+
+    promos: set[str] = set(_SET_PROMO_TYPES.get(set_id, ()))
+    if variant in _VARIANT_PROMO_TYPES:
+        promos.update(_VARIANT_PROMO_TYPES[variant])
+    elif variant:
+        for slug_part, tags in _VARIANT_PROMO_TYPES.items():
+            if slug_part in variant:
+                promos.update(tags)
+    if "SP" in core:
+        promos.add("special_promo")
+    if is_signed:
+        promos.add("signed")
+    if is_oversized:
+        promos.add("oversized")
+
+    effects: set[str] = set()
+    if is_overnumbered:
+        effects.add("overnumbered")
+    if not is_token and printing.get("rarity") == "showcase":
+        effects.add("showcase")
+    if is_signed:
+        effects.add("signed")
+    if "metal" in promos:
+        effects.add("metal")
+    if is_full_art:
+        effects.add("full_art")
+    if "serialized" in promos:
+        effects.add("serialized")
+
+    out: dict = {}
+    if promos:
+        out["promoTypes"] = sorted(promos)
+    out["isOvernumbered"] = is_overnumbered
+    out["isAlternateArt"] = is_alternate_art
+    out["isSigned"] = is_signed
+    out["isFullArt"] = is_full_art
+    out["isOversized"] = is_oversized
+    if effects:
+        out["frameEffects"] = sorted(effects)
+    return out
+
+
+def stamp_treatments(files: dict[str, dict], sets: list[dict]) -> None:
+    """Stamp canonical card layout and printing treatment fields across ``files`` in place."""
+    sets_by_id = {s["id"]: s for s in sets}
+    for stem, body in files.items():
+        set_entry = sets_by_id.get(stem)
+        for card in body["cards"]:
+            if "layout" not in card:
+                rebuilt = {}
+                for k, v in card.items():
+                    if k == "printings":
+                        rebuilt["layout"] = card_layout(card)
+                    rebuilt[k] = v
+                card.clear()
+                card.update(rebuilt)
+            for p in card["printings"]:
+                for k in _TREATMENT_FIELDS:
+                    p.pop(k, None)
+                p.update(printing_treatments(set_entry, card, p))
+
+
 def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None, *,
             legality_data: tuple[dict, dict] | None = None, as_of: str | None = None) -> dict[str, dict]:
     """The release shape: sets, cards, printings, sealed products and oracles each keyed by id, every card carrying its
@@ -433,7 +574,22 @@ def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | 
     from legality/), every oracle, card and printing also carries isTournamentLegal and Scryfall-style legalities."""
     import legality
 
-    out_sets = {s["id"]: s for s in sets}
+    sets_by_id = {s["id"]: s for s in sets}
+    out_sets: dict[str, dict] = {}
+    for s in sets:
+        sid = s["id"]
+        set_cards = files.get(sid, {}).get("cards", [])
+        set_printings = [p for c in set_cards for p in c["printings"]]
+        langs = sorted({language(p) for p in set_printings}) if set_printings else sorted(
+            {r["language"] for r in s.get("releases", [])}
+        )
+        out_sets[sid] = {
+            **s,
+            "cardCount": len(set_cards),
+            "printingCount": len(set_printings),
+            "languages": langs,
+        }
+
     cards: dict[str, dict] = {}
     printings: dict[str, dict] = {}
     if legality_data is None:
@@ -451,14 +607,19 @@ def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | 
             facts = {"id": card["number"], **{k: v for k, v in card.items() if k != "printings"}}
             facts["set"] = card["number"].split("-", 1)[0]
             facts.setdefault("oracleId", oracle_id(card))
+            facts.setdefault("layout", card_layout(card))
             facts["printings"] = [p["id"] for p in card["printings"]]
             if card["number"] in card_leg:
                 facts["isTournamentLegal"], facts["legalities"] = card_leg[card["number"]]
             cards[card["number"]] = facts
+            set_entry = sets_by_id.get(facts["set"])
             for p in card["printings"]:
+                treatments = printing_treatments(set_entry, card, p)
+                base_p = {k: v for k, v in p.items() if k != "language" and k not in _TREATMENT_FIELDS}
                 rec = {"number": card["number"], "set": facts["set"], "language": language(p),
                        "oracleId": facts["oracleId"],
-                       **{k: v for k, v in p.items() if k != "language"},
+                       **base_p,
+                       **treatments,
                        "imageStatus": image_status(p),
                        "finishesKnown": "finishes" in p}
                 uris = image_uris(p)

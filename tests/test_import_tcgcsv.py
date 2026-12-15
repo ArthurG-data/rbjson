@@ -83,7 +83,8 @@ def test_a_korean_printing_is_never_matched_and_keeps_its_fields():
     # a product number can only name an English id: no number maps to a key with a language mark
     sets = [{"id": "OGN", "type": "booster", "collectorNumberMax": 298, "releases": []}]
     result = import_tcgcsv.apply(files, sets, GROUPS, lambda gid: PRODUCTS[gid], {})
-    assert ko == before and result["counts"]["matched"] == 3
+    assert "tcgplayer" not in ko and "tcgplayerProductIds" not in ko["identifiers"]
+    assert {k: v for k, v in ko.items() if k in before} == before and result["counts"]["matched"] == 3
     english = files["OGN"]["cards"][0]["printings"]
     assert all("tcgplayer" in p for p in english[:2])
 
@@ -124,12 +125,14 @@ def test_a_rune_that_names_its_set_is_that_sets_printing():
     assert printings["VEN-R02b"]["suffix"] == "b" and printings["OPP-R02c"]["suffix"] == "c"
 
 
-def test_a_promo_whose_size_is_no_set_or_an_oversized_card_goes_to_review():
+def test_a_promo_whose_size_is_no_set_goes_to_review_while_oversized_is_minted():
     products = [Product(1, 2, "Odd", {"Number": "001/999", "Rarity": "Promo"}),
                 Product(2, 2, "Sett, The Boss (Oversized)", {"Number": "269/298", "Rarity": "Promo"}),
                 Product(3, 2, "Buff", {"Rarity": "Promo"})]
-    _, _, result = _promo_run(products)
-    assert {r["productId"] for r in result["review"]["unmatched"]} == {1, 2, 3}
+    _, printings, result = _promo_run(products)
+    assert {r["productId"] for r in result["review"]["unmatched"]} == {1, 3}
+    assert "OPP-OGN269.oversized" in printings
+    assert printings["OPP-OGN269.oversized"]["isOversized"] is True
 
 
 def test_two_names_on_one_minted_id_keep_the_first_and_review_the_second():

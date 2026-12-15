@@ -1,0 +1,195 @@
+{
+  "cards": [
+    {
+      "number": "SGN-001",
+      "uuid": "4350f46f-a1ba-590a-8a56-1bee038d1941",
+      "oracleId": "4cebbbaf-96d7-5335-bfe4-0d68d8644eac",
+      "name": "Bashful Bloom",
+      "type": "legend",
+      "domains": [
+        "calm",
+        "mind"
+      ],
+      "tags": [
+        "Lillia"
+      ],
+      "text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "SGN-001",
+          "uuid": "633369a2-8a1a-5f7d-876d-c92f8e3e4dd7",
+          "illustrationId": "56f8a516-c97c-5788-b0f8-6205441f9bfc",
+          "collectorNumber": 1,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/710874_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/710874_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              710874
+            ],
+            "cardmarketProductIds": [
+              900389
+            ],
+            "cardmarketMetacardId": 462355
+          },
+          "tcgplayer": {
+            "name": "Lillia, Bashful Bloom",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "collector_box"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SGN-002",
+      "uuid": "082aaf34-3fb2-5ade-9551-5a213dc913e5",
+      "oracleId": "39c06334-5d21-5c16-8586-c04237e830f8",
+      "name": "Green Father",
+      "type": "legend",
+      "domains": [
+        "calm",
+        "order"
+      ],
+      "tags": [
+        "Ivern"
+      ],
+      "text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token. (Bird, Cat, Dog, Poro, and Ivern units have +1 :rb_might: in Brush. It can be swapped back when scored.)",
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "SGN-002",
+          "uuid": "1d454b48-7633-5740-8d63-3986109be771",
+          "illustrationId": "cda50c2b-0b97-565a-9f15-db500156cef4",
+          "collectorNumber": 2,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/710875_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/710875_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              710875
+            ],
+            "cardmarketProductIds": [
+              900390
+            ],
+            "cardmarketMetacardId": 462361
+          },
+          "tcgplayer": {
+            "name": "Ivern, Green Father",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "collector_box"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "SGN-003",
+      "uuid": "13748135-cbe1-5f9b-b4a8-bba840cbcf90",
+      "oracleId": "ccf0384a-9788-51f0-b7c3-e46369e0a46f",
+      "name": "Ultrasoft Poro",
+      "type": "unit",
+      "domains": [
+        "order"
+      ],
+      "energy": 5,
+      "might": 5,
+      "tags": [
+        "Poro",
+        "Freljord"
+      ],
+      "text": ":rb_exhaust:: Play two 1 :rb_might: Bird unit tokens with [Deflect]. Use this ability only while I'm at a battlefield. (Opponents must pay :rb_rune_rainbow: to choose a [Deflect] unit with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
+      "layout": "normal",
+      "printings": [
+        {
+          "id": "SGN-003",
+          "uuid": "c75c8211-473e-548c-832e-90f707c18fc0",
+          "illustrationId": "217d0e95-84c5-56be-a0ca-27028cd378fd",
+          "collectorNumber": 3,
+          "rarity": "showcase",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/710873_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "imageStatus": "highres_scan",
+          "imageUris": {
+            "tcgplayer": "https://tcgplayer-cdn.tcgplayer.com/product/710873_in_1000x1000.jpg"
+          },
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              710873
+            ],
+            "cardmarketProductIds": [
+              900391
+            ],
+            "cardmarketMetacardId": 462326
+          },
+          "tcgplayer": {
+            "name": "Ultrasoft Poro",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "collector_box"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art",
+            "showcase"
+          ]
+        }
+      ]
+    }
+  ]
+}

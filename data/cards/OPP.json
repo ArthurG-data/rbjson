@@ -20,6 +20,7 @@
         "Accelerate"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN001",
@@ -49,7 +50,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -72,6 +81,7 @@
         "Deflect"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN013",
@@ -101,7 +111,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -121,6 +139,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN024",
@@ -150,7 +169,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -176,6 +203,7 @@
       ],
       "text": "When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 point.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN034",
@@ -205,7 +233,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -228,6 +264,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN052",
@@ -257,7 +294,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -277,6 +322,7 @@
       ],
       "text": "While I'm attacking or defending alone, I have +2 :rb_might:.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN055",
@@ -306,7 +352,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -325,6 +379,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN058",
@@ -354,7 +409,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -384,6 +447,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN067",
@@ -413,7 +477,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -442,6 +514,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN078",
@@ -471,7 +544,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -491,6 +572,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN083",
@@ -520,7 +602,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -542,6 +632,7 @@
       ],
       "text": "When you play me, deal 6 to an enemy unit at a battlefield.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN092",
@@ -571,7 +662,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -591,6 +690,7 @@
       ],
       "text": "When you play a spell, give me +1 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN103",
@@ -620,7 +720,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -640,6 +748,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN128",
@@ -669,7 +778,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -693,6 +810,7 @@
         "Hidden"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN135",
@@ -722,7 +840,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -745,6 +871,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN137",
@@ -774,7 +901,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -802,6 +937,7 @@
         "Accelerate"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN151b",
@@ -832,7 +968,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -855,6 +999,7 @@
         "Vision"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN171",
@@ -884,7 +1029,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -905,6 +1058,7 @@
       ],
       "text": "When a friendly unit moves from my location, I may be moved with it.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN177",
@@ -934,7 +1088,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -953,6 +1115,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN183",
@@ -982,7 +1145,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1009,6 +1180,7 @@
       ],
       "text": "You may play me to an open battlefield.\nFriendly units may be played to open battlefields.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN193",
@@ -1038,7 +1210,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1067,6 +1247,7 @@
         "Hidden"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN197b.gg-ez",
@@ -1098,7 +1279,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "gg_ez",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1124,6 +1314,7 @@
       ],
       "text": "When you discard one or more cards, ready me and give me +1 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN202",
@@ -1153,7 +1344,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1176,6 +1375,7 @@
         "Assault"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN210",
@@ -1205,7 +1405,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1230,6 +1438,7 @@
         "Legion"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN218",
@@ -1259,7 +1468,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1276,6 +1493,7 @@
       "power": 2,
       "text": "Kill a unit.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN229",
@@ -1305,7 +1523,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1331,6 +1557,7 @@
       ],
       "text": "When another non-Recruit unit you control dies, play a 1 :rb_might: Recruit unit token into your base.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN246",
@@ -1360,7 +1587,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -1383,6 +1618,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN247",
@@ -1412,7 +1648,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN247.metal-best-of",
@@ -1444,7 +1688,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN247.metal-prize-wall",
@@ -1475,6 +1732,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -1497,6 +1767,7 @@
         "Mighty"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN249",
@@ -1526,7 +1797,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN249.metal-best-of",
@@ -1557,6 +1836,19 @@
           },
           "finishes": [
             "foil"
+          ],
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         },
         {
@@ -1588,6 +1880,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -1607,6 +1912,7 @@
       ],
       "text": "At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN251",
@@ -1631,7 +1937,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN251.metal-best-of",
@@ -1663,7 +1977,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN251.metal-prize-wall",
@@ -1689,6 +2016,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -1713,6 +2053,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN253",
@@ -1737,7 +2078,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN253.metal-best-of",
@@ -1769,7 +2118,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN253.metal-prize-wall",
@@ -1795,6 +2157,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -1814,6 +2189,7 @@
       ],
       "text": "When an enemy unit attacks a battlefield you control, give it -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN255",
@@ -1838,7 +2214,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN255.metal-best-of",
@@ -1870,7 +2254,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN255.metal-prize-wall",
@@ -1901,6 +2298,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -1920,6 +2330,7 @@
       ],
       "text": ":rb_energy_1:, :rb_exhaust:: Buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN257",
@@ -1944,7 +2355,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN257.metal-best-of",
@@ -1976,7 +2395,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN257.metal-prize-wall",
@@ -2002,6 +2434,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -2021,6 +2466,7 @@
       ],
       "text": ":rb_energy_2:, :rb_exhaust:: Move a friendly unit to or from your base.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN259",
@@ -2050,7 +2496,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN259.metal-best-of",
@@ -2082,7 +2536,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN259.metal-prize-wall",
@@ -2113,6 +2580,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -2132,6 +2612,7 @@
       ],
       "text": "When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN261",
@@ -2161,7 +2642,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN261.metal-best-of",
@@ -2193,7 +2682,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN261.metal-prize-wall",
@@ -2224,6 +2726,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -2246,6 +2761,7 @@
         "Hidden"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN263",
@@ -2275,7 +2791,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN263.metal-best-of",
@@ -2307,7 +2831,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN263.metal-prize-wall",
@@ -2338,6 +2875,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -2357,6 +2907,7 @@
       ],
       "text": ":rb_energy_1:, :rb_exhaust:: Play a 1 :rb_might: Recruit unit token.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN265",
@@ -2386,7 +2937,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN265.metal-best-of",
@@ -2418,7 +2977,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN265.metal-prize-wall",
@@ -2449,6 +3021,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -2471,6 +3056,7 @@
         "Ganking"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN267",
@@ -2500,7 +3086,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN267.metal-best-of",
@@ -2532,7 +3126,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN267.metal-prize-wall",
@@ -2563,6 +3170,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -2582,6 +3202,7 @@
       ],
       "text": "When a buffed unit you control would die, you may pay :rb_rune_rainbow: and exhaust me to spend its buff and recall it exhausted instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGN269",
@@ -2611,7 +3232,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGN269.metal-best-of",
@@ -2643,7 +3272,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGN269.metal-prize-wall",
@@ -2674,6 +3316,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -2700,6 +3355,7 @@
       ],
       "text": "Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS001",
@@ -2729,7 +3385,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2755,6 +3419,7 @@
       ],
       "text": "While you have 8+ runes, I have +4 :rb_might:.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS004",
@@ -2784,7 +3449,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2810,6 +3483,7 @@
       ],
       "text": "When you play a spell that costs :rb_energy_5: or more, give me +3 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS006",
@@ -2839,7 +3513,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2870,6 +3552,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS007",
@@ -2899,7 +3582,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2928,6 +3619,7 @@
         "Ganking"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS009",
@@ -2957,7 +3649,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -2983,6 +3683,7 @@
       ],
       "text": "When you play me, return a spell from your trash to your hand.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS010",
@@ -3012,7 +3713,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3031,6 +3740,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS011",
@@ -3060,7 +3770,15 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3087,6 +3805,7 @@
       ],
       "text": "Other friendly units have +1 :rb_might: here.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS013",
@@ -3116,7 +3835,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3145,6 +3872,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS014",
@@ -3174,7 +3902,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3185,9 +3921,6 @@
       "name": "Dark Child",
       "subtitle": "Starter",
       "type": "legend",
-      "superTypes": [
-        "champion"
-      ],
       "domains": [
         "fury",
         "chaos"
@@ -3197,6 +3930,7 @@
       ],
       "text": "At the end of your turn, ready 2 runes.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS017",
@@ -3226,7 +3960,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGS017.metal-best-of",
@@ -3258,7 +4000,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGS017.metal-prize-wall",
@@ -3289,6 +4044,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -3315,6 +4083,7 @@
       ],
       "text": "When you play me, deal 3 to all units at battlefields.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS018",
@@ -3344,7 +4113,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3355,9 +4132,6 @@
       "name": "Wuju Bladesman",
       "subtitle": "Starter",
       "type": "legend",
-      "superTypes": [
-        "champion"
-      ],
       "domains": [
         "calm",
         "body"
@@ -3367,6 +4141,7 @@
       ],
       "text": "While a friendly unit defends alone, it gets +2 :rb_might:.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS019",
@@ -3396,7 +4171,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGS019.metal-best-of",
@@ -3428,7 +4211,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGS019.metal-prize-wall",
@@ -3459,6 +4255,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -3486,6 +4295,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS020",
@@ -3510,7 +4320,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3521,9 +4339,6 @@
       "name": "Lady of Luminosity",
       "subtitle": "Starter",
       "type": "legend",
-      "superTypes": [
-        "champion"
-      ],
       "domains": [
         "mind",
         "order"
@@ -3533,6 +4348,7 @@
       ],
       "text": "When you play a spell that costs :rb_energy_5: or more, draw 1.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS021",
@@ -3562,7 +4378,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGS021.metal-best-of",
@@ -3594,7 +4418,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGS021.metal-prize-wall",
@@ -3625,6 +4462,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -3652,6 +4502,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS022",
@@ -3681,7 +4532,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3692,9 +4551,6 @@
       "name": "Might of Demacia",
       "subtitle": "Starter",
       "type": "legend",
-      "superTypes": [
-        "champion"
-      ],
       "domains": [
         "body",
         "order"
@@ -3704,6 +4560,7 @@
       ],
       "text": "When you conquer, if you have 4+ units at that battlefield, draw 2.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS023",
@@ -3733,7 +4590,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-OGS023.metal-best-of",
@@ -3765,7 +4630,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-OGS023.metal-prize-wall",
@@ -3792,7 +4670,20 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         }
       ]
     },
@@ -3820,6 +4711,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-OGS024",
@@ -3849,7 +4741,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3873,6 +4773,7 @@
         "Deploy"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD002",
@@ -3902,7 +4803,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3922,6 +4831,7 @@
         "Accelerate"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD008",
@@ -3946,7 +4856,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -3963,6 +4881,7 @@
       "might": 3,
       "text": "You may kill a friendly unit or gear as an additional cost to play me.\nWhen you play me, if you paid the additional cost, deal 2 to a unit.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD014",
@@ -3987,7 +4906,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4016,6 +4943,7 @@
         "Add"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD015.champion",
@@ -4046,7 +4974,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "champion",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-RAD015.top-8",
@@ -4077,7 +5014,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play",
+            "top_8"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4095,6 +5041,7 @@
       "might": 6,
       "text": "I enter ready.\nWhen you play me, ready all enemy units.\nOther units enter ready.\nUnits don't ready during the Awaken Phase.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD019",
@@ -4119,7 +5066,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4139,6 +5094,7 @@
         "Buff"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD027",
@@ -4163,7 +5119,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4182,6 +5146,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD029",
@@ -4211,7 +5176,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4232,6 +5205,7 @@
         "Deflect"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD037",
@@ -4256,7 +5230,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4272,6 +5254,11 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "type": "spell",
+      "domains": [
+        "calm"
+      ],
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD041",
@@ -4301,7 +5288,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4320,6 +5315,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD048",
@@ -4344,7 +5340,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4364,6 +5368,7 @@
         "Disarm"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD054",
@@ -4388,7 +5393,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4408,6 +5421,7 @@
         "Disarm"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD055",
@@ -4432,7 +5446,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4450,6 +5472,7 @@
       "might": 4,
       "text": "You may return a friendly gear to its owner's hand as an additional cost to play me.\nWhen you play me, if you paid the additional cost, ready me and give me +:rb_might: this turn equal to the Energy cost of the gear you returned.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD066",
@@ -4474,7 +5497,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4493,6 +5524,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD070",
@@ -4517,7 +5549,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4537,6 +5577,7 @@
         "Add"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD076",
@@ -4561,7 +5602,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4581,6 +5630,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD083",
@@ -4605,7 +5655,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4628,6 +5686,7 @@
         "Ganking"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD087",
@@ -4652,7 +5711,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4669,6 +5736,7 @@
       "might": 6,
       "text": "When I hold, play three Bomb gear tokens to a single battlefield. (They have [Deploy]. When each dies, deal 2 to an enemy there and kill your other Bombs there.)",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD094",
@@ -4693,7 +5761,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4713,6 +5789,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD096",
@@ -4737,7 +5814,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4757,6 +5842,7 @@
         "Accelerate"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD105",
@@ -4781,7 +5867,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4801,6 +5895,7 @@
         "Hidden"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD107",
@@ -4825,7 +5920,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4846,6 +5949,7 @@
         "Deflect"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD119",
@@ -4870,7 +5974,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4891,6 +6003,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD122",
@@ -4915,7 +6028,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4933,6 +6054,8 @@
         "Show Off"
       ],
       "orientation": "portrait",
+      "type": "spell",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD127",
@@ -4957,7 +6080,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -4974,6 +6105,7 @@
       "might": 3,
       "text": "When a friendly gear at a battlefield dies, you may pay :rb_energy_1: to return it to its owner's hand.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-RAD130",
@@ -4998,7 +6130,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5022,6 +6162,7 @@
         "Ganking"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD007",
@@ -5046,7 +6187,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5072,6 +6221,7 @@
         "Equip"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD009",
@@ -5101,7 +6251,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5121,6 +6279,7 @@
       ],
       "text": "You may pay :rb_energy_1::rb_rune_fury: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, deal 2 to a unit at a battlefield.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD013",
@@ -5150,7 +6309,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5176,6 +6343,7 @@
         "Quick-Draw"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD022.top-8",
@@ -5206,7 +6374,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play",
+            "top_8"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5232,6 +6409,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD033",
@@ -5261,7 +6439,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5285,6 +6471,7 @@
         "Deflect"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD037",
@@ -5314,7 +6501,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5334,6 +6529,7 @@
       ],
       "text": "When I move, draw 1.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD048",
@@ -5363,7 +6559,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5388,6 +6592,7 @@
         "Equip"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD051.champion",
@@ -5418,7 +6623,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "champion",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-SFD051.top-8",
@@ -5444,7 +6658,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play",
+            "top_8"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5471,6 +6694,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD064",
@@ -5500,7 +6724,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5521,6 +6753,7 @@
       ],
       "text": "You may pay :rb_rune_mind: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, give a unit -2 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD067",
@@ -5550,7 +6783,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5567,6 +6808,7 @@
       "power": 1,
       "text": "This costs :rb_energy_2: less if you control a Mech.\nPlay a 3 :rb_might: Mech unit token to your base.\nDraw 1.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD076",
@@ -5596,7 +6838,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5621,6 +6871,7 @@
       ],
       "text": "When you play me, you may kill a friendly gear. If you do, you may play a gear with Energy cost no more than :rb_energy_7: from hand this turn, ignoring its Energy cost. (You must still pay its Power cost.)",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD084",
@@ -5650,7 +6901,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5675,6 +6934,7 @@
         "Equip"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD086",
@@ -5704,7 +6964,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5728,6 +6996,7 @@
         "Equip"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD095",
@@ -5757,7 +7026,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5778,6 +7055,7 @@
       ],
       "text": "You may pay :rb_energy_1: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, buff me. (Give me a +1 :rb_might: buff if I don't already have one.)",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD098",
@@ -5807,7 +7085,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5830,6 +7116,7 @@
       ],
       "text": "When you play me, buff up to four friendly units. (Give each a +1 :rb_might: buff if it doesn't have one.)\nWhen you spend a buff, play a Gold gear token exhausted.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD101",
@@ -5859,7 +7146,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5889,6 +7184,7 @@
         "Weaponmaster"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD116",
@@ -5918,7 +7214,15 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5943,6 +7247,7 @@
         "Equip"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD118a",
@@ -5973,7 +7278,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -5998,6 +7311,7 @@
         "Equip"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD124",
@@ -6027,7 +7341,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -6047,6 +7369,7 @@
       ],
       "text": "When I move, play a Gold gear token exhausted.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD130",
@@ -6076,7 +7399,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -6097,6 +7428,7 @@
       ],
       "text": "When I move from a battlefield, give me +2 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD137",
@@ -6121,7 +7453,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -6146,6 +7486,7 @@
         "Hidden"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD139.champion",
@@ -6176,7 +7517,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "champion",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-SFD139.top-8",
@@ -6207,7 +7557,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play",
+            "top_8"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -6232,6 +7591,7 @@
         "Equip"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD153",
@@ -6261,7 +7621,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -6284,6 +7652,7 @@
         "Assault"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD156",
@@ -6313,7 +7682,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -6338,6 +7715,7 @@
         "Mighty"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD167",
@@ -6367,7 +7745,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -6389,6 +7775,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD181.metal-best-of",
@@ -6420,7 +7807,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD181.metal-prize-wall",
@@ -6451,6 +7851,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -6473,6 +7886,7 @@
         "Assault"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD183.metal-best-of",
@@ -6504,7 +7918,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD183.metal-prize-wall",
@@ -6535,6 +7962,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -6554,6 +7994,7 @@
       ],
       "text": "When you win a combat, draw 1. (You win if only your units remain after combat.)",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD185.metal-best-of",
@@ -6585,7 +8026,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD185.metal-prize-wall",
@@ -6616,6 +8070,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -6635,6 +8102,7 @@
       ],
       "text": "When you conquer, you may exhaust me to reveal the top 2 cards of your Main Deck. You may play one. Then recycle the rest.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD187.metal-best-of",
@@ -6666,7 +8134,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD187.metal-prize-wall",
@@ -6697,6 +8178,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -6720,6 +8214,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD189.metal-best-of",
@@ -6751,7 +8246,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD189.metal-prize-wall",
@@ -6782,6 +8290,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -6801,6 +8322,7 @@
       ],
       "text": ":rb_energy_1:, :rb_exhaust:: Attach a detached Equipment you control to a unit you control.\n:rb_exhaust:: Attach an attached Equipment you control to a unit you control.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD193.metal-best-of",
@@ -6827,7 +8349,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD193.metal-prize-wall",
@@ -6853,6 +8388,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -6872,6 +8420,7 @@
       ],
       "text": "When you choose a friendly unit, you may exhaust me and pay :rb_rune_rainbow: to ready it.\nWhen you conquer, you may pay :rb_energy_1: to ready me.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD195.metal-best-of",
@@ -6903,7 +8452,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD195.metal-prize-wall",
@@ -6934,6 +8496,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -6956,6 +8531,7 @@
         "Weaponmaster"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD197.metal-best-of",
@@ -6987,7 +8563,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD197.metal-prize-wall",
@@ -7018,6 +8607,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -7040,6 +8642,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD199.metal-best-of",
@@ -7070,6 +8673,19 @@
           },
           "finishes": [
             "foil"
+          ],
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         },
         {
@@ -7101,6 +8717,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -7123,6 +8752,7 @@
         "Add"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD201.metal-best-of",
@@ -7154,7 +8784,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD201.metal-prize-wall",
@@ -7185,6 +8828,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -7204,6 +8860,7 @@
       ],
       "text": "When you recycle a rune, you may exhaust me to play a Gold gear token exhausted.\nWhen one or more enemy units die, ready me.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD203.metal-best-of",
@@ -7235,7 +8892,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD203.metal-prize-wall",
@@ -7266,6 +8936,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -7288,6 +8971,7 @@
         "Mighty"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-SFD205.metal-best-of",
@@ -7319,7 +9003,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-SFD205.metal-prize-wall",
@@ -7350,6 +9047,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -7359,13 +9069,56 @@
       "uuid": "031e7155-a617-5c31-bce8-88340a2d7d3a",
       "oracleId": "be557cb5-37b8-5735-bcc1-a93becab3679",
       "name": "Bird // Buff",
+      "type": "token",
+      "superTypes": [
+        "token"
+      ],
+      "domains": [
+        "colorless"
+      ],
+      "orientation": "portrait",
+      "layout": "double_faced_token",
+      "faces": [
+        {
+          "name": "Bird",
+          "type": "unit",
+          "superTypes": [
+            "token"
+          ],
+          "domains": [
+            "colorless"
+          ],
+          "might": 1,
+          "tags": [
+            "Bird"
+          ],
+          "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+          "keywords": [
+            "Deflect"
+          ],
+          "orientation": "portrait"
+        },
+        {
+          "name": "Buff",
+          "type": "token",
+          "superTypes": [
+            "token"
+          ],
+          "domains": [
+            "colorless"
+          ],
+          "might": 1,
+          "text": "A unit may have no more than one buff at a time.",
+          "orientation": "portrait"
+        }
+      ],
       "printings": [
         {
           "id": "OPP-T02+T03",
           "uuid": "212d47d5-3e06-5d4e-b79a-21821a1c5166",
           "illustrationId": "3134f034-305c-5001-b61c-7c7b800cdae7",
           "collectorNumber": 2,
-          "rarity": "showcase",
+          "rarity": "common",
           "imageStatus": "missing",
           "source": "tcgplayer",
           "identifiers": {
@@ -7379,7 +9132,15 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7400,6 +9161,7 @@
       ],
       "text": "I enter ready.\n:rb_exhaust:: Give a unit +3 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL001",
@@ -7429,7 +9191,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7448,6 +9218,7 @@
         "Repeat"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL009",
@@ -7477,7 +9248,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7503,6 +9282,7 @@
         "Level"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL016",
@@ -7532,7 +9312,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7557,6 +9345,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL036",
@@ -7586,7 +9375,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7612,6 +9409,7 @@
         "Level"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL039",
@@ -7641,7 +9439,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7668,6 +9474,7 @@
         "Level"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL047",
@@ -7697,7 +9504,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7728,6 +9543,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL056",
@@ -7757,7 +9573,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7786,6 +9610,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL058",
@@ -7815,7 +9640,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-UNL058.champion",
@@ -7846,7 +9679,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "champion",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7866,6 +9708,7 @@
         "Repeat"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL061",
@@ -7895,7 +9738,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7915,6 +9766,7 @@
       ],
       "text": "When I attack, you may pay :rb_energy_1: to give a unit here -1 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL065",
@@ -7939,7 +9791,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -7966,6 +9826,7 @@
         "Level"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL075",
@@ -7990,7 +9851,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8016,6 +9885,7 @@
       ],
       "text": "Once each turn, if you would play a token unit while I'm at a battlefield, you may play that token and an additional copy of it instead.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL086",
@@ -8045,7 +9915,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8069,6 +9947,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL093",
@@ -8098,7 +9977,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8121,6 +10008,7 @@
         "Hunt"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL100",
@@ -8150,7 +10038,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8166,6 +10062,7 @@
       "energy": 2,
       "text": "Choose a friendly unit and a battlefield. Move all enemy units at that battlefield with less Might than the chosen unit to their base. Gain 1 XP.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL107",
@@ -8195,7 +10092,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8225,6 +10130,7 @@
         "Ambush"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL120",
@@ -8254,7 +10160,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-UNL120.champion",
@@ -8285,7 +10199,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "champion",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8304,6 +10227,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL125",
@@ -8333,7 +10257,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8357,6 +10289,7 @@
         "Accelerate"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL127",
@@ -8386,7 +10319,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8408,6 +10349,7 @@
       ],
       "text": "When I attack, you may pay :rb_energy_1: to move an enemy unit here to its base.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL137",
@@ -8437,7 +10379,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8461,6 +10411,7 @@
         "Deathknell"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL156",
@@ -8490,7 +10441,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8514,6 +10473,7 @@
         "Deflect"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL160",
@@ -8543,7 +10503,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8560,6 +10528,7 @@
       "power": 1,
       "text": "This costs :rb_energy_2: less if you choose a Bird, Cat, Dog, or Poro.\nPlay a unit with cost no more than :rb_energy_2: and no more than :rb_rune_rainbow: from your trash, ignoring its cost.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL168",
@@ -8589,7 +10558,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8615,6 +10592,7 @@
       ],
       "text": "When you play me, choose an opponent. They reveal their hand. Choose a card revealed this way and banish it. When they hold, return it to their hand (even if I'm no longer on the board).",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL169",
@@ -8644,7 +10622,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8675,6 +10661,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL178",
@@ -8700,7 +10687,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-UNL178a",
@@ -8727,7 +10722,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -8746,6 +10749,7 @@
       ],
       "text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL181.metal-prize-wall",
@@ -8771,6 +10775,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -8790,6 +10807,7 @@
       ],
       "text": "When you play a unit, give a unit +1 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL183.metal-prize-wall",
@@ -8820,6 +10838,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -8839,6 +10870,7 @@
       ],
       "text": ":rb_energy_1:, :rb_exhaust:: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL185.metal-prize-wall",
@@ -8870,7 +10902,20 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         }
       ]
     },
@@ -8889,6 +10934,7 @@
       ],
       "text": "When you conquer, if you assigned 3 or more excess damage, you may exhaust me to ready a unit.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL187.metal-prize-wall",
@@ -8919,6 +10965,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -8941,6 +11000,7 @@
         "Temporary"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL189.metal-prize-wall",
@@ -8972,7 +11032,20 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         }
       ]
     },
@@ -8994,6 +11067,7 @@
         "Level"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL191.metal-prize-wall",
@@ -9020,7 +11094,20 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         }
       ]
     },
@@ -9039,6 +11126,7 @@
       ],
       "text": "When you or an ally hold, you may exhaust me to draw 1.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL193.metal-prize-wall",
@@ -9064,6 +11152,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -9083,6 +11184,7 @@
       ],
       "text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token. (Bird, Cat, Dog, Poro, and Ivern units have +1 :rb_might: in Brush. It can be swapped back when scored.)",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL195.metal-prize-wall",
@@ -9108,6 +11210,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -9131,6 +11246,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL197.metal-prize-wall",
@@ -9157,7 +11273,20 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         }
       ]
     },
@@ -9179,6 +11308,7 @@
         "Temporary"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL199.metal-prize-wall",
@@ -9209,6 +11339,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -9231,6 +11374,7 @@
         "Buff"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL201.metal-prize-wall",
@@ -9261,6 +11405,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -9280,6 +11437,7 @@
       ],
       "text": "When you hold, gain 1 XP.\nSpend 3 XP, :rb_exhaust:: Draw 1.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-UNL203.metal-prize-wall",
@@ -9310,6 +11468,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -9334,6 +11505,7 @@
         "Burn"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN002",
@@ -9363,7 +11535,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9386,6 +11566,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN004",
@@ -9415,7 +11596,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9435,6 +11624,7 @@
       ],
       "text": "I enter ready if you have a card with my name in your trash.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN013",
@@ -9464,7 +11654,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9493,6 +11691,7 @@
         "Ambush"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN017",
@@ -9522,7 +11721,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9542,6 +11749,7 @@
       ],
       "text": "When you play me, give a unit +3 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN026",
@@ -9571,7 +11779,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9592,6 +11808,7 @@
       ],
       "text": "I can't be played on your first, second, or third turns.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN029",
@@ -9621,7 +11838,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9644,6 +11869,7 @@
         "Empowered"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN037",
@@ -9673,7 +11899,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9702,6 +11936,7 @@
         "Weaponmaster"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN041",
@@ -9731,7 +11966,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9752,6 +11995,7 @@
       ],
       "text": "When you play me, draw 1.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN048",
@@ -9781,7 +12025,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9807,6 +12059,7 @@
         "Shield"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN050",
@@ -9831,7 +12084,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9853,6 +12114,7 @@
       ],
       "text": "(I enter exhausted.)\nWhen you play me, if you control 3 or more other gear, draw 1.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN058",
@@ -9882,7 +12144,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9912,6 +12182,7 @@
         "Vision"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN065",
@@ -9941,7 +12212,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -9967,6 +12246,7 @@
       ],
       "text": "When you play me or the first time you play a non-token gear each turn, you may ready something besides me that's exhausted.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN068",
@@ -9992,7 +12272,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10022,6 +12310,7 @@
         "Empowered"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN069b",
@@ -10052,7 +12341,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10073,6 +12370,7 @@
       ],
       "text": "When I become ready, give me +2 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN071",
@@ -10102,7 +12400,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10125,6 +12431,7 @@
         "Assault"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN076",
@@ -10154,7 +12461,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10174,6 +12489,7 @@
       ],
       "text": "When you play me, you may disempower something you control to empower a legend, unit, or gear.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN082",
@@ -10203,7 +12519,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10227,6 +12551,7 @@
         "Hidden"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN097",
@@ -10256,7 +12581,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10280,6 +12613,7 @@
         "Hidden"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN099",
@@ -10309,7 +12643,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10333,6 +12675,7 @@
         "Assault"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN101",
@@ -10357,7 +12700,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10382,6 +12733,7 @@
       ],
       "text": "When you play me or when I score, play a :rb_energy_1: :rb_might: Tentacle unit token from Bilgewater.\nI have +1 :rb_might: for each token unit you control.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN109.champion",
@@ -10407,7 +12759,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "champion",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-VEN109.top-8",
@@ -10433,7 +12794,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play",
+            "top_8"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10456,6 +12826,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN118",
@@ -10480,7 +12851,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10504,6 +12883,7 @@
         "Ambush"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN123",
@@ -10533,7 +12913,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10554,6 +12942,7 @@
       ],
       "text": ":rb_rune_order:: Ready me and give me +1 :rb_might: this turn. Use only if you've chosen an enemy unit this turn and only once each turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN125",
@@ -10578,7 +12967,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10609,6 +13006,7 @@
         "Ganking"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN134.champion",
@@ -10639,7 +13037,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "champion",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         },
         {
           "id": "OPP-VEN134.top-8",
@@ -10670,7 +13077,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "organized_play",
+            "top_8"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -10694,6 +13110,7 @@
         "Empowered"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN139.metal-best-of",
@@ -10720,7 +13137,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN139.metal-prize-wall",
@@ -10746,6 +13176,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -10769,6 +13212,7 @@
         "Reaction"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN141.metal-best-of",
@@ -10795,7 +13239,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN141.metal-prize-wall",
@@ -10821,6 +13278,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -10843,6 +13313,7 @@
         "Action"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN143.metal-best-of",
@@ -10869,7 +13340,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN143.metal-prize-wall",
@@ -10896,7 +13380,20 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         }
       ]
     },
@@ -10915,6 +13412,7 @@
       ],
       "text": "When you play a unit, gear, or activated ability with Energy cost :rb_energy_7: or more, you may exhaust me to ready up to 2 runes.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN145.metal-best-of",
@@ -10941,7 +13439,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN145.metal-prize-wall",
@@ -10968,7 +13479,20 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         }
       ]
     },
@@ -10991,6 +13515,7 @@
         "Tank"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN147.metal-best-of",
@@ -11017,7 +13542,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN147.metal-prize-wall",
@@ -11043,6 +13581,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -11066,6 +13617,7 @@
         "Empowered"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN149.metal-best-of",
@@ -11092,7 +13644,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN149.metal-prize-wall",
@@ -11119,7 +13684,20 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         }
       ]
     },
@@ -11138,6 +13716,7 @@
       ],
       "text": "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, :rb_exhaust:: Give a unit at a battlefield -2 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN151.metal-best-of",
@@ -11164,7 +13743,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN151.metal-prize-wall",
@@ -11190,6 +13782,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -11209,6 +13814,7 @@
       ],
       "text": "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, :rb_rune_rainbow:, :rb_exhaust:: Ready a unit.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN153.metal-best-of",
@@ -11235,7 +13841,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN153.metal-prize-wall",
@@ -11261,6 +13880,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]
@@ -11285,6 +13917,7 @@
         "Assault"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "OPP-VEN155.metal-best-of",
@@ -11316,7 +13949,20 @@
           "finishes": [
             "foil"
           ],
-          "finishesInferred": true
+          "finishesInferred": true,
+          "promoTypes": [
+            "best_of",
+            "metal",
+            "organized_play"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
+          ]
         },
         {
           "id": "OPP-VEN155.metal-prize-wall",
@@ -11347,6 +13993,19 @@
           },
           "finishes": [
             "nonfoil"
+          ],
+          "promoTypes": [
+            "metal",
+            "organized_play",
+            "prize_wall"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false,
+          "frameEffects": [
+            "metal"
           ]
         }
       ]

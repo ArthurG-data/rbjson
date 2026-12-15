@@ -15,8 +15,8 @@
     "properties": {
       "id": {
         "type": "string",
-        "pattern": "^[A-Z]{2,3}$",
-        "description": "Riot's set code, the prefix of every card number in the set (OGN-004/298). A promo set takes its TCGplayer abbreviation (OPP, PR, JDG)."
+        "pattern": "^[A-Z0-9]{2,6}$",
+        "description": "Riot's set code, the prefix of every card number in the set (OGN-004/298). Promo and box sets take their filesystem-safe TCGplayer abbreviation (OPP, PR, JDG, RWB, SGN, T12025, GRFT, RXKDA)."
       },
       "uuid": {
         "type": "string",
@@ -27,19 +27,40 @@
         "enum": [
           "booster",
           "starter",
-          "promo"
+          "promo",
+          "box"
         ],
-        "description": "The set's product line. AutoMana maps it onto MTG's set types: booster=expansion, starter=starter, promo=promo."
+        "description": "The set's product line. AutoMana maps it onto Scryfall/MTG set types: booster=expansion, starter=starter, promo=promo, box=box."
       },
       "collectorNumberMax": {
         "type": "integer",
         "minimum": 1,
-        "description": "The set size printed after the slash on every card (the 298 of OGN-004/298). A card numbered above it is an overnumbered variant. A promo set has none: its cards carry the sizes of the sets they reprint."
+        "description": "The set size printed after the slash on every card (the 298 of OGN-004/298). A card numbered above it is an overnumbered variant. Promo sets, sealed-only future sets, and reprint bundles without a numbering run of their own omit it."
       },
       "parent": {
         "type": "string",
-        "pattern": "^[A-Z]{3}$",
-        "description": "The set this one ships with, as MTG's parent_set: a starter set names the booster set it came out beside."
+        "pattern": "^[A-Z0-9]{2,6}$",
+        "description": "The set this one ships with, as MTG's parent_set: a starter or companion bundle names the booster set it came out beside."
+      },
+      "rotationBlock": {
+        "enum": [
+          "block-1",
+          "block-2"
+        ],
+        "description": "Standard rotation block id from legality/formats.json (block-1 = Sets 1-5 Origins..Radiance rotating out with Set 10 in 2028; block-2 = Set 6+ Legacy onward)."
+      },
+      "cardDataStatus": {
+        "enum": [
+          "complete",
+          "preview",
+          "sealed_only"
+        ],
+        "description": "Availability of card data for the set: complete (all cards imported), preview (partial spoiler season), or sealed_only (upcoming set with sealed SKUs before card reveal)."
+      },
+      "tcgplayerAbbreviation": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Exact TCGCSV group abbreviation when it differs from the filesystem-safe set id (e.g. 'RXK/DA' for RXKDA)."
       },
       "releases": {
         "type": "array",

@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": "secret-garden-box",
+      "uuid": "69df508a-ed9f-5195-a999-e62a5dbf1124",
+      "set": "SGN",
+      "category": "other",
+      "name": "Secret Garden Box",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          710238
+        ],
+        "cardmarketProductIds": [
+          898213
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/710238"
+      ],
+      "releaseDate": "2025-07-30"
+    }
+  ]
+}

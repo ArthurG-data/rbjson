@@ -350,8 +350,14 @@
     }
   },
   "sets": {
+    "GRFT": {
+      "en": "Gift of the Rift Bundle"
+    },
     "JDG": {
       "en": "Riftbound Judge Promotional Cards"
+    },
+    "LGC": {
+      "en": "Legacy"
     },
     "OGN": {
       "en": "Origins",
@@ -373,10 +379,22 @@
       "en": "Radiance",
       "zh-cn": "辉耀群星"
     },
+    "RWB": {
+      "en": "Riftbound Worlds Bundle 2025"
+    },
+    "RXKDA": {
+      "en": "Riftbound x K/DA: Couture Collection"
+    },
     "SFD": {
       "en": "Spiritforged",
       "ko": "스피릿포지드",
       "zh-cn": "铸魂淬炼"
+    },
+    "SGN": {
+      "en": "Secret Garden"
+    },
+    "T12025": {
+      "en": "T1 2025 Worlds Champion Bundles"
     },
     "UNL": {
       "en": "Unleashed",
@@ -1266,6 +1284,11 @@
       "texts": {
         "en": "When you play me, play a 3 :rb_might: Mech unit token here.",
         "zh-cn": "当你打出我时，在此处打出一名3:rb_might:的“机器人”单位指示物。"
+      },
+      "tags": {
+        "en": [
+          "Zaun"
+        ]
       }
     },
     "0cf7f436-283e-5304-b0e5-1f5d751adda8": {
@@ -1405,6 +1428,11 @@
       "texts": {
         "en": "You may have me enter ready. If you do, I can't move this turn.",
         "zh-cn": "你可以选择让我以活跃状态进场。若如此做，则我在本回合内无法移动。"
+      },
+      "tags": {
+        "en": [
+          "Freljord"
+        ]
       }
     },
     "0e9dedea-029a-5c58-b2db-f78e9ebb0760": {
@@ -3251,6 +3279,11 @@
           "Ionia",
           "Syndra"
         ]
+      }
+    },
+    "2b018e4a-b23f-59a8-9400-1b3ea3a14ca3": {
+      "names": {
+        "en": "Buff // Buff"
       }
     },
     "2b86e85d-182f-567b-97ea-8f568e2e5eae": {
@@ -5701,6 +5734,13 @@
       "texts": {
         "en": "I enter ready.\nWhen you play me, play a ready 3 :rb_might: Mech unit token here.",
         "zh-cn": "我以活跃状态进场。\n当你打出我时，在此处打出一个活跃的3:rb_might:“机器人”单位指示物。"
+      },
+      "tags": {
+        "en": [
+          "Bandle City",
+          "Yordle",
+          "Mech"
+        ]
       }
     },
     "4ee79553-0fd5-5c51-8df1-efa1aac3b23e": {
@@ -10264,6 +10304,7 @@
       "tags": {
         "en": [
           "Yordle",
+          "Ionia",
           "Kennen"
         ]
       }
@@ -12426,6 +12467,12 @@
       "texts": {
         "en": ":rb_exhaust:: [Stun] an enemy unit. (It doesn't deal combat damage this turn.)",
         "zh-cn": ":rb_exhaust:：[眩晕]一名敌方单位。（使其在本回合内无法造成战斗伤害。）"
+      },
+      "tags": {
+        "en": [
+          "Shadow Isles",
+          "Cat"
+        ]
       }
     },
     "b269c4ee-d613-5d98-836a-5e0048545756": {

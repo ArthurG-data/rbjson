@@ -55,7 +55,7 @@
       "type": "object",
       "description": "Localized set names keyed by set code then language.",
       "propertyNames": {
-        "pattern": "^[A-Z]{2,3}$"
+        "pattern": "^[A-Z0-9]{2,6}$"
       },
       "additionalProperties": {
         "$ref": "#/$defs/byLanguage"

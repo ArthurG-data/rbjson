@@ -25,6 +25,7 @@
         "Ganking"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-OGN036a",
@@ -55,7 +56,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -81,6 +90,7 @@
       ],
       "text": "When I hold, you score 1 point.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-OGN066.launch-exclusive",
@@ -111,7 +121,16 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "launch_exclusive",
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -137,6 +156,7 @@
       ],
       "text": "I must be assigned combat damage last.\n:rb_exhaust:: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-OGN068a",
@@ -167,7 +187,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -194,6 +222,7 @@
       ],
       "text": "I have all :rb_exhaust: abilities of all friendly legends, units, and gear.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-OGN111a",
@@ -224,7 +253,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -251,6 +288,7 @@
       ],
       "text": "I enter ready.\nWhen I attack, kill all damaged enemy units here.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-OGN159a",
@@ -281,7 +319,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -310,6 +356,7 @@
         "Hidden"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-OGN197",
@@ -339,7 +386,15 @@
           },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -365,6 +420,7 @@
       ],
       "text": "When you discard one or more cards, ready me and give me +1 :rb_might: this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-OGN202",
@@ -394,7 +450,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -420,6 +484,7 @@
       ],
       "text": "When another non-Recruit unit you control dies, play a 1 :rb_might: Recruit unit token into your base.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-OGN246b",
@@ -450,7 +515,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -476,6 +549,7 @@
       ],
       "text": "When I move, you may have another unit's base Might become 4 this turn.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-RAD110a",
@@ -502,7 +576,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -529,6 +611,7 @@
       ],
       "text": "If you would play a unit token to a location while I'm at a battlefield, you may play a 3 :rb_might: Mech unit token to that same location instead.",
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-RAD132",
@@ -558,7 +641,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -573,6 +664,7 @@
       ],
       "text": "Champion units here have +1 :rb_might:.",
       "orientation": "landscape",
+      "layout": "battlefield",
       "printings": [
         {
           "id": "PR-RAD164a",
@@ -600,7 +692,99 @@
           "tcgplayer": {
             "name": "Packed Amphitheater",
             "match": "minted"
-          }
+          },
+          "finishes": [
+            "foil"
+          ],
+          "finishesInferred": true,
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
+        }
+      ]
+    },
+    {
+      "number": "PR-T01",
+      "uuid": "ae394bb0-4d8c-5afe-a744-bc727b1ec002",
+      "oracleId": "2b018e4a-b23f-59a8-9400-1b3ea3a14ca3",
+      "name": "Buff // Buff",
+      "type": "token",
+      "superTypes": [
+        "token"
+      ],
+      "domains": [
+        "colorless"
+      ],
+      "orientation": "portrait",
+      "layout": "double_faced_token",
+      "faces": [
+        {
+          "name": "Buff",
+          "type": "token",
+          "superTypes": [
+            "token"
+          ],
+          "domains": [
+            "colorless"
+          ],
+          "might": 1,
+          "text": "A unit may have no more than one buff at a time.",
+          "orientation": "portrait"
+        },
+        {
+          "name": "Buff",
+          "type": "token",
+          "superTypes": [
+            "token"
+          ],
+          "domains": [
+            "colorless"
+          ],
+          "might": 1,
+          "text": "A unit may have no more than one buff at a time.",
+          "orientation": "portrait"
+        }
+      ],
+      "printings": [
+        {
+          "id": "PR-T01.fist-bump-promo",
+          "uuid": "199262e4-d4f7-5cba-9612-0a0e5c969215",
+          "illustrationId": "7c9cde0e-8e8b-53cf-8043-442e65e87292",
+          "collectorNumber": 1,
+          "variant": "fist-bump-promo",
+          "rarity": "common",
+          "imageStatus": "missing",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              663004
+            ],
+            "cardmarketProductIds": [
+              855694
+            ],
+            "cardmarketMetacardId": 453945
+          },
+          "tcgplayer": {
+            "name": "Buff // Buff (Fist Bump Promo)",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            "fist_bump",
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -609,13 +793,55 @@
       "uuid": "670104a3-ec06-56ff-80cf-68a8356e8d08",
       "oracleId": "a287ec01-7d73-5c14-85d9-75a12855d4d7",
       "name": "Bird // Brush",
+      "type": "token",
+      "superTypes": [
+        "token"
+      ],
+      "domains": [
+        "colorless"
+      ],
+      "orientation": "portrait",
+      "layout": "double_faced_token",
+      "faces": [
+        {
+          "name": "Bird",
+          "type": "unit",
+          "superTypes": [
+            "token"
+          ],
+          "domains": [
+            "colorless"
+          ],
+          "might": 1,
+          "tags": [
+            "Bird"
+          ],
+          "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+          "keywords": [
+            "Deflect"
+          ],
+          "orientation": "portrait"
+        },
+        {
+          "name": "Brush",
+          "type": "battlefield",
+          "superTypes": [
+            "token"
+          ],
+          "domains": [
+            "colorless"
+          ],
+          "text": "Bird, Cat, Dog, Poro, and Ivern units here have +1 :rb_might:.\nWhen you score here, you may replace this with the battlefield it replaced.",
+          "orientation": "landscape"
+        }
+      ],
       "printings": [
         {
           "id": "PR-T02+T03",
           "uuid": "eb456060-e998-5c4a-b2ed-ed03c6896710",
           "illustrationId": "651455a2-d788-5b96-8d2a-8240e845e9bf",
           "collectorNumber": 2,
-          "rarity": "showcase",
+          "rarity": "common",
           "imageStatus": "missing",
           "source": "tcgplayer",
           "identifiers": {
@@ -629,7 +855,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -638,6 +872,48 @@
       "uuid": "16e84f89-b45a-5112-9848-ac663f004e82",
       "oracleId": "04bd8b85-d42a-5264-935e-411dc6771f44",
       "name": "Bomb // Gold",
+      "type": "token",
+      "superTypes": [
+        "token"
+      ],
+      "domains": [
+        "colorless"
+      ],
+      "orientation": "portrait",
+      "layout": "double_faced_token",
+      "faces": [
+        {
+          "name": "Bomb",
+          "type": "gear",
+          "superTypes": [
+            "token"
+          ],
+          "domains": [
+            "colorless"
+          ],
+          "text": "[Deploy]\nWhen I die, deal 2 to an enemy here and kill your other Bombs here.",
+          "keywords": [
+            "Deploy"
+          ],
+          "orientation": "portrait"
+        },
+        {
+          "name": "Gold",
+          "type": "gear",
+          "superTypes": [
+            "token"
+          ],
+          "domains": [
+            "colorless"
+          ],
+          "text": "[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)",
+          "keywords": [
+            "Add",
+            "Reaction"
+          ],
+          "orientation": "portrait"
+        }
+      ],
       "printings": [
         {
           "id": "PR-T02+T05.full-art",
@@ -664,6 +940,18 @@
           },
           "finishes": [
             "foil"
+          ],
+          "promoTypes": [
+            "full_art",
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": false,
+          "isSigned": false,
+          "isFullArt": true,
+          "isOversized": false,
+          "frameEffects": [
+            "full_art"
           ]
         }
       ]
@@ -693,6 +981,7 @@
         "Weaponmaster"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-VEN041a",
@@ -723,7 +1012,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     },
@@ -747,6 +1044,7 @@
         "Empowered"
       ],
       "orientation": "portrait",
+      "layout": "normal",
       "printings": [
         {
           "id": "PR-VEN139a",
@@ -777,7 +1075,15 @@
           },
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            "promo"
+          ],
+          "isOvernumbered": false,
+          "isAlternateArt": true,
+          "isSigned": false,
+          "isFullArt": false,
+          "isOversized": false
         }
       ]
     }

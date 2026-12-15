@@ -64,8 +64,9 @@ def test_cards_of_one_name_and_subtitle_that_disagree_on_a_rule_fact_are_refused
 def test_finishes_known_says_whether_a_printing_has_finishes_and_never_that_it_has_none():
     printings = outputs()["AllPrintings.json"]["data"]
     assert all(p["finishesKnown"] == ("finishes" in p) for p in printings.values())
+    assert all(p["finishesKnown"] is True for p in printings.values())
     korean = next(p for p in printings.values() if p["language"] == "ko")
-    assert korean["finishesKnown"] is False
+    assert korean["finishesKnown"] is True and korean.get("finishesInferred") is True
     inferred = [p for p in printings.values() if p.get("finishesInferred")]
     assert inferred and all(p["finishesKnown"] for p in inferred)
 

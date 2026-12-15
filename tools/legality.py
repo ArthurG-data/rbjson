@@ -61,6 +61,8 @@ ORACLE_GAMEPLAY_FIELDS = (
     "effect",
     "keywords",
     "orientation",
+    "layout",
+    "faces",
 )
 
 # Official Riot Rules Hub naming variants mapped to canonical folded oracle names.
@@ -69,6 +71,8 @@ EN_NAME_ALIASES = {
     "draven vanquisher": "draven, vanquisher",
     "master yi, wuju bladesman": "wuju bladesman, starter",
 }
+
+_PROMO_LIKE_TYPES = frozenset({"promo", "box"})
 
 
 def load(legality_dir: Path = LEGALITY_DIR) -> tuple[dict, dict] | None:
@@ -90,13 +94,17 @@ def default_as_of(events_doc: dict | None = None) -> str:
 
 
 def is_token_card(card: dict) -> bool:
-    """True when a card is a token (token superType or -Txx token collector number)."""
-    return "token" in card.get("superTypes", []) or bool(_TOKEN_NUMBER.search(card["number"]))
+    """True when a card is a token (token type/superType or -Txx token collector number)."""
+    return (
+        card.get("type") == "token"
+        or "token" in card.get("superTypes", [])
+        or bool(_TOKEN_NUMBER.search(card["number"]))
+    )
 
 
 def is_oversized_printing(printing: dict) -> bool:
     """True when a printing is an oversized non-tournament-legal promotional card."""
-    return "oversized" in (printing.get("variant") or "").casefold()
+    return bool(printing.get("isOversized")) or "oversized" in (printing.get("variant") or "").casefold()
 
 
 def set_release_date(set_entry: dict, release_language: str = "any") -> str | None:
@@ -119,18 +127,18 @@ def set_released_as_of(set_entry: dict, as_of: str, release_language: str = "any
     if date is not None:
         return date <= as_of
     # Promo sets without a street date are treated as available once the game has launched.
-    return set_entry.get("type") == "promo"
+    return set_entry.get("type") in _PROMO_LIKE_TYPES
 
 
 def legal_set_ids(sets: list[dict], fmt: dict, as_of: str) -> list[str]:
     """Sorted set codes released on or before `as_of` for format `fmt`."""
     rel_lang = fmt.get("releaseLanguage", "any")
-    non_promo = [s["id"] for s in sets if s.get("type") != "promo" and set_released_as_of(s, as_of, rel_lang)]
+    non_promo = [s["id"] for s in sets if s.get("type") not in _PROMO_LIKE_TYPES and set_released_as_of(s, as_of, rel_lang)]
     if rel_lang != "any":
         return sorted(non_promo)
     if not non_promo:
         return []
-    promos = [s["id"] for s in sets if s.get("type") == "promo" and set_released_as_of(s, as_of, "any")]
+    promos = [s["id"] for s in sets if s.get("type") in _PROMO_LIKE_TYPES and set_released_as_of(s, as_of, "any")]
     return sorted(set(non_promo) | set(promos))
 
 
@@ -157,8 +165,8 @@ def ban_state(events_doc: dict, fmt: dict, as_of: str) -> set[str]:
 
 
 def _oracle_pool_sets(oracle_cards: list[tuple[str, dict]], sets_by_id: dict[str, dict]) -> set[str]:
-    """Sets that determine an oracle's release legality: its non-promo sets, or promo sets if promo-only."""
-    non_promo = {stem for stem, _ in oracle_cards if sets_by_id[stem].get("type") != "promo"}
+    """Sets that determine an oracle's release legality: its main sets, or promo/box sets if promo/box-only."""
+    non_promo = {stem for stem, _ in oracle_cards if sets_by_id[stem].get("type") not in _PROMO_LIKE_TYPES}
     if non_promo:
         return non_promo
     return {stem for stem, _ in oracle_cards}
@@ -219,7 +227,7 @@ def compute_legalities(
             set_entry = sets_by_id[stem]
             card_set_released = (
                 (stem in legal_sets_by_fmt["standard"])
-                if set_entry.get("type") != "promo"
+                if set_entry.get("type") not in _PROMO_LIKE_TYPES
                 else o_tl
             )
             c_tl = (not token) and o_tl and card_set_released
@@ -253,11 +261,11 @@ def build_oracles(
     out: dict[str, dict] = {}
     for oid in sorted(grouped):
         entries = grouped[oid]
-        # Canonical card preference: non-promo set first, earliest release date, most complete facts, card number.
+        # Canonical card preference: main set first, earliest release date, most complete facts, card number.
         ordered = sorted(
             entries,
             key=lambda item: (
-                sets_by_id[item[0]].get("type") == "promo",
+                sets_by_id[item[0]].get("type") in _PROMO_LIKE_TYPES,
                 set_release_date(sets_by_id[item[0]], "any") or "9999-12-31",
                 "type" not in item[1],
                 "text" not in item[1],
@@ -354,11 +362,20 @@ def validate(
         errors.append(f"legality/formats.json: missing required formats {missing_fmts}")
 
     set_ids = {s["id"] for s in sets}
+    block_of_set: dict[str, str] = {}
     for block in formats_doc["rotationSchedule"]["blocks"]:
         if block["status"] == "active":
             for sid in block["sets"]:
                 if sid not in set_ids:
                     errors.append(f"legality/formats.json: active rotation block {block['id']} references unknown set {sid}")
+        for sid in block["sets"]:
+            block_of_set[sid] = block["id"]
+    for s in sets:
+        if "rotationBlock" in s and s["id"] in block_of_set and s["rotationBlock"] != block_of_set[s["id"]]:
+            errors.append(
+                f"sets.json: set {s['id']} has rotationBlock {s['rotationBlock']!r}, "
+                f"but legality/formats.json places it in {block_of_set[s['id']]!r}"
+            )
 
     formats_by_id = {f["id"]: f for f in formats_doc["formats"]}
     oracle_names: dict[str, set[str]] = collections.defaultdict(set)

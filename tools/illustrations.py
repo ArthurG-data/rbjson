@@ -60,14 +60,22 @@ def save_mapping(mapping: dict, path: Path = MAPPING) -> None:
     rbjson.dump(path, body)
 
 
-def _canon_key(printing: dict) -> tuple:
+def _secondary_sets() -> frozenset[str]:
+    try:
+        return frozenset(s["id"] for s in rbjson.load_sets() if s.get("type") in {"promo", "box"})
+    except Exception:
+        return frozenset({"OPP", "PR", "JDG"})
+
+
+def _canon_key(printing: dict, secondary_sets: frozenset[str] | None = None) -> tuple:
     """Deterministic preference order for choosing a cluster's canonical representative printing id."""
     pid = printing["id"]
     set_code = pid.split("-", 1)[0]
+    sec = _secondary_sets() if secondary_sets is None else secondary_sets
     return (
         rbjson.language(printing) != "en",
         printing.get("source") != "riot-gallery",
-        set_code in PROMO_SETS,
+        set_code in sec,
         bool(printing.get("variant")),
         printing.get("suffix") == "*",
         bool(printing.get("suffix")),
@@ -86,8 +94,8 @@ def clusters(files: dict[str, dict], mapping: dict | None = None) -> dict[str, d
     """
     if mapping is None:
         mapping = load_mapping()
-    same_art: dict[str, str] = {**mapping.get("sameArt", {}), **mapping.get("manualSameArt", {})}
     split_lang: set[str] = set(mapping.get("splitLanguage", []))
+    sec_sets = _secondary_sets()
 
     all_printings: dict[str, dict] = {
         p["id"]: p for body in files.values() for c in body["cards"] for p in c["printings"]
@@ -106,9 +114,11 @@ def clusters(files: dict[str, dict], mapping: dict | None = None) -> dict[str, d
             parent[rb] = ra
 
     # 1. Explicit verified same-art links (e.g. signed *, stamped promos, reprints).
-    for src, dst in same_art.items():
-        if src in all_printings and dst in all_printings:
-            union(src, dst)
+    # Union both tables separately so a manualSameArt entry on a shared key never drops a sameArt edge.
+    for table in (mapping.get("sameArt", {}), mapping.get("manualSameArt", {})):
+        for src, dst in table.items():
+            if src in all_printings and dst in all_printings:
+                union(src, dst)
 
     # 2. Cross-language twins share illustration unless explicitly split.
     for pid, p in all_printings.items():
@@ -123,7 +133,7 @@ def clusters(files: dict[str, dict], mapping: dict | None = None) -> dict[str, d
 
     out: dict[str, dict] = {}
     for members in groups.values():
-        members.sort(key=_canon_key)
+        members.sort(key=lambda p: _canon_key(p, sec_sets))
         canon = members[0]["id"]
         out[canon] = {"id": canon, "printings": members}
     return dict(sorted(out.items()))

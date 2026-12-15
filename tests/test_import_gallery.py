@@ -232,7 +232,7 @@ def test_a_correction_the_gallery_has_caught_up_with_is_a_note_and_one_it_contra
 
 
 def test_the_committed_corrections_name_cards_and_fields_the_importer_knows():
-    facts = {"name", "subtitle", "type", "superTypes", "domains", "tags", *import_gallery.SCALARS}
+    facts = {"name", "subtitle", "type", "superTypes", "domains", "tags", "text", *import_gallery.SCALARS}
     for number, fixes in import_gallery.load_corrections().items():
         rbjson.split_id(number)
         assert set(fixes) <= facts, number

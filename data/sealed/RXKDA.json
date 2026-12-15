@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": "riftbound-x-k-da-couture-collection-sealed-promotional-bundle",
+      "uuid": "6e2a8fda-6122-5d62-ac99-63440c9958a7",
+      "set": "RXKDA",
+      "category": "other",
+      "name": "Riftbound x K/DA: Couture Collection (Sealed Promotional Bundle)",
+      "identifiers": {
+        "tcgplayerProductIds": [
+          732649
+        ],
+        "cardmarketProductIds": [
+          920098
+        ]
+      },
+      "contentsStatus": "unknown",
+      "contents": {},
+      "sources": [
+        "https://www.tcgplayer.com/product/732649"
+      ],
+      "releaseDate": "2026-11-11"
+    }
+  ]
+}

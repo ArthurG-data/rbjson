@@ -120,7 +120,7 @@ def strip_reminder(text: str | None) -> str:
         if nxt == s:
             break
         s = nxt
-    lines = [" ".join(line.split()) for line in s.splitlines()]
+    lines = [re.sub(r"\s+([.,;:])", r"\1", " ".join(line.split())) for line in s.splitlines()]
     return "\n".join(line for line in lines if line)
 
 

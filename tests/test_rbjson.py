@@ -15,7 +15,7 @@ def test_the_committed_data_is_valid():
 
 def test_every_set_file_has_cards_and_every_set_has_a_file():
     sets, files = _data()
-    assert set(files) == {s["id"] for s in sets}
+    assert set(files) == {s["id"] for s in sets if s.get("cardDataStatus") != "sealed_only"}
     assert all(body["cards"] for body in files.values())
 
 
@@ -180,6 +180,11 @@ def test_names_and_subtitles_only_name_languages_the_card_has_printings_in():
 def test_a_korean_printing_carries_no_tcgplayer_data():
     sets, files, _, ko = _with_korean_ahri()
     ko["finishes"] = ["foil"]
+    ko.pop("finishesInferred", None)
+    assert any("finishes must be marked finishesInferred" in e for e in rbjson.validate(sets, files))
+    ko["finishesInferred"] = True
+    assert rbjson.validate(sets, files) == []
+    ko["identifiers"]["tcgplayerProductIds"] = [1]
     assert any("a ko printing has no TCGplayer data" in e for e in rbjson.validate(sets, files))
 
 
@@ -270,6 +275,7 @@ def test_readme_rewrites_only_what_lies_between_its_markers():
 def test_finishes_inferred_on_a_printing_with_no_finishes_is_refused():
     sets, files = _data()
     files = copy.deepcopy(files)
-    printing = next(p for b in files.values() for c in b["cards"] for p in c["printings"] if "finishes" not in p)
+    printing = files["OGN"]["cards"][0]["printings"][0]
+    printing.pop("finishes", None)
     printing["finishesInferred"] = True
     assert any("finishesInferred says how finishes were found" in e for e in rbjson.validate(sets, files))
