@@ -15,6 +15,11 @@
         "Dragon",
         "Noxus"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN001",
@@ -53,6 +58,11 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN013",
@@ -88,6 +98,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 4 to a unit at a battlefield. Draw 1.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN024",
@@ -132,6 +147,8 @@
         "Tryndamere",
         "Freljord"
       ],
+      "text": "When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 point.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN034",
@@ -170,6 +187,11 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN052",
@@ -208,6 +230,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "While I'm attacking or defending alone, I have +2 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN055",
@@ -242,6 +266,11 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +2 :rb_might: this turn. Draw 1.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN058",
@@ -287,6 +316,11 @@
         "Blitzcrank",
         "Zaun"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nWhen you play me to a battlefield, you may move an enemy unit to here.\nWhen I hold, return me to my owner's hand.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN067",
@@ -331,6 +365,11 @@
         "Lee Sin",
         "Ionia"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\n:rb_exhaust:: Buff me. (I get a +1 :rb_might: buff.)\nI can have any number of buffs.",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN078",
@@ -365,6 +404,12 @@
         "mind"
       ],
       "energy": 4,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Reaction] (Play any time, even before spells and abilities resolve.)\nDraw 2.",
+      "keywords": [
+        "Hidden",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN083",
@@ -405,6 +450,8 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "When you play me, deal 6 to an enemy unit at a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN092",
@@ -443,6 +490,8 @@
       "tags": [
         "Noxus"
       ],
+      "text": "When you play a spell, give me +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN103",
@@ -478,6 +527,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose a friendly unit and an enemy unit. They deal damage equal to their Mights to each other.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN128",
@@ -517,6 +571,11 @@
         "Cat",
         "Ixtal"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN135",
@@ -555,6 +614,11 @@
       "tags": [
         "Freljord"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nWhen you play me, channel 1 rune exhausted.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN137",
@@ -598,6 +662,11 @@
         "Lee Sin",
         "Ionia"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\nOther buffed friendly units at my battlefield have +2 :rb_might:.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN151b",
@@ -637,6 +706,11 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)",
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN171",
@@ -676,6 +750,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When a friendly unit moves from my location, I may be moved with it.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN177",
@@ -710,6 +786,11 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nLook at the top 3 cards of your Main Deck. Put 1 into your hand and recycle the rest.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN183",
@@ -755,6 +836,8 @@
         "Miss Fortune",
         "Bilgewater"
       ],
+      "text": "You may play me to an open battlefield.\nFriendly units may be played to open battlefields.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN193",
@@ -799,6 +882,11 @@
         "Teemo",
         "Bandle City"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give me +3 :rb_might: this turn.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN197b.gg-ez",
@@ -845,6 +933,8 @@
         "Jinx",
         "Zaun"
       ],
+      "text": "When you discard one or more cards, ready me and give me +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN202",
@@ -883,6 +973,11 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Assault] (+1 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN210",
@@ -923,6 +1018,11 @@
         "Elite",
         "Demacia"
       ],
+      "text": "[Legion] — When you play me, play two 1 :rb_might: Recruit unit tokens here. (Get the effect if you've played another card this turn.)",
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN218",
@@ -958,6 +1058,8 @@
       ],
       "energy": 4,
       "power": 2,
+      "text": "Kill a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN229",
@@ -1002,6 +1104,8 @@
         "Viktor",
         "Zaun"
       ],
+      "text": "When another non-Recruit unit you control dies, play a 1 :rb_might: Recruit unit token into your base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN246",
@@ -1039,6 +1143,12 @@
       "tags": [
         "Kai'Sa"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN247",
@@ -1121,6 +1231,11 @@
       "tags": [
         "Volibear"
       ],
+      "text": "When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN249",
@@ -1202,6 +1317,8 @@
       "tags": [
         "Jinx"
       ],
+      "text": "At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN251",
@@ -1280,6 +1397,13 @@
       "tags": [
         "Darius"
       ],
+      "text": ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
+      "keywords": [
+        "Add",
+        "Legion",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN253",
@@ -1358,6 +1482,8 @@
       "tags": [
         "Ahri"
       ],
+      "text": "When an enemy unit attacks a battlefield you control, give it -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN255",
@@ -1438,6 +1564,8 @@
       "tags": [
         "Lee Sin"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN257",
@@ -1516,6 +1644,8 @@
       "tags": [
         "Yasuo"
       ],
+      "text": ":rb_energy_2:, :rb_exhaust:: Move a friendly unit to or from your base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN259",
@@ -1598,6 +1728,8 @@
       "tags": [
         "Leona"
       ],
+      "text": "When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN261",
@@ -1680,6 +1812,11 @@
       "tags": [
         "Teemo"
       ],
+      "text": "You may pay :rb_energy_1: to hide a card with [Hidden] instead of :rb_rune_rainbow:.\n:rb_energy_1:, :rb_exhaust:: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN263",
@@ -1762,6 +1899,8 @@
       "tags": [
         "Viktor"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Play a 1 :rb_might: Recruit unit token.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN265",
@@ -1844,6 +1983,11 @@
       "tags": [
         "Miss Fortune"
       ],
+      "text": ":rb_exhaust:: Give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN267",
@@ -1926,6 +2070,8 @@
       "tags": [
         "Sett"
       ],
+      "text": "When a buffed unit you control would die, you may pay :rb_rune_rainbow: and exhaust me to spend its buff and recall it exhausted instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGN269",
@@ -2015,6 +2161,8 @@
         "Annie",
         "Noxus"
       ],
+      "text": "Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS001",
@@ -2059,6 +2207,8 @@
         "Master Yi",
         "Ionia"
       ],
+      "text": "While you have 8+ runes, I have +4 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS004",
@@ -2103,6 +2253,8 @@
         "Lux",
         "Demacia"
       ],
+      "text": "When you play a spell that costs :rb_energy_5: or more, give me +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS006",
@@ -2148,6 +2300,12 @@
         "Garen",
         "Demacia"
       ],
+      "text": "[Assault 2], [Shield 2] (+2 :rb_might: while I'm an attacker or defender.)",
+      "keywords": [
+        "Assault",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS007",
@@ -2192,6 +2350,11 @@
         "Master Yi",
         "Ionia"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nI enter ready.",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS009",
@@ -2236,6 +2399,8 @@
         "Annie",
         "Noxus"
       ],
+      "text": "When you play me, return a spell from your trash to your hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS010",
@@ -2270,6 +2435,11 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nMove up to 2 friendly units to base.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS011",
@@ -2315,6 +2485,8 @@
         "Garen",
         "Demacia"
       ],
+      "text": "Other friendly units have +1 :rb_might: here.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS013",
@@ -2358,6 +2530,12 @@
         "Lux",
         "Demacia"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_2:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS014",
@@ -2399,6 +2577,8 @@
       "tags": [
         "Annie"
       ],
+      "text": "At the end of your turn, ready 2 runes.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS017",
@@ -2488,6 +2668,8 @@
       "tags": [
         "Annie"
       ],
+      "text": "When you play me, deal 3 to all units at battlefields.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS018",
@@ -2529,6 +2711,8 @@
       "tags": [
         "Master Yi"
       ],
+      "text": "While a friendly unit defends alone, it gets +2 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS019",
@@ -2616,6 +2800,11 @@
       "tags": [
         "Master Yi"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. The next time it dies this turn, recall it exhausted instead. (Send it to base. This isn't a move.)",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS020",
@@ -2655,6 +2844,8 @@
       "tags": [
         "Lux"
       ],
+      "text": "When you play a spell that costs :rb_energy_5: or more, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS021",
@@ -2742,6 +2933,11 @@
       "tags": [
         "Lux"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 8 to a unit.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS022",
@@ -2783,6 +2979,8 @@
       "tags": [
         "Garen"
       ],
+      "text": "When you conquer, if you have 4+ units at that battlefield, draw 2.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS023",
@@ -2870,6 +3068,11 @@
       "tags": [
         "Garen"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive friendly units +2 :rb_might: this turn.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-OGS024",
@@ -2908,6 +3111,12 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nFriendly units here have [Assault]. (+1 :rb_might: while they're attackers.)",
+      "keywords": [
+        "Assault",
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD002",
@@ -2943,6 +3152,11 @@
       ],
       "energy": 3,
       "might": 2,
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen you play me, give a unit +2 :rb_might: this turn.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD008",
@@ -2976,6 +3190,8 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "You may kill a friendly unit or gear as an additional cost to play me.\nWhen you play me, if you paid the additional cost, deal 2 to a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD014",
@@ -3018,6 +3234,11 @@
         "Ionia",
         "Akali"
       ],
+      "text": "The first time I move each turn, [Add] :rb_energy_1::rb_rune_rainbow:.\nThe second time I move each turn, banish the top card of your Main Deck. Until your next Ending Phase, you may play that card. (You still pay its costs.)",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD015.champion",
@@ -3077,6 +3298,8 @@
       "energy": 6,
       "power": 1,
       "might": 6,
+      "text": "I enter ready.\nWhen you play me, ready all enemy units.\nOther units enter ready.\nUnits don't ready during the Awaken Phase.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD019",
@@ -3110,6 +3333,11 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": ":rb_exhaust:: [Buff] a unit. If it's already buffed, give it +2 :rb_might: this turn instead. (To buff a unit, give it a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD027",
@@ -3142,6 +3370,11 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs an additional cost to play this, exhaust a friendly unit.\nDraw 1 and channel 1 rune exhausted.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD029",
@@ -3178,6 +3411,11 @@
       "energy": 3,
       "power": 1,
       "might": 4,
+      "text": "Your gear have [Deflect]. (Opponents must pay :rb_rune_rainbow: to choose each with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD037",
@@ -3207,6 +3445,11 @@
       "name": "Hush",
       "energy": 1,
       "power": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell with Power cost :rb_rune_rainbow::rb_rune_rainbow: or more.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD041",
@@ -3241,6 +3484,11 @@
         "mind"
       ],
       "energy": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit –:rb_might: this turn equal to the number of exhausted units you control.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD048",
@@ -3274,6 +3522,11 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "[Disarm] (When I attack, give an enemy unit here -1 :rb_might: this turn.)",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD054",
@@ -3307,6 +3560,11 @@
       ],
       "energy": 3,
       "might": 2,
+      "text": "Your Mechs have [Disarm]. (When each of us attacks, give an enemy unit there -1 :rb_might: this turn.)",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD055",
@@ -3341,6 +3599,8 @@
       "energy": 6,
       "power": 1,
       "might": 4,
+      "text": "You may return a friendly gear to its owner's hand as an additional cost to play me.\nWhen you play me, if you paid the additional cost, ready me and give me +:rb_might: this turn equal to the Energy cost of the gear you returned.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD066",
@@ -3373,6 +3633,11 @@
         "body"
       ],
       "energy": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\nThis costs :rb_energy_2: less if you've played a unit or gear to a battlefield this turn.\nGive a unit +3 :rb_might: this turn.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD070",
@@ -3406,6 +3671,11 @@
       ],
       "energy": 2,
       "might": 1,
+      "text": "When I conquer, [Add] :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD076",
@@ -3439,6 +3709,11 @@
       ],
       "energy": 4,
       "might": 2,
+      "text": "[Shield 2] (+2 :rb_might: while I'm a defender.)\nWhen you play me, you may kill a gear with Energy cost :rb_energy_4: or less.",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD083",
@@ -3474,6 +3749,12 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you play this, you may pay :rb_rune_body: to ready a unit here.\nFriendly units here have [Ganking]. (They can move from battlefield to battlefield.)",
+      "keywords": [
+        "Deploy",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD087",
@@ -3507,6 +3788,8 @@
       ],
       "energy": 6,
       "might": 6,
+      "text": "When I hold, play three Bomb gear tokens to a single battlefield. (They have [Deploy]. When each dies, deal 2 to an enemy there and kill your other Bombs there.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD094",
@@ -3540,6 +3823,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nMove a friendly unit, then play a Bomb gear token to a battlefield. (It has [Deploy]. When it dies, deal 2 to an enemy there and kill your other Bombs there.)",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD096",
@@ -3573,6 +3861,11 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_chaos: as an additional cost to have me enter ready.)\nWhen I become exhausted, choose one —\n• Play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")\n• Pay :rb_rune_chaos: to draw 1.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD105",
@@ -3606,6 +3899,11 @@
       ],
       "energy": 2,
       "might": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, choose a battlefield. If there are 4 or more units there, you may return an enemy unit there to its owner's hand.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD107",
@@ -3639,6 +3937,12 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "[Deathknell][>] Play a 1 :rb_might: Bird unit token with [Deflect] to your base. (When I die, get the effect. Opponents must pay :rb_rune_rainbow: to choose a [Deflect] unit with a spell or ability.)",
+      "keywords": [
+        "Deathknell",
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD119",
@@ -3673,6 +3977,11 @@
       "energy": 9,
       "power": 1,
       "might": 6,
+      "text": "I cost :rb_energy_1: less for each exhausted unit you control.\n[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD122",
@@ -3704,6 +4013,11 @@
         "order"
       ],
       "energy": 5,
+      "text": "[Show Off] a card with Energy cost :rb_energy_7: or more. (As you play this, you may reveal such a card from hand or pick a friendly one.)\nPlay two 1 :rb_might: Recruit unit tokens to your base. If you showed off, play four to your base instead.disa",
+      "keywords": [
+        "Show Off"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD127",
@@ -3737,6 +4051,8 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "When a friendly gear at a battlefield dies, you may pay :rb_energy_1: to return it to its owner's hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-RAD130",
@@ -3774,6 +4090,11 @@
         "Mech",
         "Bandle City"
       ],
+      "text": "When you play me, give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD007",
@@ -3811,6 +4132,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)",
+      "effect": "[Assault 2] (+2 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Assault",
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD009",
@@ -3849,6 +4177,8 @@
       "tags": [
         "Piltover"
       ],
+      "text": "You may pay :rb_energy_1::rb_rune_fury: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, deal 2 to a unit at a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD013",
@@ -3889,6 +4219,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip",
+        "Quick-Draw"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD022.top-8",
@@ -3929,6 +4265,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "effect": "[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Equip",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD033",
@@ -3968,6 +4311,11 @@
         "Yordle",
         "Ionia"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD037",
@@ -4006,6 +4354,8 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "When I move, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD048",
@@ -4045,6 +4395,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "effect": "If I would die, kill Guardian Angel instead. Heal me, exhaust me, and recall me.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD051.champion",
@@ -4105,6 +4461,14 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_mind: (:rb_rune_mind:: Attach this to a unit you control.)",
+      "effect": "[Shield 2] (+2 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Equip",
+        "Quick-Draw",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD064",
@@ -4144,6 +4508,8 @@
         "Dog",
         "Freljord"
       ],
+      "text": "You may pay :rb_rune_mind: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, give a unit -2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD067",
@@ -4179,6 +4545,8 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "This costs :rb_energy_2: less if you control a Mech.\nPlay a 3 :rb_might: Mech unit token to your base.\nDraw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD076",
@@ -4222,6 +4590,8 @@
         "Jayce",
         "Piltover"
       ],
+      "text": "When you play me, you may kill a friendly gear. If you do, you may play a gear with Energy cost no more than :rb_energy_7: from hand this turn, ignoring its Energy cost. (You must still pay its Power cost.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD084",
@@ -4261,6 +4631,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_mind: (:rb_rune_mind:: Attach this to a unit you control.)",
+      "effect": "When I hold, play two Gold gear tokens exhausted.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD086",
@@ -4300,6 +4676,11 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD095",
@@ -4339,6 +4720,8 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "You may pay :rb_energy_1: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, buff me. (Give me a +1 :rb_might: buff if I don't already have one.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD098",
@@ -4380,6 +4763,8 @@
         "Dragon",
         "Bandle City"
       ],
+      "text": "When you play me, buff up to four friendly units. (Give each a +1 :rb_might: buff if it doesn't have one.)\nWhen you spend a buff, play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD101",
@@ -4425,6 +4810,11 @@
         "Ionia",
         "Demon"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen I conquer an open battlefield, deal damage equal to my Might to an enemy unit in a base.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD116",
@@ -4464,6 +4854,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_1::rb_rune_body: (:rb_energy_1::rb_rune_body:: Attach this to a unit you control.)",
+      "effect": "When I conquer, channel 1 rune exhausted.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD118a",
@@ -4504,6 +4900,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)",
+      "effect": "When I conquer, discard 1, then draw 1.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD124",
@@ -4542,6 +4944,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When I move, play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD130",
@@ -4581,6 +4985,8 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "When I move from a battlefield, give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD137",
@@ -4618,6 +5024,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play this from face down, attach it to a unit you control here.\n[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD139.champion",
@@ -4680,6 +5092,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_order: (:rb_rune_order:: Attach this to a unit you control.)",
+      "effect": "When I move, play a 1 :rb_might: Recruit unit token here.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD153",
@@ -4718,6 +5136,11 @@
       "tags": [
         "Demacia"
       ],
+      "text": "[Assault 2] (+2 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD156",
@@ -4757,6 +5180,12 @@
         "Elite",
         "Demacia"
       ],
+      "text": "[Deathknell] — If I was [Mighty], draw 2. (When I die, get the effect. I'm Mighty while I have 5+ :rb_might:.)",
+      "keywords": [
+        "Deathknell",
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD167",
@@ -4794,6 +5223,11 @@
       "tags": [
         "Rumble"
       ],
+      "text": "Your Mechs have [Shield]. (+1 :rb_might: while they're defenders.)",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD181.metal-best-of",
@@ -4855,6 +5289,11 @@
       "tags": [
         "Lucian"
       ],
+      "text": "Your Equipment each give [Assault]. (+1 :rb_might: while equipped unit is an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD183.metal-best-of",
@@ -4916,6 +5355,8 @@
       "tags": [
         "Draven"
       ],
+      "text": "When you win a combat, draw 1. (You win if only your units remain after combat.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD185.metal-best-of",
@@ -4977,6 +5418,8 @@
       "tags": [
         "Rek'Sai"
       ],
+      "text": "When you conquer, you may exhaust me to reveal the top 2 cards of your Main Deck. You may play one. Then recycle the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD187.metal-best-of",
@@ -5038,6 +5481,12 @@
       "tags": [
         "Ornn"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play gear or use gear abilities. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD189.metal-best-of",
@@ -5099,6 +5548,8 @@
       "tags": [
         "Jax"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Attach a detached Equipment you control to a unit you control.\n:rb_exhaust:: Attach an attached Equipment you control to a unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD193.metal-best-of",
@@ -5156,6 +5607,8 @@
       "tags": [
         "Irelia"
       ],
+      "text": "When you choose a friendly unit, you may exhaust me and pay :rb_rune_rainbow: to ready it.\nWhen you conquer, you may pay :rb_energy_1: to ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD195.metal-best-of",
@@ -5217,6 +5670,11 @@
       "tags": [
         "Azir"
       ],
+      "text": "Your Sand Soldiers have [Weaponmaster].\n:rb_energy_1:, :rb_exhaust:: Play a 2 :rb_might: Sand Soldier unit token to your base. Use only if you've played an Equipment this turn.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD197.metal-best-of",
@@ -5278,6 +5736,11 @@
       "tags": [
         "Ezreal"
       ],
+      "text": ":rb_exhaust:: [Reaction] — Draw 1. Use only if you've chosen enemy units and/or gear twice this turn with spells or unit abilities.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD199.metal-best-of",
@@ -5338,6 +5801,11 @@
       "tags": [
         "Renata Glasc"
       ],
+      "text": "When you or an ally hold, you may exhaust me to play a Gold gear token exhausted.\nWhile your score is within 3 points of the Victory Score, your Gold [Add] an additional :rb_energy_1:.",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD201.metal-best-of",
@@ -5399,6 +5867,8 @@
       "tags": [
         "Sivir"
       ],
+      "text": "When you recycle a rune, you may exhaust me to play a Gold gear token exhausted.\nWhen one or more enemy units die, ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD203.metal-best-of",
@@ -5460,6 +5930,11 @@
       "tags": [
         "Fiora"
       ],
+      "text": "When one of your units becomes [Mighty], you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-SFD205.metal-best-of",
@@ -5550,6 +6025,8 @@
         "Yordle",
         "Noxus"
       ],
+      "text": "I enter ready.\n:rb_exhaust:: Give a unit +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL001",
@@ -5584,6 +6061,11 @@
         "fury"
       ],
       "energy": 2,
+      "text": "[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nReady a unit.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL009",
@@ -5624,6 +6106,12 @@
         "Dog",
         "Noxus"
       ],
+      "text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 :rb_might: and enter ready. (While you have 3+ XP, get the effect.)",
+      "keywords": [
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL016",
@@ -5663,6 +6151,12 @@
         "Cat",
         "Bilgewater"
       ],
+      "text": "[Shield 2] (+2 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL036",
@@ -5702,6 +6196,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "effect": "[Level 3][>] I have an additional +1 :rb_might:. (While you have 3+ XP, get the effect.)",
+      "keywords": [
+        "Equip",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL039",
@@ -5742,6 +6243,13 @@
         "Dog",
         "Ixtal"
       ],
+      "text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 :rb_might: and [Deflect]. (While you have 3+ XP, get the effect. Opponents must pay :rb_rune_rainbow: to choose a [Deflect] unit with a spell or ability.)",
+      "keywords": [
+        "Deflect",
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL047",
@@ -5788,6 +6296,11 @@
         "Bandle City",
         "Yuumi"
       ],
+      "text": "When I attack or defend, give one of your other units here +3 :rb_might: and [Tank] this turn. (It must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL056",
@@ -5832,6 +6345,11 @@
         "Lillia",
         "Ionia"
       ],
+      "text": "When you play a token unit, give me +1 :rb_might: this turn.\nYour token units have [Tank]. (They must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL058",
@@ -5888,6 +6406,12 @@
         "mind"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nDraw 1.",
+      "keywords": [
+        "Reaction",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL061",
@@ -5926,6 +6450,8 @@
       "tags": [
         "Freljord"
       ],
+      "text": "When I attack, you may pay :rb_energy_1: to give a unit here -1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL065",
@@ -5964,6 +6490,13 @@
         "Dog",
         "Ionia"
       ],
+      "text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 :rb_might: and [Ganking]. (While you have 3+ XP, get the effect. A [Ganking] unit can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking",
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL075",
@@ -6006,6 +6539,8 @@
         "Icathia",
         "Zilean"
       ],
+      "text": "Once each turn, if you would play a token unit while I'm at a battlefield, you may play that token and an additional copy of it instead.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL086",
@@ -6044,6 +6579,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Reaction][>] :rb_exhaust:: [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL093",
@@ -6082,6 +6623,11 @@
       "tags": [
         "Freljord"
       ],
+      "text": "[Hunt 3] (When I conquer or hold, gain 3 XP.)",
+      "keywords": [
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL100",
@@ -6116,6 +6662,8 @@
         "body"
       ],
       "energy": 2,
+      "text": "Choose a friendly unit and a battlefield. Move all enemy units at that battlefield with less Might than the chosen unit to their base. Gain 1 XP.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL107",
@@ -6161,6 +6709,11 @@
         "Rengar",
         "Ixtal"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nI can be played to a battlefield where there are enemy units (even if you don't have units there).",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL120",
@@ -6217,6 +6770,11 @@
         "chaos"
       ],
       "energy": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nDiscard 1, then draw 2.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL125",
@@ -6256,6 +6814,11 @@
         "Fae",
         "Ionia"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_chaos: as an additional cost to have me enter ready.)\nWhen I move to a battlefield, gain 2 XP.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL127",
@@ -6296,6 +6859,8 @@
         "Poro",
         "Shadow Isles"
       ],
+      "text": "When I attack, you may pay :rb_energy_1: to move an enemy unit here to its base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL137",
@@ -6335,6 +6900,11 @@
         "Poro",
         "Freljord"
       ],
+      "text": "[Deathknell][>] If I didn't die alone, draw 1. (When I die, get the effect. I wasn't alone if there were other friendly units here.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL156",
@@ -6374,6 +6944,11 @@
         "Poro",
         "Freljord"
       ],
+      "text": ":rb_exhaust:: Play two 1 :rb_might: Bird unit tokens with [Deflect]. Use this ability only while I'm at a battlefield. (Opponents must pay :rb_rune_rainbow: to choose a [Deflect] unit with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL160",
@@ -6409,6 +6984,8 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "This costs :rb_energy_2: less if you choose a Bird, Cat, Dog, or Poro.\nPlay a unit with cost no more than :rb_energy_2: and no more than :rb_rune_rainbow: from your trash, ignoring its cost.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL168",
@@ -6453,6 +7030,8 @@
         "Freljord",
         "Ashe"
       ],
+      "text": "When you play me, choose an opponent. They reveal their hand. Choose a card revealed this way and banish it. When they hold, return it to their hand (even if I'm no longer on the board).",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL169",
@@ -6498,6 +7077,12 @@
         "Demacia",
         "Poppy"
       ],
+      "text": "You may spend 3 XP as an additional cost to play me. If you do, I cost :rb_energy_3: less.\n[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\n[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Ambush",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL178",
@@ -6557,6 +7142,8 @@
       "tags": [
         "Jhin"
       ],
+      "text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL181.metal-prize-wall",
@@ -6593,6 +7180,8 @@
       "tags": [
         "Rengar"
       ],
+      "text": "When you play a unit, give a unit +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL183.metal-prize-wall",
@@ -6631,6 +7220,8 @@
       "tags": [
         "Pyke"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL185.metal-prize-wall",
@@ -6670,6 +7261,8 @@
       "tags": [
         "Vi"
       ],
+      "text": "When you conquer, if you assigned 3 or more excess damage, you may exhaust me to ready a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL187.metal-prize-wall",
@@ -6708,6 +7301,11 @@
       "tags": [
         "Lillia"
       ],
+      "text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL189.metal-prize-wall",
@@ -6747,6 +7345,11 @@
       "tags": [
         "Master Yi"
       ],
+      "text": "[Level 6][>] Your units have +1 :rb_might:. (While you have 6+ XP, get the effect.)\n[Level 11][>] Your units enter ready.",
+      "keywords": [
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL191.metal-prize-wall",
@@ -6784,6 +7387,8 @@
       "tags": [
         "Vex"
       ],
+      "text": "When you or an ally hold, you may exhaust me to draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL193.metal-prize-wall",
@@ -6820,6 +7425,8 @@
       "tags": [
         "Ivern"
       ],
+      "text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token. (Bird, Cat, Dog, Poro, and Ivern units have +1 :rb_might: in Brush. It can be swapped back when scored.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL195.metal-prize-wall",
@@ -6856,6 +7463,12 @@
       "tags": [
         "Diana"
       ],
+      "text": "[Reaction][>] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL197.metal-prize-wall",
@@ -6893,6 +7506,11 @@
       "tags": [
         "LeBlanc"
       ],
+      "text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL199.metal-prize-wall",
@@ -6931,6 +7549,11 @@
       "tags": [
         "Kha'Zix"
       ],
+      "text": "When you win a combat, gain 1 XP.\nSpend 1 XP, :rb_exhaust:: [Buff] a unit.\nSpend 2 XP, :rb_exhaust:: Move an exhausted friendly unit from a battlefield to its base.",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL201.metal-prize-wall",
@@ -6969,6 +7592,8 @@
       "tags": [
         "Poppy"
       ],
+      "text": "When you hold, gain 1 XP.\nSpend 3 XP, :rb_exhaust:: Draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-UNL203.metal-prize-wall",
@@ -7009,6 +7634,11 @@
         "Yordle",
         "Ionia"
       ],
+      "text": "The first time I move each turn, choose a player. They [Burn 1]. (They put the top card of their Main Deck into their trash.)",
+      "keywords": [
+        "Burn"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN002",
@@ -7047,6 +7677,11 @@
       "tags": [
         "Shurima"
       ],
+      "text": "You ignore [Tank] while assigning combat damage here.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN004",
@@ -7085,6 +7720,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "I enter ready if you have a card with my name in your trash.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN013",
@@ -7129,6 +7766,11 @@
         "Demacia",
         "Morgana"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, deal damage to a unit equal to the damage marked on it.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN017",
@@ -7167,6 +7809,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When you play me, give a unit +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN026",
@@ -7206,6 +7850,8 @@
         "Poro",
         "Bandle City"
       ],
+      "text": "I can't be played on your first, second, or third turns.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN029",
@@ -7244,6 +7890,11 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When you play me, if you control 7 or more runes, choose an enemy gear. If it's [Empowered], disempower it. Otherwise, kill it.",
+      "keywords": [
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN037",
@@ -7288,6 +7939,11 @@
         "Noxus",
         "Riven"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen I attack, choose an enemy unit here. Deal 2 to it for each Equipment attached to me.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN041",
@@ -7327,6 +7983,8 @@
         "Dragon",
         "Demacia"
       ],
+      "text": "When you play me, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN048",
@@ -7365,6 +8023,14 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Empower] :rb_energy_12:. This ability costs :rb_energy_1: less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Deflect] and [Shield 3]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.+3 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN050",
@@ -7403,6 +8069,8 @@
         "Poro",
         "Piltover"
       ],
+      "text": "(I enter exhausted.)\nWhen you play me, if you control 3 or more other gear, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN058",
@@ -7448,6 +8116,11 @@
         "Swain",
         "Demon"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nWhen I conquer, if you've played a non-token unit, a non-token gear, and a spell this turn, you score 1 point.",
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN065",
@@ -7492,6 +8165,8 @@
         "Jayce",
         "Piltover"
       ],
+      "text": "When you play me or the first time you play a non-token gear each turn, you may ready something besides me that's exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN068",
@@ -7536,6 +8211,12 @@
         "Noxus",
         "Mel"
       ],
+      "text": "When you play me, draw 1.\n[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] Your spells and abilities can't be countered. If a spell or ability you control would give -:rb_might: to a unit it chooses, it gives an additional -1 :rb_might:.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN069b",
@@ -7576,6 +8257,8 @@
         "Cat",
         "Piltover"
       ],
+      "text": "When I become ready, give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN071",
@@ -7614,6 +8297,11 @@
       "tags": [
         "Zaun"
       ],
+      "text": "I have [Assault] equal to the number of gear you control. (+1 :rb_might: while I'm an attacker for each instance of Assault.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN076",
@@ -7652,6 +8340,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When you play me, you may disempower something you control to empower a legend, unit, or gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN082",
@@ -7691,6 +8381,11 @@
         "Shadow Isles",
         "Spider"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nI have +1 :rb_might: for each other unit you control here with my name.\nYour deck can have any number of cards named Spiderling.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN097",
@@ -7730,6 +8425,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me from face down, you may empower something here. Disempower it at end of turn.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN099",
@@ -7769,6 +8469,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "You may pay :rb_energy_1: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, banish a card from any trash to give a unit [Assault 2] this turn. (+2 :rb_might: while it's an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN101",
@@ -7810,6 +8515,8 @@
         "Bilgewater",
         "Illaoi"
       ],
+      "text": "When you play me or when I score, play a :rb_energy_1: :rb_might: Tentacle unit token from Bilgewater.\nI have +1 :rb_might: for each token unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN109.champion",
@@ -7867,6 +8574,11 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN118",
@@ -7904,6 +8616,11 @@
         "Shadow Isles",
         "Spider"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN123",
@@ -7943,6 +8660,8 @@
         "Dog",
         "Freljord"
       ],
+      "text": ":rb_rune_order:: Ready me and give me +1 :rb_might: this turn. Use only if you've chosen an enemy unit this turn and only once each turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN125",
@@ -7984,6 +8703,14 @@
         "Mount Targon",
         "Kayle"
       ],
+      "text": "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me.)\nI can be [Empowered] up to three times.\nI have +2 :rb_might: for each time I'm [Empowered].\nWhile I'm [Empowered] three times, I have [Deflect 3] and [Ganking].",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN134.champion",
@@ -8044,6 +8771,13 @@
       "tags": [
         "Akali"
       ],
+      "text": "[Empower] :rb_energy_3::rb_rune_rainbow: (:rb_energy_3::rb_rune_rainbow:: Empower this. Use only if not Empowered.)\n[Action][>] :rb_exhaust:: If it's your turn, move a friendly unit in a showdown to base and if I'm [Empowered], ready it.",
+      "keywords": [
+        "Action",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN139.metal-best-of",
@@ -8101,6 +8835,12 @@
       "tags": [
         "Renekton"
       ],
+      "text": "[Reaction][>] :rb_rune_rainbow::rb_rune_rainbow:, :rb_exhaust:: [Add] :rb_energy_2:. Spend this Energy only to play units or activated abilities of units.",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN141.metal-best-of",
@@ -8158,6 +8898,11 @@
       "tags": [
         "Zed"
       ],
+      "text": "When you banish a card you own, empower me. (I become Empowered if I'm not already.)\n[Action][>] Disempower me, :rb_exhaust:: Discard 1, then draw 1.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN143.metal-best-of",
@@ -8216,6 +8961,8 @@
       "tags": [
         "Nasus"
       ],
+      "text": "When you play a unit, gear, or activated ability with Energy cost :rb_energy_7: or more, you may exhaust me to ready up to 2 runes.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN145.metal-best-of",
@@ -8274,6 +9021,12 @@
       "tags": [
         "Shen"
       ],
+      "text": "[Action][>] :rb_exhaust:: Give a friendly unit [Tank] this turn. (It must be assigned combat damage first.)",
+      "keywords": [
+        "Action",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN147.metal-best-of",
@@ -8331,6 +9084,12 @@
       "tags": [
         "Jayce"
       ],
+      "text": "[Empower] :rb_energy_2::rb_rune_rainbow::rb_rune_rainbow: (:rb_energy_2::rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.)\n:rb_energy_1:, :rb_exhaust:: Ready a gear.\n[Empowered][>] :rb_energy_1:, :rb_exhaust:: Ready 2 gear.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN149.metal-best-of",
@@ -8389,6 +9148,8 @@
       "tags": [
         "Mel"
       ],
+      "text": "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, :rb_exhaust:: Give a unit at a battlefield -2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN151.metal-best-of",
@@ -8446,6 +9207,8 @@
       "tags": [
         "Ambessa"
       ],
+      "text": "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, :rb_rune_rainbow:, :rb_exhaust:: Ready a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN153.metal-best-of",
@@ -8504,6 +9267,12 @@
         "Yordle",
         "Kennen"
       ],
+      "text": "When you play a card from anywhere other than your hand, empower me.\n[Action][>] Disempower me, :rb_exhaust:: Give a unit [Assault 2] this turn. (+2 :rb_might: while it's an attacker.)",
+      "keywords": [
+        "Action",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OPP-VEN155.metal-best-of",

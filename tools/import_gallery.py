@@ -26,6 +26,7 @@ import sys
 from pathlib import Path
 
 import gallery
+import keywords
 import rbjson
 
 CODE = re.compile(r"^(?P<set>[A-Z]{3})-(?P<core>[A-Z]*[0-9]+)(?P<suffix>[a*]?)(?:/[0-9]+)?$")
@@ -56,6 +57,10 @@ def _ids(block: dict | None, key: str) -> list[str]:
     return [v["id"] for v in (block or {}).get(key, [])]
 
 
+def _rich_text(entry: dict, field: str) -> str | None:
+    return keywords.clean_text(((entry.get(field) or {}).get("richText") or {}).get("body"))
+
+
 def card_facts(entry: dict) -> dict:
     """The facts every printing of a card shares, from one gallery entry."""
     facts: dict = {"name": entry["name"]}
@@ -77,6 +82,18 @@ def card_facts(entry: dict) -> dict:
     tags = (entry.get("tags") or {}).get("tags")
     if tags:
         facts["tags"] = tags
+    text = _rich_text(entry, "text")
+    if text:
+        facts["text"] = text
+    effect = _rich_text(entry, "effect")
+    if effect:
+        facts["effect"] = effect
+    kws = keywords.extract(text, effect)
+    if kws:
+        facts["keywords"] = kws
+    orientation = entry.get("orientation")
+    if orientation in ("portrait", "landscape"):
+        facts["orientation"] = orientation
     return facts
 
 
@@ -183,9 +200,14 @@ def build_files(entries: list[dict], known_sets: set[str], language: str = "en",
                 continue
             other = _corrected(card_facts(entry), fixes)
             for field in sorted(set(facts) | set(other)):
-                if facts.get(field) != other.get(field):
+                a, b = facts.get(field), other.get(field)
+                if field in ("text", "effect"):
+                    same = keywords.strip_reminder(a) == keywords.strip_reminder(b)
+                else:
+                    same = a == b
+                if not same:
                     disagreements.append({"printing": pid, "base": base["publicCode"], "field": field,
-                                          "printing_value": other.get(field), "base_value": facts.get(field)})
+                                          "printing_value": b, "base_value": a})
         card = {"number": number, **facts,
                 "printings": [printing(e, pid, suffix, language) for pid, suffix, e in variants]}
         files[number.split("-", 1)[0]]["cards"].append(card)
@@ -221,6 +243,8 @@ def merge_locale(files: dict[str, dict], english: list[dict], entries: list[dict
                 n += 1
             # the base printing's entry names the card, else the first variant that has a printing
             entry = next((e for t, e in found if not t.get("suffix")), found[0][1])
+            loc_text = _rich_text(entry, "text")
+            loc_effect = _rich_text(entry, "effect")
             rebuilt = {}
             for key, value in card.items():
                 rebuilt[key] = value
@@ -228,6 +252,10 @@ def merge_locale(files: dict[str, dict], english: list[dict], entries: list[dict
                     rebuilt["names"] = {**card.get("names", {"en": card["name"]}), language: entry["name"]}
                 if key == "subtitle" and entry.get("subtitle"):
                     rebuilt["subtitles"] = {**card.get("subtitles", {"en": card["subtitle"]}), language: entry["subtitle"]}
+                if key == "text" and loc_text:
+                    rebuilt["texts"] = {**card.get("texts", {"en": card["text"]}), language: loc_text}
+                if key == "effect" and loc_effect:
+                    rebuilt["effects"] = {**card.get("effects", {"en": card["effect"]}), language: loc_effect}
             card.clear()
             card.update(rebuilt)
     return n, problems

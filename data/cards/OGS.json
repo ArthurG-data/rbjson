@@ -28,6 +28,12 @@
         "Annie",
         "Noxus"
       ],
+      "text": "Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)",
+      "texts": {
+        "en": "Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)",
+        "ko": "내 주문 및 스킬이 1의 추가 피해를 입힙니다. (1의 추가 피해는 주문이 입히는 각 피해마다 적용됩니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-001",
@@ -90,6 +96,12 @@
       ],
       "energy": 6,
       "power": 1,
+      "text": "Deal 3 to all enemy units at a battlefield.",
+      "texts": {
+        "en": "Deal 3 to all enemy units at a battlefield.",
+        "ko": "한 전장에 있는 모든 적 유닛에게 3의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-002",
@@ -151,6 +163,15 @@
         "fury"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명에게 2의 피해를 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-003",
@@ -226,6 +247,12 @@
         "Master Yi",
         "Ionia"
       ],
+      "text": "While you have 8+ runes, I have +4 :rb_might:.",
+      "texts": {
+        "en": "While you have 8+ runes, I have +4 :rb_might:.",
+        "ko": "내가 8+ 룬을 보유하는 동안, 이 카드가 +4 :rb_might:을 가집니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-004",
@@ -293,6 +320,15 @@
         "Ionia",
         "Bird"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)",
+      "texts": {
+        "en": "[Shield] (+1 :rb_might: while I'm a defender.)",
+        "ko": "[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-005",
@@ -368,6 +404,12 @@
         "Lux",
         "Demacia"
       ],
+      "text": "When you play a spell that costs :rb_energy_5: or more, give me +3 :rb_might: this turn.",
+      "texts": {
+        "en": "When you play a spell that costs :rb_energy_5: or more, give me +3 :rb_might: this turn.",
+        "ko": "비용이 :rb_energy_5: 이상인 주문을 사용하면, 이번 턴에 이 카드가 +3 :rb_might:을 획득합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-006",
@@ -444,6 +486,16 @@
         "Garen",
         "Demacia"
       ],
+      "text": "[Assault 2], [Shield 2] (+2 :rb_might: while I'm an attacker or defender.)",
+      "texts": {
+        "en": "[Assault 2], [Shield 2] (+2 :rb_might: while I'm an attacker or defender.)",
+        "ko": "[맹공 2], [보호막 2] (이 카드가 공격자 또는 방어자인 동안 +2 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Assault",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-007",
@@ -506,6 +558,15 @@
       ],
       "energy": 6,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +3 :rb_might: this turn. Then choose an enemy unit. They deal damage equal to their Mights to each other.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +3 :rb_might: this turn. Then choose an enemy unit. They deal damage equal to their Mights to each other.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 아군 유닛 1명에게 +3 :rb_might:을 부여합니다. 이후 적 유닛 1명을 선택합니다. 각 유닛이 자신의 위력만큼 서로에게 피해를 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-008",
@@ -581,6 +642,15 @@
         "Master Yi",
         "Ionia"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nI enter ready.",
+      "texts": {
+        "en": "[Ganking] (I can move from battlefield to battlefield.)\nI enter ready.",
+        "ko": "[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n이 카드는 준비 상태로 진입합니다."
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-009",
@@ -656,6 +726,12 @@
         "Annie",
         "Noxus"
       ],
+      "text": "When you play me, return a spell from your trash to your hand.",
+      "texts": {
+        "en": "When you play me, return a spell from your trash to your hand.",
+        "ko": "이 카드를 사용하면, 주문 1개를 내 폐기장에서 내 손으로 되돌립니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-010",
@@ -717,6 +793,15 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nMove up to 2 friendly units to base.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nMove up to 2 friendly units to base.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n최대 2명의 아군 유닛을 기지로 이동시킵니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-011",
@@ -779,6 +864,15 @@
       ],
       "energy": 6,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명을 처치합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-012",
@@ -855,6 +949,12 @@
         "Garen",
         "Demacia"
       ],
+      "text": "Other friendly units have +1 :rb_might: here.",
+      "texts": {
+        "en": "Other friendly units have +1 :rb_might: here.",
+        "ko": "이곳에 있는 다른 아군 유닛이 +1 :rb_might:을 가집니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-013",
@@ -929,6 +1029,16 @@
         "Lux",
         "Demacia"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_2:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_2:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_energy_2: [추가] 주문을 사용할 때만 이용합니다. (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-014",
@@ -990,6 +1100,15 @@
         "order"
       ],
       "energy": 6,
+      "text": "[Action] (Play on your turn or in showdowns.)\nPlay four 1 :rb_might: Recruit unit tokens. (They can be played to your base or to battlefields you control.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nPlay four 1 :rb_might: Recruit unit tokens. (They can be played to your base or to battlefields you control.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n1 :rb_might: 신병 유닛 토큰 4개를 사용합니다. (해당 토큰은 내 기지 또는 내가 통제하는 전장에 사용할 수 있습니다.)"
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-015",
@@ -1057,6 +1176,12 @@
         "Elite",
         "Demacia"
       ],
+      "text": "I enter ready.",
+      "texts": {
+        "en": "I enter ready.",
+        "ko": "이 카드는 준비 상태로 진입합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-016",
@@ -1129,6 +1254,12 @@
       "tags": [
         "Annie"
       ],
+      "text": "At the end of your turn, ready 2 runes.",
+      "texts": {
+        "en": "At the end of your turn, ready 2 runes.",
+        "ko": "내 턴 종료 시, 룬 최대 2장을 준비시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-017",
@@ -1204,6 +1335,12 @@
       "tags": [
         "Annie"
       ],
+      "text": "When you play me, deal 3 to all units at battlefields.",
+      "texts": {
+        "en": "When you play me, deal 3 to all units at battlefields.",
+        "ko": "이 카드를 사용하면, 전장에 있는 모든 유닛에게 3의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-018",
@@ -1276,6 +1413,12 @@
       "tags": [
         "Master Yi"
       ],
+      "text": "While a friendly unit defends alone, it gets +2 :rb_might:.",
+      "texts": {
+        "en": "While a friendly unit defends alone, it gets +2 :rb_might:.",
+        "ko": "아군 유닛이 단독으로 방어하는 동안, 해당 유닛이 +2 :rb_might:을 획득합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-019",
@@ -1349,6 +1492,15 @@
       "tags": [
         "Master Yi"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. The next time it dies this turn, recall it exhausted instead. (Send it to base. This isn't a move.)",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. The next time it dies this turn, recall it exhausted instead. (Send it to base. This isn't a move.)",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n아군 유닛 1명을 선택합니다. 해당 유닛이 이후 이번 턴에 사망할 때, 대신 그 유닛을 회복, 탈진, 귀환시킵니다. (유닛을 기지로 보냅니다. 이는 이동이 아닙니다.)"
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-020",
@@ -1421,6 +1573,12 @@
       "tags": [
         "Lux"
       ],
+      "text": "When you play a spell that costs :rb_energy_5: or more, draw 1.",
+      "texts": {
+        "en": "When you play a spell that costs :rb_energy_5: or more, draw 1.",
+        "ko": "내가 비용이 :rb_energy_5: 이상인 주문을 사용하면, 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-021",
@@ -1494,6 +1652,15 @@
       "tags": [
         "Lux"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 8 to a unit.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nDeal 8 to a unit.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n유닛 1명에게 8의 피해를 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-022",
@@ -1566,6 +1733,12 @@
       "tags": [
         "Garen"
       ],
+      "text": "When you conquer, if you have 4+ units at that battlefield, draw 2.",
+      "texts": {
+        "en": "When you conquer, if you have 4+ units at that battlefield, draw 2.",
+        "ko": "내 유닛이 4명 이상 있는 전장을 정복하면, 카드 2장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-023",
@@ -1640,6 +1813,15 @@
       "tags": [
         "Garen"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive friendly units +2 :rb_might: this turn.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nGive friendly units +2 :rb_might: this turn.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 아군 유닛들에게 +2 :rb_might:을 부여합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGS-024",

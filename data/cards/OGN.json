@@ -19,6 +19,15 @@
         "Dragon",
         "Noxus"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_fury:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)"
+      },
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-001",
@@ -86,6 +95,12 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "As you play me, you may discard a card as an additional cost. If you do, reduce my cost by :rb_energy_2:.",
+      "texts": {
+        "en": "As you play me, you may discard a card as an additional cost. If you do, reduce my cost by :rb_energy_2:.",
+        "ko": "이 카드를 사용할 때, 추가 비용으로 카드 1장을 버릴 수 있습니다. 그렇게 할 경우, 이 카드의 비용이 :rb_energy_2: 감소합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-002",
@@ -152,6 +167,15 @@
       "tags": [
         "Zaun"
       ],
+      "text": "[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you play me, discard 1.",
+      "texts": {
+        "en": "[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you play me, discard 1.",
+        "ko": "[맹공 2] (이 카드가 공격자인 동안 +2 :rb_might:을 획득합니다.)\n이 카드를 사용하면, 카드 1장을 버립니다."
+      },
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-003",
@@ -214,6 +238,16 @@
         "fury"
       ],
       "energy": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a unit [Assault 3] this turn. (+3 :rb_might: while it's an attacker.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nGive a unit [Assault 3] this turn. (+3 :rb_might: while it's an attacker.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 유닛 1명에게 [맹공 3]을 부여합니다. (해당 유닛이 공격자인 동안 +3 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Action",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-004",
@@ -276,6 +310,15 @@
         "fury"
       ],
       "energy": 4,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield. If this kills it, draw 1.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield. If this kills it, draw 1.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명에게 3의 피해를 입힙니다. 이로 인해 유닛이 처치될 경우 다음을 수행: 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-005",
@@ -342,6 +385,12 @@
       "tags": [
         "Zaun"
       ],
+      "text": "When you discard me, you may pay :rb_rune_fury: to play me.",
+      "texts": {
+        "en": "When you discard me, you may pay :rb_rune_fury: to play me.",
+        "ko": "이 카드를 버리면, :rb_rune_fury:을 지불하고 이 카드를 사용할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-006",
@@ -406,6 +455,7 @@
       "domains": [
         "fury"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-007",
@@ -530,6 +580,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDiscard 1. Deal its Energy cost as damage to a unit at a battlefield. (Ignore its Power cost.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nDiscard 1. Deal its Energy cost as damage to a unit at a battlefield. (Ignore its Power cost.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n카드 1장을 버립니다. 전장에 있는 유닛 1명에게 해당 카드의 에너지 비용만큼 피해를 입힙니다. (해당 카드의 힘 비용은 무시합니다.)"
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-008",
@@ -593,6 +652,15 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명에게 3의 피해를 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-009",
@@ -660,6 +728,15 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_fury:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)"
+      },
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-010",
@@ -727,6 +804,12 @@
       "tags": [
         "Freljord"
       ],
+      "text": "Other friendly units enter ready.",
+      "texts": {
+        "en": "Other friendly units enter ready.",
+        "ko": "다른 아군 유닛이 준비 상태로 진입합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-011",
@@ -794,6 +877,15 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "[Legion] — I cost :rb_energy_2: less. (Get the effect if you've played another card this turn.)",
+      "texts": {
+        "en": "[Legion] — I cost :rb_energy_2: less. (Get the effect if you've played another card this turn.)",
+        "ko": "[군단] — 이 카드의 비용이 :rb_energy_2: 감소합니다. (이번 턴에 다른 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-012",
@@ -860,6 +952,15 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "texts": {
+        "en": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+        "ko": "[굴절] (상대가 이 카드를 주문 또는 스킬의 대상으로 선택하려면 :rb_rune_rainbow:을 지불해야 합니다.)"
+      },
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-013",
@@ -923,6 +1024,15 @@
       ],
       "energy": 8,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nThis spell's Energy cost is reduced by the highest Might among units you control.\nDeal 5 to a unit at a battlefield.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nThis spell's Energy cost is reduced by the highest Might among units you control.\nDeal 5 to a unit at a battlefield.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이 주문의 에너지 비용은 내가 통제하는 유닛 중 가장 높은 위력만큼 감소합니다.\n전장에 있는 유닛 1명에게 5의 피해를 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-014",
@@ -991,6 +1101,15 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "Other friendly units here have [Assault]. (+1 :rb_might: while they're attackers.)",
+      "texts": {
+        "en": "Other friendly units here have [Assault]. (+1 :rb_might: while they're attackers.)",
+        "ko": "이곳에 있는 다른 아군 유닛이 [맹공]을 가집니다. (해당 유닛이 공격자인 동안 +1 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-015",
@@ -1058,6 +1177,15 @@
         "Mech",
         "Bandle City"
       ],
+      "text": "[Legion] — When you play me, give a unit +2 :rb_might: this turn. (Get the effect if you've played another card this turn.)",
+      "texts": {
+        "en": "[Legion] — When you play me, give a unit +2 :rb_might: this turn. (Get the effect if you've played another card this turn.)",
+        "ko": "[군단] — 이 카드를 사용하면, 이번 턴에 유닛 1명에게 +2 :rb_might:을 부여합니다. (이번 턴에 다른 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-016",
@@ -1120,6 +1248,12 @@
         "fury"
       ],
       "energy": 3,
+      "text": "This enters exhausted.\n:rb_exhaust:: Deal 2 to a unit at a battlefield.",
+      "texts": {
+        "en": "This enters exhausted.\n:rb_exhaust:: Deal 2 to a unit at a battlefield.",
+        "ko": "이 카드는 탈진 상태로 진입합니다.\n:rb_exhaust:: 전장에 있는 유닛 1명에게 2의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-017",
@@ -1187,6 +1321,15 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "Your opponents' [Hidden] cards can't be revealed here.",
+      "texts": {
+        "en": "Your opponents' [Hidden] cards can't be revealed here.",
+        "ko": "상대의 [숨겨짐] 카드는 이곳에서 공개할 수 없습니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-018",
@@ -1254,6 +1397,16 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "If you've discarded a card this turn, I have [Assault] and [Ganking]. (+1 :rb_might: while I'm an attacker. I can move from battlefield to battlefield.)",
+      "texts": {
+        "en": "If you've discarded a card this turn, I have [Assault] and [Ganking]. (+1 :rb_might: while I'm an attacker. I can move from battlefield to battlefield.)",
+        "ko": "이번 턴에 내가 카드를 버렸을 경우, 이 카드가 [맹공] 및 [개입]을 가집니다. (이 카드가 공격자인 동안 +1 :rb_might:을 획득합니다. 이 카드는 전장에서 전장으로 이동할 수 있습니다.)"
+      },
+      "keywords": [
+        "Assault",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-019",
@@ -1322,6 +1475,15 @@
         "Mech",
         "Bandle City"
       ],
+      "text": "[Legion] — When you play me, discard 2, then draw 2. (Get the effect if you've played another card this turn.)",
+      "texts": {
+        "en": "[Legion] — When you play me, discard 2, then draw 2. (Get the effect if you've played another card this turn.)",
+        "ko": "[군단] — 이 카드를 사용하면, 카드 2장을 버린 후 2장을 뽑습니다. (이번 턴에 다른 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-020",
@@ -1385,6 +1547,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": ":rb_exhaust:: [Legion] — The next unit you play this turn enters ready. (Get the effect if you've played another card this turn.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Legion] — The next unit you play this turn enters ready. (Get the effect if you've played another card this turn.)",
+        "ko": ":rb_exhaust:: [군단] — 이번 턴에 다음으로 사용하는 유닛이 준비 상태로 진입합니다. (이번 턴에 다른 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-021",
@@ -1448,6 +1619,15 @@
       ],
       "energy": 5,
       "power": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nKill all gear.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nKill all gear.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n모든 도구를 처치합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-022",
@@ -1510,6 +1690,12 @@
         "fury"
       ],
       "energy": 2,
+      "text": "Discard 1, :rb_exhaust:: Choose a friendly unit. The next time it dies this turn, you may pay :rb_rune_fury: to recall it exhausted instead. (Send it to base. This isn't a move.)",
+      "texts": {
+        "en": "Discard 1, :rb_exhaust:: Choose a friendly unit. The next time it dies this turn, you may pay :rb_rune_fury: to recall it exhausted instead. (Send it to base. This isn't a move.)",
+        "ko": "카드 1장 버리기, :rb_exhaust:: 아군 유닛 1명을 선택합니다. 해당 유닛이 이후 이번 턴에 사망할 때, 대신 :rb_rune_fury:을 지불하고 그 유닛을 회복, 탈진, 귀환시킬 수 있습니다. (유닛을 기지로 보냅니다. 이는 이동이 아닙니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-023",
@@ -1573,6 +1759,15 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 4 to a unit at a battlefield. Draw 1.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nDeal 4 to a unit at a battlefield. Draw 1.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명에게 4의 피해를 입힙니다. 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-024",
@@ -1636,6 +1831,15 @@
       ],
       "energy": 4,
       "power": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nEach opponent reveals the top card of their Main Deck. Choose one and banish it, then play it, ignoring its cost. Then recycle the rest.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nEach opponent reveals the top card of their Main Deck. Choose one and banish it, then play it, ignoring its cost. Then recycle the rest.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n각 상대가 자신의 주 덱 맨 위 카드를 공개합니다. 그중 1장을 선택해 추방한 후 비용을 무시하고 사용합니다. 이후 나머지는 재활용합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-025",
@@ -1701,6 +1905,12 @@
       "tags": [
         "Freljord"
       ],
+      "text": "When you play me, opponents can't play cards this turn.",
+      "texts": {
+        "en": "When you play me, opponents can't play cards this turn.",
+        "ko": "이 카드를 사용하면, 상대가 이번 턴에 카드를 사용할 수 없습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-026",
@@ -1777,6 +1987,12 @@
         "Darius",
         "Noxus"
       ],
+      "text": "When you play your second card in a turn, give me +2 :rb_might: this turn and ready me.",
+      "texts": {
+        "en": "When you play your second card in a turn, give me +2 :rb_might: this turn and ready me.",
+        "ko": "한 턴에 두 번째 카드를 사용하면, 이번 턴에 이 카드가 +2 :rb_might:을 획득하고 준비 상태가 됩니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-027",
@@ -1892,6 +2108,12 @@
         "Draven",
         "Noxus"
       ],
+      "text": "My Might is increased by your points.",
+      "texts": {
+        "en": "My Might is increased by your points.",
+        "ko": "이 카드의 위력이 내 점수만큼 증가합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-028",
@@ -1954,6 +2176,12 @@
       ],
       "energy": 2,
       "power": 2,
+      "text": "Deal 3 to a unit.\nDeal 3 to a unit.",
+      "texts": {
+        "en": "Deal 3 to a unit.\nDeal 3 to a unit.",
+        "ko": "유닛 1명에게 3의 피해를 입힙니다.\n유닛 1명에게 3의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-029",
@@ -2029,6 +2257,16 @@
         "Jinx",
         "Zaun"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you play me, discard 2.",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you play me, discard 2.",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_fury:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)\n[맹공 2] (이 카드가 공격자인 동안 +2 :rb_might:을 획득합니다.)\n이 카드를 사용하면, 카드 2장을 버립니다."
+      },
+      "keywords": [
+        "Accelerate",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-030",
@@ -2136,6 +2374,12 @@
         "Dragon",
         "Mount Targon"
       ],
+      "text": "When you play me, the next spell you play this turn costs :rb_energy_5: less.",
+      "texts": {
+        "en": "When you play me, the next spell you play this turn costs :rb_energy_5: less.",
+        "ko": "이 카드를 사용하면, 이번 턴에 내가 사용하는 다음 주문의 비용이 :rb_energy_5: 감소합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-031",
@@ -2197,6 +2441,12 @@
         "fury"
       ],
       "energy": 3,
+      "text": ":rb_exhaust:: The next spell you play this turn deals 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)",
+      "texts": {
+        "en": ":rb_exhaust:: The next spell you play this turn deals 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)",
+        "ko": ":rb_exhaust:: 이번 턴에 다음으로 내가 사용하는 주문이 1의 추가 피해를 입힙니다. (1의 추가 피해는 주문이 입히는 각 피해마다 적용됩니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-032",
@@ -2259,6 +2509,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose an enemy unit. Deal 6 to it unless its controller has you draw 2.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose an enemy unit. Deal 6 to it unless its controller has you draw 2.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n적 유닛 1명을 선택합니다. 해당 유닛의 통제자가 내게 카드 2장을 뽑게 하지 않으면, 그 유닛에게 6의 피해를 입힙니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-033",
@@ -2334,6 +2593,12 @@
         "Tryndamere",
         "Freljord"
       ],
+      "text": "When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 point.",
+      "texts": {
+        "en": "When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 point.",
+        "ko": "이 카드가 공격한 후 정복하면, 적 유닛에게 배정한 초과 피해가 5 이상일 경우, 1점을 얻습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-034",
@@ -2409,6 +2674,15 @@
         "Vayne",
         "Demacia"
       ],
+      "text": "[Assault 3] (+3 :rb_might: while I'm an attacker.)\nIf an opponent controls a battlefield, I enter ready.\nWhen I conquer, you may pay :rb_energy_1: to return me to my owner's hand.",
+      "texts": {
+        "en": "[Assault 3] (+3 :rb_might: while I'm an attacker.)\nIf an opponent controls a battlefield, I enter ready.\nWhen I conquer, you may pay :rb_energy_1: to return me to my owner's hand.",
+        "ko": "[맹공 3] (이 카드가 공격자인 동안 +3 :rb_might:을 획득합니다.)\n상대가 전장을 통제하는 경우, 이 카드가 준비 상태로 진입합니다.\n이 카드가 정복하면, :rb_energy_1:을 지불하고 이 카드를 소유자의 손으로 되돌릴 수 있습니다."
+      },
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-035",
@@ -2484,6 +2758,15 @@
         "Vi",
         "Piltover"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nRecycle 1 from your trash: Give me +1 :rb_might: this turn.",
+      "texts": {
+        "en": "[Ganking] (I can move from battlefield to battlefield.)\nRecycle 1 from your trash: Give me +1 :rb_might: this turn.",
+        "ko": "[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n내 폐기장에서 카드 1장 재활용: 이번 턴에 이 카드가 +1 :rb_might:을 획득합니다."
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-036",
@@ -2550,6 +2833,15 @@
       "tags": [
         "Spirit"
       ],
+      "text": "[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you kill a unit with a spell, you may pay :rb_energy_1::rb_rune_fury: to play me from your trash.",
+      "texts": {
+        "en": "[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you kill a unit with a spell, you may pay :rb_energy_1::rb_rune_fury: to play me from your trash.",
+        "ko": "[맹공 2] (이 카드가 공격자인 동안 +2 :rb_might:을 획득합니다.)\n주문으로 유닛을 처치하면, :rb_energy_1::rb_rune_fury:을 지불하고 내 폐기장에서 이 카드를 사용할 수 있습니다."
+      },
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-037",
@@ -2617,6 +2909,15 @@
         "Dragon",
         "Demacia"
       ],
+      "text": "When you play me, draw 1 for each of your [Mighty] units. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "texts": {
+        "en": "When you play me, draw 1 for each of your [Mighty] units. (A unit is Mighty while it has 5+ :rb_might:.)",
+        "ko": "이 카드를 사용하면, 내 [위력적] 유닛 1명당 카드 1장을 뽑습니다. (유닛이 5+ :rb_might:인 동안 위력적 유닛입니다.)"
+      },
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-038",
@@ -2691,6 +2992,15 @@
         "Kai'Sa",
         "The Void"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen I conquer, draw 1.",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen I conquer, draw 1.",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_fury:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)\n이 카드가 정복하면, 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-039",
@@ -2793,6 +3103,16 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_fury:. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_fury:. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_rune_fury: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-040",
@@ -2868,6 +3188,15 @@
         "Volibear",
         "Freljord"
       ],
+      "text": "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\nWhen I attack, deal 5 damage split among any number of enemy units here.",
+      "texts": {
+        "en": "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\nWhen I attack, deal 5 damage split among any number of enemy units here.",
+        "ko": "[굴절 2] (상대가 이 카드를 주문 또는 스킬의 대상으로 선택하려면 :rb_rune_rainbow::rb_rune_rainbow:을 지불해야 합니다.)\n이 카드가 공격하면, 이곳에 있는 원하는 수만큼의 적 유닛에게 5의 피해를 나누어 입힙니다."
+      },
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-041",
@@ -2971,6 +3300,7 @@
       "domains": [
         "calm"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-042",
@@ -3096,6 +3426,12 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "Move an enemy unit.",
+      "texts": {
+        "en": "Move an enemy unit.",
+        "ko": "적 유닛 1명을 이동시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-043",
@@ -3162,6 +3498,12 @@
       "tags": [
         "Shurima"
       ],
+      "text": "As you play me, you may pay :rb_rune_calm: as an additional cost. If you do, draw 1.",
+      "texts": {
+        "en": "As you play me, you may pay :rb_rune_calm: as an additional cost. If you do, draw 1.",
+        "ko": "이 카드를 사용할 때 추가 비용으로 :rb_rune_calm:을 지불할 수 있습니다.\n이 카드를 사용하면, 추가 비용을 지불했을 경우, 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-044",
@@ -3225,6 +3567,15 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell that costs no more than :rb_energy_4: and no more than :rb_rune_rainbow:.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell that costs no more than :rb_energy_4: and no more than :rb_rune_rainbow:.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n비용이 :rb_energy_4: 이하이고 :rb_rune_rainbow: 이하인 주문을 차단합니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-045",
@@ -3287,6 +3638,15 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a friendly unit +1 :rb_might: this turn, then an additional +1 :rb_might: this turn if it is the only unit you control there.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a friendly unit +1 :rb_might: this turn, then an additional +1 :rb_might: this turn if it is the only unit you control there.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이번 턴에 아군 유닛 1명에게 +1 :rb_might:을 부여합니다. 해당 유닛이 그곳에서 내가 통제하는 유일한 유닛일 경우 추가로 +1 :rb_might:을 부여합니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-046",
@@ -3349,6 +3709,15 @@
         "calm"
       ],
       "energy": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\nIf an opponent's score is within 3 points of the Victory Score, this costs :rb_energy_2: less.\nDraw 1 and channel 1 rune exhausted.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nIf an opponent's score is within 3 points of the Victory Score, this costs :rb_energy_2: less.\nDraw 1 and channel 1 rune exhausted.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n상대가 승리까지 남은 점수가 3점 이내일 경우, 이 카드의 비용이 :rb_energy_2: 감소합니다.\n카드 1장을 뽑고 룬 1장을 탈진 상태로 전개합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-047",
@@ -3411,6 +3780,15 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs an additional cost to play this, you may exhaust a friendly unit. If you do, draw 2. Otherwise, draw 1.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs an additional cost to play this, you may exhaust a friendly unit. If you do, draw 2. Otherwise, draw 1.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이 카드를 사용할 때 추가 비용으로, 아군 유닛 1명을 탈진시킬 수 있습니다. 그렇게 할 경우, 카드 2장을 뽑습니다. 그렇지 않을 경우, 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-048",
@@ -3478,6 +3856,7 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-049",
@@ -3541,6 +3920,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nStun a unit. (It doesn't deal combat damage this turn.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nStun a unit. (It doesn't deal combat damage this turn.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n유닛 1명을 기절시킵니다. (해당 유닛은 이번 턴에 전투 피해를 입히지 않습니다.)"
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-050",
@@ -3607,6 +3995,12 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "When you play me, stun a unit. (It doesn't deal combat damage this turn.)",
+      "texts": {
+        "en": "When you play me, stun a unit. (It doesn't deal combat damage this turn.)",
+        "ko": "이 카드를 사용하면, 유닛 1명을 기절시킵니다. (해당 유닛은 이번 턴에 전투 피해를 입히지 않습니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-051",
@@ -3673,6 +4067,15 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)",
+      "texts": {
+        "en": "[Shield] (+1 :rb_might: while I'm a defender.)",
+        "ko": "[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-052",
@@ -3735,6 +4138,16 @@
         "calm"
       ],
       "energy": 3,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nBuff a friendly unit. Buffs give an additional +1 :rb_might: to friendly units this turn. (To buff a unit, give it a +1 :rb_might: buff if it doesn't already have one.)",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nBuff a friendly unit. Buffs give an additional +1 :rb_might: to friendly units this turn. (To buff a unit, give it a +1 :rb_might: buff if it doesn't already have one.)",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n[행동] (내 턴 또는 결전 시 사용합니다.)\n아군 유닛 1명을 버프합니다. 버프는 이번 턴에 아군 유닛에게 추가로 +1 :rb_might:을 부여합니다. (유닛을 버프하면, 해당 유닛에게 버프가 없을 경우 +1 :rb_might: 버프를 부여합니다.)"
+      },
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-053",
@@ -3801,6 +4214,16 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
+      "texts": {
+        "en": "[Shield] (+1 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
+        "ko": "[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)\n[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)"
+      },
+      "keywords": [
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-054",
@@ -3867,6 +4290,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "While I'm attacking or defending alone, I have +2 :rb_might:.",
+      "texts": {
+        "en": "While I'm attacking or defending alone, I have +2 :rb_might:.",
+        "ko": "이 카드가 단독으로 공격 또는 방어하는 동안, +2 :rb_might:을 가집니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-055",
@@ -3934,6 +4363,12 @@
         "Mech",
         "Piltover"
       ],
+      "text": "When I conquer, you may kill a gear. If you do, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When I conquer, you may kill a gear. If you do, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+        "ko": "이 카드가 정복하면, 도구 1개를 처치할 수 있습니다. 그렇게 할 경우, 이 카드를 버프합니다. (이 카드에 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-056",
@@ -3996,6 +4431,18 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nGive a unit [Shield 3] and [Tank] this turn. (+3 :rb_might: while it's a defender. It must be assigned combat damage first.)",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nGive a unit [Shield 3] and [Tank] this turn. (+3 :rb_might: while it's a defender. It must be assigned combat damage first.)",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 유닛 1명에게 [보호막 3] 및 [탱커]를 부여합니다. (해당 유닛이 방어자인 동안 +3 :rb_might:을 획득합니다. 해당 유닛은 전투 피해를 가장 먼저 배정받습니다.)"
+      },
+      "keywords": [
+        "Action",
+        "Hidden",
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-057",
@@ -4058,6 +4505,15 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +2 :rb_might: this turn. Draw 1.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +2 :rb_might: this turn. Draw 1.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이번 턴에 유닛 1명에게 +2 :rb_might:을 부여합니다. 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-058",
@@ -4126,6 +4582,12 @@
         "Bird",
         "Mount Targon"
       ],
+      "text": "When you stun an enemy unit, ready me and give me +1 :rb_might: this turn.",
+      "texts": {
+        "en": "When you stun an enemy unit, ready me and give me +1 :rb_might: this turn.",
+        "ko": "적 1명을 기절시키면, 이 카드가 준비 상태가 되고 이번 턴에 +1 :rb_might:을 획득합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-059",
@@ -4188,6 +4650,12 @@
         "calm"
       ],
       "energy": 2,
+      "text": "When a friendly unit attacks or defends alone, give it +1 :rb_might: this turn.",
+      "texts": {
+        "en": "When a friendly unit attacks or defends alone, give it +1 :rb_might: this turn.",
+        "ko": "아군 유닛이 단독으로 공격하거나 방어하면, 이번 턴에 해당 유닛에게 +1 :rb_might:을 부여합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-060",
@@ -4255,6 +4723,12 @@
       "tags": [
         "Freljord"
       ],
+      "text": "When you play me, if you control a Poro, buff me and draw 1. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When you play me, if you control a Poro, buff me and draw 1. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+        "ko": "이 카드를 사용하면, 내가 포로를 통제할 경우, 이 카드를 버프하고 카드 1장을 뽑습니다. (이 카드에 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-061",
@@ -4317,6 +4791,12 @@
         "calm"
       ],
       "energy": 5,
+      "text": "Look at the top 5 cards of your Main Deck. You may banish a unit from among them, then play it, reducing its cost by :rb_energy_5:. Recycle the remaining cards.",
+      "texts": {
+        "en": "Look at the top 5 cards of your Main Deck. You may banish a unit from among them, then play it, reducing its cost by :rb_energy_5:. Recycle the remaining cards.",
+        "ko": "내 주 덱 맨 위 카드 5장을 확인합니다. 그중 유닛 1명을 추방한 후 :rb_energy_5: 감소한 비용으로 사용할 수 있습니다. 나머지 카드는 재활용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-062",
@@ -4380,6 +4860,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "When you play this, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)\nFriendly buffed units have [Deflect] if they didn't already. (Opponents must pay :rb_rune_rainbow: to choose those units with a spell or ability.)",
+      "texts": {
+        "en": "When you play this, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)\nFriendly buffed units have [Deflect] if they didn't already. (Opponents must pay :rb_rune_rainbow: to choose those units with a spell or ability.)",
+        "ko": "이 카드를 사용하면, 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)\n버프된 아군 유닛에게 [굴절]이 없을 경우 이를 가집니다. (상대가 해당 유닛을 주문 또는 스킬의 대상으로 선택하려면 :rb_rune_rainbow:을 지불해야 합니다.)"
+      },
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-063",
@@ -4443,6 +4932,15 @@
       ],
       "energy": 3,
       "power": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n주문 1개를 차단합니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-064",
@@ -4509,6 +5007,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "While I'm buffed, I have an additional +1 :rb_might:.",
+      "texts": {
+        "en": "While I'm buffed, I have an additional +1 :rb_might:.",
+        "ko": "이 카드가 버프된 동안, 이 카드가 추가로 +1 :rb_might:을 가집니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-065",
@@ -4585,6 +5089,12 @@
         "Ahri",
         "Ionia"
       ],
+      "text": "When I hold, you score 1 point.",
+      "texts": {
+        "en": "When I hold, you score 1 point.",
+        "ko": "이 카드가 점거하면, 1점을 얻습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-066",
@@ -4701,6 +5211,15 @@
         "Blitzcrank",
         "Zaun"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nWhen you play me to a battlefield, you may move an enemy unit to here.\nWhen I hold, return me to my owner's hand.",
+      "texts": {
+        "en": "[Tank] (I must be assigned combat damage first.)\nWhen you play me to a battlefield, you may move an enemy unit to here.\nWhen I hold, return me to my owner's hand.",
+        "ko": "[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)\n전장에 이 카드를 사용하면, 적 유닛 1명을 이곳으로 이동시킬 수 있습니다.\n이 카드가 점거하면, 이 카드를 소유자의 손으로 되돌립니다."
+      },
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-067",
@@ -4776,6 +5295,12 @@
         "Caitlyn",
         "Piltover"
       ],
+      "text": "I must be assigned combat damage last.\n:rb_exhaust:: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield.",
+      "texts": {
+        "en": "I must be assigned combat damage last.\n:rb_exhaust:: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield.",
+        "ko": "이 카드는 전투 피해를 가장 나중에 배정받습니다.\n:rb_exhaust:: 전장에 있는 유닛 1명에게 이 카드의 위력과 동일한 피해를 입힙니다. 이 스킬은 이 카드가 전장에 있는 동안에만 이용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-068",
@@ -4838,6 +5363,16 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDouble a friendly unit's Might this turn. Give it [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nDouble a friendly unit's Might this turn. Give it [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 아군 유닛 1명의 위력이 두 배가 됩니다. 해당 아군에게 [일시적]을 부여합니다. (해당 유닛 통제자의 개시 단계 시작 시, 득점 이전에 해당 유닛을 처치합니다.)"
+      },
+      "keywords": [
+        "Action",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-069",
@@ -4904,6 +5439,12 @@
       "tags": [
         "Demacia"
       ],
+      "text": "While I'm at a battlefield, opponents can only play units to their base.\nWhile I'm at a battlefield, spells and abilities can't ready enemy units and gear.",
+      "texts": {
+        "en": "While I'm at a battlefield, opponents can only play units to their base.\nWhile I'm at a battlefield, spells and abilities can't ready enemy units and gear.",
+        "ko": "이 카드가 전장에 있는 동안, 상대는 유닛을 자신의 기지에만 사용할 수 있습니다.\n이 카드가 전장에 있는 동안, 주문 및 스킬은 적 유닛 및 도구를 준비시킬 수 없습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-070",
@@ -4965,6 +5506,12 @@
         "calm"
       ],
       "energy": 3,
+      "text": "Each other player chooses Cards or Runes. For each player that chooses Cards, you and that player each draw 1. For each player that chooses Runes, you and that player each channel 1 rune exhausted.",
+      "texts": {
+        "en": "Each other player chooses Cards or Runes. For each player that chooses Cards, you and that player each draw 1. For each player that chooses Runes, you and that player each channel 1 rune exhausted.",
+        "ko": "각각의 다른 플레이어가 카드 또는 룬을 선택합니다. 카드를 선택한 플레이어 1명당, 나와 해당 플레이어가 각각 카드를 1장 뽑습니다. 룬을 선택한 플레이어 1명당, 나와 해당 플레이어가 각각 룬을 1장 탈진 상태로 전개합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-071",
@@ -5026,6 +5573,12 @@
         "calm"
       ],
       "energy": 3,
+      "text": "When you kill a stunned enemy unit, you may exhaust this to draw 1.",
+      "texts": {
+        "en": "When you kill a stunned enemy unit, you may exhaust this to draw 1.",
+        "ko": "기절한 적 유닛을 처치하면, 이 카드를 탈진시키고 카드 1장을 뽑을 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-072",
@@ -5101,6 +5654,12 @@
         "Sona",
         "Demacia"
       ],
+      "text": "While I'm at a battlefield, ready 4 friendly runes at the end of your turn.",
+      "texts": {
+        "en": "While I'm at a battlefield, ready 4 friendly runes at the end of your turn.",
+        "ko": "내 턴 종료 시, 이 카드가 전장에 있을 경우, 아군 룬 최대 4장을 준비시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-073",
@@ -5176,6 +5735,16 @@
         "Taric",
         "Mount Targon"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nOther friendly units here have [Shield].",
+      "texts": {
+        "en": "[Shield] (+1 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nOther friendly units here have [Shield].",
+        "ko": "[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)\n[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)\n이곳에 있는 다른 아군 유닛이 [보호막]을 가집니다."
+      },
+      "keywords": [
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-074",
@@ -5242,6 +5811,16 @@
         "Fae",
         "Bandle City"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_calm: as an additional cost to have me enter ready.)\n[Deathknell] — Channel 2 runes exhausted and draw 1. (When I die, get the effect.)",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_calm: as an additional cost to have me enter ready.)\n[Deathknell] — Channel 2 runes exhausted and draw 1. (When I die, get the effect.)",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_calm:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)\n[죽음의 종소리] — 룬 2장을 탈진 상태로 전개하고 카드 1장을 뽑습니다. (이 카드가 사망하면 해당 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Accelerate",
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-075",
@@ -5317,6 +5896,12 @@
         "Yasuo",
         "Ionia"
       ],
+      "text": "When I attack, deal damage equal to my Might to an enemy unit here.",
+      "texts": {
+        "en": "When I attack, deal damage equal to my Might to an enemy unit here.",
+        "ko": "이 카드가 공격하면, 이곳에 있는 적 유닛 1명에게 이 카드의 위력과 동일한 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-076",
@@ -5418,6 +6003,15 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nThe next time a friendly unit would die, kill this instead. Recall that unit exhausted. (Send it to base. This isn't a move.)",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nThe next time a friendly unit would die, kill this instead. Recall that unit exhausted. (Send it to base. This isn't a move.)",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n아군 유닛이 사망할 때, 대신 이 카드를 처치하고 해당 유닛을 회복, 탈진, 귀환시킵니다. (유닛을 기지로 보냅니다. 이는 이동이 아닙니다.)"
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-077",
@@ -5493,6 +6087,15 @@
         "Lee Sin",
         "Ionia"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\n:rb_exhaust:: Buff me. (I get a +1 :rb_might: buff.)\nI can have any number of buffs.",
+      "texts": {
+        "en": "[Shield] (+1 :rb_might: while I'm a defender.)\n:rb_exhaust:: Buff me. (I get a +1 :rb_might: buff.)\nI can have any number of buffs.",
+        "ko": "[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)\n:rb_exhaust:: 이 카드를 버프합니다. (이 카드가 +1 :rb_might: 버프를 획득합니다.)\n이 카드는 원하는 수만큼 버프를 가질 수 있습니다."
+      },
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-078",
@@ -5608,6 +6211,12 @@
         "Leona",
         "Mount Targon"
       ],
+      "text": "If an opponent's score is within 3 points of the Victory Score, I enter ready.\nStunned enemy units here have -8 :rb_might:, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": "If an opponent's score is within 3 points of the Victory Score, I enter ready.\nStunned enemy units here have -8 :rb_might:, to a minimum of 1 :rb_might:.",
+        "ko": "상대가 승리까지 남은 점수가 3점 이내일 경우, 이 카드가 준비 상태로 진입합니다.\n이곳에 있는 기절한 적 유닛이 -8 :rb_might:을 가집니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-079",
@@ -5710,6 +6319,15 @@
       ],
       "energy": 4,
       "power": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGain control of a spell. You may make new choices for it.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGain control of a spell. You may make new choices for it.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n주문 1개의 통제를 획득합니다. 해당 주문과 관련된 선택을 새로 내릴 수 있습니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-080",
@@ -5772,6 +6390,16 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_calm:. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_calm:. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_rune_calm: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-081",
@@ -5839,6 +6467,12 @@
         "Dragon",
         "Mount Targon"
       ],
+      "text": "When you play me, give a unit +8 :rb_might: this turn.",
+      "texts": {
+        "en": "When you play me, give a unit +8 :rb_might: this turn.",
+        "ko": "이 카드를 사용하면, 이번 턴에 유닛 1명에게 +8 :rb_might:을 부여합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-082",
@@ -5900,6 +6534,16 @@
         "mind"
       ],
       "energy": 4,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Reaction] (Play any time, even before spells and abilities resolve.)\nDraw 2.",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Reaction] (Play any time, even before spells and abilities resolve.)\nDraw 2.",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n카드 2장을 뽑습니다."
+      },
+      "keywords": [
+        "Hidden",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-083",
@@ -5966,6 +6610,12 @@
       "tags": [
         "Piltover"
       ],
+      "text": "While I'm at a battlefield, the Energy costs for spells you play is reduced by :rb_energy_1:, to a minimum of :rb_energy_1:.",
+      "texts": {
+        "en": "While I'm at a battlefield, the Energy costs for spells you play is reduced by :rb_energy_1:, to a minimum of :rb_energy_1:.",
+        "ko": "이 카드가 전장에 있는 동안, 내가 사용하는 주문의 에너지 비용이 :rb_energy_1: 감소합니다. :rb_energy_1:까지 감소할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-084",
@@ -6028,6 +6678,15 @@
         "mind"
       ],
       "energy": 5,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 6 to a unit at a battlefield.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nDeal 6 to a unit at a battlefield.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명에게 6의 피해를 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-085",
@@ -6094,6 +6753,16 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\n[Shield] (+1 :rb_might: while I'm a defender.)",
+      "texts": {
+        "en": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\n[Shield] (+1 :rb_might: while I'm a defender.)",
+        "ko": "[통찰] (이 카드를 사용하면, 내 주 덱 맨 위 카드를 확인합니다. 해당 카드를 재활용할 수 있습니다.)\n[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Shield",
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-086",
@@ -6161,6 +6830,15 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nWhen you play me, draw 1.",
+      "texts": {
+        "en": "[Tank] (I must be assigned combat damage first.)\nWhen you play me, draw 1.",
+        "ko": "[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)\n이 카드를 사용하면, 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-087",
@@ -6228,6 +6906,7 @@
         "Mech",
         "Bandle City"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-088",
@@ -6292,6 +6971,7 @@
       "domains": [
         "mind"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-089",
@@ -6416,6 +7096,12 @@
         "mind"
       ],
       "energy": 1,
+      "text": ":rb_exhaust:: Give a unit -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": ":rb_exhaust:: Give a unit -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+        "ko": ":rb_exhaust:: 이번 턴에 유닛 1명에게 -1 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-090",
@@ -6482,6 +7168,12 @@
       "tags": [
         "Bandle City"
       ],
+      "text": "When you play a gear, ready me.",
+      "texts": {
+        "en": "When you play a gear, ready me.",
+        "ko": "도구 1개를 사용하면, 이 카드를 준비시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-091",
@@ -6550,6 +7242,12 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "When you play me, deal 6 to an enemy unit at a battlefield.",
+      "texts": {
+        "en": "When you play me, deal 6 to an enemy unit at a battlefield.",
+        "ko": "이 카드를 사용하면, 전장에 있는 적 유닛 1명에게 6의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-092",
@@ -6613,6 +7311,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -4 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -4 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이번 턴에 유닛 1명에게 -4 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-093",
@@ -6675,6 +7382,17 @@
         "mind"
       ],
       "energy": 3,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nPlay a ready 3 :rb_might: Sprite unit token with [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nPlay a ready 3 :rb_might: Sprite unit token with [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n[행동] (내 턴 또는 결전 시 사용합니다.)\n3 :rb_might: [일시적] 정령 유닛 토큰 1개를 준비 상태로 사용합니다. (해당 유닛 통제자의 개시 단계 시작 시, 득점 이전에 해당 유닛을 처치합니다.)"
+      },
+      "keywords": [
+        "Action",
+        "Hidden",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-094",
@@ -6737,6 +7455,15 @@
         "mind"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -1 :rb_might: this turn, to a minimum of 1 :rb_might:. Draw 1.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -1 :rb_might: this turn, to a minimum of 1 :rb_might:. Draw 1.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이번 턴에 유닛 1명에게 -1 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다. 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-095",
@@ -6803,6 +7530,15 @@
       "tags": [
         "Freljord"
       ],
+      "text": "[Deathknell] — Draw 1. (When I die, get the effect.)",
+      "texts": {
+        "en": "[Deathknell] — Draw 1. (When I die, get the effect.)",
+        "ko": "[죽음의 종소리] — 카드 1장을 뽑습니다. (이 카드가 사망하면 해당 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-096",
@@ -6871,6 +7607,15 @@
         "Fae",
         "Bandle City"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give a unit -2 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give a unit -2 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n이 카드를 사용하면, 이번 턴에 유닛 1명에게 -2 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-097",
@@ -6933,6 +7678,16 @@
         "mind"
       ],
       "energy": 3,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_energy_1: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-098",
@@ -6995,6 +7750,12 @@
         "mind"
       ],
       "energy": 2,
+      "text": "Recycle 3 from your trash, :rb_energy_1:, :rb_exhaust:: Draw 1.",
+      "texts": {
+        "en": "Recycle 3 from your trash, :rb_energy_1:, :rb_exhaust:: Draw 1.",
+        "ko": "내 폐기장에서 카드 3장 재활용, :rb_energy_1:, :rb_exhaust:: 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-099",
@@ -7062,6 +7823,15 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nOther friendly units have [Vision].",
+      "texts": {
+        "en": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nOther friendly units have [Vision].",
+        "ko": "[통찰] (이 카드를 사용하면, 내 주 덱 맨 위 카드를 확인합니다. 해당 카드를 재활용할 수 있습니다.)\n다른 아군 유닛이 [통찰]을 가집니다."
+      },
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-100",
@@ -7124,6 +7894,12 @@
         "mind"
       ],
       "energy": 2,
+      "text": "At the start of your Beginning Phase, if you control a facedown card at a battlefield, draw 1.",
+      "texts": {
+        "en": "At the start of your Beginning Phase, if you control a facedown card at a battlefield, draw 1.",
+        "ko": "내 개시 단계 시작 시, 전장에 내가 통제하는 뒷면 표시 카드가 있을 경우, 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-101",
@@ -7187,6 +7963,15 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nBanish a friendly unit, then play it to base, ignoring its cost.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nBanish a friendly unit, then play it to base, ignoring its cost.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n아군 유닛 1명을 추방합니다. 이후 추방된 유닛의 소유자가 비용을 무시하고 자신의 기지에 그 유닛을 사용합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-102",
@@ -7253,6 +8038,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "When you play a spell, give me +1 :rb_might: this turn.",
+      "texts": {
+        "en": "When you play a spell, give me +1 :rb_might: this turn.",
+        "ko": "주문을 사용하면, 이번 턴에 이 카드가 +1 :rb_might:을 획득합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-103",
@@ -7315,6 +8106,15 @@
         "mind"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nReturn a friendly unit to its owner's hand. Its owner channels 1 rune exhausted.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nReturn a friendly unit to its owner's hand. Its owner channels 1 rune exhausted.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n아군 유닛 1명을 소유자의 손으로 되돌립니다. 해당 유닛의 소유자는 룬 1장을 탈진 상태로 전개합니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-104",
@@ -7378,6 +8178,12 @@
       ],
       "energy": 6,
       "power": 2,
+      "text": "Deal 6 to each of up to two units.",
+      "texts": {
+        "en": "Deal 6 to each of up to two units.",
+        "ko": "최대 2명의 유닛에게 각각 6의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-105",
@@ -7445,6 +8251,15 @@
       "tags": [
         "Fae"
       ],
+      "text": "When you play me, play a ready 3 :rb_might: Sprite unit token with [Temporary] here. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "texts": {
+        "en": "When you play me, play a ready 3 :rb_might: Sprite unit token with [Temporary] here. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+        "ko": "이 카드를 사용하면, 이곳에 3 :rb_might: [일시적] 정령 유닛 토큰 1개를 준비 상태로 사용합니다. (해당 유닛 통제자의 개시 단계 시작 시, 득점 이전에 해당 유닛을 처치합니다.)"
+      },
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-106",
@@ -7511,6 +8326,15 @@
       "tags": [
         "Yordle"
       ],
+      "text": "When I attack, you may pay :rb_rune_mind: to play a card with [Hidden] from your hand here, ignoring its cost.",
+      "texts": {
+        "en": "When I attack, you may pay :rb_rune_mind: to play a card with [Hidden] from your hand here, ignoring its cost.",
+        "ko": "이 카드가 공격하면, :rb_rune_mind:을 지불해 손에 있는 [숨겨짐] 카드 1장을 비용을 무시하고 사용할 수 있습니다. 해당 카드가 유닛일 경우, 이곳에 사용합니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-107",
@@ -7573,6 +8397,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. This turn, increase its Might to the Might of another friendly unit.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. This turn, increase its Might to the Might of another friendly unit.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n아군 유닛 1명을 선택합니다. 이번 턴에 해당 유닛의 위력을 다른 아군 유닛의 위력과 같아지도록 증가시킵니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-108",
@@ -7648,6 +8481,12 @@
         "Dr. Mundo",
         "Zaun"
       ],
+      "text": "My Might is increased by the number of cards in your trash.\nAt the start of your Beginning Phase, recycle 3 from your trash.",
+      "texts": {
+        "en": "My Might is increased by the number of cards in your trash.\nAt the start of your Beginning Phase, recycle 3 from your trash.",
+        "ko": "이 카드의 위력은 내 폐기장에 있는 카드 수만큼 증가합니다.\n내 개시 단계 시작 시, 내 폐기장에서 카드 3장을 재활용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-109",
@@ -7723,6 +8562,16 @@
         "Ekko",
         "Zaun"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\n[Deathknell] — Recycle me to ready your runes. (When I die, get the effect.)",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\n[Deathknell] — Recycle me to ready your runes. (When I die, get the effect.)",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_mind:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)\n[죽음의 종소리] — 이 카드를 재활용해 내 룬을 준비시킵니다. (이 카드가 사망하면 해당 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Accelerate",
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-110",
@@ -7799,6 +8648,12 @@
         "Heimerdinger",
         "Piltover"
       ],
+      "text": "I have all :rb_exhaust: abilities of all friendly legends, units, and gear.",
+      "texts": {
+        "en": "I have all :rb_exhaust: abilities of all friendly legends, units, and gear.",
+        "ko": "이 카드가 모든 아군 전설, 유닛 및 도구의 모든 :rb_exhaust: 스킬을 가집니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-111",
@@ -7874,6 +8729,15 @@
         "Kai'Sa",
         "The Void"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nWhen I conquer, you may play a spell from your trash with Energy cost less than your points without paying its Energy cost. Then recycle it. (You must still pay its Power cost.)",
+      "texts": {
+        "en": "[Ganking] (I can move from battlefield to battlefield.)\nWhen I conquer, you may play a spell from your trash with Energy cost less than your points without paying its Energy cost. Then recycle it. (You must still pay its Power cost.)",
+        "ko": "[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n이 카드가 정복하면, 내 폐기장에서 에너지 비용이 내 점수보다 낮은 주문 1개를 에너지 비용을 지불하지 않고 사용할 수 있습니다. 이후 해당 카드를 재활용합니다. (여전히 힘 비용은 지불해야 합니다.)"
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-112",
@@ -7988,6 +8852,16 @@
         "Malzahar",
         "The Void"
       ],
+      "text": "Kill a friendly unit or gear, :rb_exhaust:: [Action] — [Add] :rb_rune_rainbow::rb_rune_rainbow:. (Use on your turn or in showdowns. Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": "Kill a friendly unit or gear, :rb_exhaust:: [Action] — [Add] :rb_rune_rainbow::rb_rune_rainbow:. (Use on your turn or in showdowns. Abilities that add resources can't be reacted to.)",
+        "ko": "아군 유닛 1명 또는 도구 1개 처치, :rb_exhaust:: [행동] — :rb_rune_rainbow::rb_rune_rainbow: [추가] (내 턴 또는 결전 시 이용합니다. 자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Action",
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-113",
@@ -8050,6 +8924,12 @@
       ],
       "energy": 6,
       "power": 1,
+      "text": "Draw 4.",
+      "texts": {
+        "en": "Draw 4.",
+        "ko": "카드 4장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-114",
@@ -8112,6 +8992,12 @@
       ],
       "energy": 5,
       "power": 1,
+      "text": "Each player looks at the top 5 cards of their Main Deck, chooses one, then recycles the rest. Starting with the next player, each player plays those cards, ignoring Energy costs. (They must still pay Power costs.)",
+      "texts": {
+        "en": "Each player looks at the top 5 cards of their Main Deck, chooses one, then recycles the rest. Starting with the next player, each player plays those cards, ignoring Energy costs. (They must still pay Power costs.)",
+        "ko": "각 플레이어가 자신의 주 덱 맨 위 카드 5장을 확인하고, 그중 1장을 추방한 다음, 나머지 카드를 재활용합니다. 다음 플레이어부터 각 플레이어가 에너지 비용을 무시하고 추방한 카드를 사용합니다. (여전히 힘 비용은 지불해야 합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-115",
@@ -8178,6 +9064,15 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\nWhen you play me, give enemy units -3 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\nWhen you play me, give enemy units -3 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_mind:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)\n이 카드를 사용하면, 이번 턴에 적 유닛에게 -3 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-116",
@@ -8253,6 +9148,12 @@
         "Viktor",
         "Zaun"
       ],
+      "text": "When you play a card on an opponent's turn, play a 1 :rb_might: Recruit unit token in your base.",
+      "texts": {
+        "en": "When you play a card on an opponent's turn, play a 1 :rb_might: Recruit unit token in your base.",
+        "ko": "상대의 턴에 카드를 사용하면, 내 기지에 1 :rb_might: 신병 유닛 토큰 1개를 사용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-117",
@@ -8360,6 +9261,12 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "The first time a friendly unit dies each turn, draw 1.",
+      "texts": {
+        "en": "The first time a friendly unit dies each turn, draw 1.",
+        "ko": "턴마다 처음으로 아군 유닛이 사망하면 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-118",
@@ -8435,6 +9342,12 @@
         "Ahri",
         "Ionia"
       ],
+      "text": "When I attack or defend, give an enemy unit here -2 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": "When I attack or defend, give an enemy unit here -2 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+        "ko": "이 카드가 공격 또는 방어하면, 이번 턴에 이곳에 있는 적 유닛 1명에게 -2 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-119",
@@ -8537,6 +9450,16 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_mind:. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_mind:. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_rune_mind: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-120",
@@ -8613,6 +9536,15 @@
         "Teemo",
         "Bandle City"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen I defend or I'm played from [Hidden], reveal the top 5 cards of your Main Deck. Deal 1 to an enemy unit here for each card with [Hidden], then recycle them.",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen I defend or I'm played from [Hidden], reveal the top 5 cards of your Main Deck. Deal 1 to an enemy unit here for each card with [Hidden], then recycle them.",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n이 카드가 방어하면, 이곳에 있는 적 유닛 1명을 선택하고 내 주 덱 맨 위 카드 5장을 공개합니다. 이 방식으로 공개된 [숨겨짐] 카드 1장당 1의 피해를 해당 유닛에게 입힙니다. 이후 공개된 카드를 재활용합니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-121",
@@ -8715,6 +9647,12 @@
       ],
       "energy": 10,
       "power": 4,
+      "text": "Take a turn after this one. Banish this.",
+      "texts": {
+        "en": "Take a turn after this one. Banish this.",
+        "ko": "이번 턴 이후 추가로 한 턴을 진행합니다. 이 카드를 추방합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-122",
@@ -8777,6 +9715,12 @@
       ],
       "energy": 7,
       "power": 2,
+      "text": "Exhaust all friendly units, then deal 12 to all units at battlefields.",
+      "texts": {
+        "en": "Exhaust all friendly units, then deal 12 to all units at battlefields.",
+        "ko": "모든 아군 유닛을 탈진시킨 후, 전장에 있는 모든 유닛에게 12의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-123",
@@ -8838,6 +9782,12 @@
         "body"
       ],
       "energy": 3,
+      "text": ":rb_exhaust:: Buff an exhausted friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": ":rb_exhaust:: Buff an exhausted friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": ":rb_exhaust:: 탈진 상태인 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-124",
@@ -8904,6 +9854,15 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "While I'm buffed, I have [Ganking]. (I can move from battlefield to battlefield.)",
+      "texts": {
+        "en": "While I'm buffed, I have [Ganking]. (I can move from battlefield to battlefield.)",
+        "ko": "이 카드가 버프된 동안, 이 카드가 [개입]을 가집니다. (이 카드는 전장에서 전장으로 이동할 수 있습니다.)"
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-125",
@@ -8968,6 +9927,7 @@
       "domains": [
         "body"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-126",
@@ -9093,6 +10053,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nDeal 2 to all enemy units in combat.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nDeal 2 to all enemy units in combat.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n전투 중인 모든 적 유닛에게 2의 피해를 입힙니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-127",
@@ -9156,6 +10125,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose a friendly unit and an enemy unit. They deal damage equal to their Mights to each other.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nChoose a friendly unit and an enemy unit. They deal damage equal to their Mights to each other.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n아군 유닛 1명과 적 유닛 1명을 선택합니다. 각 유닛은 자신의 위력만큼 서로에게 피해를 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-128",
@@ -9218,6 +10196,15 @@
         "body"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nUnits you play this turn enter ready. Draw 1.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nUnits you play this turn enter ready. Draw 1.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 사용하는 유닛이 준비 상태로 진입합니다. 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-129",
@@ -9285,6 +10272,12 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "When I attack, deal 1 to an enemy unit here.",
+      "texts": {
+        "en": "When I attack, deal 1 to an enemy unit here.",
+        "ko": "이 카드가 공격하면, 이곳에 있는 적 유닛 1명에게 1의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-130",
@@ -9352,6 +10345,12 @@
         "Dragon",
         "Shurima"
       ],
+      "text": "When I attack, give me +2 :rb_might: this turn if there is a ready enemy unit here.",
+      "texts": {
+        "en": "When I attack, give me +2 :rb_might: this turn if there is a ready enemy unit here.",
+        "ko": "이 카드가 공격하면, 이곳에 준비 상태인 적 유닛이 있을 경우 이번 턴에 이 카드가 +2 :rb_might:을 획득합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-131",
@@ -9419,6 +10418,12 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "When you play me, ready another unit.",
+      "texts": {
+        "en": "When you play me, ready another unit.",
+        "ko": "이 카드를 사용하면, 다른 유닛 1명을 준비시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-132",
@@ -9481,6 +10486,15 @@
         "body"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nDeal 1 to all units at battlefields.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nDeal 1 to all units at battlefields.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n전장에 있는 모든 유닛에게 1의 피해를 입힙니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-133",
@@ -9543,6 +10557,12 @@
         "body"
       ],
       "energy": 2,
+      "text": "Channel 1 rune exhausted. If you can't, draw 1.",
+      "texts": {
+        "en": "Channel 1 rune exhausted. If you can't, draw 1.",
+        "ko": "룬 1장을 탈진 상태로 전개합니다. 전개할 수 없을 경우, 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-134",
@@ -9610,6 +10630,15 @@
         "Cat",
         "Ixtal"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)"
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-135",
@@ -9676,6 +10705,12 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "When you play me, buff another friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When you play me, buff another friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": "이 카드를 사용하면, 다른 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-136",
@@ -9742,6 +10777,15 @@
       "tags": [
         "Freljord"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nWhen you play me, channel 1 rune exhausted.",
+      "texts": {
+        "en": "[Tank] (I must be assigned combat damage first.)\nWhen you play me, channel 1 rune exhausted.",
+        "ko": "[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)\n이 카드를 사용하면, 룬 1장을 탈진 상태로 전개합니다."
+      },
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-137",
@@ -9804,6 +10848,12 @@
         "body"
       ],
       "energy": 4,
+      "text": "Channel 2 runes exhausted. If you couldn't channel 2 runes this way, draw 1.",
+      "texts": {
+        "en": "Channel 2 runes exhausted. If you couldn't channel 2 runes this way, draw 1.",
+        "ko": "룬 2장을 탈진 상태로 전개합니다. 그렇게 룬 2장을 전개할 수 없을 경우, 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-138",
@@ -9871,6 +10921,12 @@
         "Elite",
         "Demacia"
       ],
+      "text": "When you play another unit, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When you play another unit, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+        "ko": "다른 유닛을 사용하면, 이 카드를 버프합니다. (이 카드에 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-139",
@@ -9937,6 +10993,12 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "Your Dragons' Energy costs are reduced by :rb_energy_2:, to a minimum of :rb_energy_1:.",
+      "texts": {
+        "en": "Your Dragons' Energy costs are reduced by :rb_energy_2:, to a minimum of :rb_energy_1:.",
+        "ko": "내 용의 에너지 비용이 :rb_energy_2: 감소합니다. :rb_energy_1:까지 감소할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-140",
@@ -10004,6 +11066,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When you play me, buff up to two other friendly units. (Each one that doesn't have a buff gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When you play me, buff up to two other friendly units. (Each one that doesn't have a buff gets a +1 :rb_might: buff.)",
+        "ko": "이 카드를 사용하면, 다른 아군 유닛 최대 2명을 버프합니다. (버프가 없는 유닛이 각각 +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-141",
@@ -10070,6 +11138,7 @@
       "tags": [
         "Dragon"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-142",
@@ -10132,6 +11201,12 @@
         "body"
       ],
       "energy": 3,
+      "text": "When you ready a friendly unit, give it +1 :rb_might: this turn.",
+      "texts": {
+        "en": "When you ready a friendly unit, give it +1 :rb_might: this turn.",
+        "ko": "아군 유닛 1명을 준비시키면, 이번 턴에 해당 유닛에게 +1 :rb_might:을 부여합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-143",
@@ -10195,6 +11270,15 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nIf an enemy unit has died this turn, this costs :rb_energy_2: less.\nDraw 2.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nIf an enemy unit has died this turn, this costs :rb_energy_2: less.\nDraw 2.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이번 턴에 적 유닛이 사망했을 경우, 이 카드의 비용이 :rb_energy_2: 감소합니다.\n카드 2장을 뽑습니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-144",
@@ -10258,6 +11342,15 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nPrevent all spell and ability damage this turn.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nPrevent all spell and ability damage this turn.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이번 턴에 모든 주문 및 스킬 피해를 방지합니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-145",
@@ -10320,6 +11413,15 @@
         "body"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nAs you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.\nReady a unit.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nAs you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.\nReady a unit.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이 카드를 사용할 때, 추가 비용으로 버프를 소모할 수 있습니다. 그렇게 할 경우, 이 주문의 비용을 무시합니다.\n유닛 1명을 준비시킵니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-146",
@@ -10386,6 +11488,12 @@
       "tags": [
         "Freljord"
       ],
+      "text": "When you play me, you may spend a buff to buff me and ready me. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When you play me, you may spend a buff to buff me and ready me. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+        "ko": "이 카드를 사용하면, 버프를 소모해 이 카드를 버프하고 준비시킬 수 있습니다. (이 카드에 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-147",
@@ -10463,6 +11571,12 @@
         "Anivia",
         "Freljord"
       ],
+      "text": "When I attack, deal 3 to all enemy units here.",
+      "texts": {
+        "en": "When I attack, deal 3 to all enemy units here.",
+        "ko": "이 카드가 공격하면, 이곳에 있는 모든 적 유닛에게 3의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-148",
@@ -10529,6 +11643,12 @@
       "tags": [
         "Shadow Isles"
       ],
+      "text": "When you play me, choose an enemy unit at a battlefield. We deal damage equal to our Mights to each other.",
+      "texts": {
+        "en": "When you play me, choose an enemy unit at a battlefield. We deal damage equal to our Mights to each other.",
+        "ko": "이 카드를 사용하면, 전장에 있는 적 유닛 1명을 선택합니다. 해당 유닛과 이 카드가 자신의 위력만큼 서로에게 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-149",
@@ -10596,6 +11716,16 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\n[Assault] (+1 :rb_might: while I'm an attacker.)\nAs you play me, you may spend any number of buffs as an additional cost. Reduce my cost by :rb_rune_body: for each buff you spend.",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\n[Assault] (+1 :rb_might: while I'm an attacker.)\nAs you play me, you may spend any number of buffs as an additional cost. Reduce my cost by :rb_rune_body: for each buff you spend.",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_body:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)\n[맹공] (이 카드가 공격자인 동안 +1 :rb_might:을 획득합니다.)\n이 카드를 사용할 때, 추가 비용으로 원하는 수만큼 버프를 소모할 수 있습니다. 소모한 버프 1개당 이 카드의 비용이 :rb_rune_body: 감소합니다."
+      },
+      "keywords": [
+        "Accelerate",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-150",
@@ -10670,6 +11800,15 @@
         "Lee Sin",
         "Ionia"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\nOther buffed friendly units at my battlefield have +2 :rb_might:.",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\nOther buffed friendly units at my battlefield have +2 :rb_might:.",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_body:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)\n이 카드의 전장에 있는 다른 버프된 아군 유닛이 +2 :rb_might:을 가집니다."
+      },
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-151",
@@ -10771,6 +11910,12 @@
         "body"
       ],
       "energy": 3,
+      "text": "When you buff a friendly unit, you may pay :rb_rune_body: and exhaust this to ready it.",
+      "texts": {
+        "en": "When you buff a friendly unit, you may pay :rb_rune_body: and exhaust this to ready it.",
+        "ko": "아군 유닛을 버프하면, :rb_rune_body:을 지불하고 이 카드를 탈진시킨 후 해당 유닛을 준비시킬 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-152",
@@ -10833,6 +11978,15 @@
       ],
       "energy": 5,
       "power": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nFor each friendly unit, you may spend its buff to ready it. Then buff all friendly units. (Each one that doesn't have a buff gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nFor each friendly unit, you may spend its buff to ready it. Then buff all friendly units. (Each one that doesn't have a buff gets a +1 :rb_might: buff.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n아군 유닛 1명마다, 버프를 소모해 준비시킬 수 있습니다. 이후 모든 아군 유닛을 버프합니다. (버프가 없는 유닛이 각각 +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-153",
@@ -10895,6 +12049,15 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a unit +7 :rb_might: this turn.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nGive a unit +7 :rb_might: this turn.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 유닛 1명에게 +7 :rb_might:을 부여합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-154",
@@ -10970,6 +12133,15 @@
         "Qiyana",
         "Ixtal"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen I conquer, draw 1 or channel 1 rune exhausted.",
+      "texts": {
+        "en": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen I conquer, draw 1 or channel 1 rune exhausted.",
+        "ko": "[굴절] (상대가 이 카드를 주문 또는 스킬의 대상으로 선택하려면 :rb_rune_rainbow:을 지불해야 합니다.)\n이 카드가 정복하면, 카드 1장을 뽑거나 룬 1장을 탈진 상태로 전개합니다."
+      },
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-155",
@@ -11032,6 +12204,12 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "Choose an opponent. They reveal their hand. Choose a non-unit card from it, and recycle that card.",
+      "texts": {
+        "en": "Choose an opponent. They reveal their hand. Choose a non-unit card from it, and recycle that card.",
+        "ko": "상대 1명을 선택합니다. 해당 상대가 자신의 손을 공개합니다. 그중 유닛이 아닌 카드 1장을 선택해 재활용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-156",
@@ -11107,6 +12285,15 @@
         "Udyr",
         "Freljord"
       ],
+      "text": "Spend my buff: Choose one you've not chosen this turn —\n• Deal 2 to a unit at a battlefield.\n• Stun a unit at a battlefield.\n• Ready me.\n• Give me [Ganking] this turn.",
+      "texts": {
+        "en": "Spend my buff: Choose one you've not chosen this turn —\n• Deal 2 to a unit at a battlefield.\n• Stun a unit at a battlefield.\n• Ready me.\n• Give me [Ganking] this turn.",
+        "ko": "이 카드의 버프 소모: 다음 중 이번 턴에 선택하지 않은 한 가지 선택\n• 전장에 있는 유닛 1명에게 2의 피해를 입힙니다.\n• 전장에 있는 유닛 1명을 기절시킵니다.\n• 이 카드를 준비시킵니다.\n• 이번 턴에 이 카드가 [개입]을 획득합니다."
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-157",
@@ -11182,6 +12369,16 @@
         "Volibear",
         "Freljord"
       ],
+      "text": "[Shield 3] (+3 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nWhen an opponent moves to a battlefield other than mine, draw 1. (Bases are not battlefields.)",
+      "texts": {
+        "en": "[Shield 3] (+3 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nWhen an opponent moves to a battlefield other than mine, draw 1. (Bases are not battlefields.)",
+        "ko": "[보호막 3] (이 카드가 방어자인 동안 +3 :rb_might:을 획득합니다.)\n[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)\n상대가 내 전장이 아닌 다른 전장으로 이동하면, 카드 1장을 뽑습니다. (기지는 전장이 아닙니다.)"
+      },
+      "keywords": [
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-158",
@@ -11298,6 +12495,12 @@
         "Warwick",
         "Zaun"
       ],
+      "text": "I enter ready.\nWhen I attack, kill all damaged enemy units here.",
+      "texts": {
+        "en": "I enter ready.\nWhen I attack, kill all damaged enemy units here.",
+        "ko": "이 카드는 준비 상태로 진입합니다.\n이 카드가 공격하면, 이곳에 있는 피해를 입은 모든 적 유닛을 처치합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-159",
@@ -11360,6 +12563,12 @@
       ],
       "energy": 9,
       "power": 2,
+      "text": "At the end of your turn, reveal cards from the top of your Main Deck until you reveal a unit. Play it, ignoring its cost, and recycle the rest.",
+      "texts": {
+        "en": "At the end of your turn, reveal cards from the top of your Main Deck until you reveal a unit. Play it, ignoring its cost, and recycle the rest.",
+        "ko": "내 턴 종료 시, 유닛이 나타날 때까지 내 주 덱 맨 위에서 카드를 공개하고 공개된 유닛을 추방합니다. 해당 유닛을 비용을 무시하고 사용하며, 나머지는 재활용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-160",
@@ -11426,6 +12635,15 @@
       "tags": [
         "Shadow Isles"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nYou may play me to an occupied enemy battlefield.",
+      "texts": {
+        "en": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nYou may play me to an occupied enemy battlefield.",
+        "ko": "[굴절] (상대가 이 카드를 주문 또는 스킬의 대상으로 선택하려면 :rb_rune_rainbow:을 지불해야 합니다.)\n이 카드는 점령된 적 전장에 사용할 수 있습니다."
+      },
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-161",
@@ -11502,6 +12720,16 @@
         "Miss Fortune",
         "Bilgewater"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\n[Ganking] (I can move from battlefield to battlefield.)\nThe first time I move each turn, you may ready something else that's exhausted.",
+      "texts": {
+        "en": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\n[Ganking] (I can move from battlefield to battlefield.)\nThe first time I move each turn, you may ready something else that's exhausted.",
+        "ko": "[가속] (추가 비용으로 :rb_energy_1::rb_rune_body:을 지불하고 이 카드를 준비 상태로 진입시킬 수 있습니다.)\n[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n턴마다 처음으로 이 카드가 이동할 때, 탈진 상태인 다른 무언가를 준비시킬 수 있습니다."
+      },
+      "keywords": [
+        "Accelerate",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-162",
@@ -11604,6 +12832,16 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_body:. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_body:. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_rune_body: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-163",
@@ -11679,6 +12917,12 @@
         "Sett",
         "Ionia"
       ],
+      "text": "When I'm played and when I conquer, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)\nSpend my buff: Give me +4 :rb_might: this turn.",
+      "texts": {
+        "en": "When I'm played and when I conquer, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)\nSpend my buff: Give me +4 :rb_might: this turn.",
+        "ko": "이 카드를 사용하면 혹은 이 카드가 정복하면, 이 카드를 버프합니다. (이 카드에 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)\n이 카드의 버프 소모: 이번 턴에 이 카드가 +4 :rb_might:을 획득합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-164",
@@ -11786,6 +13030,12 @@
         "Dog",
         "Shadow Isles"
       ],
+      "text": "When you play me, return a unit from your trash to your hand.",
+      "texts": {
+        "en": "When you play me, return a unit from your trash to your hand.",
+        "ko": "이 카드를 사용하면, 유닛 1명을 내 폐기장에서 내 손으로 되돌립니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-165",
@@ -11850,6 +13100,7 @@
       "domains": [
         "chaos"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-166",
@@ -11977,6 +13228,15 @@
       "tags": [
         "Bandle City"
       ],
+      "text": "When you play a card from [Hidden], give me +2 :rb_might: this turn.",
+      "texts": {
+        "en": "When you play a card from [Hidden], give me +2 :rb_might: this turn.",
+        "ko": "내가 [숨겨짐] 상태에서 카드를 사용하면, 이번 턴에 이 카드가 +2 :rb_might:을 획득합니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-167",
@@ -12039,6 +13299,16 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nMove a unit from a battlefield to its base.",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nMove a unit from a battlefield to its base.",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n[행동] (내 턴 또는 결전 시 사용합니다.)\n유닛 1명을 전장에서 해당 유닛의 기지로 이동시킵니다."
+      },
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-168",
@@ -12101,6 +13371,15 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nReturn a unit at a battlefield with 3 :rb_might: or less to its owner's hand.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nReturn a unit at a battlefield with 3 :rb_might: or less to its owner's hand.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n전장에 있는 3 :rb_might: 이하인 유닛 1명을 소유자의 손으로 되돌립니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-169",
@@ -12163,6 +13442,15 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nReturn a unit from your trash to your hand.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nReturn a unit from your trash to your hand.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n유닛 1명을 내 폐기장에서 내 손으로 되돌립니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-170",
@@ -12229,6 +13517,15 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)",
+      "texts": {
+        "en": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)",
+        "ko": "[통찰] (이 카드를 사용하면, 내 주 덱 맨 위 카드를 확인합니다. 해당 카드를 재활용할 수 있습니다.)"
+      },
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-171",
@@ -12292,6 +13589,15 @@
       ],
       "energy": 2,
       "power": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nReturn a unit at a battlefield to its owner's hand.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nReturn a unit at a battlefield to its owner's hand.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명을 소유자의 손으로 되돌립니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-172",
@@ -12355,6 +13661,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nMove a friendly unit and ready it.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nMove a friendly unit and ready it.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n아군 유닛 1명을 이동시키고 준비시킵니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-173",
@@ -12421,6 +13736,15 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nYou may play me to an open battlefield.",
+      "texts": {
+        "en": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nYou may play me to an open battlefield.",
+        "ko": "[통찰] (이 카드를 사용하면, 내 주 덱 맨 위 카드를 확인합니다. 해당 카드를 재활용할 수 있습니다.)\n이 카드는 개방 전장에 사용할 수 있습니다."
+      },
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-174",
@@ -12488,6 +13812,7 @@
         "Pirate",
         "Bilgewater"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-175",
@@ -12555,6 +13880,12 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "You may play me to an open battlefield.",
+      "texts": {
+        "en": "You may play me to an open battlefield.",
+        "ko": "이 카드는 개방 전장에 사용할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-176",
@@ -12622,6 +13953,12 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When a friendly unit moves from my location, I may be moved with it.",
+      "texts": {
+        "en": "When a friendly unit moves from my location, I may be moved with it.",
+        "ko": "아군 유닛 1명이 이 카드가 있는 위치에서 이동하면, 이 카드도 함께 이동할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-177",
@@ -12686,6 +14023,15 @@
       "energy": 5,
       "power": 1,
       "might": 5,
+      "text": "[Deathknell] — Discard 2, then draw 2. (When I die, get the effect.)",
+      "texts": {
+        "en": "[Deathknell] — Discard 2, then draw 2. (When I die, get the effect.)",
+        "ko": "[죽음의 종소리] — 카드 2장을 버린 후 2장을 뽑습니다. (이 카드가 사망하면 해당 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-178",
@@ -12748,6 +14094,15 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nEach player kills one of their gear.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nEach player kills one of their gear.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n각 플레이어가 자신의 도구 중 하나를 처치합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-179",
@@ -12811,6 +14166,15 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "Give a unit at a battlefield or a gear [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "texts": {
+        "en": "Give a unit at a battlefield or a gear [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+        "ko": "전장에 있는 유닛 1명 또는 도구에 [일시적]을 부여합니다. (해당 카드 통제자의 개시 단계 시작 시, 득점 이전에 해당 카드를 처치합니다.)"
+      },
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-180",
@@ -12873,6 +14237,15 @@
         "chaos"
       ],
       "energy": 2,
+      "text": ":rb_exhaust:: Return another friendly gear, unit, or [Hidden] card to its owner's hand.",
+      "texts": {
+        "en": ":rb_exhaust:: Return another friendly gear, unit, or [Hidden] card to its owner's hand.",
+        "ko": ":rb_exhaust:: 다른 아군 도구, 유닛 또는 뒷면 표시 카드 하나를 소유자의 손으로 되돌립니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-181",
@@ -12935,6 +14308,12 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "When this is played, discarded, or killed, draw 1.",
+      "texts": {
+        "en": "When this is played, discarded, or killed, draw 1.",
+        "ko": "이 카드가 사용되거나 버려지거나 처치되면, 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-182",
@@ -12997,6 +14376,15 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nLook at the top 3 cards of your Main Deck. Put 1 into your hand and recycle the rest.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nLook at the top 3 cards of your Main Deck. Put 1 into your hand and recycle the rest.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n내 주 덱 맨 위 카드 3장을 확인합니다. 1장을 손에 놓고 나머지는 재활용합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-183",
@@ -13059,6 +14447,12 @@
         "chaos"
       ],
       "energy": 2,
+      "text": ":rb_energy_1:, :rb_exhaust:: Move a friendly unit at a battlefield to your base.",
+      "texts": {
+        "en": ":rb_energy_1:, :rb_exhaust:: Move a friendly unit at a battlefield to your base.",
+        "ko": ":rb_energy_1:, :rb_exhaust:: 전장에 있는 아군 유닛 1명을 유닛의 기지로 이동시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-184",
@@ -13125,6 +14519,12 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "When I move, discard 1, then draw 1.",
+      "texts": {
+        "en": "When I move, discard 1, then draw 1.",
+        "ko": "이 카드가 이동하면, 카드 1장을 버린 후 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-185",
@@ -13187,6 +14587,12 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "When this leaves the board, draw 1 and channel 1 rune exhausted.\n:rb_rune_chaos:, :rb_exhaust:: Kill this.",
+      "texts": {
+        "en": "When this leaves the board, draw 1 and channel 1 rune exhausted.\n:rb_rune_chaos:, :rb_exhaust:: Kill this.",
+        "ko": "이 카드가 게임판을 떠나면, 카드 1장을 뽑고 룬 1장을 탈진 상태로 전개합니다.\n:rb_rune_chaos:, :rb_exhaust:: 이 카드를 처치합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-186",
@@ -13250,6 +14656,12 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "Starting with the next player, each player may return a unit to its owner's hand.",
+      "texts": {
+        "en": "Starting with the next player, each player may return a unit to its owner's hand.",
+        "ko": "다음 플레이어부터, 각 플레이어는 유닛 1명을 소유자의 손으로 되돌릴 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-187",
@@ -13317,6 +14729,12 @@
       "tags": [
         "Zaun"
       ],
+      "text": "When you play me, return another unit at a battlefield to its owner's hand.",
+      "texts": {
+        "en": "When you play me, return another unit at a battlefield to its owner's hand.",
+        "ko": "이 카드를 사용하면, 전장에 있는 다른 유닛 1명을 소유자의 손으로 되돌립니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-188",
@@ -13393,6 +14811,15 @@
         "Kayn",
         "Ionia"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nIf I have moved twice this turn, I don't take damage.",
+      "texts": {
+        "en": "[Ganking] (I can move from battlefield to battlefield.)\nIf I have moved twice this turn, I don't take damage.",
+        "ko": "[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n이번 턴에 이 카드가 두 번 이동했을 경우, 이 카드는 피해를 입지 않습니다."
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-189",
@@ -13468,6 +14895,15 @@
         "Kog'Maw",
         "The Void"
       ],
+      "text": "[Deathknell] — Deal 4 to all units at my battlefield. (When I die, get the effect.)",
+      "texts": {
+        "en": "[Deathknell] — Deal 4 to all units at my battlefield. (When I die, get the effect.)",
+        "ko": "[죽음의 종소리] — 이 카드의 전장에 있는 모든 유닛에게 4의 피해를 입힙니다. (이 카드가 사망하면 해당 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-190",
@@ -13534,6 +14970,15 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nWhen you play me, move a unit from a battlefield to its base.",
+      "texts": {
+        "en": "[Tank] (I must be assigned combat damage first.)\nWhen you play me, move a unit from a battlefield to its base.",
+        "ko": "[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)\n이 카드를 사용하면, 유닛 1명을 전장에서 해당 유닛의 기지로 이동시킵니다."
+      },
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-191",
@@ -13602,6 +15047,12 @@
         "Dragon",
         "Mount Targon"
       ],
+      "text": "When you play me, choose an opponent. They reveal their hand. Choose a card from it, and they discard that card.",
+      "texts": {
+        "en": "When you play me, choose an opponent. They reveal their hand. Choose a card from it, and they discard that card.",
+        "ko": "이 카드를 사용하면, 상대 1명을 선택합니다. 해당 상대가 자신의 손을 공개합니다. 그중 카드 1장을 선택하고, 상대는 해당 카드를 버립니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-192",
@@ -13678,6 +15129,12 @@
         "Miss Fortune",
         "Bilgewater"
       ],
+      "text": "You may play me to an open battlefield.\nFriendly units may be played to open battlefields.",
+      "texts": {
+        "en": "You may play me to an open battlefield.\nFriendly units may be played to open battlefields.",
+        "ko": "이 카드는 개방 전장에 사용할 수 있습니다.\n아군 유닛을 개방 전장에 사용할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-193",
@@ -13792,6 +15249,15 @@
       "tags": [
         "Nocturne"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nWhen you look at cards from the top of your deck (and don't draw them) and see me, you may play me for :rb_rune_rainbow:.",
+      "texts": {
+        "en": "[Ganking] (I can move from battlefield to battlefield.)\nWhen you look at cards from the top of your deck (and don't draw them) and see me, you may play me for :rb_rune_rainbow:.",
+        "ko": "[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n내 덱 맨 위에서 이 카드를 확인 또는 공개할 때, 이 카드를 추방할 수 있습니다. 그렇게 할 경우, :rb_rune_rainbow:을 지불해 이 카드를 사용할 수 있습니다."
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-194",
@@ -13859,6 +15325,12 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "I cost :rb_energy_1: less for each card in your trash.",
+      "texts": {
+        "en": "I cost :rb_energy_1: less for each card in your trash.",
+        "ko": "내 폐기장에 있는 카드 1장당 이 카드의 비용이 :rb_energy_1: 감소합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-195",
@@ -13926,6 +15398,12 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "When you play me, you may play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)",
+      "texts": {
+        "en": "When you play me, you may play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)",
+        "ko": "이 카드를 사용하면, 내 폐기장에서 유닛 1명을 에너지 비용을 무시하고 사용할 수 있습니다. (여전히 힘 비용은 지불해야 합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-196",
@@ -14001,6 +15479,15 @@
         "Teemo",
         "Bandle City"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give me +3 :rb_might: this turn.",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give me +3 :rb_might: this turn.",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n이 카드를 사용하면, 이번 턴에 이 카드가 +3 :rb_might:을 획득합니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-197",
@@ -14103,6 +15590,12 @@
       ],
       "energy": 6,
       "power": 2,
+      "text": "Play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)",
+      "texts": {
+        "en": "Play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)",
+        "ko": "내 폐기장에서 유닛 1명을 에너지 비용을 무시하고 사용합니다. (여전히 힘 비용은 지불해야 합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-198",
@@ -14168,6 +15661,15 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, you may choose a friendly unit. Move me to its location and it to my original location.",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, you may choose a friendly unit. Move me to its location and it to my original location.",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n이 카드를 사용하면, 다른 위치에 있는 내가 통제하는 유닛 1명을 선택할 수 있습니다. 이 카드를 해당 유닛의 위치로 이동시키고 그 유닛을 이 카드의 원래 위치로 이동시킵니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-199",
@@ -14242,6 +15744,12 @@
         "Twisted Fate",
         "Bilgewater"
       ],
+      "text": "When I attack, reveal the top rune of your rune deck, then recycle it. Do one of the following based on its domain:\n• :rb_rune_fury: — Deal 2 to an enemy unit here and 1 to all other enemy units here.\n• :rb_rune_mind: — Draw 1.\n• :rb_rune_order: — Stun an enemy unit.",
+      "texts": {
+        "en": "When I attack, reveal the top rune of your rune deck, then recycle it. Do one of the following based on its domain:\n• :rb_rune_fury: — Deal 2 to an enemy unit here and 1 to all other enemy units here.\n• :rb_rune_mind: — Draw 1.\n• :rb_rune_order: — Stun an enemy unit.",
+        "ko": "이 카드가 공격하면, 내 룬 덱 맨 위 룬을 공개한 후 재활용합니다. 해당 룬의 영역에 따라 다음 중 하나를 수행합니다.\n• :rb_rune_fury: — 이곳에 있는 적 유닛 1명에게 2의 피해를, 이곳에 있는 다른 모든 적 유닛에게 1의 피해를 입힙니다.\n• :rb_rune_mind: — 카드 1장을 뽑습니다.\n• :rb_rune_order: — 적 유닛 1명을 기절시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-200",
@@ -14304,6 +15812,12 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "Each player discards their hand, then draws 4.",
+      "texts": {
+        "en": "Each player discards their hand, then draws 4.",
+        "ko": "각 플레이어가 자신의 손에 있는 모든 카드를 버린 후, 카드 4장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-201",
@@ -14379,6 +15893,12 @@
         "Jinx",
         "Zaun"
       ],
+      "text": "When you discard one or more cards, ready me and give me +1 :rb_might: this turn.",
+      "texts": {
+        "en": "When you discard one or more cards, ready me and give me +1 :rb_might: this turn.",
+        "ko": "카드를 1장 이상 버리면, 이 카드가 준비 상태가 되고 이번 턴에 +1 :rb_might:을 획득합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-202",
@@ -14481,6 +16001,15 @@
       ],
       "energy": 8,
       "power": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose an enemy unit at a battlefield. Take control of it and recall it. (Send it to your base. This isn't a move.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nChoose an enemy unit at a battlefield. Take control of it and recall it. (Send it to your base. This isn't a move.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 적 유닛 1명을 선택합니다. 해당 유닛의 통제를 획득하고 귀환시킵니다. (유닛을 내 기지로 보냅니다. 이는 이동이 아닙니다.)"
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-203",
@@ -14543,6 +16072,16 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_chaos:. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_chaos:. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_rune_chaos: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-204",
@@ -14618,6 +16157,15 @@
         "Yasuo",
         "Ionia"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nThe third time I move in a turn, you score 1 point.",
+      "texts": {
+        "en": "[Ganking] (I can move from battlefield to battlefield.)\nThe third time I move in a turn, you score 1 point.",
+        "ko": "[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n이 카드가 한 턴에 3번 이동하면, 1점을 얻습니다."
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-205",
@@ -14719,6 +16267,15 @@
         "order"
       ],
       "energy": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive two friendly units each +2 :rb_might: this turn.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive two friendly units each +2 :rb_might: this turn.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이번 턴에 아군 유닛 2명에게 각각 +2 :rb_might:을 부여합니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-206",
@@ -14781,6 +16338,15 @@
         "order"
       ],
       "energy": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.\nGive a unit +3 :rb_might: this turn.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.\nGive a unit +3 :rb_might: this turn.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n이 카드를 사용할 때, 추가 비용으로 버프를 소모할 수 있습니다. 그렇게 할 경우, 이 주문의 비용을 무시합니다.\n이번 턴에 유닛 1명에게 +3 :rb_might:을 부여합니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-207",
@@ -14847,6 +16413,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "As an additional cost to play me, kill a friendly unit.",
+      "texts": {
+        "en": "As an additional cost to play me, kill a friendly unit.",
+        "ko": "이 카드를 사용할 때 추가 비용으로, 아군 유닛 1명을 처치합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-208",
@@ -14910,6 +16482,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "Each player kills one of their units.",
+      "texts": {
+        "en": "Each player kills one of their units.",
+        "ko": "각 플레이어가 자신의 유닛 중 하나를 처치합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-209",
@@ -14976,6 +16554,15 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Assault] (+1 :rb_might: while I'm an attacker.)",
+      "texts": {
+        "en": "[Assault] (+1 :rb_might: while I'm an attacker.)",
+        "ko": "[맹공] (이 카드가 공격자인 동안 +1 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-210",
@@ -15042,6 +16629,12 @@
       "tags": [
         "Piltover"
       ],
+      "text": "When you play me, play a 1 :rb_might: Recruit unit token here.",
+      "texts": {
+        "en": "When you play me, play a 1 :rb_might: Recruit unit token here.",
+        "ko": "이 카드를 사용하면, 이곳에 1 :rb_might: 신병 유닛 토큰 1개를 사용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-211",
@@ -15104,6 +16697,12 @@
         "order"
       ],
       "energy": 2,
+      "text": "When you play this, play a 1 :rb_might: Recruit unit token at your base.\nKill this: Recycle up to 4 cards from trashes.",
+      "texts": {
+        "en": "When you play this, play a 1 :rb_might: Recruit unit token at your base.\nKill this: Recycle up to 4 cards from trashes.",
+        "ko": "이 카드를 사용하면, 내 기지에 1 :rb_might: 신병 유닛 토큰 1개를 사용합니다.\n이 카드 처치: 아무 폐기장에서 카드를 4장까지 재활용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-212",
@@ -15167,6 +16766,16 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield. Its controller draws 2.",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield. Its controller draws 2.",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명을 처치합니다. 해당 유닛의 통제자는 카드 2장을 뽑습니다."
+      },
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-213",
@@ -15231,6 +16840,7 @@
       "domains": [
         "order"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-214",
@@ -15358,6 +16968,15 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "[Assault] (+1 :rb_might: while I'm an attacker.)",
+      "texts": {
+        "en": "[Assault] (+1 :rb_might: while I'm an attacker.)",
+        "ko": "[맹공] (이 카드가 공격자인 동안 +1 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-215",
@@ -15425,6 +17044,15 @@
         "Bird",
         "Freljord"
       ],
+      "text": "[Deathknell] — Channel 1 rune exhausted. (When I die, get the effect.)",
+      "texts": {
+        "en": "[Deathknell] — Channel 1 rune exhausted. (When I die, get the effect.)",
+        "ko": "[죽음의 종소리] — 룬 1장을 탈진 상태로 전개합니다. (이 카드가 사망하면 해당 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-216",
@@ -15492,6 +17120,15 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "[Legion] — When you play me, buff me. (If I don't have a buff, I get a +1 :rb_might: buff. Get the effect if you've played another card this turn.)",
+      "texts": {
+        "en": "[Legion] — When you play me, buff me. (If I don't have a buff, I get a +1 :rb_might: buff. Get the effect if you've played another card this turn.)",
+        "ko": "[군단] — 이 카드를 사용하면, 이 카드를 버프합니다. (이 카드에 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다. 이번 턴에 다른 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-217",
@@ -15560,6 +17197,15 @@
         "Elite",
         "Demacia"
       ],
+      "text": "[Legion] — When you play me, play two 1 :rb_might: Recruit unit tokens here. (Get the effect if you've played another card this turn.)",
+      "texts": {
+        "en": "[Legion] — When you play me, play two 1 :rb_might: Recruit unit tokens here. (Get the effect if you've played another card this turn.)",
+        "ko": "[군단] — 이 카드를 사용하면, 이곳에 1 :rb_might: 신병 유닛 토큰 2개를 사용합니다. (이번 턴에 다른 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-218",
@@ -15627,6 +17273,7 @@
         "Elite",
         "Demacia"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-219",
@@ -15689,6 +17336,16 @@
         "order"
       ],
       "energy": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nStun a friendly unit and an enemy unit at the same battlefield. (They don't deal combat damage this turn.)",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nStun a friendly unit and an enemy unit at the same battlefield. (They don't deal combat damage this turn.)",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n[행동] (내 턴 또는 결전 시 사용합니다.)\n같은 전장에 있는 아군 유닛 1명과 적 유닛 1명을 기절시킵니다. (해당 유닛은 이번 턴에 전투 피해를 입히지 않습니다.)"
+      },
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-220",
@@ -15752,6 +17409,15 @@
       ],
       "energy": 5,
       "power": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nWhen any unit takes damage this turn, kill it.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nWhen any unit takes damage this turn, kill it.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 어떤 유닛이든 피해를 입으면, 해당 유닛을 처치합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-221",
@@ -15819,6 +17485,12 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "When I move to a battlefield, play a 1 :rb_might: Recruit unit token here. (It is also at the battlefield.)",
+      "texts": {
+        "en": "When I move to a battlefield, play a 1 :rb_might: Recruit unit token here. (It is also at the battlefield.)",
+        "ko": "이 카드가 전장으로 이동하면, 이곳에 1 :rb_might: 신병 유닛 토큰 1개를 사용합니다. (해당 토큰 또한 같은 전장에 있게 됩니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-222",
@@ -15886,6 +17558,12 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "When you play me, buff me. Then, if I am at a battlefield, buff all other friendly units there. (To buff a unit, give it a +1 :rb_might: buff if it doesn't already have one.)",
+      "texts": {
+        "en": "When you play me, buff me. Then, if I am at a battlefield, buff all other friendly units there. (To buff a unit, give it a +1 :rb_might: buff if it doesn't already have one.)",
+        "ko": "이 카드를 사용하면, 이 카드를 버프합니다. 이후 이 카드가 전장에 있을 경우, 그곳에 있는 다른 모든 아군 유닛을 버프합니다. (유닛을 버프하면, 해당 유닛에게 버프가 없을 경우 +1 :rb_might: 버프를 부여합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-223",
@@ -15949,6 +17627,15 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nYou may kill a gear. Draw 1.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nYou may kill a gear. Draw 1.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n도구 최대 1개를 처치할 수 있습니다. 카드 1장을 뽑습니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-224",
@@ -16016,6 +17703,12 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "When you play me, choose an enemy unit. If it is stunned, kill it. Otherwise, stun it. (It doesn't deal combat damage this turn.)",
+      "texts": {
+        "en": "When you play me, choose an enemy unit. If it is stunned, kill it. Otherwise, stun it. (It doesn't deal combat damage this turn.)",
+        "ko": "이 카드를 사용하면, 적 유닛 1명을 선택합니다. 해당 유닛이 기절 상태일 경우, 처치합니다. 그렇지 않을 경우, 기절시킵니다. (해당 유닛은 이번 턴에 전투 피해를 입히지 않습니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-225",
@@ -16084,6 +17777,12 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "When you play me, you may play a unit costing no more than :rb_energy_3: and no more than :rb_rune_rainbow: from your trash, ignoring its cost.",
+      "texts": {
+        "en": "When you play me, you may play a unit costing no more than :rb_energy_3: and no more than :rb_rune_rainbow: from your trash, ignoring its cost.",
+        "ko": "이 카드를 사용하면, 내 폐기장에서 비용이 :rb_energy_3: 이하이며 :rb_rune_rainbow: 이하인 유닛 1명을 비용을 무시하고 사용할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-226",
@@ -16146,6 +17845,12 @@
         "order"
       ],
       "energy": 1,
+      "text": "If a combat where you are the attacker ends in a tie, recall ALL units instead. (Send them to base. This isn't a move. Ties are calculated after combat damage is dealt.)",
+      "texts": {
+        "en": "If a combat where you are the attacker ends in a tie, recall ALL units instead. (Send them to base. This isn't a move. Ties are calculated after combat damage is dealt.)",
+        "ko": "내가 공격자인 전투가 무승부로 종료될 경우, 대신 모든 유닛을 귀환시킵니다. (유닛을 기지로 보냅니다. 이는 이동이 아닙니다. 무승부는 전투 피해가 적용된 후 계산됩니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-227",
@@ -16208,6 +17913,12 @@
         "order"
       ],
       "energy": 2,
+      "text": "When a buffed friendly unit dies, buff another friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When a buffed friendly unit dies, buff another friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": "버프된 아군 유닛이 사망하면, 다른 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-228",
@@ -16271,6 +17982,12 @@
       ],
       "energy": 4,
       "power": 2,
+      "text": "Kill a unit.",
+      "texts": {
+        "en": "Kill a unit.",
+        "ko": "유닛 1명을 처치합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-229",
@@ -16337,6 +18054,12 @@
       "tags": [
         "Piltover"
       ],
+      "text": "When you play me, spend any number of buffs. For each buff spent, channel 1 rune exhausted.",
+      "texts": {
+        "en": "When you play me, spend any number of buffs. For each buff spent, channel 1 rune exhausted.",
+        "ko": "이 카드를 사용하면, 원하는 수만큼 버프를 소모합니다. 소모한 버프 1개당, 룬 1장을 탈진 상태로 전개합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-230",
@@ -16404,6 +18127,16 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by :rb_rune_order: for each killed this way.\n[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Ganking] (I can move from battlefield to battlefield.)",
+      "texts": {
+        "en": "As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by :rb_rune_order: for each killed this way.\n[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Ganking] (I can move from battlefield to battlefield.)",
+        "ko": "이 카드를 사용할 때, 추가 비용으로 원하는 수만큼 아군 유닛을 처치할 수 있습니다. 그렇게 처치한 유닛 1명당 이 카드의 비용이 :rb_rune_order: 감소합니다.\n[굴절] (상대가 이 카드를 주문 또는 스킬의 대상으로 선택하려면 :rb_rune_rainbow:을 지불해야 합니다.)\n[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)"
+      },
+      "keywords": [
+        "Deflect",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-231",
@@ -16478,6 +18211,18 @@
         "Fiora",
         "Demacia"
       ],
+      "text": "While I'm [Mighty], I have [Deflect], [Ganking], and [Shield]. (I'm Mighty while I have 5+ :rb_might:.)",
+      "texts": {
+        "en": "While I'm [Mighty], I have [Deflect], [Ganking], and [Shield]. (I'm Mighty while I have 5+ :rb_might:.)",
+        "ko": "이 카드가 [위력적]인 동안, 이 카드가 [굴절], [개입], [보호막]을 가집니다. (이 카드가 5+ :rb_might:인 동안 위력적 카드입니다.)"
+      },
+      "keywords": [
+        "Deflect",
+        "Ganking",
+        "Mighty",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-232",
@@ -16540,6 +18285,15 @@
       ],
       "energy": 6,
       "power": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive friendly units +5 :rb_might: this turn.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nGive friendly units +5 :rb_might: this turn.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 아군 유닛들에게 +5 :rb_might:을 부여합니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-233",
@@ -16607,6 +18361,12 @@
         "Dragon",
         "Demacia"
       ],
+      "text": "When you play me, kill an enemy unit.",
+      "texts": {
+        "en": "When you play me, kill an enemy unit.",
+        "ko": "이 카드를 사용하면, 적 유닛 1명을 처치합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-234",
@@ -16682,6 +18442,15 @@
         "Karma",
         "Ionia"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nWhen you recycle one or more cards, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff. Runes aren't cards.)",
+      "texts": {
+        "en": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nWhen you recycle one or more cards, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff. Runes aren't cards.)",
+        "ko": "[통찰] (이 카드를 사용하면, 내 주 덱 맨 위 카드를 확인합니다. 해당 카드를 재활용할 수 있습니다.)\n내 주 덱으로 카드를 1장 이상 재활용하면, 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다. 룬은 카드가 아닙니다.)"
+      },
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-235",
@@ -16758,6 +18527,15 @@
         "Karthus",
         "Shadow Isles"
       ],
+      "text": "Your [Deathknell] effects trigger an additional time.",
+      "texts": {
+        "en": "Your [Deathknell] effects trigger an additional time.",
+        "ko": "내 [죽음의 종소리] 효과가 한 번 더 발동됩니다."
+      },
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-236",
@@ -16820,6 +18598,12 @@
       ],
       "energy": 6,
       "power": 2,
+      "text": "Starting with the next player, each other player chooses a unit you don't control that hasn't been chosen for this spell. Kill those units.",
+      "texts": {
+        "en": "Starting with the next player, each other player chooses a unit you don't control that hasn't been chosen for this spell. Kill those units.",
+        "ko": "다음 플레이어부터, 각각의 다른 플레이어가 내가 통제하지 않고 이 주문의 대상으로 지정되지 않은 유닛을 1명씩 선택합니다. 해당 유닛을 처치합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-237",
@@ -16895,6 +18679,15 @@
         "Leona",
         "Mount Targon"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\nWhen I attack, stun an enemy unit here. (It doesn't deal combat damage this turn.)",
+      "texts": {
+        "en": "[Shield] (+1 :rb_might: while I'm a defender.)\nWhen I attack, stun an enemy unit here. (It doesn't deal combat damage this turn.)",
+        "ko": "[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)\n이 카드가 공격하면, 이곳에 있는 적 유닛 1명을 기절시킵니다. (해당 유닛은 이번 턴에 전투 피해를 입히지 않습니다.)"
+      },
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-238",
@@ -17001,6 +18794,15 @@
       "tags": [
         "Piltover"
       ],
+      "text": "[Deathknell] — Play three 1 :rb_might: Recruit unit tokens into your base. (When I die, get the effect.)",
+      "texts": {
+        "en": "[Deathknell] — Play three 1 :rb_might: Recruit unit tokens into your base. (When I die, get the effect.)",
+        "ko": "[죽음의 종소리] — 내 기지에 1 :rb_might: 신병 유닛 토큰 3개를 사용합니다. (이 카드가 사망하면 해당 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-239",
@@ -17076,6 +18878,15 @@
         "Sett",
         "Ionia"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nI get +1 :rb_might: for each buffed friendly unit at my battlefield.",
+      "texts": {
+        "en": "[Tank] (I must be assigned combat damage first.)\nI get +1 :rb_might: for each buffed friendly unit at my battlefield.",
+        "ko": "[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)\n이 카드의 전장에 있는 버프된 아군 유닛 1명당 이 카드가 +1 :rb_might:을 획득합니다."
+      },
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-240",
@@ -17191,6 +19002,17 @@
         "Shen",
         "Ionia"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.)\n[Shield 2] (+2 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.)\n[Shield 2] (+2 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다. 내가 통제하는 전장에도 사용할 수 있습니다.)\n[보호막 2] (이 카드가 방어자인 동안 +2 :rb_might:을 획득합니다.)\n[탱커] (이 카드는 전투 피해를 가장 먼저 배정받습니다.)"
+      },
+      "keywords": [
+        "Reaction",
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-241",
@@ -17252,6 +19074,12 @@
         "order"
       ],
       "energy": 3,
+      "text": ":rb_energy_1::rb_rune_order:, :rb_exhaust:: Kill a friendly unit. Look at the top 5 cards of your Main Deck. You may banish a unit from among them that has Might up to 1 more than the killed unit and play it, ignoring its cost. Then recycle the rest.",
+      "texts": {
+        "en": ":rb_energy_1::rb_rune_order:, :rb_exhaust:: Kill a friendly unit. Look at the top 5 cards of your Main Deck. You may banish a unit from among them that has Might up to 1 more than the killed unit and play it, ignoring its cost. Then recycle the rest.",
+        "ko": ":rb_energy_1::rb_rune_order:, :rb_exhaust:: 아군 유닛 1명을 처치합니다. 내 주 덱 맨 위 카드 5장을 확인합니다. 그중 처치한 유닛보다 위력이 최대 1 높은 유닛 1명을 추방한 후 비용을 무시하고 사용할 수 있습니다. 이후 나머지는 재활용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-242",
@@ -17328,6 +19156,15 @@
         "Darius",
         "Noxus"
       ],
+      "text": "[Legion] — When you play me, ready me. (Get the effect if you've played another card this turn)\nOther friendly units have +1 :rb_might: here.",
+      "texts": {
+        "en": "[Legion] — When you play me, ready me. (Get the effect if you've played another card this turn)\nOther friendly units have +1 :rb_might: here.",
+        "ko": "[군단] — 이 카드를 사용하면, 이 카드를 준비시킵니다. (이번 턴에 다른 카드를 사용했다면 이 효과를 얻습니다.)\n이곳에 있는 다른 아군 유닛이 +1 :rb_might:을 가집니다."
+      },
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-243",
@@ -17430,6 +19267,12 @@
       ],
       "energy": 7,
       "power": 2,
+      "text": "Each player chooses 2 units, 2 gear, 2 runes, and 2 cards in their hands. Recycle the rest.",
+      "texts": {
+        "en": "Each player chooses 2 units, 2 gear, 2 runes, and 2 cards in their hands. Recycle the rest.",
+        "ko": "각 플레이어가 유닛 2명, 도구 2개, 룬 2장, 자신의 손에서 카드 2장을 선택합니다. 나머지는 재활용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-244",
@@ -17492,6 +19335,16 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_order:. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_order:. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_rune_order: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-245",
@@ -17567,6 +19420,12 @@
         "Viktor",
         "Zaun"
       ],
+      "text": "When another non-Recruit unit you control dies, play a 1 :rb_might: Recruit unit token into your base.",
+      "texts": {
+        "en": "When another non-Recruit unit you control dies, play a 1 :rb_might: Recruit unit token into your base.",
+        "ko": "내가 통제하고 신병이 아닌 다른 유닛이 사망하면, 내 기지에 1 :rb_might: 신병 유닛 토큰 1개를 사용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-246",
@@ -17654,6 +19513,16 @@
       "tags": [
         "Kai'Sa"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_rune_rainbow: [추가] 주문을 사용할 때만 이용합니다. (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-247",
@@ -17725,6 +19594,12 @@
       "tags": [
         "Kai'Sa"
       ],
+      "text": "Deal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.",
+      "texts": {
+        "en": "Deal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.",
+        "ko": "유닛 1명에게 2의 피해를 입힙니다.\n유닛 1명에게 2의 피해를 입힙니다.\n유닛 1명에게 2의 피해를 입힙니다.\n유닛 1명에게 2의 피해를 입힙니다.\n유닛 1명에게 2의 피해를 입힙니다.\n유닛 1명에게 2의 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-248",
@@ -17789,6 +19664,15 @@
       "tags": [
         "Volibear"
       ],
+      "text": "When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "texts": {
+        "en": "When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)",
+        "ko": "[위력적] 유닛을 사용하면, 이 카드를 탈진시키고 룬 1장을 탈진한 상태로 전개할 수 있습니다. (유닛이 5+ :rb_might:인 동안 위력적 유닛입니다.)"
+      },
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-249",
@@ -17860,6 +19744,12 @@
       "tags": [
         "Volibear"
       ],
+      "text": "Choose a friendly unit in your base. Deal damage equal to its Might to all enemy units at a battlefield, then move your unit there.",
+      "texts": {
+        "en": "Choose a friendly unit in your base. Deal damage equal to its Might to all enemy units at a battlefield, then move your unit there.",
+        "ko": "내 기지에 있는 아군 유닛 1명을 선택합니다. 한 전장에 있는 모든 적 유닛에게 선택한 유닛의 위력과 동일한 피해를 입히고 선택한 유닛을 해당 전장으로 이동시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-250",
@@ -17924,6 +19814,12 @@
       "tags": [
         "Jinx"
       ],
+      "text": "At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand.",
+      "texts": {
+        "en": "At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand.",
+        "ko": "내 개시 단계 시작 시, 내 손에 카드가 1장 이하라면 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-251",
@@ -17995,6 +19891,12 @@
       "tags": [
         "Jinx"
       ],
+      "text": "Deal 5 to a unit.\nWhen you conquer, you may discard 1 to return this from your trash to your hand.",
+      "texts": {
+        "en": "Deal 5 to a unit.\nWhen you conquer, you may discard 1 to return this from your trash to your hand.",
+        "ko": "유닛 1명에게 피해를 5 입힙니다.\n내가 정복하면, 카드 1장을 버리고 이 카드를 내 폐기장에서 내 손으로 되돌릴 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-252",
@@ -18059,6 +19961,17 @@
       "tags": [
         "Darius"
       ],
+      "text": ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
+        "ko": ":rb_exhaust:: [반응], [군단] — :rb_energy_1: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다. 이번 턴에 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Legion",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-253",
@@ -18130,6 +20043,16 @@
       "tags": [
         "Darius"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose a unit. Kill it the next time it takes damage this turn.\n[Legion] — Kill it now instead. (Get the effect if you've played another card this turn.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nChoose a unit. Kill it the next time it takes damage this turn.\n[Legion] — Kill it now instead. (Get the effect if you've played another card this turn.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n유닛 1명을 선택합니다. 해당 유닛이 이후 이번 턴에 피해를 입으면, 그 유닛을 처치합니다.\n[군단] — 대신 즉시 처치합니다. (이번 턴에 다른 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Action",
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-254",
@@ -18194,6 +20117,12 @@
       "tags": [
         "Ahri"
       ],
+      "text": "When an enemy unit attacks a battlefield you control, give it -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": "When an enemy unit attacks a battlefield you control, give it -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+        "ko": "적 유닛이 내가 통제하는 전장을 공격하면, 이번 턴에 해당 유닛에게 -1 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-255",
@@ -18264,6 +20193,16 @@
       "tags": [
         "Ahri"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nKill any number of units at a battlefield with total Might 4 or less.",
+      "texts": {
+        "en": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nKill any number of units at a battlefield with total Might 4 or less.",
+        "ko": "[숨겨짐] (지금 :rb_rune_rainbow:을 지불해 숨긴 후 나중에 :rb_energy_0:의 비용으로 반응합니다.)\n[행동] (내 턴 또는 결전 시 사용합니다.)\n한 전장에 있는 유닛을 원하는 수만큼 처치합니다. 처치되는 유닛의 위력 총합은 4 이하여야 합니다."
+      },
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-256",
@@ -18328,6 +20267,12 @@
       "tags": [
         "Lee Sin"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": ":rb_energy_1:, :rb_exhaust:: Buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": ":rb_energy_1:, :rb_exhaust:: 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-257",
@@ -18399,6 +20344,12 @@
       "tags": [
         "Lee Sin"
       ],
+      "text": "Move an enemy unit. Then choose another enemy unit at its destination. They deal damage equal to their Mights to each other.",
+      "texts": {
+        "en": "Move an enemy unit. Then choose another enemy unit at its destination. They deal damage equal to their Mights to each other.",
+        "ko": "적 유닛 1명을 이동시킵니다. 이후 다음을 수행: 도착지에 있는 다른 적 유닛 1명을 선택합니다. 각 유닛이 자신의 위력만큼 서로에게 피해를 입힙니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-258",
@@ -18463,6 +20414,12 @@
       "tags": [
         "Yasuo"
       ],
+      "text": ":rb_energy_2:, :rb_exhaust:: Move a friendly unit to or from your base.",
+      "texts": {
+        "en": ":rb_energy_2:, :rb_exhaust:: Move a friendly unit to or from your base.",
+        "ko": ":rb_energy_2:, :rb_exhaust:: 아군 유닛 1명을 해당 유닛의 기지로 또는 기지에서 이동시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-259",
@@ -18534,6 +20491,15 @@
       "tags": [
         "Yasuo"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nReady a friendly unit. It deals damage equal to its Might to an enemy unit at a battlefield.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nReady a friendly unit. It deals damage equal to its Might to an enemy unit at a battlefield.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n아군 유닛 1명을 준비시킵니다. 해당 유닛이 자신의 위력과 동일한 피해를 전장에 있는 적 유닛 1명에게 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-260",
@@ -18598,6 +20564,12 @@
       "tags": [
         "Leona"
       ],
+      "text": "When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": "적 유닛을 1명 이상 기절시키면, 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-261",
@@ -18669,6 +20641,15 @@
       "tags": [
         "Leona"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nStun an enemy unit at a battlefield. You may move a friendly unit to that enemy unit's battlefield. (A stunned unit doesn't deal combat damage this turn.)",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nStun an enemy unit at a battlefield. You may move a friendly unit to that enemy unit's battlefield. (A stunned unit doesn't deal combat damage this turn.)",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 적 유닛 1명을 기절시킵니다. 아군 유닛 1명을 해당 적 유닛이 있는 전장으로 이동시킬 수 있습니다. (기절한 유닛은 이번 턴에 전투 피해를 입히지 않습니다.)"
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-262",
@@ -18733,6 +20714,15 @@
       "tags": [
         "Teemo"
       ],
+      "text": "You may pay :rb_energy_1: to hide a card with [Hidden] instead of :rb_rune_rainbow:.\n:rb_energy_1:, :rb_exhaust:: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
+      "texts": {
+        "en": "You may pay :rb_energy_1: to hide a card with [Hidden] instead of :rb_rune_rainbow:.\n:rb_energy_1:, :rb_exhaust:: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
+        "ko": ":rb_rune_rainbow: 대신 :rb_energy_1:을 지불하고 [숨겨짐] 카드를 숨길 수 있습니다.\n:rb_energy_1:, :rb_exhaust:: 내가 소유한 티모 유닛 1명을 내 챔피언 구역 또는 게임판에서 내 손에 놓습니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-263",
@@ -18804,6 +20794,15 @@
       "tags": [
         "Teemo"
       ],
+      "text": "Return up to two cards with [Hidden] from your trash to your hand. You can hide ignoring costs this turn.",
+      "texts": {
+        "en": "Return up to two cards with [Hidden] from your trash to your hand. You can hide ignoring costs this turn.",
+        "ko": "내 폐기장에서 [숨겨짐] 카드 최대 2장을 내 손으로 되돌립니다. 이번 턴에 비용을 무시하고 카드를 숨길 수 있습니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-264",
@@ -18868,6 +20867,12 @@
       "tags": [
         "Viktor"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Play a 1 :rb_might: Recruit unit token.",
+      "texts": {
+        "en": ":rb_energy_1:, :rb_exhaust:: Play a 1 :rb_might: Recruit unit token.",
+        "ko": ":rb_energy_1:, :rb_exhaust:: 1 :rb_might: 신병 유닛 토큰 1개를 사용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-265",
@@ -18939,6 +20944,15 @@
       "tags": [
         "Viktor"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a battlefield. Give friendly units there +1 :rb_might: this turn and enemy units there -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a battlefield. Give friendly units there +1 :rb_might: this turn and enemy units there -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n전장 1개를 선택합니다. 이번 턴에 그곳에 있는 아군 유닛에게 +1 :rb_might:을, 적 유닛에게 -1 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-266",
@@ -19003,6 +21017,15 @@
       "tags": [
         "Miss Fortune"
       ],
+      "text": ":rb_exhaust:: Give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)",
+      "texts": {
+        "en": ":rb_exhaust:: Give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)",
+        "ko": ":rb_exhaust:: 이번 턴에 유닛 1명에게 [개입]을 부여합니다. (해당 유닛은 전장에서 전장으로 이동할 수 있습니다.)"
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-267",
@@ -19073,6 +21096,15 @@
       "tags": [
         "Miss Fortune"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nPay any amount of :rb_rune_rainbow: to deal that much damage to all enemy units at a battlefield.",
+      "texts": {
+        "en": "[Action] (Play on your turn or in showdowns.)\nPay any amount of :rb_rune_rainbow: to deal that much damage to all enemy units at a battlefield.",
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n원하는 만큼 :rb_rune_rainbow:을 지불하고 한 전장에 있는 모든 적 유닛에게 그만큼 피해를 입힙니다."
+      },
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-268",
@@ -19137,6 +21169,12 @@
       "tags": [
         "Sett"
       ],
+      "text": "When a buffed unit you control would die, you may pay :rb_rune_rainbow: and exhaust me to spend its buff and recall it exhausted instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me.",
+      "texts": {
+        "en": "When a buffed unit you control would die, you may pay :rb_rune_rainbow: and exhaust me to spend its buff and recall it exhausted instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me.",
+        "ko": "내가 통제하는 버프된 유닛이 사망하게 될 경우, 대신 :rb_rune_rainbow:을 지불해 이 카드를 탈진시키고 해당 유닛의 버프를 소모함으로써 그 유닛을 회복시키고, 탈진시키고, 귀환시킬 수 있습니다. (유닛을 기지로 보냅니다. 이는 이동이 아닙니다.)\n내가 정복하면, 이 카드를 준비시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-269",
@@ -19208,6 +21246,12 @@
       "tags": [
         "Sett"
       ],
+      "text": "Buff a friendly unit in your base, then move it to a battlefield. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "Buff a friendly unit in your base, then move it to a battlefield. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": "내 기지에 있는 아군 유닛 1명을 버프한 후, 해당 유닛을 전장으로 이동시킵니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-270",
@@ -19275,6 +21319,7 @@
       "tags": [
         "Recruit"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-271",
@@ -19339,6 +21384,7 @@
       "tags": [
         "Recruit"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-272",
@@ -19403,6 +21449,7 @@
       "tags": [
         "Recruit"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-273",
@@ -19467,6 +21514,15 @@
       "tags": [
         "Fae"
       ],
+      "text": "[Temporary] (Kill me at the start of your Beginning Phase, before scoring.)",
+      "texts": {
+        "en": "[Temporary] (Kill me at the start of your Beginning Phase, before scoring.)",
+        "ko": "[일시적] (내 개시 단계 시작 시, 득점 이전에 이 토큰을 처치합니다.)"
+      },
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-274",
@@ -19527,6 +21583,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, play a 1 :rb_might: Recruit unit token in your base.",
+      "texts": {
+        "en": "When you hold here, play a 1 :rb_might: Recruit unit token in your base.",
+        "ko": "이곳을 점거하면, 내 기지에 1 :rb_might: 신병 유닛 토큰 1개를 사용합니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-275",
@@ -19588,6 +21650,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "Increase the points needed to win the game by 1.",
+      "texts": {
+        "en": "Increase the points needed to win the game by 1.",
+        "ko": "게임 승리에 필요한 점수가 1점 증가합니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-276",
@@ -19649,6 +21717,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When a unit moves from here, give it +1 :rb_might: this turn.",
+      "texts": {
+        "en": "When a unit moves from here, give it +1 :rb_might: this turn.",
+        "ko": "이곳에서 이동하는 유닛은 이번 턴에 +1 :rb_might:을 얻습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-277",
@@ -19710,6 +21784,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "You may hide an additional card here.",
+      "texts": {
+        "en": "You may hide an additional card here.",
+        "ko": "이곳에 카드 1장을 추가로 숨길 수 있습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-278",
@@ -19771,6 +21851,15 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you defend here, choose a unit. It gains [Shield 2] this combat. (+2 :rb_might: while it's a defender.)",
+      "texts": {
+        "en": "When you defend here, choose a unit. It gains [Shield 2] this combat. (+2 :rb_might: while it's a defender.)",
+        "ko": "이곳을 방어하면, 유닛 1명을 선택합니다. 해당 유닛이 이번 전투에서 [보호막 2]를 획득합니다. (해당 유닛이 방어자인 동안 +2 :rb_might:을 획득합니다.)"
+      },
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-279",
@@ -19832,6 +21921,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, draw 1.",
+      "texts": {
+        "en": "When you hold here, draw 1.",
+        "ko": "이곳을 점거하면, 카드 1장을 뽑습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-280",
@@ -19893,6 +21988,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, you may return your Chosen Champion from your trash to your Champion Zone if it is empty.",
+      "texts": {
+        "en": "When you hold here, you may return your Chosen Champion from your trash to your Champion Zone if it is empty.",
+        "ko": "이곳을 점거하면, 내 폐기장에 있는 선발 챔피언을 비어 있는 내 챔피언 구역으로 되돌릴 수 있습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-281",
@@ -19954,6 +22055,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, you may spend a buff to draw 1.",
+      "texts": {
+        "en": "When you conquer here, you may spend a buff to draw 1.",
+        "ko": "이곳을 정복하면, 버프를 소모해 카드 1장을 뽑을 수 있습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-282",
@@ -20015,6 +22122,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, buff a unit here. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When you hold here, buff a unit here. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": "이곳을 점거하면, 이곳에 있는 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-283",
@@ -20076,6 +22189,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "At the start of each player's first Beginning Phase, that player channels 1 rune.",
+      "texts": {
+        "en": "At the start of each player's first Beginning Phase, that player channels 1 rune.",
+        "ko": "각 플레이어의 첫 개시 단계 시작 시, 해당 플레이어가 룬 1장을 전개합니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-284",
@@ -20137,6 +22256,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you defend here, you may move a friendly unit here to base.",
+      "texts": {
+        "en": "When you defend here, you may move a friendly unit here to base.",
+        "ko": "이곳을 방어하면, 이곳에 있는 아군 유닛 1명을 기지로 이동시킬 수 있습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-285",
@@ -20198,6 +22323,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, activate the conquer effects of units here.",
+      "texts": {
+        "en": "When you hold here, activate the conquer effects of units here.",
+        "ko": "이곳을 점거하면, 이곳에 있는 유닛의 정복 효과를 발동합니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-286",
@@ -20259,6 +22390,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, recycle one of your runes.",
+      "texts": {
+        "en": "When you conquer here, recycle one of your runes.",
+        "ko": "이곳을 정복하면, 내 룬 중 하나를 재활용해야 합니다. (이는 선택이 아닙니다.)"
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-287",
@@ -20320,6 +22457,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, you may channel 1 rune exhausted.",
+      "texts": {
+        "en": "When you hold here, you may channel 1 rune exhausted.",
+        "ko": "이곳을 점거하면, 룬 1장을 탈진한 상태로 전개할 수 있습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-288",
@@ -20381,6 +22524,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, ready 2 runes at the end of this turn.",
+      "texts": {
+        "en": "When you conquer here, ready 2 runes at the end of this turn.",
+        "ko": "이곳을 정복하면, 이번 턴 종료 시 룬 최대 2장을 준비시킵니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-289",
@@ -20442,6 +22591,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "At the start of each player's first Beginning Phase, that player gains 1 point.",
+      "texts": {
+        "en": "At the start of each player's first Beginning Phase, that player gains 1 point.",
+        "ko": "각 플레이어의 첫 개시 단계 시작 시, 해당 플레이어가 1점을 얻습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-290",
@@ -20503,6 +22658,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, look at the top two cards of your Main Deck. You may recycle one or both of them. Put those you don't back in any order.",
+      "texts": {
+        "en": "When you conquer here, look at the top two cards of your Main Deck. You may recycle one or both of them. Put those you don't back in any order.",
+        "ko": "이곳을 정복하면, 내 주 덱 맨 위 카드 2장을 확인합니다. 그중 하나 또는 둘 다 재활용할 수 있습니다. 재활용하지 않은 카드는 순서에 관계없이 돌려놓습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-291",
@@ -20564,6 +22725,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1.",
+      "texts": {
+        "en": "When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1.",
+        "ko": "플레이어가 턴마다 처음으로 주문을 사용해 이곳에 있는 아군 유닛을 선택할 때, 해당 플레이어가 카드 1장을 뽑습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-292",
@@ -20625,6 +22792,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, if you have 7+ units here, you win the game.",
+      "texts": {
+        "en": "When you hold here, if you have 7+ units here, you win the game.",
+        "ko": "이곳에 내 유닛이 7명 이상 있을 경우, 이곳을 점거하면 게임에서 승리합니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-293",
@@ -20686,6 +22859,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "Units here have +1 :rb_might:. (This includes attackers.)",
+      "texts": {
+        "en": "Units here have +1 :rb_might:. (This includes attackers.)",
+        "ko": "이곳에 있는 유닛이 +1 :rb_might:을 가집니다. (공격자도 포함됩니다.)"
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-294",
@@ -20747,6 +22926,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "Units can't move from here to base.",
+      "texts": {
+        "en": "Units can't move from here to base.",
+        "ko": "유닛은 이곳에서 기지로 이동할 수 없습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-295",
@@ -20808,6 +22993,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "Spells and abilities affecting units here each deal 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)",
+      "texts": {
+        "en": "Spells and abilities affecting units here each deal 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)",
+        "ko": "주문 및 스킬이 이곳에 있는 유닛에게 1의 추가 피해를 입힙니다. (1의 추가 피해는 주문이 이곳에 있는 유닛에게 입히는 각 피해마다 적용됩니다.)"
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-296",
@@ -20869,6 +23060,15 @@
       "domains": [
         "colorless"
       ],
+      "text": "Units here have [Ganking]. (They can move from battlefield to battlefield.)",
+      "texts": {
+        "en": "Units here have [Ganking]. (They can move from battlefield to battlefield.)",
+        "ko": "이곳에 있는 유닛이 [개입]을 가집니다. (해당 유닛은 전장에서 전장으로 이동할 수 있습니다.)"
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-297",
@@ -20930,6 +23130,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, discard 1, then draw 1.",
+      "texts": {
+        "en": "When you conquer here, discard 1, then draw 1.",
+        "ko": "이곳을 정복하면, 카드 1장을 버린 후 1장을 뽑습니다."
+      },
+      "orientation": "landscape",
       "printings": [
         {
           "id": "OGN-298",
@@ -20995,6 +23201,16 @@
       "tags": [
         "Kai'Sa"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+        "ko": ":rb_exhaust:: [반응] — :rb_rune_rainbow: [추가] 주문을 사용할 때만 이용합니다. (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-299",
@@ -21099,6 +23315,15 @@
       "tags": [
         "Volibear"
       ],
+      "text": "When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "texts": {
+        "en": "When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)",
+        "ko": "[위력적] 유닛을 사용하면, 이 카드를 탈진시키고 룬 1장을 탈진한 상태로 전개할 수 있습니다. (유닛이 5+ :rb_might:인 동안 위력적 유닛입니다.)"
+      },
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-300",
@@ -21203,6 +23428,12 @@
       "tags": [
         "Jinx"
       ],
+      "text": "At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand.",
+      "texts": {
+        "en": "At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand.",
+        "ko": "내 개시 단계 시작 시, 내 손에 카드가 1장 이하라면 카드 1장을 뽑습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-301",
@@ -21307,6 +23538,17 @@
       "tags": [
         "Darius"
       ],
+      "text": ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
+      "texts": {
+        "en": ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
+        "ko": ":rb_exhaust:: [반응], [군단] — :rb_energy_1: [추가] (자원을 추가하는 스킬에는 반응할 수 없습니다. 이번 턴에 카드를 사용했다면 이 효과를 얻습니다.)"
+      },
+      "keywords": [
+        "Add",
+        "Legion",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-302",
@@ -21411,6 +23653,12 @@
       "tags": [
         "Ahri"
       ],
+      "text": "When an enemy unit attacks a battlefield you control, give it -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "texts": {
+        "en": "When an enemy unit attacks a battlefield you control, give it -1 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+        "ko": "적 유닛이 내가 통제하는 전장을 공격하면, 이번 턴에 해당 유닛에게 -1 :rb_might:을 부여합니다. 1 :rb_might:까지 감소할 수 있습니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-303",
@@ -21515,6 +23763,12 @@
       "tags": [
         "Lee Sin"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": ":rb_energy_1:, :rb_exhaust:: Buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": ":rb_energy_1:, :rb_exhaust:: 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-304",
@@ -21619,6 +23873,12 @@
       "tags": [
         "Yasuo"
       ],
+      "text": ":rb_energy_2:, :rb_exhaust:: Move a friendly unit to or from its base.",
+      "texts": {
+        "en": ":rb_energy_2:, :rb_exhaust:: Move a friendly unit to or from its base.",
+        "ko": ":rb_energy_2:, :rb_exhaust:: 아군 유닛 1명을 해당 유닛의 기지로 또는 기지에서 이동시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-305",
@@ -21723,6 +23983,12 @@
       "tags": [
         "Leona"
       ],
+      "text": "When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+      "texts": {
+        "en": "When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)",
+        "ko": "적 유닛을 1명 이상 기절시키면, 아군 유닛 1명을 버프합니다. (해당 유닛에게 버프가 없을 경우, +1 :rb_might: 버프를 획득합니다.)"
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-306",
@@ -21827,6 +24093,15 @@
       "tags": [
         "Teemo"
       ],
+      "text": "You may pay :rb_energy_1: to hide a card with [Hidden] instead of :rb_rune_rainbow:.\n:rb_energy_1:, :rb_exhaust:: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
+      "texts": {
+        "en": "You may pay :rb_energy_1: to hide a card with [Hidden] instead of :rb_rune_rainbow:.\n:rb_energy_1:, :rb_exhaust:: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
+        "ko": ":rb_rune_rainbow: 대신 :rb_energy_1:을 지불하고 [숨겨짐] 카드를 숨길 수 있습니다.\n:rb_energy_1:, :rb_exhaust:: 내가 소유한 티모 유닛 1명을 내 챔피언 구역 또는 게임판에서 내 손에 놓습니다."
+      },
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-307",
@@ -21931,6 +24206,12 @@
       "tags": [
         "Viktor"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Play a 1 :rb_might: Recruit unit token.",
+      "texts": {
+        "en": ":rb_energy_1:, :rb_exhaust:: Play a 1 :rb_might: Recruit unit token.",
+        "ko": ":rb_energy_1:, :rb_exhaust:: 1 :rb_might: 신병 유닛 토큰 1개를 사용합니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-308",
@@ -22035,6 +24316,15 @@
       "tags": [
         "Miss Fortune"
       ],
+      "text": ":rb_exhaust:: Give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)",
+      "texts": {
+        "en": ":rb_exhaust:: Give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)",
+        "ko": ":rb_exhaust:: 이번 턴에 유닛 1명에게 [개입]을 부여합니다. (해당 유닛은 전장에서 전장으로 이동할 수 있습니다.)"
+      },
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-309",
@@ -22139,6 +24429,12 @@
       "tags": [
         "Sett"
       ],
+      "text": "When a buffed unit you control would die, you may pay :rb_rune_rainbow: and exhaust me to spend its buff and recall it exhausted instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me.",
+      "texts": {
+        "en": "When a buffed unit you control would die, you may pay :rb_rune_rainbow: and exhaust me to spend its buff and recall it exhausted instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me.",
+        "ko": "내가 통제하는 버프된 유닛이 사망하게 될 경우, 대신 :rb_rune_rainbow:을 지불해 이 카드를 탈진시키고 해당 유닛의 버프를 소모함으로써 그 유닛을 회복시키고, 탈진시키고, 귀환시킬 수 있습니다. (유닛을 기지로 보냅니다. 이는 이동이 아닙니다.)\n내가 정복하면, 이 카드를 준비시킵니다."
+      },
+      "orientation": "portrait",
       "printings": [
         {
           "id": "OGN-310",

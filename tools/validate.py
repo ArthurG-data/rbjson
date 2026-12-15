@@ -101,23 +101,29 @@ def registry_at(ref: str) -> dict:
     return uuids.registry_at(ref)
 
 
-def release_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict) -> list[str]:
+def release_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
+                   rules: dict[str, dict] | None = None) -> list[str]:
     """What building the release files would refuse: a record file against its release schema, an id that is not its
-    key, and a Uuids.json that does not describe the records."""
+    key, Uuids.json that does not describe the records, and AllRules.json against its schema."""
     flat = rbjson.flatten(sets, files, sealed)
     errors = release_schema.errors(release_schema.documents(flat, CHECK_META))
-    return errors or uuids_file.errors(uuids_file.document(flat, registry, CHECK_META), flat)
+    if not errors:
+        errors = uuids_file.errors(uuids_file.document(flat, registry, CHECK_META), flat)
+    if not errors and rules is not None:
+        errors = rbjson.validate_rules(rules, flat["cards"], sets) or release_schema.rules_errors(
+            {"meta": CHECK_META, "data": rules})
+    return errors
 
 
 def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
-                   before: dict | None = None) -> list[str]:
+                   before: dict | None = None, rules: dict[str, dict] | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
-    ``registry``, then the release files a build would write, then, given an earlier registry, any UUID it gave that
-    ``registry`` dropped or changed."""
+    ``registry``, then the release files a build would write (including AllRules.json when ``rules`` is given),
+    then, given an earlier registry, any UUID it gave that ``registry`` dropped or changed."""
     errors = rbjson.validate(sets, files, sealed)
     if errors:
         return errors  # what follows assumes valid data
-    errors = uuids.errors(files, sealed, registry, sets) or release_errors(sets, files, sealed, registry)
+    errors = uuids.errors(files, sealed, registry, sets) or release_errors(sets, files, sealed, registry, rules)
     if before is not None:
         errors += uuids.history_errors(before, registry)
     return errors
@@ -129,8 +135,8 @@ def main() -> None:
     ap.add_argument("--images", action="store_true")
     ap.add_argument("--since", metavar="REF", help="also check that no id changed or lost its uuid since git REF")
     args = ap.parse_args()
-    sets, files, sealed = rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed()
-    errors = offline_errors(sets, files, sealed, uuids.load(), registry_at(args.since) if args.since else None)
+    sets, files, sealed, rules = rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed(), rbjson.load_rules()
+    errors = offline_errors(sets, files, sealed, uuids.load(), registry_at(args.since) if args.since else None, rules)
     if not errors and args.online:
         errors = online_errors(sets, files, args.images, sealed)
     if errors:
@@ -139,7 +145,11 @@ def main() -> None:
     n = sum(len(b["cards"]) for b in files.values())
     m = sum(len(c["printings"]) for b in files.values() for c in b["cards"])
     k = sum(len(b["products"]) for b in sealed.values())
-    print(f"ok: {len(sets)} sets, {n} cards, {m} printings, {k} sealed products")
+    extra = ""
+    if rules is not None:
+        extra = (f", {len(rules['errata']['entries'])} errata, "
+                 f"{len(rules['rulings']['rulings'])} rulings")
+    print(f"ok: {len(sets)} sets, {n} cards, {m} printings, {k} sealed products{extra}")
 
 
 if __name__ == "__main__":

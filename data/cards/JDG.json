@@ -21,6 +21,8 @@
         "Heimerdinger",
         "Piltover"
       ],
+      "text": "I have all :rb_exhaust: abilities of all friendly legends, units, and gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "JDG-OGN111",
@@ -61,6 +63,11 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_1::rb_rune_calm: (:rb_energy_1::rb_rune_calm:: Attach this to a unit you control.)\nAs this is attached to a unit, copy that unit's text to this Equipment's effect text for as long as this is attached to it.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "JDG-SFD059",
@@ -100,6 +107,12 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "[Shield 2] (+2 :rb_might: while I'm a defender.)\nYour hold effects for holding here trigger an additional time.\nWhen I hold, [Add] :rb_rune_rainbow: at the start of your next Main Phase. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "JDG-UNL087",
@@ -144,6 +157,12 @@
         "Bilgewater",
         "Pirate"
       ],
+      "text": "[Empower] :rb_rune_body::rb_rune_body: (:rb_rune_body::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] If a spell or ability that chooses me would stun me, give me -:rb_might:, or return me to hand, give me +3 :rb_might: instead.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "JDG-VEN086",

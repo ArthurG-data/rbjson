@@ -39,10 +39,12 @@ class Invalid(Exception):
     """The data, a release file or the date cannot be built; the message lists every problem."""
 
 
-def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict, meta: dict) -> dict[str, dict]:
-    """{file name: document} for the record files, Uuids.json and AllUuids.json, and the schemas of the files that
-    have one. ``meta`` is {"version", "date"}. Raises Invalid, listing every problem, when the data, its UUIDs or a
-    release file are invalid, so that a build writes every file or none."""
+def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict, meta: dict,
+            rules: dict[str, dict] | None = None) -> dict[str, dict]:
+    """{file name: document} for the record files, AllRules.json (when rules are given), Uuids.json and
+    AllUuids.json, and the schemas of the files that have one. ``meta`` is {"version", "date"}. Raises Invalid,
+    listing every problem, when the data, its UUIDs, rules or a release file are invalid, so that a build writes
+    every file or none."""
     errors = rbjson.validate(sets, files, sealed) or uuids.errors(files, sealed, registry, sets)
     flat = rbjson.flatten(sets, files, sealed)
     docs = release_schema.documents(flat, meta)
@@ -51,12 +53,21 @@ def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], r
     registry_doc = uuids_file.document(flat, registry, meta)
     if not errors:
         errors = uuids_file.errors(registry_doc, flat)
+    rules_doc: dict | None = None
+    if rules is not None:
+        rules_doc = {"meta": meta, "data": rules}
+        if not errors:
+            errors = rbjson.validate_rules(rules, flat["cards"], sets) or release_schema.rules_errors(rules_doc)
     if errors:
         raise Invalid("\n".join(errors))
     docs["Uuids.json"] = registry_doc
     docs["AllUuids.json"] = {"meta": meta, "data": {k: {"keys": registry[k]["keys"], "bridges": registry[k]["bridges"]}
                                                     for k in release_schema.LEGACY_KINDS}}
-    return docs | release_schema.schemas() | {"AllUuids.schema.json": release_schema.uuids_schema()}
+    schemas = release_schema.schemas() | {"AllUuids.schema.json": release_schema.uuids_schema()}
+    if rules_doc is not None:
+        docs["AllRules.json"] = rules_doc
+        schemas["AllRules.schema.json"] = release_schema.rules_schema()
+    return docs | schemas
 
 
 def assets(docs: dict[str, dict]) -> dict[str, bytes]:
@@ -101,14 +112,16 @@ def main() -> None:
     args = ap.parse_args()
     try:
         meta = {"version": args.version, "date": args.date.isoformat() if args.date else data_date()}
-        docs = outputs(rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed(), uuids.load(), meta)
+        docs = outputs(rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed(), uuids.load(), meta,
+                       rules=rbjson.load_rules())
     except (Invalid, subprocess.CalledProcessError, OSError) as e:
         sys.exit(f"refusing to build:\n{e}")
     files = assets(docs)
     write(files)
     n = {name: len(docs[name]["data"]) for name in release_schema.RECORD_FILES}
+    extras = ", AllRules.json" if "AllRules.json" in docs else ""
     print(f"dist/ written, {len(files)} files dated {meta['date']}: {n['AllSets.json']} sets, {n['AllCards.json']} cards, "
-          f"{n['AllPrintings.json']} printings, {n['AllProducts.json']} sealed products, Uuids.json, AllUuids.json, "
+          f"{n['AllPrintings.json']} printings, {n['AllProducts.json']} sealed products{extras}, Uuids.json, AllUuids.json, "
           "the schemas, their gzip copies and SHA256SUMS")
 
 

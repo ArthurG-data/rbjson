@@ -239,10 +239,12 @@ def test_a_set_uuid_that_is_not_a_uuid_fails_the_schema():
 
 def test_refresh_runs_the_importers_in_the_order_each_needs_then_validates():
     import refresh
-    steps = [cmd[1].rsplit("/", 1)[1] for cmd in refresh.commands(refresh=True, online=False)]
+    cmds = refresh.commands(refresh=True, online=False)
+    steps = [cmd[1].rsplit("/", 1)[1] for cmd in cmds]
     assert steps == ["import_gallery.py", "import_tcgcsv.py", "import_sealed.py", "import_cardmarket.py", "uuids.py",
-                     "readme.py", "validate.py"]
-    assert all("--refresh" in cmd for cmd in refresh.commands(True, False)[:4])
+                     "import_rules.py", "readme.py", "validate.py"]
+    assert all("--refresh" in cmd for cmd in cmds[:4])
+    assert "--refresh" in cmds[5]
     assert "--online" in refresh.commands(False, True)[-1]
 
 

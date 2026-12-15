@@ -24,6 +24,13 @@
     ]
   },
   {
+    "printing": "VEN-021a",
+    "base": "VEN-021/166",
+    "field": "text",
+    "printing_value": "[Empower] :rb_energy_2::rb_rune_fury:\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 :rb_might:..",
+    "base_value": "[Empower] :rb_energy_2::rb_rune_fury: (:rb_energy_2::rb_rune_fury:: Empower me. Use only if not Empowered.)\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 :rb_might:."
+  },
+  {
     "printing": "VEN-023a",
     "base": "VEN-023/166",
     "field": "tags",
@@ -204,6 +211,13 @@
     ]
   },
   {
+    "printing": "RAD-114a",
+    "base": "RAD-114/167",
+    "field": "text",
+    "printing_value": "When another friendly unit is exhausted, give me +1 :rb_might: this turn.\nExhaust a friendly unit: Ready a unit. Use this ability only once each turn.",
+    "base_value": "When another friendly unit becomes exhausted, give me +1 :rb_might: this turn.\nExhaust a friendly unit: Ready a unit. Use this ability only once each turn."
+  },
+  {
     "printing": "UNL-118a",
     "base": "UNL-118/219",
     "field": "tags",
@@ -214,6 +228,13 @@
       "Dragon",
       "Demacia"
     ]
+  },
+  {
+    "printing": "UNL-120a",
+    "base": "UNL-120/219",
+    "field": "text",
+    "printing_value": "[Ambush]\nI can be played to a battlefield where there are enemy units.",
+    "base_value": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nI can be played to a battlefield where there are enemy units (even if you don't have units there)."
   },
   {
     "printing": "VEN-135a",

@@ -10,6 +10,11 @@
         "fury"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a friendly unit at a battlefield +2 :rb_might: this turn for each enemy unit there.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-001",
@@ -57,6 +62,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)",
+      "keywords": [
+        "Accelerate",
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-002",
@@ -99,6 +110,13 @@
         "fury"
       ],
       "energy": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_1: (You may pay the additional cost to repeat this spell's effect.)\nGive a unit [Assault 2]. (+2 :rb_might: while it's an attacker.)",
+      "keywords": [
+        "Action",
+        "Assault",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-003",
@@ -142,6 +160,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nFriendly units enter ready this turn. Play a Gold gear token exhausted.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-004",
@@ -185,6 +208,8 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "Kill a gear. Its controller draws 2.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-005",
@@ -234,6 +259,8 @@
         "Dragon",
         "Noxus"
       ],
+      "text": "I enter ready.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-006",
@@ -281,6 +308,11 @@
         "Mech",
         "Bandle City"
       ],
+      "text": "When you play me, give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-007",
@@ -328,6 +360,11 @@
         "Shadow Isles",
         "Sentinel"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-008",
@@ -375,6 +412,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)",
+      "effect": "[Assault 2] (+2 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Assault",
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-009",
@@ -421,6 +465,8 @@
       "tags": [
         "The Void"
       ],
+      "text": "I cost :rb_energy_2: less to play from anywhere other than your hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-010",
@@ -463,6 +509,11 @@
         "fury"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit and an Equipment with the same controller. Attach that Equipment to that unit or detach that Equipment from that unit. Draw 1.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-011",
@@ -510,6 +561,8 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "I cost :rb_energy_1: less for each card you've played this turn, to a minimum of :rb_energy_1:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-012",
@@ -556,6 +609,8 @@
       "tags": [
         "Piltover"
       ],
+      "text": "You may pay :rb_energy_1::rb_rune_fury: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, deal 2 to a unit at a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-013",
@@ -602,6 +657,8 @@
       "tags": [
         "Noxus"
       ],
+      "text": "Units can't move to base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-014",
@@ -649,6 +706,8 @@
         "Dragon",
         "Shadow Isles"
       ],
+      "text": "Play me only to a battlefield you conquered this turn. (You can't play me anywhere else.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-015",
@@ -696,6 +755,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)",
+      "effect": "When I attack or defend, deal 2 to an enemy unit here.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-016",
@@ -738,6 +803,12 @@
         "fury"
       ],
       "energy": 3,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield. If it's attacking, deal 4 to it instead.",
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-017",
@@ -784,6 +855,8 @@
       "tags": [
         "The Void"
       ],
+      "text": "If you would reveal cards from a deck, look at the top card first. You may recycle it. Then reveal those cards.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-018",
@@ -826,6 +899,8 @@
         "fury"
       ],
       "energy": 4,
+      "text": ":rb_energy_1::rb_rune_fury:, Recycle a unit from your trash, :rb_exhaust:: Play a 3 :rb_might: Mech unit token to your base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-019",
@@ -876,6 +951,8 @@
         "Draven",
         "Noxus"
       ],
+      "text": "When I win a combat, play a Gold gear token exhausted.\nWhen I attack or defend, you may pay :rb_rune_fury:. If you do, give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-020",
@@ -947,6 +1024,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "[Deathknell] — Play two 3 :rb_might: Mech unit tokens to your base. (When I die, get the effect.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-021",
@@ -994,6 +1076,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip",
+        "Quick-Draw"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-022",
@@ -1036,6 +1124,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Repeat] :rb_energy_2::rb_rune_fury: (You may pay the additional cost to repeat this spell's effect.)\nDeal 2 to a unit at a battlefield, then deal 2 to up to one other unit.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-023",
@@ -1086,6 +1179,11 @@
         "Rell",
         "Noxus"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nWhen I attack, you may play an Equipment with Energy cost no more than :rb_energy_2:, ignoring its cost, and attach it to me.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-024",
@@ -1138,6 +1236,12 @@
         "Rengar",
         "Ixtal"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.)\n[Assault 2] (+2 :rb_might: while I'm an attacker.)\nI can be played to a battlefield you're attacking.",
+      "keywords": [
+        "Assault",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-025",
@@ -1190,6 +1294,11 @@
         "Rumble",
         "Bandle City"
       ],
+      "text": "Your Mechs each have [Assault]. (+1 :rb_might: while we're attackers.)\nWhen I conquer, you may recycle another friendly unit to play a Mech from your trash. Reduce its Energy cost by the Might of the unit you recycled.",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-026",
@@ -1259,6 +1368,8 @@
       "tags": [
         "The Void"
       ],
+      "text": "If you have two or fewer cards in your hand, I enter ready.\nWhen I hold, draw 2.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-027",
@@ -1310,6 +1421,11 @@
         "Demacia",
         "Sentinel"
       ],
+      "text": "[Assault] (+1 :rb_might: while I'm an attacker.)\nWhen I attack, deal damage equal to my [Assault] to an enemy unit here.",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-028",
@@ -1383,6 +1499,12 @@
         "Rek'Sai",
         "The Void"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Assault] (+1 :rb_might: while I'm an attacker.)\nFriendly units played from anywhere other than a player's hand have [Accelerate].",
+      "keywords": [
+        "Accelerate",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-029",
@@ -1452,6 +1574,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_1::rb_rune_fury: (:rb_energy_1::rb_rune_fury:: Attach this to a unit you control.)",
+      "effect": "My hold effects are also conquer effects, and vice versa.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-030",
@@ -1493,6 +1621,11 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nPlay a 2 :rb_might: Sand Soldier unit token.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-031",
@@ -1540,6 +1673,8 @@
       "tags": [
         "Demacia"
       ],
+      "text": "When you play me, you may kill a gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-032",
@@ -1587,6 +1722,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "effect": "[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Equip",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-033",
@@ -1629,6 +1771,12 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nGive a unit +2 :rb_might: this turn.",
+      "keywords": [
+        "Reaction",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-034",
@@ -1676,6 +1824,8 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "When I hold, you may return a unit or gear from your trash to your hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-035",
@@ -1723,6 +1873,11 @@
         "Poro",
         "Freljord"
       ],
+      "text": "[Deathknell] — If I died alone, draw 1. (When I die, get the effect. I'm alone if there are no other friendly units here.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-036",
@@ -1770,6 +1925,11 @@
         "Yordle",
         "Ionia"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-037",
@@ -1816,6 +1976,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When I move to a battlefield, give another friendly unit +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-038",
@@ -1863,6 +2025,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When you play me, ready or exhaust a legend.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-039",
@@ -1905,6 +2069,12 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nStun an attacking unit. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Action",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-040",
@@ -1951,6 +2121,8 @@
       "tags": [
         "Freljord"
       ],
+      "text": "When I move, reveal the top card of your Main Deck. If it's a gear, draw it. Otherwise, recycle it.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-041",
@@ -1998,6 +2170,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "effect": "If this was attached to me this turn, I have an additional +2 :rb_might:.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-042",
@@ -2040,6 +2218,12 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nMove any number of friendly units at a battlefield to their base.",
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-043",
@@ -2087,6 +2271,8 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "As an additional cost to play me, return a friendly gear to its owner's hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-044",
@@ -2130,6 +2316,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter an enemy spell or ability that chooses a friendly unit or gear.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-045",
@@ -2173,6 +2364,8 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "When you play this, draw 1.\n:rb_energy_1::rb_rune_calm:, :rb_exhaust:, Kill this: Draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-046",
@@ -2220,6 +2413,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When you buff me, ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-047",
@@ -2266,6 +2461,8 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "When I move, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-048",
@@ -2318,6 +2515,8 @@
         "Aphelios",
         "Mount Targon"
       ],
+      "text": "When you attach an Equipment to me, choose one that hasn't been chosen this turn —\n• Ready 2 runes.\n• Channel 1 rune exhausted.\n• Buff a friendly unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-049",
@@ -2367,6 +2566,11 @@
         "Azir",
         "Shurima"
       ],
+      "text": ":rb_rune_calm:: [Action] — Choose a unit you control. Move me to its location and it to my original location. If it's equipped, you may attach one of its Equipment to me. Use only once per turn.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-050",
@@ -2436,6 +2640,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "effect": "If I would die, kill Guardian Angel instead. Heal me, exhaust me, and recall me.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-051",
@@ -2478,6 +2688,8 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": ":rb_exhaust:: Give a unit +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-052",
@@ -2529,6 +2741,11 @@
         "Janna",
         "Zaun"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.)\nWhen you play me, heal your units here, then move an enemy unit from here to its base.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-053",
@@ -2580,6 +2797,12 @@
         "Jax",
         "Icathia"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)",
+      "keywords": [
+        "Deflect",
+        "Quick-Draw"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-054",
@@ -2650,6 +2873,12 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "[Shield 5] (+5 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nI cost :rb_energy_2::rb_rune_calm: less for each point you scored from holding this turn.",
+      "keywords": [
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-055",
@@ -2697,6 +2926,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip",
+        "Quick-Draw"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-056",
@@ -2747,6 +2982,11 @@
         "Irelia",
         "Ionia"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen you choose or ready me, give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-057",
@@ -2821,6 +3061,8 @@
         "Ornn",
         "Freljord"
       ],
+      "text": "When you play me or when I hold, look at the top 4 cards of your Main Deck. You may reveal a gear from among them and draw it. Then recycle the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-058",
@@ -2891,6 +3133,11 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_1::rb_rune_calm: (:rb_energy_1::rb_rune_calm:: Attach this to a unit you control.)\nAs this is attached to a unit, copy that unit's text to this Equipment's effect text for as long as this is attached to it.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-059",
@@ -2938,6 +3185,11 @@
         "Elite",
         "Demacia"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhile I'm at a battlefield, opponents can't score points.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-060",
@@ -2984,6 +3236,8 @@
       "tags": [
         "Piltover"
       ],
+      "text": "When you play me, return a gear from your trash to your hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-061",
@@ -3032,6 +3286,8 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "When you play me, ready another friendly Mech.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-062",
@@ -3074,6 +3330,8 @@
         "mind"
       ],
       "energy": 1,
+      "text": "When you play a spell on an opponent's turn, you may exhaust me to play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-063",
@@ -3121,6 +3379,14 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_mind: (:rb_rune_mind:: Attach this to a unit you control.)",
+      "effect": "[Shield 2] (+2 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Equip",
+        "Quick-Draw",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-064",
@@ -3169,6 +3435,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "Your Mechs have [Vision]. (When you play us, look at the top card of your Main Deck. You may recycle it.)",
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-065",
@@ -3211,6 +3482,12 @@
         "mind"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nGive a unit -2 :rb_might: this turn.",
+      "keywords": [
+        "Reaction",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-066",
@@ -3258,6 +3535,8 @@
         "Dog",
         "Freljord"
       ],
+      "text": "You may pay :rb_rune_mind: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, give a unit -2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-067",
@@ -3304,6 +3583,11 @@
       "tags": [
         "Zaun"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\nEach Equipment attached to me gives double its base Might bonus.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-068",
@@ -3352,6 +3636,8 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "When I conquer, play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-069",
@@ -3394,6 +3680,12 @@
         "mind"
       ],
       "energy": 3,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield. Play a Gold gear token exhausted.",
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-070",
@@ -3443,6 +3735,12 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "Your Mechs have [Deflect] and [Ganking]. (Opponents must pay :rb_rune_rainbow: to choose us with a spell or ability. We can move from battlefield to battlefield.)\nI enter ready if you control another Mech.",
+      "keywords": [
+        "Deflect",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-071",
@@ -3489,6 +3787,8 @@
       "tags": [
         "Zaun"
       ],
+      "text": "When you play me, if you control two or more gear, ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-072",
@@ -3536,6 +3836,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_mind: (:rb_rune_mind:: Attach this to a unit you control.)",
+      "effect": "I am a Mech.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-073",
@@ -3582,6 +3888,8 @@
       "tags": [
         "Zaun"
       ],
+      "text": "When you play me, you may kill a gear with Energy cost no more than :rb_energy_1:. If you do, play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-074",
@@ -3630,6 +3938,8 @@
         "Mech",
         "Piltover"
       ],
+      "text": "When you use an activated ability of a gear, give me +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-075",
@@ -3673,6 +3983,8 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "This costs :rb_energy_2: less if you control a Mech.\nPlay a 3 :rb_might: Mech unit token to your base.\nDraw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-076",
@@ -3716,6 +4028,11 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "[Repeat] :rb_energy_4::rb_rune_mind: (You may pay the additional cost to repeat this spell's effect, and may make different choices.)\nChoose one —\n• Deal 4 to a unit in a base.\n• Kill a gear.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-077",
@@ -3758,6 +4075,11 @@
         "mind"
       ],
       "energy": 3,
+      "text": ":rb_rune_rainbow:, :rb_exhaust:: Give the next spell you play this turn [Repeat] equal to its cost. (You may pay the additional cost to repeat the spell's effect.)",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-078",
@@ -3809,6 +4131,8 @@
       "tags": [
         "Bard"
       ],
+      "text": "You may exhaust your legend as an additional cost to play me.\nWhen you play me, if you paid the additional cost, move any number of your units to an open battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-079",
@@ -3848,6 +4172,12 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_1::rb_rune_mind: (You may pay the additional cost to repeat this spell's effect.)\nDeal 1 to up to three units at the same location.",
+      "keywords": [
+        "Action",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-080",
@@ -3893,6 +4223,8 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "When you play me, you and each opponent may play a Gold gear token exhausted. For each opponent who did, you play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-081",
@@ -3944,6 +4276,11 @@
         "Ezreal",
         "Piltover"
       ],
+      "text": "When I attack or defend, deal damage equal to my Might to an enemy unit here.\nI don't deal combat damage.\n:rb_rune_mind:: [Action] — Move me to your base.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-082",
@@ -4009,6 +4346,12 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — Pay any amount of :rb_rune_rainbow: to [Add] that much Energy. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-083",
@@ -4059,6 +4402,8 @@
         "Jayce",
         "Piltover"
       ],
+      "text": "When you play me, you may kill a friendly gear. If you do, you may play a gear with Energy cost no more than :rb_energy_7: from hand this turn, ignoring its Energy cost. (You must still pay its Power cost.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-084",
@@ -4109,6 +4454,12 @@
         "Ornn",
         "Freljord"
       ],
+      "text": "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\n[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nI have +1 :rb_might: for each friendly gear.",
+      "keywords": [
+        "Deflect",
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-085",
@@ -4178,6 +4529,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_mind: (:rb_rune_mind:: Attach this to a unit you control.)",
+      "effect": "When I hold, play two Gold gear tokens exhausted.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-086",
@@ -4220,6 +4577,11 @@
       ],
       "energy": 2,
       "power": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nDraw 3.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-087",
@@ -4270,6 +4632,8 @@
         "Renata Glasc",
         "Zaun"
       ],
+      "text": ":rb_energy_1::rb_rune_mind:: Draw 1.\n:rb_energy_4::rb_rune_mind::rb_rune_mind::rb_rune_mind::rb_rune_mind:, :rb_exhaust:: Score 1 point.\nUse my abilities only while I'm at a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-088",
@@ -4346,6 +4710,8 @@
         "Rumble",
         "Bandle City"
       ],
+      "text": "Your Mechs have +1 :rb_might: (including me).\nWhen I hold, play a 3 :rb_might: Mech unit token to your base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-089",
@@ -4415,6 +4781,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_1::rb_rune_mind: (:rb_energy_1::rb_rune_mind:: Attach this to a unit you control.)\n:rb_energy_3::rb_rune_mind:, Banish this: Play all units banished with this, ignoring their costs. (Use only if unattached.)",
+      "effect": "[Deathknell] — Banish me. (When I die, get the effect.)",
+      "keywords": [
+        "Deathknell",
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-090",
@@ -4461,6 +4834,8 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "When you play me, you may draw 1 or buff me. (To buff a unit, give it a +1 :rb_might: buff if it doesn't already have one.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-091",
@@ -4507,6 +4882,11 @@
       "tags": [
         "Demacia"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-092",
@@ -4555,6 +4935,8 @@
         "Elite",
         "Demacia"
       ],
+      "text": "You may play me to an occupied enemy battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-093",
@@ -4602,6 +4984,8 @@
         "Dragon",
         "Demacia"
       ],
+      "text": "I enter ready if you control another Dragon.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-094",
@@ -4649,6 +5033,11 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-095",
@@ -4695,6 +5084,8 @@
       "tags": [
         "Demacia"
       ],
+      "text": "Ganking (I can move from battlefield to battlefield.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-096",
@@ -4738,6 +5129,11 @@
       ],
       "energy": 1,
       "power": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a unit +5 :rb_might: this turn.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-097",
@@ -4785,6 +5181,8 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "You may pay :rb_energy_1: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, buff me. (Give me a +1 :rb_might: buff if I don't already have one.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-098",
@@ -4832,6 +5230,11 @@
         "Poro",
         "Freljord"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-099",
@@ -4879,6 +5282,8 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "When you play a card with Power cost :rb_rune_rainbow::rb_rune_rainbow: or more, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-100",
@@ -4928,6 +5333,8 @@
         "Dragon",
         "Bandle City"
       ],
+      "text": "When you play me, buff up to four friendly units. (Give each a +1 :rb_might: buff if it doesn't have one.)\nWhen you spend a buff, play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-101",
@@ -4975,6 +5382,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)",
+      "effect": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect",
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-102",
@@ -5022,6 +5436,12 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\nI cost :rb_energy_2: less for each of your [Mighty] units. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Accelerate",
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-103",
@@ -5064,6 +5484,12 @@
         "body"
       ],
       "energy": 2,
+      "text": "[Temporary] (Kill this at the start of its controller's Beginning Phase, before scoring.)\nFriendly units have [Deflect]. (Opponents must pay :rb_rune_rainbow: to choose them with a spell or ability.)",
+      "keywords": [
+        "Deflect",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-104",
@@ -5110,6 +5536,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "I can't be chosen by enemy spells and abilities.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-105",
@@ -5153,6 +5581,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nDraw 1 for each of your [Mighty] units. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-106",
@@ -5196,6 +5630,8 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "Choose an equipped friendly unit. It deals damage equal to its Might to an enemy unit. Then detach an Equipment from it.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-107",
@@ -5243,6 +5679,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)",
+      "effect": "When I conquer, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-108",
@@ -5295,6 +5737,11 @@
         "Shurima",
         "Sentinel"
       ],
+      "text": "[Weaponmaster]\nYou may pay :rb_rune_body::rb_rune_body: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, move an enemy gear to your base. You control it until I leave the board. If it's an Equipment, attach it to me.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-109",
@@ -5346,6 +5793,8 @@
         "Fiora",
         "Demacia"
       ],
+      "text": "When I attack or defend one on one, double my Might this combat.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-110",
@@ -5411,6 +5860,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nYou may play a unit from hand to a battlefield you control, reducing its cost by :rb_energy_3:.",
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-111",
@@ -5457,6 +5912,11 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen I move to a battlefield, give a friendly unit my keywords and +:rb_might: equal to my Might this turn.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-112",
@@ -5508,6 +5968,11 @@
         "Demacia",
         "Sentinel"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nThe first time I conquer each turn, ready me.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-113",
@@ -5572,6 +6037,12 @@
         "body"
       ],
       "energy": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_3: (You may pay the additional cost to repeat this spell's effect.)\nChoose a friendly unit anywhere and an enemy unit at a battlefield. They deal damage equal to their Mights to each other.",
+      "keywords": [
+        "Action",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-114",
@@ -5618,6 +6089,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)",
+      "effect": "When I hold, score 1 point.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-115",
@@ -5670,6 +6147,11 @@
         "Ionia",
         "Demon"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen I conquer an open battlefield, deal damage equal to my Might to an enemy unit in a base.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-116",
@@ -5709,6 +6191,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — Pay any amount of Energy to [Add] that much :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-117",
@@ -5755,6 +6243,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_1::rb_rune_body: (:rb_energy_1::rb_rune_body:: Attach this to a unit you control.)",
+      "effect": "When I conquer, channel 1 rune exhausted.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-118",
@@ -5806,6 +6300,11 @@
         "Jax",
         "Icathia"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen you attach an Equipment to me, you may pay :rb_energy_1: to draw 1.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-119",
@@ -5880,6 +6379,11 @@
         "Sivir",
         "Shurima"
       ],
+      "text": "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or Ability.)\nWhen I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you may deal that much to an enemy unit.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-120",
@@ -5948,6 +6452,8 @@
       "tags": [
         "Zaun"
       ],
+      "text": "When you play a card from face down, play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-121",
@@ -5991,6 +6497,12 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_rune_chaos: (You may pay the additional cost to repeat this spell's effect.)\nLook at the top 2 cards of your Main Deck. Draw one and recycle the other.",
+      "keywords": [
+        "Action",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-122",
@@ -6038,6 +6550,8 @@
       "tags": [
         "Piltover"
       ],
+      "text": "When I move to a battlefield, discard 1.\nWhen I win a combat, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-123",
@@ -6085,6 +6599,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)",
+      "effect": "When I conquer, discard 1, then draw 1.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-124",
@@ -6132,6 +6652,8 @@
         "Fae",
         "Ionia"
       ],
+      "text": "When I move to a battlefield, you may pay :rb_rune_chaos: to move a unit you control to the same battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-125",
@@ -6179,6 +6701,8 @@
         "Dog",
         "Bandle City"
       ],
+      "text": "When you defend at a battlefield, you may move me there.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-126",
@@ -6225,6 +6749,11 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-127",
@@ -6271,6 +6800,8 @@
       "tags": [
         "Noxus"
       ],
+      "text": "When I defend, you may kill me to move an attacking unit to its base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-128",
@@ -6313,6 +6844,11 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nMove an enemy unit to a location where there's a unit with the same controller.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-129",
@@ -6359,6 +6895,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When I move, play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-130",
@@ -6406,6 +6944,12 @@
         "Spirit",
         "Noxus"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_chaos: as an additional cost to have me enter ready.)\nI have [Assault] equal to the number of enemy units here. (+1 :rb_might: while I'm an attacker for each instance of Assault.)",
+      "keywords": [
+        "Accelerate",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-131",
@@ -6453,6 +6997,8 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "When you play me, return another friendly unit and an enemy unit to their owners' hands.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-132",
@@ -6500,6 +7046,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)",
+      "effect": "[Ganking] (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Equip",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-133",
@@ -6547,6 +7100,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)",
+      "effect": "When I conquer, play a Gold gear token exhausted.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-134",
@@ -6589,6 +7148,11 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nReturn a gear to its owner's hand.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-135",
@@ -6631,6 +7195,12 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nCounter a spell unless its controller pays :rb_energy_2:.",
+      "keywords": [
+        "Reaction",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-136",
@@ -6678,6 +7248,8 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "When I move from a battlefield, give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-137",
@@ -6724,6 +7296,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "Hidden (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, you may return another unit at a battlefield with 3 :rb_might: or less to its owner's hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-138",
@@ -6771,6 +7345,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play this from face down, attach it to a unit you control here.\n[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-139",
@@ -6823,6 +7403,8 @@
         "Fizz",
         "Bilgewater"
       ],
+      "text": "When you play me, you may play a spell from your trash with Energy cost no more than :rb_energy_3:, ignoring its Energy cost. Recycle that spell after you play it. (You must still pay its Power cost.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-140",
@@ -6874,6 +7456,8 @@
         "Irelia",
         "Ionia"
       ],
+      "text": "Your spells that choose me cost :rb_energy_1: or :rb_rune_rainbow: less.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-141",
@@ -6943,6 +7527,8 @@
       "tags": [
         "Noxus"
       ],
+      "text": "When you choose me with a spell, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-142",
@@ -6994,6 +7580,12 @@
         "Sivir",
         "Shurima"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_chaos: as an additional cost to have me enter ready.)\nIf you've spent at least :rb_rune_rainbow::rb_rune_rainbow: this turn, I have +2 :rb_might: and [Ganking]. (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Accelerate",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-143",
@@ -7058,6 +7650,8 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "When you choose a friendly unit, you may pay :rb_energy_1: and exhaust this to draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-144",
@@ -7100,6 +7694,12 @@
       ],
       "energy": 2,
       "power": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nSwap the Mights of two units at the same battlefield this turn.",
+      "keywords": [
+        "Action",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-145",
@@ -7152,6 +7752,8 @@
         "Vex",
         "Shadow Isles"
       ],
+      "text": "While I'm in combat, friendly spells cost :rb_energy_1::rb_rune_rainbow: less to a minimum of :rb_energy_1:, and enemy spells cost :rb_energy_1::rb_rune_rainbow: more.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-146",
@@ -7194,6 +7796,8 @@
       ],
       "energy": 8,
       "power": 2,
+      "text": "Return all units and gear to their owners' hands.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-147",
@@ -7245,6 +7849,11 @@
         "Draven",
         "Noxus"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nThe first time I win a combat each turn, you score 1 point.\nWhen I die in combat, choose an opponent. They score 1 point.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-148",
@@ -7319,6 +7928,8 @@
         "Ezreal",
         "Piltover"
       ],
+      "text": "When you play me, discard 1, then draw 2.\nOptional additional costs you pay cost :rb_energy_1: or :rb_rune_rainbow: less.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-149",
@@ -7388,6 +7999,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] — :rb_rune_chaos:, Recycle 2 cards from your trash (Pay the cost: Attach this to a unit you control.)",
+      "effect": "When I conquer or hold, you may play a unit from your trash. (You still pay its costs.)",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-150",
@@ -7429,6 +8046,12 @@
         "order"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nGive two friendly units each +1 :rb_might: this turn.",
+      "keywords": [
+        "Reaction",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-151",
@@ -7475,6 +8098,8 @@
       "tags": [
         "Piltover"
       ],
+      "text": "When I hold, play two Gold gear tokens exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-152",
@@ -7522,6 +8147,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_order: (:rb_rune_order:: Attach this to a unit you control.)",
+      "effect": "When I move, play a 1 :rb_might: Recruit unit token here.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-153",
@@ -7564,6 +8195,11 @@
         "order"
       ],
       "energy": 3,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nPlay a 2 :rb_might: Sand Soldier unit token. You may pay :rb_rune_order: to ready it.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-154",
@@ -7610,6 +8246,11 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Deathknell] — Play a Gold gear token exhausted. (When I die, get the effect.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-155",
@@ -7656,6 +8297,11 @@
       "tags": [
         "Demacia"
       ],
+      "text": "[Assault 2] (+2 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-156",
@@ -7702,6 +8348,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When you play me, play a 2 :rb_might: Sand Soldier unit token here.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-157",
@@ -7749,6 +8397,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When you play me, kill an enemy unit with 3 :rb_might: or less.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-158",
@@ -7797,6 +8447,8 @@
         "Elite",
         "Demacia"
       ],
+      "text": "While you have another unit here, I have +1 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-159",
@@ -7843,6 +8495,8 @@
       "tags": [
         "Zaun"
       ],
+      "text": "You may kill a friendly gear as an additional cost to play me.\nWhen you play me, if you paid the additional cost, kill a gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-160",
@@ -7890,6 +8544,11 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_order: (:rb_rune_order:: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-161",
@@ -7932,6 +8591,11 @@
         "order"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield with 2 :rb_might: or less. If it was an enemy unit, play a Gold gear token exhausted. If it was a friendly unit, play two Gold gear tokens exhausted.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-162",
@@ -7974,6 +8638,11 @@
         "order"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nKill a friendly unit to give +:rb_might: equal to its Might to another friendly unit this turn. Draw 1.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-163",
@@ -8017,6 +8686,11 @@
       ],
       "energy": 5,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nI cost :rb_energy_2: less to play from anywhere other than your hand.\nKill a unit at a battlefield.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-164",
@@ -8064,6 +8738,11 @@
       "tags": [
         "Zaun"
       ],
+      "text": "[Deathknell] — You may play a unit with cost no more than :rb_energy_3: and no more than :rb_rune_rainbow: from your trash, ignoring its cost. (When I die, get the effect.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-165",
@@ -8106,6 +8785,11 @@
         "order"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nWhen a friendly unit is played this turn, buff it. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)\nDraw 1.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-166",
@@ -8153,6 +8837,12 @@
         "Elite",
         "Demacia"
       ],
+      "text": "[Deathknell] — If I was [Mighty], draw 2. (When I die, get the effect. I'm Mighty while I have 5+ :rb_might:.)",
+      "keywords": [
+        "Deathknell",
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-167",
@@ -8196,6 +8886,8 @@
       ],
       "energy": 7,
       "power": 1,
+      "text": ":rb_exhaust:: Play three 1 :rb_might: Recruit unit tokens. (You may play them to different locations.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-168",
@@ -8238,6 +8930,8 @@
         "order"
       ],
       "energy": 2,
+      "text": "When a friendly unit dies, you may exhaust me to draw 1, then put a card from your hand on the top or bottom of your Main Deck.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-169",
@@ -8289,6 +8983,8 @@
         "Rek'Sai",
         "The Void"
       ],
+      "text": "When I attack, you may reveal the top 2 cards of your Main Deck. You may play one. Then recycle the rest. If the played card is a unit, you may play it here.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-170",
@@ -8363,6 +9059,8 @@
         "Renata Glasc",
         "Zaun"
       ],
+      "text": "Your tokens enter ready.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-171",
@@ -8433,6 +9131,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_order: (:rb_rune_order:: Attach this to a unit you control.)",
+      "effect": "[Deathknell] — Draw 1. (When I die, get the effect.)",
+      "keywords": [
+        "Deathknell",
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-172",
@@ -8484,6 +9189,8 @@
         "Soraka",
         "Mount Targon"
       ],
+      "text": "I must be assigned combat damage last.\nIf another unit you control here would die, if it has less Might than me, instead heal it, exhaust it, and recall it. (Send it to base. This isn't a move.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-173",
@@ -8527,6 +9234,8 @@
       "tags": [
         "Freljord"
       ],
+      "text": "When you play me, play four Gold gear tokens exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-174",
@@ -8573,6 +9282,11 @@
       "tags": [
         "The Void"
       ],
+      "text": "When you play me, give your other units +2 :rb_might: this turn.\nAs I'm revealed from your deck, [Add] :rb_energy_2:.",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-175",
@@ -8624,6 +9338,11 @@
         "Demacia",
         "Xin Zhao"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nI enter ready if you have two or more other units in your base.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-176",
@@ -8675,6 +9394,11 @@
         "Azir",
         "Shurima"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_order: as an additional cost to have me enter ready.)\nWhen I attack, you may move any number of your token units to this battlefield.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-177",
@@ -8745,6 +9469,11 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] — :rb_rune_order:, Kill a friendly unit (Pay the cost: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-178",
@@ -8791,6 +9520,11 @@
       "tags": [
         "Zaun"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_order: as an additional cost to have me enter ready.)\nWhen I move to a battlefield, play three 1 :rb_might: Recruit unit tokens here.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-179",
@@ -8841,6 +9575,11 @@
         "Fiora",
         "Demacia"
       ],
+      "text": "When a unit you control becomes [Mighty], you may pay :rb_rune_order: to ready it. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-180",
@@ -8908,6 +9647,11 @@
       "tags": [
         "Rumble"
       ],
+      "text": "Your Mechs have [Shield]. (+1 :rb_might: while they're defenders.)",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-181",
@@ -8954,6 +9698,12 @@
       "tags": [
         "Rumble"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_1::rb_rune_rainbow: (You may pay the additional cost to repeat this spell's effect.)\nGive your Mechs +1 :rb_might: this turn.",
+      "keywords": [
+        "Reaction",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-182",
@@ -8998,6 +9748,11 @@
       "tags": [
         "Lucian"
       ],
+      "text": "Your Equipment each give [Assault]. (+1 :rb_might: while equipped unit is an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-183",
@@ -9044,6 +9799,11 @@
       "tags": [
         "Lucian"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nMove a friendly unit. You may attach an Equipment with the same controller to it. This turn, that unit has \"When I conquer, you may move me to my base.\"",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-184",
@@ -9088,6 +9848,8 @@
       "tags": [
         "Draven"
       ],
+      "text": "When you win a combat, draw 1. (You win if only your units remain after combat.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-185",
@@ -9137,6 +9899,13 @@
         "Draven",
         "Equipment"
       ],
+      "text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_rainbow: (:rb_rune_rainbow:: Attach this to a unit you control.)\n[Temporary] (If this is unattached, kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "keywords": [
+        "Equip",
+        "Quick-Draw",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-186",
@@ -9181,6 +9950,8 @@
       "tags": [
         "Rek'Sai"
       ],
+      "text": "When you conquer, you may exhaust me to reveal the top 2 cards of your Main Deck. You may play one. Then recycle the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-187",
@@ -9227,6 +9998,8 @@
       "tags": [
         "Rek'Sai"
       ],
+      "text": "Reveal the top 2 cards of your Main Deck. You may play one of them, reducing its cost by :rb_energy_2:. Draw any you did not play this way.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-188",
@@ -9271,6 +10044,12 @@
       "tags": [
         "Ornn"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play gear or use gear abilities. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-189",
@@ -9320,6 +10099,13 @@
         "Ornn",
         "Equipment"
       ],
+      "text": "[Unique] (Your deck can have only 1 card with this name.)\n[Equip] :rb_rune_rainbow: (:rb_rune_rainbow:: Attach this to a unit you control.)",
+      "effect": "When I attack or defend, deal 2 to all enemy units here.",
+      "keywords": [
+        "Equip",
+        "Unique"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-190",
@@ -9372,6 +10158,13 @@
         "Ornn",
         "Equipment"
       ],
+      "text": "[Unique] (Your deck can have only 1 card with this name.)\n[Equip] :rb_rune_rainbow: (:rb_rune_rainbow:: Attach this to a unit you control.)",
+      "effect": "Your spells and abilities deal 3 Bonus Damage (while this is attached).",
+      "keywords": [
+        "Equip",
+        "Unique"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-191",
@@ -9424,6 +10217,14 @@
         "Ornn",
         "Equipment"
       ],
+      "text": "[Unique] (Your deck can have only 1 card with this name.)\n[Equip] :rb_rune_rainbow: (:rb_rune_rainbow:: Attach this to a unit you control.)\nWhen you play this, ready your units.",
+      "effect": "Your units here have [Ganking]. (We can move from battlefield to battlefield.)",
+      "keywords": [
+        "Equip",
+        "Ganking",
+        "Unique"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-192",
@@ -9468,6 +10269,8 @@
       "tags": [
         "Jax"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Attach a detached Equipment you control to a unit you control.\n:rb_exhaust:: Attach an attached Equipment you control to a unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-193",
@@ -9514,6 +10317,11 @@
       "tags": [
         "Jax"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit. The next time that unit would be dealt damage this turn, prevent it. Draw 1.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-194",
@@ -9558,6 +10366,8 @@
       "tags": [
         "Irelia"
       ],
+      "text": "When you choose a friendly unit, you may exhaust me and pay :rb_rune_rainbow: to ready it.\nWhen you conquer, you may pay :rb_energy_1: to ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-195",
@@ -9604,6 +10414,11 @@
       "tags": [
         "Irelia"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +2 :rb_might: this turn and another unit -2 :rb_might: this turn.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-196",
@@ -9648,6 +10463,11 @@
       "tags": [
         "Azir"
       ],
+      "text": "Your Sand Soldiers have [Weaponmaster].\n:rb_energy_1:, :rb_exhaust:: Play a 2 :rb_might: Sand Soldier unit token to your base. Use only if you've played an Equipment this turn.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-197",
@@ -9694,6 +10514,8 @@
       "tags": [
         "Azir"
       ],
+      "text": "Play a 2 :rb_might: Sand Soldier unit token for each Equipment you control. Then ready two of them.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-198",
@@ -9738,6 +10560,11 @@
       "tags": [
         "Ezreal"
       ],
+      "text": ":rb_exhaust:: [Reaction] — Draw 1. Use only if you've chosen enemy units and/or gear twice this turn with spells or unit abilities.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-199",
@@ -9784,6 +10611,11 @@
       "tags": [
         "Ezreal"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nBanish a friendly unit, then its owner plays it, ignoring its cost. Deal 3 to an enemy unit at a battlefield. Banish this.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-200",
@@ -9828,6 +10660,11 @@
       "tags": [
         "Renata Glasc"
       ],
+      "text": "When you or an ally hold, you may exhaust me to play a Gold gear token exhausted.\nWhile your score is within 3 points of the Victory Score, your Gold [Add] an additional :rb_energy_1:.",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-201",
@@ -9874,6 +10711,11 @@
       "tags": [
         "Renata Glasc"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nTake control of an enemy unit at a battlefield. Ready it. (Start a combat if other enemies are there. Otherwise, conquer.)\nLose control of that unit and recall it at end of turn. (Send it to base. This isn't a move.)",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-202",
@@ -9918,6 +10760,8 @@
       "tags": [
         "Sivir"
       ],
+      "text": "When you recycle a rune, you may exhaust me to play a Gold gear token exhausted.\nWhen one or more enemy units die, ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-203",
@@ -9964,6 +10808,8 @@
       "tags": [
         "Sivir"
       ],
+      "text": "Ready your units.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-204",
@@ -10008,6 +10854,11 @@
       "tags": [
         "Fiora"
       ],
+      "text": "When one of your units becomes [Mighty], you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-205",
@@ -10054,6 +10905,11 @@
       "tags": [
         "Fiora"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit and a spell. Counter that spell and give that unit +:rb_might: equal to that spell's Energy cost this turn.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-206",
@@ -10094,6 +10950,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, you may pay :rb_energy_1: and return a unit you control here to its owner's hand. If you do, play a 2 :rb_might: Sand Soldier unit token here.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-207",
@@ -10135,6 +10993,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "While you control this battlefield, friendly legends have \":rb_exhaust:: Attach an Equipment you control to a unit you control.\"",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-208",
@@ -10176,6 +11036,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "Players can't score here until their third turn.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-209",
@@ -10217,6 +11079,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, you may pay :rb_energy_1: to ready your legend.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-210",
@@ -10258,6 +11122,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "While you control this battlefield, friendly [Repeat] costs cost :rb_energy_1: less.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-211",
@@ -10299,6 +11168,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, put the top 2 cards of your Main Deck into your trash.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-212",
@@ -10340,6 +11211,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "While you control this battlefield, the first friendly non-token gear played each turn costs :rb_energy_1: less.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-213",
@@ -10381,6 +11254,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, you may pay :rb_rune_rainbow::rb_rune_rainbow::rb_rune_rainbow::rb_rune_rainbow: to score 1 point.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-214",
@@ -10422,6 +11297,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you defend here, reveal the top card of your Main Deck. If it's a spell, put it in your hand. Otherwise, recycle it.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-215",
@@ -10463,6 +11340,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "Units can't be played here.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-216",
@@ -10504,6 +11383,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, draw 1 for each other battlefield you or allies control.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-217",
@@ -10545,6 +11426,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here with one or more [Mighty] units, you may pay :rb_energy_1: to draw 1. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-218",
@@ -10586,6 +11472,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, each player channels 1 rune exhausted.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-219",
@@ -10627,6 +11515,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, you may pay :rb_energy_1: to play a Gold gear token exhausted.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-220",
@@ -10668,6 +11558,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, you may ready a friendly gear. If it's an Equipment, you may detach it.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "SFD-221",
@@ -10711,6 +11603,12 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_fury:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-222",
@@ -10763,6 +11661,11 @@
         "Demacia",
         "Sentinel"
       ],
+      "text": "[Assault 3] (+3 :rb_might: while I'm an attacker.)\nIf an opponent controls a battlefield, I enter ready.\nWhen I conquer, you may pay :rb_energy_1: to return me to my owner's hand.",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-223",
@@ -10837,6 +11740,8 @@
         "Aphelios",
         "Mount Targon"
       ],
+      "text": "When you attach an Equipment to me, choose one that hasn't been chosen this turn —\n• Ready 2 runes.\n• Channel 1 rune exhausted.\n• Buff a friendly unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-224",
@@ -10910,6 +11815,11 @@
         "Irelia",
         "Ionia"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen you choose or ready me, give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-225",
@@ -10975,6 +11885,12 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_calm:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-226",
@@ -11026,6 +11942,8 @@
         "Ahri",
         "Ionia"
       ],
+      "text": "When I attack or defend, give an enemy unit here -2 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-227",
@@ -11099,6 +12017,8 @@
       "tags": [
         "Bard"
       ],
+      "text": "You may exhaust your legend as an additional cost to play me.\nWhen you play me, if you paid the additional cost, move any number of your units to an open battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-228",
@@ -11164,6 +12084,12 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_mind:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-229",
@@ -11216,6 +12142,11 @@
         "Bandle City",
         "Yordle"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen I defend or I'm played from [Hidden], reveal the top 5 cards of your Main Deck. Deal 1 to an enemy unit here for each card with [Hidden], then recycle them.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-230",
@@ -11281,6 +12212,12 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_body:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-231",
@@ -11332,6 +12269,8 @@
         "Sett",
         "Ionia"
       ],
+      "text": "When I'm played and when I conquer, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)\nSpend my buff: Give me +4 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-232",
@@ -11407,6 +12346,11 @@
         "Ionia",
         "Demon"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen I conquer an open battlefield, deal damage equal to my Might to an enemy unit in a base.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-233",
@@ -11472,6 +12416,12 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_chaos:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-234",
@@ -11523,6 +12473,11 @@
         "Yasuo",
         "Ionia"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nThe third time I move in a turn, you score 1 point.",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-235",
@@ -11598,6 +12553,11 @@
         "Noxus",
         "Trifarian"
       ],
+      "text": "[Legion] — When you play me, ready me. (Get the effect if you've played another card this turn)\nOther friendly units have +1 :rb_might: here.",
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-236",
@@ -11672,6 +12632,11 @@
         "Karma",
         "Ionia"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nWhen you recycle one or more cards, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff. Runes aren't cards.)",
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-237",
@@ -11737,6 +12702,12 @@
       ],
       "energy": 0,
       "power": 1,
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_order:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-238",
@@ -11788,6 +12759,8 @@
         "Soraka",
         "Mount Targon"
       ],
+      "text": "I must be assigned combat damage last.\nIf another unit you control here would die, if it has less Might than me, instead heal it, exhaust it, and recall it. (Send it to base. This isn't a move.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-239",
@@ -11855,6 +12828,11 @@
       "tags": [
         "Rumble"
       ],
+      "text": "Your Mechs have [Shield]. (+1 :rb_might: while they're defenders.)",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-240",
@@ -11896,6 +12874,11 @@
       "tags": [
         "Lucian"
       ],
+      "text": "Your Equipment each give [Assault]. (+1 :rb_might: while equipped unit is an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-241",
@@ -11937,6 +12920,8 @@
       "tags": [
         "Draven"
       ],
+      "text": "When you win a combat, draw 1. (You win if only your units remain after combat.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-242",
@@ -11978,6 +12963,8 @@
       "tags": [
         "Rek'Sai"
       ],
+      "text": "When you conquer, you may exhaust me to reveal the top 2 cards of your Main Deck. You may banish one, then play it. Recycle the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-243",
@@ -12019,6 +13006,12 @@
       "tags": [
         "Ornn"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play gear or use gear abilities. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-244",
@@ -12060,6 +13053,8 @@
       "tags": [
         "Jax"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Attach a detached Equipment you control to a unit you control.\n:rb_exhaust:: Attach an attached Equipment you control to a unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-245",
@@ -12101,6 +13096,8 @@
       "tags": [
         "Irelia"
       ],
+      "text": "When you choose a friendly unit, you may exhaust me and pay :rb_rune_rainbow: to ready it.\nWhen you conquer, you may pay :rb_energy_1: to ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-246",
@@ -12142,6 +13139,11 @@
       "tags": [
         "Azir"
       ],
+      "text": "Sand Soldiers you play have [Weaponmaster]. (When they're played, you may [Equip] one of your Equipment to them for :rb_rune_rainbow: less.)\n:rb_energy_1:, :rb_exhaust:: Play a 2 :rb_might: Sand Soldier unit token to your base. Use only if you've played an Equipment this turn.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-247",
@@ -12183,6 +13185,11 @@
       "tags": [
         "Ezreal"
       ],
+      "text": ":rb_exhaust:: [Reaction] — Draw 1. Use only if you've chosen enemy units and/or gear twice this turn with spells or unit abilities.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-248",
@@ -12224,6 +13231,11 @@
       "tags": [
         "Renata Glasc"
       ],
+      "text": "When you or an ally hold, you may exhaust me to play a Gold gear token exhausted.\nWhile your score is within 3 points of the Victory Score, your Gold [ADD] an additional :rb_energy_1:.",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-249",
@@ -12265,6 +13277,8 @@
       "tags": [
         "Sivir"
       ],
+      "text": "When you recycle a rune, you may exhaust me to play a Gold gear token exhausted.\nWhen one or more enemy units die, ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-250",
@@ -12306,6 +13320,11 @@
       "tags": [
         "Fiora"
       ],
+      "text": "When one of your units becomes [Mighty], you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-251",
@@ -12346,6 +13365,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "Kill this, :rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-T03",
@@ -12389,6 +13414,7 @@
       "domains": [
         "fury"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-R01",
@@ -12467,6 +13493,7 @@
       "domains": [
         "calm"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-R02",
@@ -12545,6 +13572,7 @@
       "domains": [
         "mind"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-R03",
@@ -12623,6 +13651,7 @@
       "domains": [
         "body"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-R04",
@@ -12703,6 +13732,7 @@
       "domains": [
         "chaos"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-R05",
@@ -12781,6 +13811,7 @@
       "domains": [
         "order"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "SFD-R06",
