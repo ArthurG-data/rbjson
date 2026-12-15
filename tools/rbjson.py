@@ -15,6 +15,7 @@ SETS = ROOT / "sets" / "sets.json"
 CARDS = ROOT / "data" / "cards"
 SEALED = ROOT / "data" / "sealed"
 RULES = ROOT / "data" / "rules"
+TRANSLATIONS = ROOT / "data" / "translations.json"
 SCHEMAS = ROOT / "schema"
 # The namespace of every rbjson UUID (tools/uuids.py), and of each card's oracleId.
 NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/ArthurG-data/rbjson")
@@ -25,7 +26,7 @@ ORACLE_FACTS = ("type", "superTypes", "domains", "energy", "power", "might", "mi
 # A promo set's number names the set it reprints (OPP-VEN134 is 134/166), and a stamped version adds a variant
 # (OPP-OGN269.metal-best-of). T06+T07 is a double-sided token.
 NUMBER = re.compile(r"^(?P<set>[A-Z]{2,3})-(?P<core>(?:[A-Z]{3})?[0-9]{3}|(?:[A-Z]{3})?SP[0-9]+|R[0-9]{2}|T[0-9]{2}(?:\+T[0-9]{2})?)"
-                    r"(?P<suffix>[a-z*]?)(?:\.(?P<variant>[a-z0-9-]+))?(?:~(?P<lang>[a-z]{2}))?$")
+                    r"(?P<suffix>[a-z*]?)(?:\.(?P<variant>[a-z0-9-]+))?(?:~(?P<lang>[a-z]{2}(?:-[a-z]{2})?))?$")
 
 
 _NOT_SLUG = re.compile(r"[^a-z0-9]+")
@@ -161,6 +162,31 @@ def validate_rules(rules: dict[str, dict], cards: dict[str, dict], sets: list[di
             if oid not in oracle_ids:
                 errors.append(f"rules/rulings.json: ruling {r['id']} references unknown oracleId {oid}")
     errors += [f"rules/rulings.json: ruling id {rid} is listed {n} times" for rid, n in ruling_ids.items() if n > 1]
+    return errors
+
+
+def load_translations(path: Path = TRANSLATIONS) -> dict | None:
+    """data/translations.json, or None when absent."""
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def validate_translations(translations: dict, cards: dict[str, dict], sets: list[dict] | None = None) -> list[str]:
+    """Validate data/translations.json against its schema and cross-check set codes and oracleIds."""
+    errors = [f"translations.json: {e.json_path}: {e.message}"
+              for e in _schema("translations.schema.json").iter_errors(translations)]
+    if errors:
+        return errors
+    if sets is not None:
+        set_ids = {s["id"] for s in sets}
+        for sid in translations["sets"]:
+            if sid not in set_ids:
+                errors.append(f"translations.json: sets.{sid} is not a set in sets.json")
+    oracle_ids = {c.get("oracleId") or oracle_id(c) for c in cards.values()}
+    for oid in translations["oracles"]:
+        if oid not in oracle_ids:
+            errors.append(f"translations.json: oracles.{oid} is not an oracleId in cards")
     return errors
 
 

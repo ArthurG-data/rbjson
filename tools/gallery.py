@@ -14,9 +14,17 @@ import net
 
 SITE = "https://playriftbound.com"
 # The gallery locale that serves each printing language.
-LOCALE = {"en": "en-us", "fr": "fr-fr", "de": "de-de", "ja": "ja-jp", "ko": "ko-kr"}
+LOCALE = {"en": "en-us", "fr": "fr-fr", "de": "de-de", "ja": "ja-jp", "ko": "ko-kr", "zh-cn": "zh-cn"}
+LANGUAGE_OF_LOCALE = {locale: lang for lang, locale in LOCALE.items()}
+# Riot gallery locales currently serving English card images; monitored for when localized printings launch.
+MONITORED_LOCALES = ("fr-fr", "de-de", "es-es", "it-it", "ja-jp")
 BLADE = "riftboundCardGallery"
 BUILD_ID = re.compile(r'"buildId":"([^"]+)"')
+
+
+def language(locale: str) -> str:
+    """The rbjson printing language code for a gallery locale: ko-kr -> ko, zh-cn -> zh-cn."""
+    return LANGUAGE_OF_LOCALE.get(locale, locale.split("-")[0])
 
 
 def build_id(html: str) -> str:

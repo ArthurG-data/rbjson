@@ -1,0 +1,112 @@
+{
+  "en": {
+    "domains": {
+      "body": "Body",
+      "calm": "Calm",
+      "chaos": "Chaos",
+      "colorless": "Colorless",
+      "fury": "Fury",
+      "mind": "Mind",
+      "order": "Order"
+    },
+    "finishes": {
+      "foil": "Foil",
+      "nonfoil": "Nonfoil"
+    },
+    "orientation": {
+      "landscape": "Landscape",
+      "portrait": "Portrait"
+    },
+    "rarity": {
+      "common": "Common",
+      "epic": "Epic",
+      "rare": "Rare",
+      "showcase": "Showcase",
+      "uncommon": "Uncommon"
+    },
+    "setType": {
+      "booster": "Booster",
+      "promo": "Promo",
+      "starter": "Starter"
+    },
+    "superTypes": {
+      "basic": "Basic",
+      "champion": "Champion",
+      "signature": "Signature",
+      "token": "Token"
+    },
+    "type": {
+      "battlefield": "Battlefield",
+      "gear": "Gear",
+      "legend": "Legend",
+      "rune": "Rune",
+      "spell": "Spell",
+      "unit": "Unit"
+    }
+  },
+  "ko": {
+    "domains": {
+      "body": "신체",
+      "calm": "평정",
+      "chaos": "혼돈",
+      "fury": "분노",
+      "mind": "정신",
+      "order": "질서"
+    },
+    "rarity": {
+      "common": "일반",
+      "epic": "서사",
+      "rare": "희귀",
+      "uncommon": "특별"
+    },
+    "superTypes": {
+      "basic": "기본",
+      "champion": "챔피언",
+      "token": "토큰"
+    },
+    "tags": {
+      "Equipment": "장비"
+    },
+    "type": {
+      "battlefield": "전장",
+      "gear": "도구",
+      "legend": "전설",
+      "rune": "룬",
+      "spell": "주문",
+      "unit": "유닛"
+    }
+  },
+  "zh-cn": {
+    "domains": {
+      "body": "摧破",
+      "calm": "翠意",
+      "chaos": "混沌",
+      "fury": "炽烈",
+      "mind": "灵光",
+      "order": "序理"
+    },
+    "superTypes": {
+      "champion": "英雄"
+    },
+    "tags": {
+      "Equipment": "武装",
+      "Graves": "格雷福斯",
+      "Jarvan IV": "嘉文四世",
+      "K'Sante": "奎桑提",
+      "Lulu": "璐璐",
+      "Mordekaiser": "莫德凯撒",
+      "Neeko": "妮蔻",
+      "Orianna": "奥莉安娜",
+      "Seraphine": "萨勒芬妮",
+      "Ziggs": "吉格斯"
+    },
+    "type": {
+      "battlefield": "战场",
+      "gear": "装备",
+      "legend": "传奇",
+      "rune": "符文",
+      "spell": "法术",
+      "unit": "单位"
+    }
+  }
+}

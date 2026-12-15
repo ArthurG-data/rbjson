@@ -32,9 +32,9 @@ import rbjson
 CODE = re.compile(r"^(?P<set>[A-Z]{3})-(?P<core>[A-Z]*[0-9]+)(?P<suffix>[a*]?)(?:/[0-9]+)?$")
 SCALARS = ("energy", "power", "might", "mightBonus")
 # Locales merged into the English cards. Riot also serves fr-fr, de-de, es-es, it-it and ja-jp, but in each of
-# them every card image and name equals English (measured 2026-11-04), so they hold no printings. zh-cn is the
-# Chinese release, a different card pool, and is out of scope. Add a locale here when its images differ.
-LOCALES = ("ko-kr",)
+# them every card image equals English (measured 2026-12-14), so they hold no localized printings yet. Add a
+# locale here when --probe-locales reports non-English card images.
+LOCALES = ("ko-kr", "zh-cn")
 # Facts the gallery gets wrong, checked by hand against the printed card. Each names what the gallery says and what
 # the card prints, so a correction Riot has since made in the gallery is reported and can be removed.
 CORRECTIONS = rbjson.ROOT / "corrections" / "gallery.json"
@@ -214,22 +214,39 @@ def build_files(entries: list[dict], known_sets: set[str], language: str = "en",
     return dict(files), problems, disagreements
 
 
-def merge_locale(files: dict[str, dict], english: list[dict], entries: list[dict], language: str) -> tuple[int, list[str]]:
+def merge_locale(files: dict[str, dict], english: list[dict], entries: list[dict], language: str,
+                 releases: dict[str, set[str]] | None = None,
+                 set_names: dict[str, str] | None = None) -> tuple[int, list[str]]:
     """Add one locale's printings to the English ``files`` in place: the entries whose image differs from the
-    English entry's. Returns the printings added and the entries English lacks (reported, not written)."""
+    English entry's. Returns the printings added and any problems found (entries English lacks whose image is not
+    an English duplicate, or sets with localized printings that lack a release in sets/sets.json)."""
     live = {e["id"]: e["cardImage"]["url"] for e in english}
+    en_images = set(live.values())
     twins = {p["identifiers"]["galleryId"]: (card, p) for body in files.values() for card in body["cards"]
-             for p in card["printings"]}
+             for p in card["printings"] if rbjson.language(p) == "en"}
     problems: list[str] = []
     added: dict[str, list[tuple[dict, dict]]] = collections.defaultdict(list)
+    missing_release: collections.Counter[str] = collections.Counter()
     for entry in entries:
         if entry["id"] not in live:
+            # Non-English Riot locales occasionally carry stray CMS draft duplicates (e.g. OGN-189/000) whose image
+            # is already an English card image; ignore those rather than failing the import.
+            if entry["cardImage"]["url"] in en_images:
+                continue
             problems.append(f"{entry['publicCode']}: the {language} gallery has entry {entry['id']}, English does not")
             continue
         if entry["id"] not in twins or entry["cardImage"]["url"] == live[entry["id"]]:
             continue
         card, twin = twins[entry["id"]]
+        set_id = card["number"].split("-", 1)[0]
+        if releases is not None and set_id in releases and language not in releases[set_id]:
+            missing_release[set_id] += 1
+            continue
         added[card["number"]].append((twin, entry))
+    for set_id, count in sorted(missing_release.items()):
+        label = f" ({set_names[set_id]})" if set_names and set_id in set_names else ""
+        problems.append(f"set {set_id}: the {language} gallery has {count} localized printings{label}; "
+                        f"add a {language} release to sets/sets.json")
     n = 0
     for body in files.values():
         for card in body["cards"]:
@@ -242,16 +259,19 @@ def merge_locale(files: dict[str, dict], english: list[dict], entries: list[dict
                 card["printings"].append(p)
                 n += 1
             # the base printing's entry names the card, else the first variant that has a printing
-            entry = next((e for t, e in found if not t.get("suffix")), found[0][1])
-            loc_text = _rich_text(entry, "text")
-            loc_effect = _rich_text(entry, "effect")
+            ordered_entries = [e for t, e in found if not t.get("suffix")] + [e for t, e in found if t.get("suffix")]
+            entry = ordered_entries[0]
+            loc_subtitle = next((e["subtitle"] for e in ordered_entries if e.get("subtitle")), None)
+            loc_text = next((t for e in ordered_entries if (t := _rich_text(e, "text"))), None)
+            loc_effect = next((t for e in ordered_entries if (t := _rich_text(e, "effect"))), None)
             rebuilt = {}
             for key, value in card.items():
-                rebuilt[key] = value
+                if key not in rebuilt:
+                    rebuilt[key] = value
                 if key == "name":
                     rebuilt["names"] = {**card.get("names", {"en": card["name"]}), language: entry["name"]}
-                if key == "subtitle" and entry.get("subtitle"):
-                    rebuilt["subtitles"] = {**card.get("subtitles", {"en": card["subtitle"]}), language: entry["subtitle"]}
+                if key == "subtitle" and loc_subtitle:
+                    rebuilt["subtitles"] = {**card.get("subtitles", {"en": card["subtitle"]}), language: loc_subtitle}
                 if key == "text" and loc_text:
                     rebuilt["texts"] = {**card.get("texts", {"en": card["text"]}), language: loc_text}
                 if key == "effect" and loc_effect:
@@ -259,6 +279,17 @@ def merge_locale(files: dict[str, dict], english: list[dict], entries: list[dict
             card.clear()
             card.update(rebuilt)
     return n, problems
+
+
+def probe_unmerged_locales(english: list[dict], cache: Path, refresh: bool = False,
+                           locales: tuple[str, ...] = gallery.MONITORED_LOCALES) -> dict[str, int]:
+    """Count localized (non-English image) entries in monitored Riot locales that are not yet in LOCALES."""
+    live = {e["id"]: e["cardImage"]["url"] for e in english}
+    counts: dict[str, int] = {}
+    for locale in locales:
+        entries = gallery.cards(gallery.fetch(locale, cache, refresh))
+        counts[locale] = sum(1 for e in entries if e["id"] in live and e["cardImage"]["url"] != live[e["id"]])
+    return counts
 
 
 def others(on_disk: dict[str, dict], files: dict[str, dict], listed: set[str]) -> dict[str, dict | None]:
@@ -299,8 +330,12 @@ def main() -> None:
     ap.add_argument("--locale", action="append", help="a locale to merge into the English cards (repeatable); default LOCALES")
     ap.add_argument("--cache", type=Path, default=rbjson.ROOT / ".cache")
     ap.add_argument("--refresh", action="store_true", help="fetch the gallery again instead of reading the cache")
+    ap.add_argument("--probe-locales", action="store_true",
+                    help="also check monitored locales (fr-fr, de-de, es-es, it-it, ja-jp) for newly localized card images")
     args = ap.parse_args()
-    known = {s["id"] for s in rbjson.load_sets()}
+    sets_list = rbjson.load_sets()
+    known = {s["id"] for s in sets_list}
+    releases = {s["id"]: {r["language"] for r in s["releases"]} for s in sets_list}
     g = gallery.fetch("en-us", args.cache, args.refresh)
     for s in gallery.sets(g):
         if s["id"] not in known:
@@ -311,10 +346,17 @@ def main() -> None:
     files, unknown, disagreements = build_files(english, known, corrections=corrections)
     problems += unknown
     for locale in args.locale or LOCALES:
-        language = locale.split("-")[0]
-        added, found = merge_locale(files, english, gallery.cards(gallery.fetch(locale, args.cache, args.refresh)), language)
+        language = gallery.language(locale)
+        loc_gallery = gallery.fetch(locale, args.cache, args.refresh)
+        loc_set_names = {s["id"]: s["name"] for s in gallery.sets(loc_gallery)}
+        added, found = merge_locale(files, english, gallery.cards(loc_gallery), language,
+                                    releases=releases, set_names=loc_set_names)
         print(f"{locale}: {added} {language} printings")
         problems += found
+    if args.probe_locales:
+        for locale, count in probe_unmerged_locales(english, args.cache, args.refresh).items():
+            if count:
+                notes.append(f"monitored locale {locale} now serves {count} non-English card images: add it to LOCALES")
     rest = others(rbjson.load_cards(), files, {s["id"] for s in gallery.sets(g)})
     kept = {stem: body for stem, body in rest.items() if body is not None}
     for stem, body in {**kept, **files}.items():
