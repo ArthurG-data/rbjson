@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/rbjson/schema/rules.schema.json",
+  "title": "rbjson official rules registry",
+  "description": "data/rules/rules.json: official Riot Riftbound Core Rules, Tournament Rules, patch notes, inline symbol legend, canonical keywords, and core game rules constants.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "fetchedThrough",
+    "source",
+    "coreRules",
+    "symbols",
+    "keywords",
+    "documents"
+  ],
+  "properties": {
+    "fetchedThrough": {
+      "type": "string",
+      "format": "date"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "coreRules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "deckConstruction",
+        "turnPhases",
+        "zones",
+        "victoryConditions"
+      ],
+      "properties": {
+        "deckConstruction": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "legends",
+            "chosenChampion",
+            "mainDeckMin",
+            "runeDeckSize",
+            "battlefields",
+            "sideboardSize",
+            "maxCopiesPerCard",
+            "domainIdentityRule"
+          ],
+          "properties": {
+            "legends": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "chosenChampion": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "mainDeckMin": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "runeDeckSize": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "battlefields": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "sideboardSize": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "maxCopiesPerCard": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "domainIdentityRule": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "turnPhases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "zones": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "victoryConditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "symbols": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^:rb_[a-z0-9_]+:$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label",
+          "category"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "enum": [
+              "might",
+              "action",
+              "power",
+              "energy"
+            ]
+          },
+          "domain": {
+            "enum": [
+              "any",
+              "fury",
+              "calm",
+              "mind",
+              "body",
+              "order",
+              "chaos"
+            ]
+          },
+          "value": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "documents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "title",
+          "url",
+          "language"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "kind": {
+            "enum": [
+              "core-rules",
+              "tournament-rules",
+              "patch-notes",
+              "errata",
+              "faq",
+              "guide"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "set": {
+            "type": "string",
+            "pattern": "^[A-Z]{2,3}$"
+          },
+          "updated": {
+            "type": "string",
+            "format": "date"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "language": {
+            "enum": [
+              "en",
+              "ko",
+              "zh-cn"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

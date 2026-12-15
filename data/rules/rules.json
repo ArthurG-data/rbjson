@@ -1,0 +1,358 @@
+{
+  "fetchedThrough": "2026-12-14",
+  "source": "https://playriftbound.com/en-us/rules-hub/",
+  "coreRules": {
+    "deckConstruction": {
+      "legends": 1,
+      "chosenChampion": 1,
+      "mainDeckMin": 40,
+      "runeDeckSize": 12,
+      "battlefields": 3,
+      "sideboardSize": 8,
+      "maxCopiesPerCard": 3,
+      "domainIdentityRule": "Main Deck and Rune Deck cards must match the Champion Legend's domain(s)."
+    },
+    "turnPhases": [
+      "Awaken",
+      "Beginning",
+      "Channel",
+      "Draw",
+      "Action",
+      "Ending"
+    ],
+    "zones": [
+      "Main Deck",
+      "Rune Deck",
+      "Hand",
+      "Base",
+      "Battlefield",
+      "Legend Zone",
+      "Champion Zone",
+      "Trash",
+      "Banishment",
+      "Chain"
+    ],
+    "victoryConditions": [
+      "Score 8 Victory Points by conquering and holding battlefields (the 8th point must be scored by holding, or by conquering after scoring every battlefield in the same turn)."
+    ]
+  },
+  "symbols": {
+    ":rb_might:": {
+      "label": "Might",
+      "category": "might"
+    },
+    ":rb_exhaust:": {
+      "label": "Exhaust",
+      "category": "action"
+    },
+    ":rb_rune_rainbow:": {
+      "label": "Any Domain Power",
+      "category": "power",
+      "domain": "any"
+    },
+    ":rb_rune_fury:": {
+      "label": "Fury Power",
+      "category": "power",
+      "domain": "fury"
+    },
+    ":rb_rune_calm:": {
+      "label": "Calm Power",
+      "category": "power",
+      "domain": "calm"
+    },
+    ":rb_rune_mind:": {
+      "label": "Mind Power",
+      "category": "power",
+      "domain": "mind"
+    },
+    ":rb_rune_body:": {
+      "label": "Body Power",
+      "category": "power",
+      "domain": "body"
+    },
+    ":rb_rune_order:": {
+      "label": "Order Power",
+      "category": "power",
+      "domain": "order"
+    },
+    ":rb_rune_chaos:": {
+      "label": "Chaos Power",
+      "category": "power",
+      "domain": "chaos"
+    },
+    ":rb_energy_0:": {
+      "label": "0 Energy",
+      "category": "energy",
+      "value": 0
+    },
+    ":rb_energy_1:": {
+      "label": "1 Energy",
+      "category": "energy",
+      "value": 1
+    },
+    ":rb_energy_2:": {
+      "label": "2 Energy",
+      "category": "energy",
+      "value": 2
+    },
+    ":rb_energy_3:": {
+      "label": "3 Energy",
+      "category": "energy",
+      "value": 3
+    },
+    ":rb_energy_4:": {
+      "label": "4 Energy",
+      "category": "energy",
+      "value": 4
+    },
+    ":rb_energy_5:": {
+      "label": "5 Energy",
+      "category": "energy",
+      "value": 5
+    },
+    ":rb_energy_6:": {
+      "label": "6 Energy",
+      "category": "energy",
+      "value": 6
+    },
+    ":rb_energy_7:": {
+      "label": "7 Energy",
+      "category": "energy",
+      "value": 7
+    },
+    ":rb_energy_8:": {
+      "label": "8 Energy",
+      "category": "energy",
+      "value": 8
+    },
+    ":rb_energy_12:": {
+      "label": "12 Energy",
+      "category": "energy",
+      "value": 12
+    }
+  },
+  "keywords": [
+    "Accelerate",
+    "Action",
+    "Add",
+    "Ambush",
+    "Assault",
+    "Backline",
+    "Buff",
+    "Burn",
+    "Deathknell",
+    "Deflect",
+    "Deploy",
+    "Disarm",
+    "Empower",
+    "Empowered",
+    "Equip",
+    "Flow",
+    "Ganking",
+    "Hidden",
+    "Hunt",
+    "Legion",
+    "Level",
+    "Mighty",
+    "Predict",
+    "Quick-Draw",
+    "Reaction",
+    "Repeat",
+    "Shield",
+    "Show Off",
+    "Stun",
+    "Tank",
+    "Temporary",
+    "Unique",
+    "Vision",
+    "Weaponmaster"
+  ],
+  "documents": [
+    {
+      "id": "core-rules-en",
+      "kind": "core-rules",
+      "title": "Core Rules",
+      "url": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/5c7946f7c3b8c6e0faff85ab6dadc6d2e721ea94.pdf",
+      "language": "en",
+      "updated": "2026-10-09"
+    },
+    {
+      "id": "tournament-rules-en",
+      "kind": "tournament-rules",
+      "title": "Tournament Rules",
+      "url": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/861752822d217edf37d9febaeaf77a7d924c1bb6.pdf",
+      "language": "en",
+      "updated": "2026-10-09"
+    },
+    {
+      "id": "patch-notes-ogn",
+      "kind": "patch-notes",
+      "title": "Core Rules Patch Notes",
+      "set": "OGN",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-core-rules-patch-notes/",
+      "language": "en"
+    },
+    {
+      "id": "patch-notes-sfd",
+      "kind": "patch-notes",
+      "title": "Spiritforged Patch Notes",
+      "set": "SFD",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-core-rules-spiritforged-patch-notes/",
+      "language": "en"
+    },
+    {
+      "id": "patch-notes-unl",
+      "kind": "patch-notes",
+      "title": "Unleashed Patch Notes",
+      "set": "UNL",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-core-rules-unleashed-patch-notes/",
+      "language": "en"
+    },
+    {
+      "id": "patch-notes-ven",
+      "kind": "patch-notes",
+      "title": "Vendetta Patch Notes",
+      "set": "VEN",
+      "url": "https://playriftbound.com/en-us/news/announcements/core-rules-vendetta-patch-notes",
+      "language": "en"
+    },
+    {
+      "id": "patch-notes-rad",
+      "kind": "patch-notes",
+      "title": "Radiance Patch Notes",
+      "set": "RAD",
+      "url": "https://playriftbound.com/en-us/news/announcements/core-rules-radiance-patch-notes-effective-october-16-2026/",
+      "language": "en"
+    },
+    {
+      "id": "core-rules-ko",
+      "kind": "core-rules",
+      "title": "핵심 규칙",
+      "url": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/162b6f1a4bf6711b778684336566483f4dce256c.pdf",
+      "language": "ko",
+      "updated": "2026-10-09"
+    },
+    {
+      "id": "tournament-rules-ko",
+      "kind": "tournament-rules",
+      "title": "대회 규정",
+      "url": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/6e1f622e65081b2975853b603eaaef33fec74afb.pdf",
+      "language": "ko",
+      "updated": "2026-10-09"
+    },
+    {
+      "id": "patch-notes-ven-ko",
+      "kind": "patch-notes",
+      "title": "벤데타 패치 노트",
+      "set": "VEN",
+      "url": "https://playriftbound.com/ko-kr/news/announcements/core-rules-vendetta-patch-notes/",
+      "language": "ko"
+    },
+    {
+      "id": "patch-notes-rad-ko",
+      "kind": "patch-notes",
+      "title": "레디언스 패치 노트",
+      "set": "RAD",
+      "url": "https://playriftbound.com/ko-kr/news/announcements/core-rules-radiance-patch-notes-effective-october-16-2026/",
+      "language": "ko"
+    },
+    {
+      "id": "errata-ogn",
+      "kind": "errata",
+      "title": "Riftbound: Origins Card Errata",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-origins-card-errata/",
+      "language": "en",
+      "updated": "2025-10-28",
+      "set": "OGN"
+    },
+    {
+      "id": "errata-sfd",
+      "kind": "errata",
+      "title": "Riftbound Spiritforged Errata",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-spiritforged-errata/",
+      "language": "en",
+      "updated": "2026-01-14",
+      "set": "SFD"
+    },
+    {
+      "id": "errata-unl",
+      "kind": "errata",
+      "title": "Unleashed Errata Updates",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/unleashed-errata-updates/",
+      "language": "en",
+      "updated": "2026-04-03",
+      "set": "UNL"
+    },
+    {
+      "id": "errata-ven",
+      "kind": "errata",
+      "title": "Vendetta Errata Updates",
+      "url": "https://playriftbound.com/en-us/news/announcements/vendetta-errata-updates/",
+      "language": "en",
+      "updated": "2026-07-23",
+      "set": "VEN"
+    },
+    {
+      "id": "errata-rad",
+      "kind": "errata",
+      "title": "Radiance Errata Updates",
+      "url": "https://playriftbound.com/en-us/news/announcements/radiance-errata-updates/",
+      "language": "en",
+      "updated": "2026-10-09",
+      "set": "RAD"
+    },
+    {
+      "id": "errata-ko-nov2026",
+      "kind": "errata",
+      "title": "리프트바운드 한국어판 정오표(2026년 12월 11일)",
+      "url": "https://playriftbound.com/ko-kr/news/announcements/errata-nov-2026/",
+      "language": "ko",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "faq-ogn",
+      "kind": "faq",
+      "title": "Riftbound Origins FAQ",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-origins-faq/",
+      "language": "en",
+      "updated": "2025-10-16",
+      "set": "OGN"
+    },
+    {
+      "id": "faq-sfd",
+      "kind": "faq",
+      "title": "Riftbound Spiritforged FAQ",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-spiritforged-faq/",
+      "language": "en",
+      "updated": "2026-01-14",
+      "set": "SFD"
+    },
+    {
+      "id": "faq-unl",
+      "kind": "faq",
+      "title": "Unleashed Rules FAQ and Clarifications",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/unleashed-rules-faq-and-clarifications/",
+      "language": "en",
+      "updated": "2026-04-29",
+      "set": "UNL"
+    },
+    {
+      "id": "faq-ven",
+      "kind": "faq",
+      "title": "Vendetta Rules FAQ and Clarifications",
+      "url": "https://playriftbound.com/en-us/news/rules-and-releases/vendetta-rules-faq-and-clarifications/",
+      "language": "en",
+      "updated": "2026-08-14",
+      "set": "VEN"
+    },
+    {
+      "id": "faq-rad",
+      "kind": "faq",
+      "title": "Radiance Rules FAQ and Clarifications",
+      "url": "https://playriftbound.com/en-us/news/organizedplay/radiance-rules-faq-and-clarifications/",
+      "language": "en",
+      "updated": "2026-10-26",
+      "set": "RAD"
+    }
+  ]
+}

@@ -20,6 +20,11 @@
         "Vi",
         "Piltover"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nRecycle 1 from your trash: Give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-OGN036a",
@@ -65,6 +70,8 @@
         "Ahri",
         "Ionia"
       ],
+      "text": "When I hold, you score 1 point.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-OGN066.launch-exclusive",
@@ -110,6 +117,8 @@
         "Caitlyn",
         "Piltover"
       ],
+      "text": "I must be assigned combat damage last.\n:rb_exhaust:: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-OGN068a",
@@ -156,6 +165,8 @@
         "Heimerdinger",
         "Piltover"
       ],
+      "text": "I have all :rb_exhaust: abilities of all friendly legends, units, and gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-OGN111a",
@@ -202,6 +213,8 @@
         "Warwick",
         "Zaun"
       ],
+      "text": "I enter ready.\nWhen I attack, kill all damaged enemy units here.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-OGN159a",
@@ -247,6 +260,11 @@
         "Teemo",
         "Bandle City"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give me +3 :rb_might: this turn.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-OGN197",
@@ -291,6 +309,8 @@
         "Jinx",
         "Zaun"
       ],
+      "text": "When you discard one or more cards, ready me and give me +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-OGN202",
@@ -335,6 +355,8 @@
         "Viktor",
         "Zaun"
       ],
+      "text": "When another non-Recruit unit you control dies, play a 1 :rb_might: Recruit unit token into your base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-OGN246b",
@@ -380,6 +402,8 @@
         "Bandle City",
         "Lulu"
       ],
+      "text": "When I move, you may have another unit's base Might become 4 this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-RAD110a",
@@ -426,6 +450,8 @@
         "Heimerdinger",
         "Piltover"
       ],
+      "text": "If you would play a unit token to a location while I'm at a battlefield, you may play a 3 :rb_might: Mech unit token to that same location instead.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-RAD132",
@@ -447,6 +473,39 @@
           "finishes": [
             "foil"
           ]
+        }
+      ]
+    },
+    {
+      "number": "PR-RAD164",
+      "uuid": "5e4a6388-7c5a-592a-a1a2-7c61fb5034fc",
+      "oracleId": "eb8365b4-0f9a-5549-8d63-cd20e7967cce",
+      "name": "Packed Amphitheater",
+      "type": "battlefield",
+      "domains": [
+        "colorless"
+      ],
+      "text": "Champion units here have +1 :rb_might:.",
+      "orientation": "landscape",
+      "printings": [
+        {
+          "id": "PR-RAD164a",
+          "uuid": "7f838c1d-78b2-5832-a47d-7b6d55ecc738",
+          "collectorNumber": 164,
+          "suffix": "a",
+          "rarity": "uncommon",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738931_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              738931
+            ]
+          },
+          "tcgplayer": {
+            "name": "Packed Amphitheater",
+            "match": "minted"
+          }
         }
       ]
     },
@@ -527,6 +586,11 @@
         "Noxus",
         "Riven"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen I attack, choose an enemy unit here. Deal 2 to it for each Equipment attached to me.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "PR-VEN041a",
@@ -544,6 +608,51 @@
           },
           "tcgplayer": {
             "name": "Riven, Shattered",
+            "match": "minted"
+          },
+          "finishes": [
+            "foil"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "PR-VEN139",
+      "uuid": "dabd73b6-dd4e-5d6e-a79d-c6fce2969ea6",
+      "oracleId": "417e5cfd-312b-5967-a852-751f4370fa78",
+      "name": "Rogue Assassin",
+      "type": "legend",
+      "domains": [
+        "fury",
+        "calm"
+      ],
+      "tags": [
+        "Akali"
+      ],
+      "text": "[Empower] :rb_energy_3::rb_rune_rainbow: (:rb_energy_3::rb_rune_rainbow:: Empower this. Use only if not Empowered.)\n[Action][>] :rb_exhaust:: If it's your turn, move a friendly unit in a showdown to base and if I'm [Empowered], ready it.",
+      "keywords": [
+        "Action",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
+      "printings": [
+        {
+          "id": "PR-VEN139a",
+          "uuid": "ba7cc6d0-c39a-5ad5-be71-565467efab52",
+          "collectorNumber": 139,
+          "suffix": "a",
+          "rarity": "rare",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737234_in_1000x1000.jpg",
+          "imageSource": "tcgplayer",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              737234
+            ]
+          },
+          "tcgplayer": {
+            "name": "Akali, Rogue Assassin",
             "match": "minted"
           },
           "finishes": [

@@ -15,6 +15,8 @@
         "Yordle",
         "Noxus"
       ],
+      "text": "I enter ready.\n:rb_exhaust:: Give a unit +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-001",
@@ -61,6 +63,12 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\n[Assault 2] (+2 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Ambush",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-002",
@@ -107,6 +115,11 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me to a battlefield, deal 2 to an enemy unit here.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-003",
@@ -153,6 +166,8 @@
       "tags": [
         "Shadow Isles"
       ],
+      "text": "If you've spent :rb_energy_4: or more to play a spell this turn, I have +4 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-004",
@@ -200,6 +215,11 @@
       "tags": [
         "Freljord"
       ],
+      "text": "[Ganking] (I can move from battlefield to battlefield.)\nWhen you play a spell, if you spent :rb_energy_4: or more, ready me.",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-005",
@@ -246,6 +266,12 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Assault 4] (+4 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Accelerate",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-006",
@@ -289,6 +315,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield. If it would die this turn, banish it instead.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-007",
@@ -335,6 +366,11 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Assault] (+1 :rb_might: while I'm an attacker.)\nIf a unit died this turn, I enter ready.",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-008",
@@ -377,6 +413,11 @@
         "fury"
       ],
       "energy": 2,
+      "text": "[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nReady a unit.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-009",
@@ -420,6 +461,13 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a unit [Assault 2] and [Ganking] this turn. (+2 :rb_might: while it's an attacker. It can move from battlefield to battlefield.)",
+      "keywords": [
+        "Action",
+        "Assault",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-010",
@@ -462,6 +510,8 @@
         "fury"
       ],
       "energy": 2,
+      "text": "When you play a unit during a showdown, you may exhaust this to draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-011",
@@ -509,6 +559,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, give your other units here [Assault] this turn. (+1 :rb_might: while they're attackers.)",
+      "keywords": [
+        "Ambush",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-012",
@@ -551,6 +607,12 @@
         "fury"
       ],
       "energy": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit. Double all damage that would be dealt to it this turn.",
+      "keywords": [
+        "Hidden",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-013",
@@ -594,6 +656,11 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield. If you control a facedown card, deal 4 to it instead.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-014",
@@ -637,6 +704,8 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "Draw 1, then draw 1 for each battlefield you or allies control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-015",
@@ -685,6 +754,12 @@
         "Dog",
         "Noxus"
       ],
+      "text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 :rb_might: and enter ready. (While you have 3+ XP, get the effect.)",
+      "keywords": [
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-016",
@@ -727,6 +802,12 @@
         "fury"
       ],
       "energy": 4,
+      "text": "[Repeat] — Discard 1 (You may pay the additional cost to repeat this spell's effect.)\nGive a unit [Assault 4] this turn. (+4 :rb_might: while it's an attacker.)",
+      "keywords": [
+        "Assault",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-017",
@@ -773,6 +854,8 @@
       "tags": [
         "Noxus"
       ],
+      "text": "When I conquer, if you assigned 3 or more excess damage, play two Gold gear tokens exhausted. (They have \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-018",
@@ -820,6 +903,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_1::rb_rune_fury: (:rb_energy_1::rb_rune_fury:: Attach this to a unit you control.)",
+      "effect": "At the end of your turn, if I didn't conquer this turn, unattach this and deal 4 to me.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-019",
@@ -862,6 +951,8 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "Deal 2 to a unit. Its controller may play this spell again for :rb_rune_rainbow:. If they do, this deals 1 additional Bonus Damage for each time this spell has dealt damage this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-020",
@@ -907,6 +998,11 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, you may return a friendly unit at a battlefield to its owner's hand.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-021",
@@ -958,6 +1054,13 @@
         "Jhin",
         "Ionia"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Ganking] (I can move from battlefield to battlefield.)\nWhen I move, [Add] :rb_energy_1::rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Deflect",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-022",
@@ -1032,6 +1135,8 @@
         "Katarina",
         "Noxus"
       ],
+      "text": "When you hide a card, ready me.\nWhen you play a card from face down, deal 2 to an enemy unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-023",
@@ -1084,6 +1189,14 @@
         "Rengar",
         "Ixtal"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Assault 2] (+2 :rb_might: while I'm an attacker.)\n[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Ganking] (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Accelerate",
+        "Assault",
+        "Deflect",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-024",
@@ -1153,6 +1266,11 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "[Legion][>] You may play me from your trash for :rb_energy_3::rb_rune_fury:. (Get the effect if you've played another card this turn.)",
+      "keywords": [
+        "Legion"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-025",
@@ -1203,6 +1321,8 @@
         "Shurima",
         "Xerath"
       ],
+      "text": ":rb_rune_fury:, :rb_exhaust:: Deal 3 to a unit. Use this ability only while I'm at a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-026",
@@ -1250,6 +1370,8 @@
         "Dragon",
         "Mount Targon"
       ],
+      "text": "When I conquer, give a friendly unit +8 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-027",
@@ -1300,6 +1422,12 @@
         "Pyke",
         "Bilgewater"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Ganking] (I can move from battlefield to battlefield.)\nYou may pay :rb_rune_fury: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, ready me and give me +2 :rb_might: this turn.",
+      "keywords": [
+        "Ganking",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-028",
@@ -1369,6 +1497,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nYour conquer effects for conquering here trigger an additional time.\nWhen I conquer, [Buff] a friendly unit. (Give it a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Accelerate",
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-029",
@@ -1442,6 +1576,11 @@
         "Vi",
         "Zaun"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n:rb_energy_2::rb_rune_fury:: Double my Might this turn.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-030",
@@ -1506,6 +1645,12 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +1 :rb_might: this turn.\n[Level 6][>] Give it +3 :rb_might: this turn instead. (While you have 6+ XP, get the effect.)",
+      "keywords": [
+        "Level",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-031",
@@ -1548,6 +1693,11 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nLook at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-032",
@@ -1595,6 +1745,11 @@
         "Cat",
         "Zaun"
       ],
+      "text": "When you play me, play a 1 :rb_might: Bird unit token with [Deflect] here. (Opponents must pay :rb_rune_rainbow: to choose it with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-033",
@@ -1642,6 +1797,11 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nWhen you play me, gain 2 XP.",
+      "keywords": [
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-034",
@@ -1688,6 +1848,8 @@
       "tags": [
         "Bandle City"
       ],
+      "text": "If an opponent controls a stunned unit, I cost :rb_energy_2: less and enter ready.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-035",
@@ -1735,6 +1897,12 @@
         "Cat",
         "Bilgewater"
       ],
+      "text": "[Shield 2] (+2 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-036",
@@ -1782,6 +1950,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "If a friendly unit died during your Beginning Phase this turn, I enter ready.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-037",
@@ -1825,6 +1995,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "Move an enemy unit.\n[Level 6][>] [Stun] an enemy unit. (While you have 6+ XP, get the effect. A stunned unit doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Level",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-038",
@@ -1872,6 +2048,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "effect": "[Level 3][>] I have an additional +1 :rb_might:. (While you have 3+ XP, get the effect.)",
+      "keywords": [
+        "Equip",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-039",
@@ -1918,6 +2101,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Hunt] (When I conquer or hold, gain 1 XP.)\n[Level 6][>] When you play me, draw 1. (While you have 6+ XP, get the effect.)",
+      "keywords": [
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-040",
@@ -1965,6 +2154,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhile I'm at a battlefield, your other units here have [Deflect].",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-041",
@@ -2007,6 +2201,13 @@
         "calm"
       ],
       "energy": 3,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\n[Stun] a unit. (It doesn't deal combat damage this turn.)\nIf you played this from your hand, draw 1.",
+      "keywords": [
+        "Action",
+        "Hidden",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-042",
@@ -2054,6 +2255,12 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "[Backline] (I must be assigned combat damage last.)\nWhen I hold, [Buff] all units here. (Give each a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Backline",
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-043",
@@ -2097,6 +2304,12 @@
       ],
       "energy": 4,
       "power": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose one —\n• Counter a spell.\n• Play four 1 :rb_might: Bird unit tokens with [Deflect]. (Opponents must pay :rb_rune_rainbow: to choose them with a spell or ability.)",
+      "keywords": [
+        "Deflect",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-044",
@@ -2139,6 +2352,11 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Action][>] Exhaust a unit you control, :rb_exhaust:: Move a different unit you control to the location of the unit you exhausted to pay for this ability.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-045",
@@ -2181,6 +2399,11 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit. Give it +1 :rb_might: this turn for each of the following tags among your units — Bird, Cat, Dog, and Poro.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-046",
@@ -2229,6 +2452,13 @@
         "Dog",
         "Ixtal"
       ],
+      "text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 :rb_might: and [Deflect]. (While you have 3+ XP, get the effect. Opponents must pay :rb_rune_rainbow: to choose a [Deflect] unit with a spell or ability.)",
+      "keywords": [
+        "Deflect",
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-047",
@@ -2276,6 +2506,12 @@
         "Yordle",
         "Ionia"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\nWhen I hold, play a ready 3 :rb_might: Sprite unit token with [Temporary] here. (Kill it at the start of its controller's next Beginning Phase, before scoring.)",
+      "keywords": [
+        "Shield",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-048",
@@ -2318,6 +2554,13 @@
         "calm"
       ],
       "energy": 2,
+      "text": "This enters exhausted.\n[Reaction][>] :rb_exhaust:: [Add] :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)\n[Level 6][>] [>>][Reaction][>] :rb_exhaust:: [Add] :rb_energy_1::rb_rune_rainbow:. (Use this ability only while you have 6+ XP.)",
+      "keywords": [
+        "Add",
+        "Level",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-049",
@@ -2364,6 +2607,8 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "When I hold, at the start of your next Main Phase, you may move an enemy unit to this battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-050",
@@ -2415,6 +2660,11 @@
         "Ivern",
         "Ionia"
       ],
+      "text": "When you play me or when I hold, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest. Then if you revealed a Bird, Cat, Dog, or Poro, do this: [Buff] a friendly unit. (Give it a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-051",
@@ -2488,6 +2738,12 @@
         "Mount Targon",
         "Nami"
       ],
+      "text": "You may pay :rb_rune_calm: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, [Stun] an enemy unit. (It doesn't deal combat damage this turn.)\nWhen I hold, the next time you play a unit this turn, ready it and [Buff] it.",
+      "keywords": [
+        "Buff",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-052",
@@ -2533,6 +2789,11 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "(Units with 0 :rb_might: can conquer and hold.)\nWhen you play me, draw 1.\n[Deathknell][>] Choose an opponent. They reveal their hand. You can look at their facedown cards this turn. Gain 1 XP. (When I die, get the effects.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-053",
@@ -2575,6 +2836,8 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "Move any number of enemy units with the same controller and a total Might of 8 or less to a single location.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-054",
@@ -2627,6 +2890,13 @@
         "Vex",
         "Shadow Isles"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nWhen you [Stun] an enemy unit at a battlefield, you may move me to that battlefield.",
+      "keywords": [
+        "Shield",
+        "Stun",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-055",
@@ -2703,6 +2973,11 @@
         "Bandle City",
         "Yuumi"
       ],
+      "text": "When I attack or defend, give one of your other units here +3 :rb_might: and [Tank] this turn. (It must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-056",
@@ -2750,6 +3025,11 @@
         "Cat",
         "Freljord"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)\nYour units here with less Might than me can't be chosen by enemy spells and abilities.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-057",
@@ -2801,6 +3081,11 @@
         "Lillia",
         "Ionia"
       ],
+      "text": "When you play a token unit, give me +1 :rb_might: this turn.\nYour token units have [Tank]. (They must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-058",
@@ -2875,6 +3160,11 @@
         "Master Yi",
         "Ionia"
       ],
+      "text": "[Level 3][>] I cost :rb_energy_2::rb_rune_calm: less. (While you have 3+ XP, get the effect.)\n[Level 6][>] I cost :rb_energy_4::rb_rune_calm::rb_rune_calm: less instead.\n[Level 11][>] I cost :rb_energy_6::rb_rune_calm::rb_rune_calm::rb_rune_calm: less instead.\n[Level 16][>] I can't be chosen by enemy spells and abilities.",
+      "keywords": [
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-059",
@@ -2945,6 +3235,11 @@
         "Shadow Isles",
         "Spider"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nEnemy units here with less Might than me don't deal combat damage.\nWhen I hold, draw 1.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-060",
@@ -3009,6 +3304,12 @@
         "mind"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nDraw 1.",
+      "keywords": [
+        "Reaction",
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-061",
@@ -3055,6 +3356,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Deathknell][>] [Predict 2]. (When I die, look at the top two cards of your Main Deck. Recycle any of them and put the rest back in any order.)",
+      "keywords": [
+        "Deathknell",
+        "Predict"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-062",
@@ -3097,6 +3404,12 @@
         "mind"
       ],
       "energy": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -4 :rb_might: this turn.\n[Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
+      "keywords": [
+        "Predict",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-063",
@@ -3143,6 +3456,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When you play me, look at the top 4 cards of your Main Deck. You may reveal a spell with Energy cost :rb_energy_4: or more from among them and draw it. Recycle the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-064",
@@ -3189,6 +3504,8 @@
       "tags": [
         "Freljord"
       ],
+      "text": "When I attack, you may pay :rb_energy_1: to give a unit here -1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-065",
@@ -3231,6 +3548,11 @@
         "mind"
       ],
       "energy": 7,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -10 :rb_might: this turn.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-066",
@@ -3278,6 +3600,11 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "[Deathknell][>] Deal 4 to an enemy unit. (When I die, get the effect.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-067",
@@ -3325,6 +3652,8 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "When another friendly unit dies, give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-068",
@@ -3367,6 +3696,11 @@
         "mind"
       ],
       "energy": 5,
+      "text": "Play two ready 3 :rb_might: Sprite unit tokens with [Temporary]. (Kill each at the start of its controller's Beginning Phase, before scoring.)",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-069",
@@ -3409,6 +3743,11 @@
         "mind"
       ],
       "energy": 2,
+      "text": "Give a gear [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-070",
@@ -3455,6 +3794,12 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, give your other units here [Shield] this turn. (+1 :rb_might: while they're defenders.)",
+      "keywords": [
+        "Ambush",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-071",
@@ -3498,6 +3843,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose a battlefield and an enemy unit there. Deal 4 to that unit and 1 to each other enemy unit there.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-072",
@@ -3540,6 +3890,8 @@
         "mind"
       ],
       "energy": 4,
+      "text": "Deal 3 to an enemy unit. When it dies this turn, play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-073",
@@ -3582,6 +3934,8 @@
         "mind"
       ],
       "energy": 2,
+      "text": "When you draw your second card each turn, give a friendly unit +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-074",
@@ -3630,6 +3984,13 @@
         "Dog",
         "Ionia"
       ],
+      "text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 :rb_might: and [Ganking]. (While you have 3+ XP, get the effect. A [Ganking] unit can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking",
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-075",
@@ -3677,6 +4038,11 @@
         "Fae",
         "Ionia"
       ],
+      "text": "I have +1 :rb_might: for each of your units with [Temporary] at my battlefield.",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-076",
@@ -3723,6 +4089,8 @@
       "tags": [
         "Shadow Isles"
       ],
+      "text": "Your token units have +1 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-077",
@@ -3766,6 +4134,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Temporary] (Kill this at the start of its controller's Beginning Phase, before scoring.)\nWhen you play this, play a ready 3 :rb_might: Sprite unit token with [Temporary] to your base.\n[Deathknell][>] Repeat this gear's play effect. (When this dies, get the effect.)",
+      "keywords": [
+        "Deathknell",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-078",
@@ -3817,6 +4191,11 @@
         "Diana",
         "Mount Targon"
       ],
+      "text": "When a showdown begins here, you may pay :rb_energy_1:. If you do, [Predict], then reveal the top card of your Main Deck. If it's a spell, draw it. (To Predict, look at the top card of your Main Deck. You may recycle it.)",
+      "keywords": [
+        "Predict"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-079",
@@ -3891,6 +4270,8 @@
         "Ionia",
         "Hwei"
       ],
+      "text": "When I move, draw 1, then discard 1. Then, do the following based on the discarded card's type:\n• Spell — Draw 1.\n• Gear — Ready up to 2 runes.\n• Unit — Give me +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-080",
@@ -3936,6 +4317,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Temporary] (Kill me at the start of my controller's Beginning Phase, before scoring.)\nWhen you play me, play two Reflection unit tokens here. They become copies of me.",
+      "keywords": [
+        "Hidden",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-081",
@@ -3987,6 +4374,12 @@
         "Lillia",
         "Ionia"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\nWhen I move from a location, play a 3 :rb_might: Sprite unit token with [Temporary] there. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "keywords": [
+        "Accelerate",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-082",
@@ -4051,6 +4444,13 @@
         "mind"
       ],
       "energy": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nChoose a unit you control and another unit you control at a different location. If at least one of them has [Temporary], move each to the other's location. Draw 1.",
+      "keywords": [
+        "Action",
+        "Hidden",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-083",
@@ -4098,6 +4498,11 @@
         "Fae",
         "Ionia"
       ],
+      "text": "When you play me or at the start of your Beginning Phase, play a ready 3 :rb_might: Sprite unit token with [Temporary] to your base. (Kill them at the start of their controller's next Beginning Phase, before scoring.)",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-084",
@@ -4139,6 +4544,12 @@
         "mind"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Temporary] (Kill this at the start of its controller's Beginning Phase, before scoring.)\nWhen an opponent scores, draw 1.",
+      "keywords": [
+        "Reaction",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-085",
@@ -4190,6 +4601,8 @@
         "Icathia",
         "Zilean"
       ],
+      "text": "Once each turn, if you would play a token unit while I'm at a battlefield, you may play that token and an additional copy of it instead.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-086",
@@ -4236,6 +4649,12 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "[Shield 2] (+2 :rb_might: while I'm a defender.)\nYour hold effects for holding here trigger an additional time.\nWhen I hold, [Add] :rb_rune_rainbow: at the start of your next Main Phase. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-087",
@@ -4300,6 +4719,11 @@
         "mind"
       ],
       "energy": 4,
+      "text": "At the start of your Beginning Phase, if you have exactly 4 cards in hand and exactly 4 units at battlefields, you win the game.\nDiscard 1, :rb_exhaust:: Play a 1 :rb_might: Bird unit token with [Deflect]. (Opponents must pay :rb_rune_rainbow: to choose it with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-088",
@@ -4350,6 +4774,11 @@
         "Jhin",
         "Ionia"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nIf you've spent :rb_energy_4: or more to play a spell this turn, you may play me for :rb_rune_mind:.",
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-089",
@@ -4423,6 +4852,12 @@
         "Noxus",
         "LeBlanc"
       ],
+      "text": "[Backline] (I must be assigned combat damage last.)\nYour [Temporary] effects at my battlefield don't trigger.",
+      "keywords": [
+        "Backline",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-090",
@@ -4487,6 +4922,11 @@
         "body"
       ],
       "energy": 5,
+      "text": "Draw 2.\n[Level 6][>] This costs :rb_energy_2: less. (While you have 6+ XP, get the effect.)\n[Level 11][>] This costs :rb_energy_4: less instead.",
+      "keywords": [
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-091",
@@ -4533,6 +4973,8 @@
       "tags": [
         "Demacia"
       ],
+      "text": "When you play me, gain 1 XP.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-092",
@@ -4579,6 +5021,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Reaction][>] :rb_exhaust:: [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-093",
@@ -4626,6 +5074,12 @@
         "Yordle",
         "Mount Targon"
       ],
+      "text": "[Hunt] (When I conquer or hold, gain 1 XP.)\n[Level 6][>] I have +1 :rb_might:. (While you have 6+ XP, get the effect.)",
+      "keywords": [
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-094",
@@ -4668,6 +5122,11 @@
         "body"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +3 :rb_might: this turn. When it wins a combat this turn, gain 2 XP.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-095",
@@ -4715,6 +5174,13 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)",
+      "effect": "[Hunt] (When I conquer or hold, gain 1 XP.)",
+      "keywords": [
+        "Equip",
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-096",
@@ -4761,6 +5227,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When you play me, draw 1 if your other units have total Might 5 or more.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-097",
@@ -4807,6 +5275,11 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "[Level 11][>] I have +4 :rb_might:. (While you have 11+ XP, get the effect.)",
+      "keywords": [
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-098",
@@ -4853,6 +5326,12 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Shield 2] (+2 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-099",
@@ -4899,6 +5378,11 @@
       "tags": [
         "Freljord"
       ],
+      "text": "[Hunt 3] (When I conquer or hold, gain 3 XP.)",
+      "keywords": [
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-100",
@@ -4941,6 +5425,8 @@
         "body"
       ],
       "energy": 3,
+      "text": "Move a unit you control to a battlefield you control. Then, choose an opponent. They move a unit they control to the same battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-101",
@@ -4987,6 +5473,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nSpend 2 XP: [Buff] me. (Give me a +1 :rb_might: buff if I don't have one.)",
+      "keywords": [
+        "Buff",
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-102",
@@ -5029,6 +5521,11 @@
         "body"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose one —\n• Choose up to 3 cards from opponents' trashes. Their owners recycle them.\n• Draw 1.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-103",
@@ -5076,6 +5573,8 @@
         "Dragon",
         "Mount Targon"
       ],
+      "text": "When you play me or another Dragon, ready up to 2 runes.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-104",
@@ -5122,6 +5621,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When I move, you may move an enemy unit here with less Might than me to a different battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-105",
@@ -5165,6 +5666,11 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit at a battlefield. Counter an enemy spell or ability that chooses it and no other friendly unit.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-106",
@@ -5207,6 +5713,8 @@
         "body"
       ],
       "energy": 2,
+      "text": "Choose a friendly unit and a battlefield. Move all enemy units at that battlefield with less Might than the chosen unit to their base. Gain 1 XP.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-107",
@@ -5253,6 +5761,11 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "If you've gained XP this turn, I have +1 :rb_might: and [Ganking]. (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-108",
@@ -5295,6 +5808,8 @@
         "body"
       ],
       "energy": 1,
+      "text": "When you play a unit, you may pay :rb_energy_1: to gain 1 XP.\nSpend 3 XP, :rb_exhaust:: Ready a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-109",
@@ -5337,6 +5852,8 @@
       ],
       "energy": 6,
       "power": 2,
+      "text": "Choose two units. They deal damage equal to their Mights to each other.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-110",
@@ -5383,6 +5900,8 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "I can't move to base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-111",
@@ -5429,6 +5948,8 @@
         "Fae",
         "Ionia"
       ],
+      "text": "When I move to a battlefield, you may move an enemy unit to that battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-112",
@@ -5479,6 +6000,14 @@
         "Master Yi",
         "Ionia"
       ],
+      "text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 6][>] I have [Deflect] and [Ganking]. (While you have 6+ XP, opponents must pay :rb_rune_rainbow: to choose me with a spell or ability and I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Deflect",
+        "Ganking",
+        "Hunt",
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-113",
@@ -5554,6 +6083,11 @@
         "Ixtal",
         "Nidalee"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen I win a combat, draw 1. (I win if I remain after combat.)",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-114",
@@ -5606,6 +6140,12 @@
         "Kathkan",
         "Demon"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\n[Ganking] (I can move from battlefield to battlefield.)\nWhen I move, gain 1 XP.",
+      "keywords": [
+        "Accelerate",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-115",
@@ -5657,6 +6197,11 @@
         "Demacia",
         "Poppy"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen you play me, if an opponent's score is within 3 points of the Victory Score, ready me and gain 3 XP.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-116",
@@ -5727,6 +6272,11 @@
         "Shadow Isles",
         "Spider"
       ],
+      "text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\nI can be played to an occupied battlefield if an enemy unit is alone there.\nFriendly units can be played to an occupied battlefield if an enemy unit is alone there.",
+      "keywords": [
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-117",
@@ -5774,6 +6324,8 @@
         "Dragon",
         "Demacia"
       ],
+      "text": "Any amount of your damage is enough to kill enemy units.\nWhen you play me, choose up to one enemy unit at each location. Deal 1 to them.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-118",
@@ -5848,6 +6400,11 @@
         "Kha'Zix",
         "The Void"
       ],
+      "text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nWhen I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.",
+      "keywords": [
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-119",
@@ -5923,6 +6480,11 @@
         "Rengar",
         "Ixtal"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nI can be played to a battlefield where there are enemy units (even if you don't have units there).",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-120",
@@ -5992,6 +6554,8 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "When you play me, choose a player. They discard 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-121",
@@ -6038,6 +6602,8 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "If you've played a spell this turn, you may pay :rb_rune_chaos: as an additional cost to play me. If you do, I enter ready.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-122",
@@ -6084,6 +6650,8 @@
       "tags": [
         "Shadow Isles"
       ],
+      "text": "When you play me, discard 1, then draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-123",
@@ -6126,6 +6694,8 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "Move an enemy unit from a battlefield to its base. Then, if there's an enemy unit alone at that battlefield, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-124",
@@ -6168,6 +6738,11 @@
         "chaos"
       ],
       "energy": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nDiscard 1, then draw 2.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-125",
@@ -6214,6 +6789,11 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "Spend 3 XP: Give your units here [Ganking] this turn. (We can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-126",
@@ -6261,6 +6841,11 @@
         "Fae",
         "Ionia"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_chaos: as an additional cost to have me enter ready.)\nWhen I move to a battlefield, gain 2 XP.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-127",
@@ -6304,6 +6889,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nReturn a friendly unit and an enemy unit to their owners' hands.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-128",
@@ -6350,6 +6940,8 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "When another friendly unit dies, gain 1 XP.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-129",
@@ -6396,6 +6988,11 @@
       "tags": [
         "Shadow Isles"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen you play me, choose an opponent. They play a 1 :rb_might: Bird unit token with [Deflect].",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-130",
@@ -6438,6 +7035,12 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell. Return it to its owner's hand instead of putting it in their trash.\n[Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
+      "keywords": [
+        "Predict",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-131",
@@ -6485,6 +7088,8 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "When you play me, return all units with 2 :rb_might: or less to their owners' hands.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-132",
@@ -6528,6 +7133,11 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "When you play this, you may move an enemy unit.\nWhen you move an enemy unit, you may exhaust this to [Stun] it. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-133",
@@ -6571,6 +7181,13 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\n[Stun] an attacking enemy unit. If it's already stunned, return it to its owner's hand instead. (A stunned unit doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Action",
+        "Repeat",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-134",
@@ -6617,6 +7234,8 @@
       "tags": [
         "Piltover"
       ],
+      "text": "When you play me, choose an opponent. They reveal their hand. You may pay 2 XP to choose a card from their hand. If you do, they discard that card and draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-135",
@@ -6659,6 +7278,11 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "This enters exhausted.\nKill this, :rb_energy_1:, :rb_exhaust:: [Predict 2], then draw 1. Gain 1 XP. (To Predict 2, look at the top two cards of your Main Deck. Recycle any of them and put the rest back in any order.)",
+      "keywords": [
+        "Predict"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-136",
@@ -6707,6 +7331,8 @@
         "Poro",
         "Shadow Isles"
       ],
+      "text": "When I attack, you may pay :rb_energy_1: to move an enemy unit here to its base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-137",
@@ -6749,6 +7375,8 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "As you play this, name a tag. (For example, Miss Fortune, Demacia, and Poro are tags.)\n:rb_exhaust:: Give a unit with the named tag -2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-138",
@@ -6792,6 +7420,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nChoose a battlefield. An opponent reveals their hand. You may choose a unit from it. They play that unit to that battlefield, ignoring any and all costs. When they do, [Stun] it. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Hidden",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-139",
@@ -6834,6 +7468,8 @@
       ],
       "energy": 5,
       "power": 2,
+      "text": "You may spend 5 XP as an additional cost to play this.\nChoose an enemy unit at a battlefield with 3 :rb_might: or less. If you paid the additional cost, choose any enemy unit at a battlefield instead. Take control of it, exhaust it, and recall it.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-140",
@@ -6884,6 +7520,12 @@
         "Evelynn",
         "Demon"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Backline] (I must be assigned combat damage last.)\nWhen you play me from face down on your turn, you may move an enemy unit at a different location to my battlefield.",
+      "keywords": [
+        "Backline",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-141",
@@ -6926,6 +7568,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs an additional cost to play this, kill a friendly unit.\nPlay a unit from your trash that costs no more Energy and no more Power than the killed unit, ignoring its cost.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-142",
@@ -6977,6 +7624,11 @@
         "Kha'Zix",
         "The Void"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen I attack or defend, if an enemy unit is alone here, give me +2 :rb_might: this turn and gain 2 XP.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-143",
@@ -7046,6 +7698,8 @@
       "tags": [
         "Bandle City"
       ],
+      "text": "I can't be readied.\n:rb_rune_chaos:: Move me to an occupied enemy battlefield if my Might is greater than the total Might of enemy units there.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-144",
@@ -7096,6 +7750,12 @@
         "Pyke",
         "Bilgewater"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Backline] (I must be assigned combat damage last.)\nOnce each turn, when an enemy unit dies while I'm at a battlefield, play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "keywords": [
+        "Backline",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-145",
@@ -7170,6 +7830,11 @@
         "Ionia",
         "Syndra"
       ],
+      "text": "While I'm in a showdown, your spells have [Repeat] :rb_energy_2::rb_rune_chaos:. (You may pay the additional cost to repeat the spell's effect.)",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-146",
@@ -7216,6 +7881,8 @@
       "tags": [
         "The Void"
       ],
+      "text": "As you play me, add the Baron Pit battlefield token to the board if it's not there already. If you do, I enter there. (It has \"Units can move here from anywhere.\")\nI can't be chosen by enemy spells and abilities.\nOther friendly units have +2 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-147",
@@ -7281,6 +7948,8 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "When you play this, banish all units from your trash.\n:rb_exhaust:: Play a unit banished with this. (You must pay its costs.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-148",
@@ -7332,6 +8001,11 @@
         "Diana",
         "Mount Targon"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play a spell, give me +2 :rb_might: this turn.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-149",
@@ -7406,6 +8080,12 @@
         "Vex",
         "Shadow Isles"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen an opponent plays a unit while I'm at a battlefield, [Stun] it. They can't move it this turn. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Deflect",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-150",
@@ -7476,6 +8156,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "[Level 3][>] I enter ready. (While you have 3+ XP, get the effect.)",
+      "keywords": [
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-151",
@@ -7522,6 +8207,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Assault] (+1 :rb_might: while I'm an attacker.)\n[Deathknell][>] Channel 1 rune exhausted. (When I die, get the effect.)",
+      "keywords": [
+        "Assault",
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-152",
@@ -7569,6 +8260,12 @@
         "Mech",
         "Zaun"
       ],
+      "text": "[Deathknell][>] Play a 1 :rb_might: Bird unit token with [Deflect] to your base. (When I die, get the effect. Opponents must pay :rb_rune_rainbow: to choose a [Deflect] unit with a spell or ability.)",
+      "keywords": [
+        "Deathknell",
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-153",
@@ -7616,6 +8313,8 @@
         "Bird",
         "Noxus"
       ],
+      "text": "I have +2 :rb_might: while I'm attacking with another unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-154",
@@ -7658,6 +8357,12 @@
         "order"
       ],
       "energy": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +1 :rb_might: this turn and [Stun] an enemy unit at its location. (A stunned unit doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Action",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-155",
@@ -7705,6 +8410,11 @@
         "Poro",
         "Freljord"
       ],
+      "text": "[Deathknell][>] If I didn't die alone, draw 1. (When I die, get the effect. I wasn't alone if there were other friendly units here.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-156",
@@ -7752,6 +8462,8 @@
         "Elite",
         "Demacia"
       ],
+      "text": "When you play me, gain 1 XP for each friendly unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-157",
@@ -7799,6 +8511,11 @@
       "tags": [
         "Equipment"
       ],
+      "text": "When you play this, gain 1 XP.\n[Equip] — Spend 1 XP (Pay the cost: Attach this to a unit you control.)",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-158",
@@ -7842,6 +8559,8 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "Kill a unit at a battlefield with 3 :rb_might: or less.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-159",
@@ -7889,6 +8608,11 @@
         "Poro",
         "Freljord"
       ],
+      "text": ":rb_exhaust:: Play two 1 :rb_might: Bird unit tokens with [Deflect]. Use this ability only while I'm at a battlefield. (Opponents must pay :rb_rune_rainbow: to choose a [Deflect] unit with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-160",
@@ -7931,6 +8655,12 @@
         "order"
       ],
       "energy": 2,
+      "text": "[Vision] (When you play this, look at the top card of your Main Deck. You may recycle it.)\n[Action][>] Kill this, :rb_exhaust:: Give a unit +2 :rb_might: this turn.",
+      "keywords": [
+        "Action",
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-161",
@@ -7978,6 +8708,12 @@
         "Fae",
         "Ionia"
       ],
+      "text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nSpend 2 XP: [Buff] me. (Give me a +1 :rb_might: buff if I don't have one.)",
+      "keywords": [
+        "Buff",
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-162",
@@ -8024,6 +8760,8 @@
       "tags": [
         "Demacia"
       ],
+      "text": "Opponents must pay :rb_rune_rainbow: for each unit beyond the first to move multiple units to my battlefield at the same time.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-163",
@@ -8072,6 +8810,8 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "You may spend 3 XP as an additional cost to play me.\nWhen you play me, each player must kill one of their units. If you paid my additional cost, you don't kill a unit this way.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-164",
@@ -8114,6 +8854,11 @@
         "order"
       ],
       "energy": 2,
+      "text": "Choose a friendly unit without [Temporary]. Give it [Temporary]. Draw 2. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-165",
@@ -8162,6 +8907,11 @@
         "Dog",
         "Freljord"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nAs an additional cost to play me, kill a Bird, Cat, Dog, or Poro you control. You may play me to its battlefield (even if you don't have other units there).",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-166",
@@ -8210,6 +8960,8 @@
         "Dog",
         "Mount Targon"
       ],
+      "text": "When you play me, return a Bird, Cat, Dog, or Poro from your trash to your hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-167",
@@ -8253,6 +9005,8 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "This costs :rb_energy_2: less if you choose a Bird, Cat, Dog, or Poro.\nPlay a unit with cost no more than :rb_energy_2: and no more than :rb_rune_rainbow: from your trash, ignoring its cost.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-168",
@@ -8305,6 +9059,8 @@
         "Freljord",
         "Ashe"
       ],
+      "text": "When you play me, choose an opponent. They reveal their hand. Choose a card revealed this way and banish it. When they hold, return it to their hand (even if I'm no longer on the board).",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-169",
@@ -8352,6 +9108,11 @@
         "Noxus",
         "Demon"
       ],
+      "text": "You may kill a friendly unit as an additional cost to play me. If you do, I cost :rb_energy_1: less for each Energy it costs and :rb_rune_order: less for each Power it costs.\n[Ganking] (I can move from battlefield to battlefield.)\nWhen I attack, the defender must kill one of their units here.",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-170",
@@ -8403,6 +9164,12 @@
         "Demacia",
         "Galio"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Tank] (I must be assigned combat damage first.)\nI don't deal combat damage.",
+      "keywords": [
+        "Deflect",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-171",
@@ -8454,6 +9221,12 @@
         "Noxus",
         "LeBlanc"
       ],
+      "text": "[Assault] (+1 :rb_might: while I'm an attacker.)\n[Deathknell][>] Draw 1. If it's your Beginning Phase, draw 2 instead. (When I die, get the effect.)",
+      "keywords": [
+        "Assault",
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-172",
@@ -8518,6 +9291,12 @@
         "order"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs an additional cost to play this, kill a friendly [Mighty] unit. (A unit is Mighty while it has 5+ :rb_might:.)\nDraw 2 and channel 1 rune exhausted.",
+      "keywords": [
+        "Mighty",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-173",
@@ -8559,6 +9338,8 @@
         "order"
       ],
       "energy": 6,
+      "text": "The first time a friendly unit dies during your Beginning Phase each turn, each opponent must kill one of their units.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-174",
@@ -8600,6 +9381,11 @@
         "order"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. The next time it would die this turn, heal it, exhaust it, and recall it instead. (Send it to base. This isn't a move.)",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-175",
@@ -8651,6 +9437,12 @@
         "Vi",
         "Piltover"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen I attack, [Stun] an enemy unit here. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Ambush",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-176",
@@ -8724,6 +9516,8 @@
         "Ivern",
         "Ionia"
       ],
+      "text": "As you play me, choose Bird, Cat, Dog, or Poro. I gain that tag.\nWhen I conquer or hold, score 1 point if your units have all of the following tags among them — Bird, Cat, Dog, and Poro.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-177",
@@ -8799,6 +9593,12 @@
         "Demacia",
         "Poppy"
       ],
+      "text": "You may spend 3 XP as an additional cost to play me. If you do, I cost :rb_energy_3: less.\n[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\n[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Ambush",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-178",
@@ -8868,6 +9668,11 @@
       "tags": [
         "The Void"
       ],
+      "text": "When I move to a battlefield, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest.\n[Deathknell][>] Play a unit from your hand to your base, ignoring its Energy cost. (When I die, get the effect. You must still pay its Power cost.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-179",
@@ -8933,6 +9738,8 @@
       ],
       "energy": 9,
       "power": 3,
+      "text": "Kill all units.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-180",
@@ -8977,6 +9784,8 @@
       "tags": [
         "Jhin"
       ],
+      "text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-181",
@@ -9022,6 +9831,11 @@
       "tags": [
         "Jhin"
       ],
+      "text": "[Repeat] — :rb_energy_1: / :rb_rune_rainbow: / :rb_energy_1::rb_rune_rainbow: (You may pay each additional cost to repeat this spell's effect.)\nChoose one you haven't already chosen —\n• Draw 1.\n• Deal 2 to a unit at a battlefield.\n• Deal 3 to a unit at a base.\n• Give a unit at a battlefield -4 :rb_might: this turn.",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-182",
@@ -9066,6 +9880,8 @@
       "tags": [
         "Rengar"
       ],
+      "text": "When you play a unit, give a unit +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-183",
@@ -9112,6 +9928,11 @@
       "tags": [
         "Rengar"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nBanish a friendly unit, then its owner plays it to any battlefield, ignoring its cost.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-184",
@@ -9156,6 +9977,8 @@
       "tags": [
         "Pyke"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-185",
@@ -9202,6 +10025,8 @@
       "tags": [
         "Pyke"
       ],
+      "text": "Kill a unit at a battlefield. Then, if it had 3 :rb_might: or less, you may play this from your trash for :rb_rune_rainbow:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-186",
@@ -9246,6 +10071,8 @@
       "tags": [
         "Vi"
       ],
+      "text": "When you conquer, if you assigned 3 or more excess damage, you may exhaust me to ready a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-187",
@@ -9294,6 +10121,12 @@
         "Vi",
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_3::rb_rune_rainbow:. This ability's Energy cost is reduced by the Might of the unit you choose. (Pay the cost: Attach this to a unit you control.)",
+      "effect": "When I conquer, if you assigned 3 or more excess damage, draw 1.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-188",
@@ -9338,6 +10171,11 @@
       "tags": [
         "Lillia"
       ],
+      "text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-189",
@@ -9384,6 +10222,11 @@
       "tags": [
         "Lillia"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell. Its controller can't play spells this turn.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-190",
@@ -9428,6 +10271,11 @@
       "tags": [
         "Master Yi"
       ],
+      "text": "[Level 6][>] Your units have +1 :rb_might:. (While you have 6+ XP, get the effect.)\n[Level 11][>] Your units enter ready.",
+      "keywords": [
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-191",
@@ -9474,6 +10322,11 @@
       "tags": [
         "Master Yi"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose a friendly unit. It deals damage equal to its Might split among enemy units at battlefields. Then for each unit this kills, do this: Gain 1 XP.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-192",
@@ -9518,6 +10371,8 @@
       "tags": [
         "Vex"
       ],
+      "text": "When you or an ally hold, you may exhaust me to draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-193",
@@ -9565,6 +10420,12 @@
         "Vex",
         "Shadow Isles"
       ],
+      "text": "If you play me to a battlefield, I enter ready.\n[Action][>] :rb_energy_1::rb_rune_rainbow:, :rb_exhaust:: [Stun] an enemy unit attacking here. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Action",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-194",
@@ -9609,6 +10470,8 @@
       "tags": [
         "Ivern"
       ],
+      "text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token. (Bird, Cat, Dog, Poro, and Ivern units have +1 :rb_might: in Brush. It can be swapped back when scored.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-195",
@@ -9657,6 +10520,11 @@
         "Ivern",
         "Ionia"
       ],
+      "text": "I enter ready.\nReduce my cost by :rb_energy_1: for each of the following tags among your units — Bird, Cat, Dog, and Poro.\nWhen I attack while your units have all 4 tags, [Stun] an enemy unit here. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-196",
@@ -9701,6 +10569,12 @@
       "tags": [
         "Diana"
       ],
+      "text": "[Reaction][>] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-197",
@@ -9747,6 +10621,11 @@
       "tags": [
         "Diana"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose a battlefield where you have units. You may move up to one enemy unit to that battlefield. Then give enemy units there -2 :rb_might: this turn.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-198",
@@ -9791,6 +10670,11 @@
       "tags": [
         "LeBlanc"
       ],
+      "text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-199",
@@ -9837,6 +10721,11 @@
       "tags": [
         "LeBlanc"
       ],
+      "text": "Choose a unit. Play a ready Reflection unit token to your base. It becomes a copy of that unit. Give it [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-200",
@@ -9881,6 +10770,11 @@
       "tags": [
         "Kha'Zix"
       ],
+      "text": "When you win a combat, gain 1 XP.\nSpend 1 XP, :rb_exhaust:: [Buff] a unit.\nSpend 2 XP, :rb_exhaust:: Move an exhausted friendly unit from a battlefield to its base.",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-201",
@@ -9927,6 +10821,8 @@
       "tags": [
         "Kha'Zix"
       ],
+      "text": "Move a friendly unit, then move an enemy unit. (If they both move to a battlefield you don't control, you're the attacker.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-202",
@@ -9971,6 +10867,8 @@
       "tags": [
         "Poppy"
       ],
+      "text": "When you hold, gain 1 XP.\nSpend 3 XP, :rb_exhaust:: Draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-203",
@@ -10017,6 +10915,11 @@
       "tags": [
         "Poppy"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose an enemy unit at a battlefield. Its owner places it on the top or bottom of their Main Deck.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-204",
@@ -10057,6 +10960,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When a player plays a spell, they may give a unit they control here +1 :rb_might: this turn.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-205",
@@ -10098,6 +11003,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "If a unit here would die during combat, its controller may pay :rb_rune_rainbow::rb_rune_rainbow::rb_rune_rainbow: to heal it, exhaust it, and recall it instead.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-206",
@@ -10139,6 +11046,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, you may move a unit at a battlefield to its base.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-207",
@@ -10180,6 +11089,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "Units here with [Temporary] have [Shield]. (+1 :rb_might: while they're defenders.)",
+      "keywords": [
+        "Shield",
+        "Temporary"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-208",
@@ -10221,6 +11136,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "At the start of your Beginning Phase, you may kill a unit you control here to draw 1. (This happens before scoring.)",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-209",
@@ -10262,6 +11179,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "While a unit here is defending alone, it has -2 :rb_might:. (It's alone if there are no other friendly units here.)",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-210",
@@ -10303,6 +11222,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "While you control this battlefield, when you play a spell, if you spent :rb_energy_4: or more, [Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
+      "keywords": [
+        "Predict"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-211",
@@ -10344,6 +11268,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "At the start of each player's Beginning Phase, deal 1 to each unit here. (This happens before scoring.)",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-212",
@@ -10385,6 +11311,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "Units here have \":rb_exhaust:: Gain 1 XP.\"",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-213",
@@ -10426,6 +11354,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When a unit here is returned to a player's hand, that player may pay :rb_energy_1: to channel 1 rune exhausted.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-214",
@@ -10467,6 +11397,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "The first time a player plays a non-token unit here each turn, they may move another unit they control here to its base.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-215",
@@ -10508,6 +11440,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, give your next spell this turn [Repeat] equal to its base cost. (You may pay the additional cost to repeat the spell's effect.)",
+      "keywords": [
+        "Repeat"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-216",
@@ -10549,6 +11486,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, if you assigned 3 or more excess damage, play a 1 :rb_might: Bird unit token with [Deflect].",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-217",
@@ -10590,6 +11532,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "When a player plays a unit here, they may pay :rb_energy_1: to [Buff] it. (Give it a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-218",
@@ -10631,6 +11578,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, your non-token units cost :rb_energy_1: more to play this turn.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-219",
@@ -10677,6 +11626,11 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Deflect]",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-220",
@@ -10723,6 +11677,11 @@
         "Poro",
         "Freljord"
       ],
+      "text": "[Deathknell][>] If I died alone, draw 1.",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-221",
@@ -10770,6 +11729,8 @@
         "Pirate",
         "Bilgewater"
       ],
+      "text": "When I conquer, play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-222",
@@ -10816,6 +11777,11 @@
         "Poro",
         "Freljord"
       ],
+      "text": "[Weaponmaster]",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-223",
@@ -10861,6 +11827,11 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Vision]",
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-224",
@@ -10906,6 +11877,11 @@
       "tags": [
         "Poro"
       ],
+      "text": "[Assault]",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-225",
@@ -10950,6 +11926,8 @@
       "tags": [
         "Jhin"
       ],
+      "text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-226",
@@ -11017,6 +11995,8 @@
       "tags": [
         "Rengar"
       ],
+      "text": "When you play a unit, give a unit +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-227",
@@ -11084,6 +12064,8 @@
       "tags": [
         "Pyke"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-228",
@@ -11151,6 +12133,8 @@
       "tags": [
         "Vi"
       ],
+      "text": "When you conquer, if you assigned 3 or more excess damage, you may exhaust me to ready a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-229",
@@ -11218,6 +12202,11 @@
       "tags": [
         "Lillia"
       ],
+      "text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-230",
@@ -11285,6 +12274,11 @@
       "tags": [
         "Master Yi"
       ],
+      "text": "[Level 6][>] Your units have +1 :rb_might:.\n[Level 11][>] Your units enter ready.",
+      "keywords": [
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-231",
@@ -11352,6 +12346,8 @@
       "tags": [
         "Vex"
       ],
+      "text": "When you or an ally hold, you may exhaust me to draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-232",
@@ -11419,6 +12415,8 @@
       "tags": [
         "Ivern"
       ],
+      "text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-233",
@@ -11486,6 +12484,12 @@
       "tags": [
         "Diana"
       ],
+      "text": "[Reaction][>] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns.",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-234",
@@ -11553,6 +12557,11 @@
       "tags": [
         "LeBlanc"
       ],
+      "text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-235",
@@ -11620,6 +12629,11 @@
       "tags": [
         "Kha'Zix"
       ],
+      "text": "When you win a combat, gain 1 XP.\nSpend 1 XP, :rb_exhaust:: [Buff] a unit.\nSpend 2 XP, :rb_exhaust:: Move an exhausted friendly unit from a battlefield to its base.",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-236",
@@ -11687,6 +12701,8 @@
       "tags": [
         "Poppy"
       ],
+      "text": "When you hold, gain 1 XP.\nSpend 3 XP, :rb_exhaust:: Draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-237",
@@ -11756,6 +12772,8 @@
       "tags": [
         "The Void"
       ],
+      "text": "As you play me, add the Baron Pit battlefield token to the board if it's not there already. If you do, I enter there.\nI can't be chosen by enemy spells and abilities.\nOther friendly units have +2 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-238",
@@ -11796,6 +12814,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "(You can't start the game with a token battlefield.)\nUnits can move here from anywhere.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-T01",
@@ -11833,6 +12853,11 @@
       "tags": [
         "Bird"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-T02",
@@ -11866,6 +12891,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "Bird, Cat, Dog, Poro, and Ivern units here have +1 :rb_might:.\nWhen you score here, you may replace this with the battlefield it replaced.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "UNL-T03",
@@ -11899,6 +12926,8 @@
         "colorless"
       ],
       "might": 1,
+      "text": "A unit may have no more than one buff at a time.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-T04",
@@ -11929,6 +12958,12 @@
       "domains": [
         "colorless"
       ],
+      "text": "[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-T05",
@@ -11963,6 +12998,8 @@
         "colorless"
       ],
       "might": 0,
+      "text": "(I become a copy of something when played. I don't get that card's play effects.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-T06",
@@ -12000,6 +13037,11 @@
       "tags": [
         "Fae"
       ],
+      "text": "[Temporary] (Kill me at the start of your Beginning Phase, before scoring.)",
+      "keywords": [
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-T07",
@@ -12032,6 +13074,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "Track gained XP here.\nSome cards get bonuses based on your [Level].\nSome cards can spend XP for powerful effects.",
+      "keywords": [
+        "Level"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-T08",
@@ -12065,6 +13112,7 @@
       "domains": [
         "fury"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-R01",
@@ -12165,6 +13213,7 @@
       "domains": [
         "calm"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-R02",
@@ -12265,6 +13314,7 @@
       "domains": [
         "mind"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-R03",
@@ -12362,6 +13412,7 @@
       "domains": [
         "body"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-R04",
@@ -12463,6 +13514,7 @@
       "domains": [
         "chaos"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-R05",
@@ -12564,6 +13616,7 @@
       "domains": [
         "order"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "UNL-R06",

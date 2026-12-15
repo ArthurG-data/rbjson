@@ -14,6 +14,14 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Empower] :rb_energy_5:. This ability costs :rb_energy_3: less if you control 4 or fewer runes. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Deflect] and [Assault 2]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability. +2 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Assault",
+        "Deflect",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-001",
@@ -61,6 +69,11 @@
         "Yordle",
         "Ionia"
       ],
+      "text": "The first time I move each turn, choose a player. They [Burn 1]. (They put the top card of their Main Deck into their trash.)",
+      "keywords": [
+        "Burn"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-002",
@@ -104,6 +117,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "Kill a gear.\n[Flow] :rb_energy_4::rb_rune_fury: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-003",
@@ -150,6 +168,11 @@
       "tags": [
         "Shurima"
       ],
+      "text": "You ignore [Tank] while assigning combat damage here.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-004",
@@ -196,6 +219,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "If you control fewer runes than an opponent at the start of your Beginning Phase, give me +1 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-005",
@@ -242,6 +267,11 @@
       "tags": [
         "Shurima"
       ],
+      "text": "If you control fewer runes than an opponent at the start of your Beginning Phase, give me +2 :rb_might: and [Ganking] this turn. (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-006",
@@ -289,6 +319,12 @@
         "Poro",
         "Ionia"
       ],
+      "text": "[Empower] — Discard 1 (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 :rb_might:.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-007",
@@ -331,6 +367,11 @@
         "fury"
       ],
       "energy": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\nAs an additional cost to play this, you may discard 1.\nDeal 3 to a unit at a battlefield. If you paid the additional cost, deal 5 to it instead.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-008",
@@ -378,6 +419,11 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When I attack, you may pay :rb_rune_fury: to give me [Assault 2] this turn. (+2 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-009",
@@ -420,6 +466,11 @@
         "fury"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield. This deals 1 Bonus Damage for each card with this name in your trash.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-010",
@@ -467,6 +518,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)",
+      "effect": "When I move to a battlefield, give me +2 :rb_might: this turn.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-011",
@@ -510,6 +567,12 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "Ready a unit and give it [Assault 3] this turn. (+3 :rb_might: while it's an attacker.)\n[Flow] :rb_energy_3::rb_rune_fury: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Assault",
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-012",
@@ -556,6 +619,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "I enter ready if you have a card with my name in your trash.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-013",
@@ -602,6 +667,13 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Empower] :rb_energy_2::rb_rune_fury: (:rb_energy_2::rb_rune_fury:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Assault 3]. (+3 :rb_might: while I'm an attacker.)",
+      "keywords": [
+        "Assault",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-014",
@@ -645,6 +717,11 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nThis can't be countered.\nDeal 4 to an enemy Calm (:rb_rune_calm:) unit.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-015",
@@ -691,6 +768,11 @@
         "Dragon",
         "Mount Targon"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen I move, if you control 4 or fewer runes, draw 1.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-016",
@@ -742,6 +824,11 @@
         "Demacia",
         "Morgana"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, deal damage to a unit equal to the damage marked on it.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-017",
@@ -781,6 +868,12 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "[Empower] :rb_energy_6::rb_rune_fury: (:rb_energy_6::rb_rune_fury:: Empower this. Use only if not Empowered.)\nYour units have +1 :rb_might:. If I'm [Empowered], they have +2 :rb_might: instead.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-018",
@@ -831,6 +924,11 @@
         "Shurima",
         "Renekton"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen I attack, if you control 4 or fewer runes, deal 2 to all enemy units here.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-019",
@@ -899,6 +997,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When I attack, ready another friendly unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-020",
@@ -949,6 +1049,12 @@
         "Ionia",
         "Akali"
       ],
+      "text": "[Empower] :rb_energy_2::rb_rune_fury: (:rb_energy_2::rb_rune_fury:: Empower me. Use only if not Empowered.)\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 :rb_might:.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-021",
@@ -1014,6 +1120,11 @@
       ],
       "energy": 5,
       "power": 1,
+      "text": "When you play this, banish your hand and trash, then [Burn 7].\nSkip your Draw Phase.\nYou may play cards from your trash.\nIf a card would go to your trash from anywhere other than your Main Deck, banish it instead.",
+      "keywords": [
+        "Burn"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-022",
@@ -1065,6 +1176,8 @@
         "Ionia",
         "Zed"
       ],
+      "text": "You may discard 1 as an additional cost to play me.\nWhen you play me, if you paid the additional cost, play a 0 :rb_might: Shadow Clone unit token. (It has \"When I attack, you may banish a unit from your trash. If you do, give me [Assault 4] this turn.\")",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-023",
@@ -1134,6 +1247,8 @@
         "Poro",
         "Noxus"
       ],
+      "text": "When a combat that I was in ends, if I haven't been dealt damage this turn, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-024",
@@ -1180,6 +1295,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "While you control 7 or more runes, prevent all damage that enemy spells and abilities would deal to me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-025",
@@ -1226,6 +1343,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When you play me, give a unit +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-026",
@@ -1273,6 +1392,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)",
+      "effect": "I have +2 :rb_might: while I'm at a battlefield with exactly one other unit you control.",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-027",
@@ -1320,6 +1445,11 @@
         "Fae",
         "Ionia"
       ],
+      "text": "When a combat that I was in ends, empower me. (I become Empowered if I'm not already.)\n[Empowered][>] I have +2 :rb_might:.",
+      "keywords": [
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-028",
@@ -1367,6 +1497,8 @@
         "Poro",
         "Bandle City"
       ],
+      "text": "I can't be played on your first, second, or third turns.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-029",
@@ -1413,6 +1545,14 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Deflect] and [Shield 3]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.+3 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-030",
@@ -1455,6 +1595,11 @@
         "calm"
       ],
       "energy": 1,
+      "text": "Give a friendly unit +1 :rb_might: this turn. It can't be chosen by enemy spells and abilities this turn.\n[Flow] :rb_energy_2: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-031",
@@ -1502,6 +1647,12 @@
         "Dog",
         "Freljord"
       ],
+      "text": "[Empower] :rb_energy_12:. This ability costs :rb_energy_1: less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +3 :rb_might:.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-032",
@@ -1549,6 +1700,8 @@
         "Cat",
         "Shurima"
       ],
+      "text": "When I move, reveal the top card of your Main Deck. If it's a unit, draw it. Otherwise, put it in your trash and give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-033",
@@ -1592,6 +1745,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Reaction] (Play on your turn or in showdowns.)\nChoose a battlefield you control and a unit you control at a different location. Move that unit to that battlefield and give it +2 :rb_might: this turn.",
+      "keywords": [
+        "Hidden",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-034",
@@ -1635,6 +1794,12 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose one —\n• Empower a unit. Disempower it at end of turn.\n• Disempower a unit that's [Empowered]. Empower it at end of turn.",
+      "keywords": [
+        "Empowered",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-035",
@@ -1682,6 +1847,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "While I'm at a battlefield, players only channel 1 rune at the start of their Channel Phase.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-036",
@@ -1728,6 +1895,11 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When you play me, if you control 7 or more runes, choose an enemy gear. If it's [Empowered], disempower it. Otherwise, kill it.",
+      "keywords": [
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-037",
@@ -1780,6 +1952,8 @@
         "Ionia",
         "Akali"
       ],
+      "text": "I can't be chosen by enemy spells and abilities unless I'm in combat.\nWhen I move to a battlefield, give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-038",
@@ -1845,6 +2019,11 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell if an opponent has played another spell this turn.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-039",
@@ -1886,6 +2065,11 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit that's in combat with an enemy Fury (:rb_rune_fury:) unit or that's being chosen by an enemy Fury spell. Give it +4 :rb_might: this turn.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-040",
@@ -1937,6 +2121,11 @@
         "Noxus",
         "Riven"
       ],
+      "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen I attack, choose an enemy unit here. Deal 2 to it for each Equipment attached to me.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-041",
@@ -1985,6 +2174,8 @@
         "Shen",
         "Ionia"
       ],
+      "text": "When I hold, if there is exactly one other unit you control here, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-042",
@@ -2054,6 +2245,13 @@
         "Cat",
         "Piltover"
       ],
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Empower] :rb_energy_7: (:rb_energy_7:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +7 :rb_might:.",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-043",
@@ -2100,6 +2298,8 @@
         "Bird",
         "Mount Targon"
       ],
+      "text": "When you play your first card each turn, if I'm at a battlefield, your next card costs :rb_energy_2::rb_rune_rainbow::rb_rune_rainbow: less.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-044",
@@ -2142,6 +2342,12 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "[Empower] :rb_energy_4::rb_rune_calm: (:rb_energy_4::rb_rune_calm:: Empower this. Use only if not Empowered.)\nOpponents' spells cost :rb_energy_1: more. If this is [Empowered], they cost :rb_energy_1::rb_rune_rainbow: more instead.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-045",
@@ -2194,6 +2400,13 @@
         "Shurima",
         "Nasus"
       ],
+      "text": "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\n[Empower] :rb_energy_8: (:rb_energy_8:: Empower me. Use only if not Empowered.)\n[Empowered][>] When I conquer, you score 1 point.",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-046",
@@ -2262,6 +2475,13 @@
       "tags": [
         "Bilgewater"
       ],
+      "text": "[Empower] :rb_energy_2: (:rb_energy_2:: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Empowered][>] I have +1 :rb_might:.",
+      "keywords": [
+        "Empower",
+        "Empowered",
+        "Predict"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-047",
@@ -2309,6 +2529,8 @@
         "Dragon",
         "Demacia"
       ],
+      "text": "When you play me, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-048",
@@ -2351,6 +2573,11 @@
         "mind"
       ],
       "energy": 2,
+      "text": "Draw 1.\n[Flow] :rb_energy_2: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-049",
@@ -2397,6 +2624,14 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Empower] :rb_energy_12:. This ability costs :rb_energy_1: less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Deflect] and [Shield 3]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.+3 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-050",
@@ -2439,6 +2674,11 @@
         "mind"
       ],
       "energy": 4,
+      "text": "Play a 3 :rb_might: Mech unit token.\n[Flow] :rb_energy_2::rb_rune_mind: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-051",
@@ -2482,6 +2722,11 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose one —\n• Return a friendly unit to its owner's hand.\n• Give an enemy unit -2 :rb_might: this turn.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-052",
@@ -2528,6 +2773,8 @@
       "tags": [
         "Bandle City"
       ],
+      "text": "If a player would score 1 point from conquering or holding during their first or second turn, they draw 1 instead.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-053",
@@ -2570,6 +2817,11 @@
         "mind"
       ],
       "energy": 3,
+      "text": "[Empower] — :rb_exhaust: (Pay the cost: Empower me. Use only if not Empowered.)\nDisempower this, :rb_energy_1:, :rb_exhaust:: Draw 1.",
+      "keywords": [
+        "Empower"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-054",
@@ -2616,6 +2868,12 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] Your spells cost :rb_energy_1::rb_rune_rainbow: less, to a minimum of :rb_energy_1:.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-055",
@@ -2658,6 +2916,12 @@
         "mind"
       ],
       "energy": 7,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Predict 5]. (Look at the top 5 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\nDraw 2.",
+      "keywords": [
+        "Predict",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-056",
@@ -2705,6 +2969,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] When I move, draw 1.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-057",
@@ -2753,6 +3023,8 @@
         "Poro",
         "Piltover"
       ],
+      "text": "(I enter exhausted.)\nWhen you play me, if you control 3 or more other gear, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-058",
@@ -2796,6 +3068,12 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nThis costs :rb_energy_2: less if you control something that's [Empowered].\nDeal 4 to a unit at a battlefield.",
+      "keywords": [
+        "Action",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-059",
@@ -2843,6 +3121,8 @@
       "tags": [
         "Piltover"
       ],
+      "text": "Discard a gear, :rb_energy_1:, :rb_exhaust:: Deal 4 to a unit at a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-060",
@@ -2885,6 +3165,12 @@
         "mind"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nIgnore [Deflect] while paying this spell's cost.\nGive an enemy Body (:rb_rune_body:) unit -5 :rb_might: this turn.",
+      "keywords": [
+        "Deflect",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-061",
@@ -2926,6 +3212,8 @@
         "mind"
       ],
       "energy": 2,
+      "text": "This enters exhausted.\n:rb_exhaust:: Empower another gear. (It becomes Empowered if it's not already.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-062",
@@ -2978,6 +3266,8 @@
         "Shurima",
         "Nasus"
       ],
+      "text": "Once each turn, when an enemy unit here dies, channel 1 rune exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-063",
@@ -3047,6 +3337,11 @@
         "Mech",
         "Piltover"
       ],
+      "text": "I cost :rb_energy_1: less for each gear you control.\n[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-064",
@@ -3099,6 +3394,11 @@
         "Swain",
         "Demon"
       ],
+      "text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nWhen I conquer, if you've played a non-token unit, a non-token gear, and a spell this turn, you score 1 point.",
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-065",
@@ -3138,6 +3438,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nBanish a unit, then its owner plays it to the same location, ignoring its cost.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-066",
@@ -3180,6 +3485,8 @@
       ],
       "energy": 10,
       "power": 2,
+      "text": "At the start of your Main Phase, you may kill 3 other friendly units and/or gear to score 1 point.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-067",
@@ -3231,6 +3538,8 @@
         "Jayce",
         "Piltover"
       ],
+      "text": "When you play me or the first time you play a non-token gear each turn, you may ready something besides me that's exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-068",
@@ -3305,6 +3614,12 @@
         "Noxus",
         "Mel"
       ],
+      "text": "When you play me, draw 1.\n[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] Your spells and abilities can't be countered. If a spell or ability you control would give -:rb_might: to a unit it chooses, it gives an additional -1 :rb_might:.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-069",
@@ -3374,6 +3689,13 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 :rb_might: and [Ganking]. (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Empower",
+        "Empowered",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-070",
@@ -3421,6 +3743,8 @@
         "Cat",
         "Piltover"
       ],
+      "text": "When I become ready, give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-071",
@@ -3463,6 +3787,12 @@
         "body"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a unit +2 :rb_might: this turn. If it's [Empowered], give it +4 :rb_might: this turn instead.",
+      "keywords": [
+        "Action",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-072",
@@ -3510,6 +3840,9 @@
       "tags": [
         "Equipment"
       ],
+      "text": "Equip :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)",
+      "effect": "I can't be moved by enemy spells and abilities.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-073",
@@ -3557,6 +3890,12 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "[Empower] — :rb_energy_1: or :rb_rune_body: (Pay either cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 :rb_might:.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-074",
@@ -3599,6 +3938,14 @@
         "body"
       ],
       "energy": 3,
+      "text": "This enters exhausted.\n[Empower] — :rb_energy_1:, :rb_exhaust: (Pay the cost: Empower this. Use only if not Empowered.)\n[Reaction][>] :rb_exhaust:: [Add] :rb_energy_1:. If this is [Empowered], [Add] :rb_energy_2: instead.",
+      "keywords": [
+        "Add",
+        "Empower",
+        "Empowered",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-075",
@@ -3645,6 +3992,11 @@
       "tags": [
         "Zaun"
       ],
+      "text": "I have [Assault] equal to the number of gear you control. (+1 :rb_might: while I'm an attacker for each instance of Assault.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-076",
@@ -3687,6 +4039,12 @@
         "body"
       ],
       "energy": 4,
+      "text": "[Empower] :rb_energy_2: (:rb_energy_2:: Empower this. Use only if not Empowered.)\n:rb_exhaust:: Give a unit +2 :rb_might: this turn. If this is [Empowered], give that unit +4 :rb_might: this turn instead.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-077",
@@ -3733,6 +4091,13 @@
       "tags": [
         "Shurima"
       ],
+      "text": "[Empower] :rb_energy_1::rb_rune_rainbow::rb_rune_rainbow: (:rb_energy_1::rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 :rb_might:.\n[Empowered][>][>>][Deathknell][>] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)",
+      "keywords": [
+        "Deathknell",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-078",
@@ -3779,6 +4144,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Empower] :rb_energy_5::rb_rune_body: (:rb_energy_5::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] When I attack or defend, choose a unit here. Increase my Might to its Might this turn, then give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-079",
@@ -3825,6 +4196,8 @@
       "tags": [
         "Noxus"
       ],
+      "text": "When I conquer, you may kill a gear with Energy cost no more than my Might.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-080",
@@ -3867,6 +4240,11 @@
         "body"
       ],
       "energy": 4,
+      "text": "Give a unit +6 :rb_might: this turn.\n[Flow] :rb_energy_4: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-081",
@@ -3913,6 +4291,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "When you play me, you may disempower something you control to empower a legend, unit, or gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-082",
@@ -3955,6 +4335,8 @@
         "body"
       ],
       "energy": 3,
+      "text": "As you play this, you may pay :rb_rune_body: as an additional cost.\nChoose a friendly unit and an enemy unit. If you paid the additional cost, give the friendly unit +2 :rb_might: this turn. They deal damage equal to their Mights to each other.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-083",
@@ -4006,6 +4388,12 @@
         "Noxus",
         "Ambessa"
       ],
+      "text": "[Empower] :rb_energy_3::rb_rune_body: (:rb_energy_3::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +3 :rb_might: and can't be dealt damage unless I'm in combat.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-084",
@@ -4070,6 +4458,8 @@
         "body"
       ],
       "energy": 1,
+      "text": "Choose an opponent. They reveal their hand and you choose a Mind (:rb_rune_mind:) card from it. They recycle that card.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-085",
@@ -4121,6 +4511,12 @@
         "Bilgewater",
         "Pirate"
       ],
+      "text": "[Empower] :rb_rune_body::rb_rune_body: (:rb_rune_body::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] If a spell or ability that chooses me would stun me, give me -:rb_might:, or return me to hand, give me +3 :rb_might: instead.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-086",
@@ -4160,6 +4556,11 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "[Empower] — :rb_exhaust: (Pay the cost: Empower this. Use only if not Empowered.)\nDisempower this, :rb_energy_1:, :rb_exhaust:: Play a 3 :rb_might: Mech unit token to your base.",
+      "keywords": [
+        "Empower"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-087",
@@ -4211,6 +4612,13 @@
         "Jayce",
         "Piltover"
       ],
+      "text": "When I become ready, choose one to give me this turn —\n• [Assault 2] (+2 :rb_might: while I'm an attacker.)\n• [Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\n• [Ganking] (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Assault",
+        "Deflect",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-088",
@@ -4276,6 +4684,8 @@
       ],
       "energy": 7,
       "power": 1,
+      "text": "Look at the top 5 cards of your Main Deck. You may banish a unit or gear from among them and play it, reducing its Energy cost by :rb_energy_5:. Recycle the rest. Then you may do this: Empower it. (It becomes Empowered if it's not already.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-089",
@@ -4318,6 +4728,8 @@
       ],
       "energy": 8,
       "power": 3,
+      "text": "Each player chooses a unit they control. Kill the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-090",
@@ -4365,6 +4777,8 @@
         "Dragon",
         "Shadow Isles"
       ],
+      "text": "If your score is not within 3 points of the Victory Score, I enter ready.\nWhen I attack, you may move any number of enemy units here each with 5 :rb_might: or less to their base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-091",
@@ -4415,6 +4829,13 @@
         "Shurima",
         "Renekton"
       ],
+      "text": ":rb_energy_1:: Give me +1 :rb_might: this turn.\nWhen my Might becomes 10 or more, empower me. (I become Empowered if I'm not already.)\n[Empowered][>] I have [Deflect] and [Ganking]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability. I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Deflect",
+        "Empowered",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-092",
@@ -4483,6 +4904,13 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Empower] :rb_energy_2: (:rb_energy_2:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 :rb_might: and [Ganking]. (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Empower",
+        "Empowered",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-093",
@@ -4530,6 +4958,8 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "When you discard me, you may pay :rb_energy_1: to give a friendly unit +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-094",
@@ -4576,6 +5006,11 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When I move, you may [Burn 1] to give me +1 :rb_might: this turn. (To Burn 1, put the top card of your Main Deck into your trash.)",
+      "keywords": [
+        "Burn"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-095",
@@ -4622,6 +5057,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "I cost :rb_energy_2: less for each card with my name in your trash.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-096",
@@ -4669,6 +5106,11 @@
         "Shadow Isles",
         "Spider"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nI have +1 :rb_might: for each other unit you control here with my name.\nYour deck can have any number of cards named Spiderling.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-097",
@@ -4715,6 +5157,11 @@
       "tags": [
         "Mount Targon"
       ],
+      "text": "Spells with [Flow] you play from your trash cost :rb_energy_2: less, to a minimum of :rb_energy_1:.",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-098",
@@ -4762,6 +5209,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me from face down, you may empower something here. Disempower it at end of turn.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-099",
@@ -4804,6 +5256,11 @@
         "chaos"
       ],
       "energy": 3,
+      "text": "Play two 1 :rb_might: Tentacle unit tokens from Bilgewater.\n[Flow] :rb_energy_3: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-100",
@@ -4851,6 +5308,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "You may pay :rb_energy_1: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, banish a card from any trash to give a unit [Assault 2] this turn. (+2 :rb_might: while it's an attacker.)",
+      "keywords": [
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-101",
@@ -4897,6 +5359,8 @@
       "tags": [
         "Noxus"
       ],
+      "text": "When an opponent plays a gear, you may banish me to banish it.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-102",
@@ -4940,6 +5404,9 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "Return up to 2 units from trashes to their owners' hands.",
+      "effect": "1",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-103",
@@ -4986,6 +5453,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Empower] :rb_energy_2::rb_rune_chaos: (:rb_energy_2::rb_rune_chaos:: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], you may choose a unit in your trash with Energy cost no more than :rb_energy_3: and Power cost no more than :rb_rune_rainbow:. Play it to your base, ignoring its cost.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-104",
@@ -5029,6 +5502,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "Move a unit with 3 :rb_might: or less.\n[Flow] :rb_energy_4::rb_rune_chaos: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-105",
@@ -5072,6 +5550,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose a unit at a battlefield. If it has 3 :rb_might: or less, banish it. Otherwise, return it to its owner's hand.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-106",
@@ -5115,6 +5598,8 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "Return any number of enemy Order (:rb_rune_order:) units with total Might 5 or less to their owners' hands.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-107",
@@ -5156,6 +5641,11 @@
         "chaos"
       ],
       "energy": 5,
+      "text": "When you play this or at the start of your Beginning Phase, [Burn 1]. When you burn a unit this way, do this: Give a friendly unit +:rb_might: equal to the burned card's Might this turn. (To Burn 1, put the top card of your Main Deck into your trash.)",
+      "keywords": [
+        "Burn"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-108",
@@ -5206,6 +5696,8 @@
         "Bilgewater",
         "Illaoi"
       ],
+      "text": "When you play me or when I score, play a :rb_energy_1: :rb_might: Tentacle unit token from Bilgewater.\nI have +1 :rb_might: for each token unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-109",
@@ -5253,6 +5745,12 @@
         "Noxus",
         "Mel"
       ],
+      "text": "[Empower] — Discard a spell (Pay the cost: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], banish an enemy unit at a battlefield with 3 :rb_might: or less.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-110",
@@ -5322,6 +5820,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When I move to a battlefield, choose one —\n• Each player discards 1.\n• Each player draws 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-111",
@@ -5372,6 +5872,11 @@
         "Ionia",
         "Zed"
       ],
+      "text": "When I conquer, play a 0 :rb_might: Shadow Clone unit token to your base. (It has \"When I attack, you may banish a unit from your trash. If you do, give me [Assault 4] this turn.\")\n[Action][>] :rb_energy_1::rb_rune_chaos:: Move me and a Shadow Clone you control to each other's locations.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-112",
@@ -5446,6 +5951,12 @@
         "Yordle",
         "Kennen"
       ],
+      "text": "When you play me, [Burn 2]. (Put the top 2 cards of your Main Deck into your trash.)\nWhen I conquer, give a spell in your trash [Flow] equal to its cost this turn. (You may play it from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Burn",
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-113",
@@ -5515,6 +6026,13 @@
         "Spirit",
         "Shadow Isles"
       ],
+      "text": "[Empower] :rb_energy_6::rb_rune_chaos::rb_rune_chaos: (:rb_energy_6::rb_rune_chaos::rb_rune_chaos:: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], choose an opponent. They [Burn 3]. Then you may do this: Choose a unit in their trash and play it, ignoring its cost. (To Burn 3, they put the top 3 cards of their Main Deck into their trash.)",
+      "keywords": [
+        "Burn",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-114",
@@ -5562,6 +6080,8 @@
         "Dragon",
         "Ionia"
       ],
+      "text": "You may play me to an open battlefield.\nWhen you play me, you may return a non-Dragon unit to its owner's hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-115",
@@ -5603,6 +6123,11 @@
         "order"
       ],
       "energy": 3,
+      "text": "Choose a unit. Its base Might becomes 5 this turn.\n[Flow] :rb_energy_3: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-116",
@@ -5649,6 +6174,12 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nI have [Shield 3] while I'm at a battlefield with exactly one other unit you control. (+3 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Hidden",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-117",
@@ -5695,6 +6226,11 @@
       "tags": [
         "Ionia"
       ],
+      "text": "[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-118",
@@ -5742,6 +6278,8 @@
       "tags": [
         "Shurima"
       ],
+      "text": "I cost :rb_energy_2::rb_rune_order: less if you control a battlefield with exactly two units there.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-119",
@@ -5789,6 +6327,11 @@
         "Yordle",
         "Bandle City"
       ],
+      "text": "You may pay :rb_rune_order: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, [Stun] an enemy unit at a battlefield. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-120",
@@ -5836,6 +6379,8 @@
       "tags": [
         "Ionia"
       ],
+      "text": "When you play another unit, give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-121",
@@ -5883,6 +6428,13 @@
         "Bird",
         "Mount Targon"
       ],
+      "text": "[Empower] :rb_energy_2: (:rb_energy_2:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 :rb_might: and [Deflect 2]. (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-122",
@@ -5930,6 +6482,11 @@
         "Shadow Isles",
         "Spider"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-123",
@@ -5976,6 +6533,12 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Empower] — Kill a friendly unit (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 :rb_might:.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-124",
@@ -6023,6 +6586,8 @@
         "Dog",
         "Freljord"
       ],
+      "text": ":rb_rune_order:: Ready me and give me +1 :rb_might: this turn. Use only if you've chosen an enemy unit this turn and only once each turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-125",
@@ -6066,6 +6631,11 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit. Prevent the next 7 damage that would be dealt to it this turn. (Opponents can assign it extra combat damage to kill it.)",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-126",
@@ -6109,6 +6679,12 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "Choose a unit. If it's [Empowered], disempower it. Then kill it if it has 3 :rb_might: or less.\n[Flow] :rb_energy_4::rb_rune_order::rb_rune_order: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Empowered",
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-127",
@@ -6155,6 +6731,13 @@
       "tags": [
         "Noxus"
       ],
+      "text": "[Empower] :rb_energy_1::rb_rune_order: (:rb_energy_1::rb_rune_order:: Empower me. Use only if not Empowered.)\n[Empowered][>][>>][Deathknell][>] Play two 1 :rb_might: Recruit unit tokens to your base. (When I die while Empowered, get the effect.)",
+      "keywords": [
+        "Deathknell",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-128",
@@ -6203,6 +6786,8 @@
         "Fae",
         "Ionia"
       ],
+      "text": "I don't deal combat damage unless I'm at a battlefield with exactly one other unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-129",
@@ -6250,6 +6835,12 @@
         "Trifarian",
         "Noxus"
       ],
+      "text": "[Empower] :rb_energy_3::rb_rune_order: (:rb_energy_3::rb_rune_order:: Empower me. Use only if not Empowered.)\n[Empowered][>] Your units that are [Empowered] have +2 :rb_might: (including me).",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-130",
@@ -6292,6 +6883,8 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "Kill an enemy Chaos (:rb_rune_chaos:) unit or gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-131",
@@ -6339,6 +6932,8 @@
         "Cat",
         "Piltover"
       ],
+      "text": "When you play me, name a spell.\nWhile I'm at a battlefield, opponents can't play spells with that name.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-132",
@@ -6380,6 +6975,11 @@
         "order"
       ],
       "energy": 2,
+      "text": "[Empower] :rb_rune_rainbow::rb_rune_rainbow: (:rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.)\nDisempower this, :rb_exhaust:: Choose a player. They gain control of this and recall it. (Send it to their base.)\nAt the end of your turn, kill this and deal 5 to all units you control.",
+      "keywords": [
+        "Empower"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-133",
@@ -6430,6 +7030,14 @@
         "Mount Targon",
         "Kayle"
       ],
+      "text": "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me.)\nI can be [Empowered] up to three times.\nI have +2 :rb_might: for each time I'm [Empowered].\nWhile I'm [Empowered] three times, I have [Deflect 3] and [Ganking].",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-134",
@@ -6478,6 +7086,12 @@
         "Ionia",
         "Kennen"
       ],
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me or I attack, you may pay :rb_energy_2: to [Stun] a unit. (It doesn't deal combat damage this turn.)\nWhile there's a stunned enemy unit here, I have +2 :rb_might:.",
+      "keywords": [
+        "Hidden",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-135",
@@ -6551,6 +7165,13 @@
         "Noxus",
         "Ambessa"
       ],
+      "text": "[Empower] :rb_energy_1::rb_rune_order::rb_rune_order: (:rb_energy_1::rb_rune_order::rb_rune_order:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Assault 2]. (+2 :rb_might: while I'm an attacker.)\n[Empowered][>] When I attack, kill an enemy unit here with less Might than me.",
+      "keywords": [
+        "Assault",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-136",
@@ -6620,6 +7241,12 @@
       "tags": [
         "Equipment"
       ],
+      "text": "[Equip] :rb_energy_1::rb_rune_order: (:rb_energy_1::rb_rune_order:: Attach this to a unit you control.)\nAs this is attached to a unit, choose another friendly unit. The equipped unit becomes a copy of that unit for as long as this is attached to it.",
+      "effect": "(I am a copy of the chosen unit.)",
+      "keywords": [
+        "Equip"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-137",
@@ -6671,6 +7298,11 @@
         "Shen",
         "Ionia"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\nWhen I hold, if there is exactly one other unit you control here, you score 1 point.",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-138",
@@ -6738,6 +7370,13 @@
       "tags": [
         "Akali"
       ],
+      "text": "[Empower] :rb_energy_3::rb_rune_rainbow: (:rb_energy_3::rb_rune_rainbow:: Empower this. Use only if not Empowered.)\n[Action][>] :rb_exhaust:: If it's your turn, move a friendly unit in a showdown to base and if I'm [Empowered], ready it.",
+      "keywords": [
+        "Action",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-139",
@@ -6784,6 +7423,11 @@
       "tags": [
         "Akali"
       ],
+      "text": "Deal 2 to up to one enemy unit at a battlefield, then move a friendly unit.\n[Flow] :rb_energy_3::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-140",
@@ -6828,6 +7472,12 @@
       "tags": [
         "Renekton"
       ],
+      "text": "[Reaction][>] :rb_rune_rainbow::rb_rune_rainbow:, :rb_exhaust:: [Add] :rb_energy_2:. Spend this Energy only to play units or activated abilities of units.",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-141",
@@ -6873,6 +7523,11 @@
       "tags": [
         "Renekton"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nThis turn, double a unit's Might and give it \":rb_rune_rainbow::rb_rune_rainbow:: Ready me.\"",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-142",
@@ -6917,6 +7572,11 @@
       "tags": [
         "Zed"
       ],
+      "text": "When you banish a card you own, empower me. (I become Empowered if I'm not already.)\n[Action][>] Disempower me, :rb_exhaust:: Discard 1, then draw 1.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-143",
@@ -6963,6 +7623,12 @@
       "tags": [
         "Zed"
       ],
+      "text": "[Burn 3]. (Put the top 3 cards of your Main Deck into your trash.)\nPlay a 0 :rb_might: Shadow Clone unit token. (It has \"When I attack, you may banish a unit from your trash. If you do, give me [Assault 4] this turn.\")\n[Flow] :rb_energy_1::rb_rune_rainbow::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Burn",
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-144",
@@ -7007,6 +7673,8 @@
       "tags": [
         "Nasus"
       ],
+      "text": "When you play a unit, gear, or activated ability with Energy cost :rb_energy_7: or more, you may exhaust me to ready up to 2 runes.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-145",
@@ -7052,6 +7720,8 @@
       "tags": [
         "Nasus"
       ],
+      "text": "Deal 4 to a unit at a battlefield. If you control 7 or more runes, deal 7 to it instead. When it dies this turn, channel 1 rune exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-146",
@@ -7096,6 +7766,12 @@
       "tags": [
         "Shen"
       ],
+      "text": "[Action][>] :rb_exhaust:: Give a friendly unit [Tank] this turn. (It must be assigned combat damage first.)",
+      "keywords": [
+        "Action",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-147",
@@ -7142,6 +7818,11 @@
       "tags": [
         "Shen"
       ],
+      "text": "Move an enemy unit to a battlefield where you have units. If you have exactly two units there, they each get +1 :rb_might: this turn.\n[Flow] :rb_energy_5::rb_rune_rainbow::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-148",
@@ -7186,6 +7867,12 @@
       "tags": [
         "Jayce"
       ],
+      "text": "[Empower] :rb_energy_2::rb_rune_rainbow::rb_rune_rainbow: (:rb_energy_2::rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.)\n:rb_energy_1:, :rb_exhaust:: Ready a gear.\n[Empowered][>] :rb_energy_1:, :rb_exhaust:: Ready 2 gear.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-149",
@@ -7232,6 +7919,8 @@
       "tags": [
         "Jayce"
       ],
+      "text": "Ready up to 4 units, gear, and/or runes.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-150",
@@ -7276,6 +7965,8 @@
       "tags": [
         "Mel"
       ],
+      "text": "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, :rb_exhaust:: Give a unit at a battlefield -2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-151",
@@ -7322,6 +8013,11 @@
       "tags": [
         "Mel"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a spell with Energy cost no more than :rb_energy_4:. You may pay :rb_rune_rainbow:. If you do, gain control of it and you may make new choices for it. Otherwise, counter it.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-152",
@@ -7366,6 +8062,8 @@
       "tags": [
         "Ambessa"
       ],
+      "text": "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, :rb_rune_rainbow:, :rb_exhaust:: Ready a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-153",
@@ -7412,6 +8110,11 @@
       "tags": [
         "Ambessa"
       ],
+      "text": "Choose a friendly unit. Kill an enemy unit with less Might than it.\n[Flow] :rb_energy_5::rb_rune_rainbow::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-154",
@@ -7457,6 +8160,12 @@
         "Yordle",
         "Kennen"
       ],
+      "text": "When you play a card from anywhere other than your hand, empower me.\n[Action][>] Disempower me, :rb_exhaust:: Give a unit [Assault 2] this turn. (+2 :rb_might: while it's an attacker.)",
+      "keywords": [
+        "Action",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-155",
@@ -7502,6 +8211,11 @@
       "tags": [
         "Kennen"
       ],
+      "text": "Look at the top 3 cards of your Main Deck. You may choose a card from among them and draw it. Put the rest into your trash.\n[Flow] :rb_energy_2::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)",
+      "keywords": [
+        "Flow"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-156",
@@ -7542,6 +8256,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "Any player may pay :rb_rune_rainbow::rb_rune_rainbow: as an additional cost to play a Dragon. If they do, they play it to this battlefield.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-157",
@@ -7583,6 +8299,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "Players ignore [Deflect] while paying for spells and abilities choosing something here.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-158",
@@ -7624,6 +8345,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "Units here with [Tank] have +1 :rb_might:.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-159",
@@ -7665,6 +8391,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "During showdowns here, cards with [Reaction] cost :rb_rune_rainbow: more to play. (Hidden cards have [Reaction].)",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-160",
@@ -7706,6 +8437,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "While you control this battlefield, the first friendly gear activated ability played each turn costs :rb_energy_1: less.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-161",
@@ -7747,6 +8480,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, if you control 4 or fewer runes, you may pay :rb_energy_1: to draw 1.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-162",
@@ -7788,6 +8523,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "[Empower] costs of your units here cost :rb_energy_1: or :rb_rune_rainbow: less.",
+      "keywords": [
+        "Empower"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-163",
@@ -7829,6 +8569,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "Each spell that chooses one or more units here that are friendly to it costs :rb_rune_rainbow: less.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-164",
@@ -7870,6 +8612,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, [Burn 3]. (Put the top 3 cards of your Main Deck into your trash.)",
+      "keywords": [
+        "Burn"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-165",
@@ -7911,6 +8658,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "When combat starts here, the attacker and defender each [Add] :rb_energy_1:.",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "VEN-166",
@@ -7963,6 +8715,11 @@
         "Vi",
         "Piltover"
       ],
+      "text": "[Ganking]\nRecycle 1 from your trash: Give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-167",
@@ -8014,6 +8771,12 @@
         "Jinx",
         "Zaun"
       ],
+      "text": "[Accelerate]\n[Assault 2]\nWhen you play me, discard 2.",
+      "keywords": [
+        "Accelerate",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-168",
@@ -8065,6 +8828,8 @@
         "Zed",
         "Ionia"
       ],
+      "text": "You may discard 1 as an additional cost to play me.\nWhen you play me, if you paid the additional cost, play a 0 :rb_might: Shadow Clone unit token.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-169",
@@ -8113,6 +8878,8 @@
         "Shen",
         "Ionia"
       ],
+      "text": "When I hold, if there is exactly one other unit you control here, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-170",
@@ -8161,6 +8928,11 @@
         "Riven",
         "Noxus"
       ],
+      "text": "[Weaponmaster]\nWhen I attack, choose an enemy unit here. Deal 2 to it for each Equipment attached to me.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-171",
@@ -8209,6 +8981,8 @@
         "Draven",
         "Noxus"
       ],
+      "text": "My Might is increased by your points.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-172",
@@ -8261,6 +9035,11 @@
         "Noxus",
         "Demon"
       ],
+      "text": "[Vision]\nWhen I conquer, if you've played a non-token unit, a non-token gear, and a spell this turn, you score 1 point.",
+      "keywords": [
+        "Vision"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-173",
@@ -8308,6 +9087,11 @@
         "Irelia",
         "Ionia"
       ],
+      "text": "[Deflect]\nWhen you choose or ready me, give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-174",
@@ -8358,6 +9142,8 @@
         "Jayce",
         "Piltover"
       ],
+      "text": "When you play me, you may kill a friendly gear. If you do, you may play a gear with Energy cost no more than :rb_energy_7: from hand this turn, ignoring its Energy cost.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-175",
@@ -8409,6 +9195,8 @@
         "Viktor",
         "Zaun"
       ],
+      "text": "When you play a card on an opponent's turn, play a 1 :rb_might: Recruit unit token to your base.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-176",
@@ -8459,6 +9247,13 @@
         "Renekton",
         "Shurima"
       ],
+      "text": ":rb_energy_1:: Give me +1 :rb_might: this turn.\nWhen my Might becomes 10 or more, empower me.\n[Empowered][>] I have [Ganking] and [Deflect].",
+      "keywords": [
+        "Deflect",
+        "Empowered",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-177",
@@ -8508,6 +9303,8 @@
         "Shurima",
         "Dog"
       ],
+      "text": "Once each turn, when an enemy unit here dies, channel 1 rune exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-178",
@@ -8557,6 +9354,11 @@
         "Rengar",
         "Ixtal"
       ],
+      "text": "[Ambush]\nI can be played to a battlefield where there are enemy units.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-179",
@@ -8608,6 +9410,11 @@
         "Kha'Zix",
         "The Void"
       ],
+      "text": "[Hunt]\nWhen I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.",
+      "keywords": [
+        "Hunt"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-180",
@@ -8658,6 +9465,12 @@
         "Gangplank",
         "Bilgewater"
       ],
+      "text": "[Empower] :rb_rune_body::rb_rune_body:\n[Empowered][>] If a spell or ability that chooses me would stun me, give me -:rb_might:, or return me to hand, give me +3 :rb_might: instead.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-181",
@@ -8705,6 +9518,8 @@
         "Illaoi",
         "Bilgewater"
       ],
+      "text": "When you play me or when I score, play a :rb_energy_1: :rb_might: Tentacle unit token from Bilgewater.\nI have +1 :rb_might: for each token unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-182",
@@ -8753,6 +9568,11 @@
         "Diana",
         "Mount Targon"
       ],
+      "text": "[Ambush]\nWhen you play a spell, give me +2 :rb_might: this turn.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-183",
@@ -8804,6 +9624,11 @@
         "Leona",
         "Mount Targon"
       ],
+      "text": "[Shield]\nWhen I attack, stun an enemy unit here.",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-184",
@@ -8854,6 +9679,14 @@
         "Kayle",
         "Mount Targon"
       ],
+      "text": "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me.)\nI can be [Empowered] up to three times.\nI have +2 :rb_might: for each time I’m [Empowered].\nWhile I'm [Empowered] three times, I have [Deflect 3] and [Ganking].",
+      "keywords": [
+        "Deflect",
+        "Empower",
+        "Empowered",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-185",
@@ -8902,6 +9735,11 @@
         "Morgana",
         "Demacia"
       ],
+      "text": "[Ambush]\nWhen you play me, deal damage to a unit equal to the damage marked on it.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-186",
@@ -8949,6 +9787,13 @@
         "Ambessa",
         "Noxus"
       ],
+      "text": "[Empower] :rb_energy_1::rb_rune_order::rb_rune_order:\n[Empowered][>] I have [Assault 2].\n[Empowered][>] When I attack, kill an enemy unit here with less Might than me.",
+      "keywords": [
+        "Assault",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-187",
@@ -8996,6 +9841,12 @@
         "Mel",
         "Noxus"
       ],
+      "text": "[Empower] — Discard a spell\nWhen I become [Empowered], banish an enemy unit at a battlefield with 3 :rb_might: or less.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-188",
@@ -9037,6 +9888,13 @@
       "tags": [
         "Akali"
       ],
+      "text": "[Empower] :rb_energy_3::rb_rune_rainbow:\n[Action][>] :rb_exhaust:: If it's your turn, move a friendly unit in a showdown to base and if I'm [Empowered], ready it.",
+      "keywords": [
+        "Action",
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-189",
@@ -9104,6 +9962,12 @@
       "tags": [
         "Renekton"
       ],
+      "text": "[Reaction][>] :rb_rune_rainbow::rb_rune_rainbow:, :rb_exhaust:: [Add] :rb_energy_2:. Spend this Energy only to play units or activated abilities of units.",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-190",
@@ -9171,6 +10035,11 @@
       "tags": [
         "Zed"
       ],
+      "text": "When you banish a card you own, empower me.\n[Action][>] Disempower me, :rb_exhaust:: Discard 1, then draw 1.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-191",
@@ -9238,6 +10107,8 @@
       "tags": [
         "Nasus"
       ],
+      "text": "When you play a unit, gear, or activated ability with Energy cost :rb_energy_7: or more, you may exhaust me to ready up to 2 runes.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-192",
@@ -9305,6 +10176,12 @@
       "tags": [
         "Shen"
       ],
+      "text": "[Action][>] :rb_exhaust:: Give a friendly unit [Tank] this turn.",
+      "keywords": [
+        "Action",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-193",
@@ -9372,6 +10249,12 @@
       "tags": [
         "Jayce"
       ],
+      "text": "[Empower] :rb_energy_2::rb_rune_rainbow::rb_rune_rainbow:\n:rb_energy_1:, :rb_exhaust:: Ready a gear.\n[Empowered][>] :rb_energy_1:, :rb_exhaust:: Ready 2 gear.",
+      "keywords": [
+        "Empower",
+        "Empowered"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-194",
@@ -9439,6 +10322,8 @@
       "tags": [
         "Mel"
       ],
+      "text": "When you empower something else, empower me.\nDisempower me, :rb_exhaust:: Give a unit at a battlefield -2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-195",
@@ -9506,6 +10391,8 @@
       "tags": [
         "Ambessa"
       ],
+      "text": "When you empower something else, empower me.\nDisempower me, :rb_rune_rainbow:, :rb_exhaust:: Ready a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-196",
@@ -9574,6 +10461,12 @@
         "Yordle",
         "Kennen"
       ],
+      "text": "When you play a card from anywhere other than your hand, empower me.\n[Action][>] Disempower me, :rb_exhaust:: Give a unit [Assault 2] this turn.",
+      "keywords": [
+        "Action",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-197",
@@ -9647,6 +10540,11 @@
         "Kai'Sa",
         "The Void"
       ],
+      "text": "[Accelerate]\nWhen I conquer, draw 1.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-SP1",
@@ -9698,6 +10596,8 @@
         "Sona",
         "Demacia"
       ],
+      "text": "At the end of your turn, if I'm at a battlefield, ready up to 4 friendly runes.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-SP2",
@@ -9749,6 +10649,8 @@
         "Ahri",
         "Ionia"
       ],
+      "text": "When I attack or defend, give an enemy unit here -2 :rb_might: this turn, to a minimum of 1 :rb_might:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-SP3",
@@ -9800,6 +10702,8 @@
         "Sett",
         "Ionia"
       ],
+      "text": "When you play me or when I conquer, buff me.\nSpend my buff: Give me +4 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-SP4",
@@ -9851,6 +10755,8 @@
         "Ezreal",
         "Piltover"
       ],
+      "text": "When you play me, discard 1, then draw 2.\nOptional additional costs you pay cost :rb_energy_1: or :rb_rune_rainbow: less.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-SP5",
@@ -9901,6 +10807,12 @@
         "Lux",
         "Demacia"
       ],
+      "text": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_2:. Spend this Energy only to play spells.",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-SP6",
@@ -9944,6 +10856,7 @@
       "domains": [
         "fury"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-R01",
@@ -10029,6 +10942,7 @@
       "domains": [
         "calm"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-R02",
@@ -10113,6 +11027,7 @@
       "domains": [
         "mind"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-R03",
@@ -10196,6 +11111,7 @@
       "domains": [
         "body"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-R04",
@@ -10279,6 +11195,7 @@
       "domains": [
         "chaos"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-R05",
@@ -10362,6 +11279,7 @@
       "domains": [
         "order"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-R06",
@@ -10449,6 +11367,7 @@
       "tags": [
         "Recruit"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "VEN-T04",

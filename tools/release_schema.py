@@ -124,6 +124,47 @@ def uuids_schema() -> dict:
     }
 
 
+def _strip_meta(schema: dict) -> dict:
+    return {k: v for k, v in schema.items() if k not in ("$schema", "$id")}
+
+
+def _companion_meta() -> dict:
+    return {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["version", "date"],
+        "properties": {
+            "version": {"type": "string", "minLength": 1},
+            "date": {"type": "string", "format": "date"},
+        },
+    }
+
+
+def rules_schema() -> dict:
+    """Release schema for AllRules.json (official rules, symbols, keywords, errata, and Q&A rulings)."""
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "rbjson AllRules.json",
+        "description": "Official Riot Riftbound rules documents, core rules constants, inline symbol legend, canonical keywords, dated card errata, and FAQ rulings.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["meta", "data"],
+        "properties": {
+            "meta": _companion_meta(),
+            "data": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["rules", "errata", "rulings"],
+                "properties": {
+                    "rules": _strip_meta(_source("rules.schema.json")),
+                    "errata": _strip_meta(_source("errata.schema.json")),
+                    "rulings": _strip_meta(_source("rulings.schema.json")),
+                },
+            },
+        },
+    }
+
+
 @functools.cache
 def registry() -> Registry:
     """The two shared schemas under their file names, which the release schemas' $ref name."""
@@ -156,3 +197,12 @@ def errors(docs: dict[str, dict]) -> list[str]:
         if len(found) > MAX_ERRORS:
             out.append(f"{name}: and {len(found) - MAX_ERRORS} more")
     return out
+
+
+def rules_errors(doc: dict) -> list[str]:
+    """Schema validation errors for AllRules.json, at most MAX_ERRORS."""
+    validator = Draft202012Validator(rules_schema(), format_checker=FormatChecker())
+    found = [f"AllRules.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
+    if len(found) > MAX_ERRORS:
+        return [*found[:MAX_ERRORS], f"AllRules.json: and {len(found) - MAX_ERRORS} more"]
+    return found

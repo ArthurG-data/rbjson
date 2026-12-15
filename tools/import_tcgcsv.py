@@ -191,7 +191,7 @@ class Minter:
         source = self.cards.get(plan.base_number) if plan.base_number else None
         source = source or self.by_name.get((name, subtitle))
         facts = {k: v for k, v in (source or {}).items()
-                 if k not in ("number", "uuid", "oracleId", "printings", "names", "subtitles")}
+                 if k not in ("number", "uuid", "oracleId", "printings", "names", "subtitles", "texts", "effects")}
         if not source:
             facts = {"name": name, **({"subtitle": subtitle} if subtitle else {})}
         card = {"number": plan.card_number, **facts, "printings": []}

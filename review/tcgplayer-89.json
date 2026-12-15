@@ -72,13 +72,19 @@
       "groupId": 24901,
       "name": "Gift of the Rift Bundle",
       "abbreviation": "GRFT",
-      "singles": 0
+      "singles": 6
     },
     {
       "groupId": 24943,
       "name": "Riftbound x K/DA: Couture Collection",
       "abbreviation": "RXK/DA",
       "singles": 5
+    },
+    {
+      "groupId": 24977,
+      "name": "Riftbound Bundles",
+      "abbreviation": "RFTB",
+      "singles": 0
     }
   ]
 }

@@ -14,12 +14,13 @@ ROOT = Path(__file__).resolve().parents[1]
 SETS = ROOT / "sets" / "sets.json"
 CARDS = ROOT / "data" / "cards"
 SEALED = ROOT / "data" / "sealed"
+RULES = ROOT / "data" / "rules"
 SCHEMAS = ROOT / "schema"
 # The namespace of every rbjson UUID (tools/uuids.py), and of each card's oracleId.
 NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/ArthurG-data/rbjson")
 # The facts the cards of one oracleId share: a reprint has its own number and printings, and the same rules. Tags are
 # left out: the gallery tags a showcase reprint more sparely than its first printing (no region).
-ORACLE_FACTS = ("type", "superTypes", "domains", "energy", "power", "might", "mightBonus")
+ORACLE_FACTS = ("type", "superTypes", "domains", "energy", "power", "might", "mightBonus", "orientation")
 
 # A promo set's number names the set it reprints (OPP-VEN134 is 134/166), and a stamped version adds a variant
 # (OPP-OGN269.metal-best-of). T06+T07 is a double-sided token.
@@ -98,6 +99,71 @@ def load_sealed(sealed_dir: Path = SEALED) -> dict[str, dict]:
     return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted(sealed_dir.glob("*.json"))}
 
 
+def load_rules(rules_dir: Path = RULES) -> dict[str, dict] | None:
+    """{"rules": ..., "errata": ..., "rulings": ...} from data/rules/, or None when absent."""
+    names = ("rules", "errata", "rulings")
+    paths = {name: rules_dir / f"{name}.json" for name in names}
+    if not all(p.exists() for p in paths.values()):
+        return None
+    return {name: json.loads(p.read_text(encoding="utf-8")) for name, p in paths.items()}
+
+
+def validate_rules(rules: dict[str, dict], cards: dict[str, dict], sets: list[dict] | None = None) -> list[str]:
+    """Validate data/rules/{rules,errata,rulings}.json against their schemas and cross-check references."""
+    errors: list[str] = []
+    for name in ("rules", "errata", "rulings"):
+        if name not in rules:
+            errors.append(f"rules: missing {name}.json")
+            continue
+        errors += [f"rules/{name}.json: {e.json_path}: {e.message}"
+                   for e in _schema(f"{name}.schema.json").iter_errors(rules[name])]
+    if errors:
+        return errors
+
+    set_ids = {s["id"] for s in sets} if sets is not None else None
+    oracle_ids = {c.get("oracleId") or oracle_id(c) for c in cards.values()}
+
+    for name in ("rules", "errata", "rulings"):
+        doc_ids = collections.Counter(d["id"] for d in rules[name]["documents"])
+        errors += [f"rules/{name}.json: document id {did} is listed {n} times" for did, n in doc_ids.items() if n > 1]
+        if set_ids is not None:
+            for d in rules[name]["documents"]:
+                if "set" in d and d["set"] not in set_ids:
+                    errors.append(f"rules/{name}.json: document {d['id']} references unknown set {d['set']}")
+
+    errata_doc_ids = {d["id"] for d in rules["errata"]["documents"]}
+    errata_ids = collections.Counter()
+    for e in rules["errata"]["entries"]:
+        errata_ids[e["id"]] += 1
+        if e["document"] not in errata_doc_ids:
+            errors.append(f"rules/errata.json: entry {e['id']} references unknown document {e['document']}")
+        if set_ids is not None and "set" in e and e["set"] not in set_ids:
+            errors.append(f"rules/errata.json: entry {e['id']} references unknown set {e['set']}")
+        if "card" in e:
+            if e["card"] not in cards:
+                errors.append(f"rules/errata.json: entry {e['id']} references unknown card {e['card']}")
+            elif "oracleId" in e and e["oracleId"] != (cards[e["card"]].get("oracleId") or oracle_id(cards[e["card"]])):
+                errors.append(f"rules/errata.json: entry {e['id']} oracleId does not match card {e['card']}")
+        if "oracleId" in e and e["oracleId"] not in oracle_ids:
+            errors.append(f"rules/errata.json: entry {e['id']} references unknown oracleId {e['oracleId']}")
+    errors += [f"rules/errata.json: entry id {eid} is listed {n} times" for eid, n in errata_ids.items() if n > 1]
+
+    ruling_doc_ids = {d["id"] for d in rules["rulings"]["documents"]}
+    ruling_ids = collections.Counter()
+    for r in rules["rulings"]["rulings"]:
+        ruling_ids[r["id"]] += 1
+        if r["document"] not in ruling_doc_ids:
+            errors.append(f"rules/rulings.json: ruling {r['id']} references unknown document {r['document']}")
+        for cnum in r.get("cards", []):
+            if cnum not in cards:
+                errors.append(f"rules/rulings.json: ruling {r['id']} references unknown card {cnum}")
+        for oid in r.get("oracleIds", []):
+            if oid not in oracle_ids:
+                errors.append(f"rules/rulings.json: ruling {r['id']} references unknown oracleId {oid}")
+    errors += [f"rules/rulings.json: ruling id {rid} is listed {n} times" for rid, n in ruling_ids.items() if n > 1]
+    return errors
+
+
 def dump(path: Path, body: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(body, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -173,14 +239,13 @@ def _card_errors(files: dict[str, dict], set_ids: collections.Counter) -> list[s
         if number.split("-", 1)[0] != stem:
             errors.append(f"cards/{stem}.json: card {number} belongs in cards/{number.split('-', 1)[0]}.json")
         card_langs = {language(p) for p in card["printings"]}
-        for field in ("names", "subtitles"):
+        for field in ("names", "subtitles", "texts", "effects"):
             for lang in card.get(field, {}):
                 if lang not in card_langs:
                     errors.append(f"card {number}: {field} has a {lang} entry but no printing in {lang}")
-        if "names" in card and card["names"].get("en", card["name"]) != card["name"]:
-            errors.append(f"card {number}: names.en must be the card's name")
-        if "subtitles" in card and card["subtitles"].get("en", card.get("subtitle")) != card.get("subtitle"):
-            errors.append(f"card {number}: subtitles.en must be the card's subtitle")
+        for plural, singular in (("names", "name"), ("subtitles", "subtitle"), ("texts", "text"), ("effects", "effect")):
+            if plural in card and card[plural].get("en", card.get(singular)) != card.get(singular):
+                errors.append(f"card {number}: {plural}.en must be the card's {singular}")
     return errors + [f"card {n} is listed {c} times" for n, c in numbers.items() if c > 1]
 
 

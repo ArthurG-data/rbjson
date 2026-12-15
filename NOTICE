@@ -1,16 +1,24 @@
-rbjson records facts about Riftbound cards: set codes, collector numbers, names and subtitles, card types,
-domains, energy, power, might, tags, rarities and artists, and which gallery entry each printing is. No ability
-text, flavour text or card art is copied into the data.
+rbjson records facts about Riftbound sets, cards, printings, sealed products, and official rules metadata:
+set codes, collector numbers, names and subtitles, card types, domains, energy, power, might, tags,
+keywords, orientations, rarities, finishes, artists, and which gallery or marketplace record each printing
+and sealed product is.
 
-The facts come from Riot's official card gallery (https://playriftbound.com/en-us/card-gallery) and, for the
-TCGplayer product ids and finishes, from TCGplayer's catalogue as mirrored by TCGCSV (https://tcgcsv.com). Card images in
-the data are links to Riot's content delivery network, not copies. The images, card names and the Riftbound and
-League of Legends marks belong to Riot Games. Anyone who displays them is responsible for having the right to.
+It also carries official card text (including Equipment attached-unit effects), official errata notices, and
+official Rules FAQ & Clarifications rulings as published by Riot Games on playriftbound.com. Card text,
+errata, and rulings belong to Riot Games and are reproduced with attribution for reference and rules-engine
+use. No flavour text, product marketing copy, or card art files are copied into the data.
+
+The data comes from Riot's official Riftbound portals (https://playriftbound.com/en-us/card-gallery and
+https://playriftbound.com/en-us/rules-hub/), along with TCGplayer's catalogue as mirrored by TCGCSV
+(https://tcgcsv.com) and Cardmarket's public product catalogue (https://www.cardmarket.com). Card images and
+set key art in the data are links to Riot's content delivery network, not copies. The images, card names,
+card text, and the Riftbound and League of Legends marks belong to Riot Games. Anyone who displays them is
+responsible for having the right to.
 
 A printing Riot's gallery has no image for links to TCGplayer's product image instead
-(https://tcgplayer-cdn.tcgplayer.com), marked "imageSource": "tcgplayer". Those photographs are TCGplayer's, of
-cards that are Riot Games'; credit TCGplayer (https://www.tcgplayer.com) when showing them. They are links, not
-copies, and rbjson is not endorsed by TCGplayer.
+(https://tcgplayer-cdn.tcgplayer.com), marked "imageSource": "tcgplayer". Those photographs are TCGplayer's,
+of cards that are Riot Games'; credit TCGplayer (https://www.tcgplayer.com) when showing them. They are
+links, not copies, and rbjson is not endorsed by TCGplayer.
 
 rbjson is not endorsed by Riot Games and does not reflect the views or opinions of Riot Games or anyone
 officially involved in producing or managing Riot Games properties.

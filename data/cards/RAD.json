@@ -11,6 +11,8 @@
       ],
       "energy": 2,
       "might": 1,
+      "text": "When you play me, play a Bomb gear token to a battlefield. (It has [Deploy]. When it dies, deal 2 to an enemy there and kill your other Bombs there.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-001",
@@ -57,6 +59,12 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nFriendly units here have [Assault]. (+1 :rb_might: while they're attackers.)",
+      "keywords": [
+        "Assault",
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-002",
@@ -100,6 +108,8 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "When you play me, deal 1 to each of up to 2 units.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-003",
@@ -143,6 +153,12 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a unit [Assault] this turn equal to its Might. (+1 :rb_might: for each instance of Assault while it's an attacker.)",
+      "keywords": [
+        "Action",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-004",
@@ -186,6 +202,8 @@
       ],
       "energy": 2,
       "might": 2,
+      "text": "I enter ready if a friendly unit or gear died this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-005",
@@ -225,6 +243,11 @@
       "name": "Scorched Earth",
       "energy": 4,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nDeal 5 damage split among units at a single battlefield.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-006",
@@ -268,6 +291,8 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "Choose an occupied enemy battlefield. Play three 1 :rb_might: Recruit unit tokens there.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-007",
@@ -311,6 +336,11 @@
       ],
       "energy": 3,
       "might": 2,
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen you play me, give a unit +2 :rb_might: this turn.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-008",
@@ -351,6 +381,8 @@
       "energy": 6,
       "power": 1,
       "might": 3,
+      "text": "I enter ready.\nWhen you play me, play a ready 3 :rb_might: Mech unit token here.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-009",
@@ -393,6 +425,8 @@
         "fury"
       ],
       "energy": 2,
+      "text": "Ready a unit.\nWhen you play a card with Energy cost :rb_energy_7: or more, you may play this from your trash for :rb_energy_1::rb_rune_fury::rb_rune_fury:. Banish this.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-010",
@@ -436,6 +470,11 @@
       ],
       "energy": 4,
       "might": 4,
+      "text": "[Show Off] a Mech. (As you play me, you may reveal a Mech from hand or pick another friendly Mech.)\nI enter ready if you showed off.",
+      "keywords": [
+        "Show Off"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-011",
@@ -478,6 +517,8 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "When you play this or when this leaves the board, banish the top card of your Main Deck. Until your next Ending Phase, you may play that card. (You still pay its costs.)\n:rb_energy_2::rb_rune_chaos:, :rb_exhaust:: Kill this.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-012",
@@ -521,6 +562,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose one —\n• Deal 4 to a unit at a battlefield.\n• Kill a gear.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-013",
@@ -564,6 +610,8 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "You may kill a friendly unit or gear as an additional cost to play me.\nWhen you play me, if you paid the additional cost, deal 2 to a unit.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-014",
@@ -616,6 +664,11 @@
         "Ionia",
         "Akali"
       ],
+      "text": "The first time I move each turn, [Add] :rb_energy_1::rb_rune_rainbow:.\nThe second time I move each turn, banish the top card of your Main Deck. Until your next Ending Phase, you may play that card. (You still pay its costs.)",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-015",
@@ -656,6 +709,8 @@
       "energy": 4,
       "power": 2,
       "might": 4,
+      "text": "At the end of your turn, recycle all your runes, then channel 4 runes exhausted.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-016",
@@ -701,6 +756,12 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you play this, you may kill another friendly unit or gear to draw 1.\nFriendly [Deathknell] effects here trigger an additional time.",
+      "keywords": [
+        "Deathknell",
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-017",
@@ -744,6 +805,8 @@
       "energy": 9,
       "power": 2,
       "might": 9,
+      "text": "When you play me, reveal the top card of each opponent's Main Deck. Choose one and banish it, then play it, ignoring its cost. Recycle the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-018",
@@ -787,6 +850,8 @@
       "energy": 6,
       "power": 1,
       "might": 6,
+      "text": "I enter ready.\nWhen you play me, ready all enemy units.\nOther units enter ready.\nUnits don't ready during the Awaken Phase.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-019",
@@ -838,6 +903,12 @@
         "Noxus",
         "Mordekaiser"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Assault 3] (+3 :rb_might: while I'm an attacker.)\nOnce each turn, if I would die, you may kill a friendly unit to heal me, exhaust me, and recall me instead.",
+      "keywords": [
+        "Accelerate",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-020",
@@ -906,6 +977,12 @@
         "Ekko",
         "Zaun"
       ],
+      "text": "I enter ready.\n[Assault] (+1 :rb_might: while I'm an attacker.)\n[Action][>] Discard 1, :rb_energy_1::rb_rune_fury:: Banish me, then play me to your base, ignoring my cost.",
+      "keywords": [
+        "Action",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-021",
@@ -964,6 +1041,8 @@
       "name": "Whirling Twirligig",
       "energy": 4,
       "power": 1,
+      "text": ":rb_exhaust:: Play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")\nKill a friendly gear, :rb_exhaust:: Play a 1 :rb_might: Recruit unit token.\nKill a friendly unit, :rb_exhaust:: Play a 3 :rb_might: Mech unit token.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-022",
@@ -1015,6 +1094,8 @@
         "Bandle City",
         "Ziggs"
       ],
+      "text": "When you play me, play a Bomb gear token to a battlefield. (It has [Deploy]. When it dies, deal 2 to an enemy there and kill your other Bombs there.)\nAbilities of friendly gear deal 1 Bonus Damage.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-023",
@@ -1079,6 +1160,11 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you win a combat here, draw 1.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-024",
@@ -1121,6 +1207,13 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit [Shield 2] this turn. (+2 :rb_might: while it's a defender.)\n[Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
+      "keywords": [
+        "Predict",
+        "Reaction",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-025",
@@ -1160,6 +1253,8 @@
       "name": "Entrenched Boar",
       "energy": 2,
       "might": 2,
+      "text": "You may have me enter ready. If you do, I can't move this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-026",
@@ -1203,6 +1298,11 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": ":rb_exhaust:: [Buff] a unit. If it's already buffed, give it +2 :rb_might: this turn instead. (To buff a unit, give it a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-027",
@@ -1245,6 +1345,12 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nAs an additional cost to play this, exhaust a friendly unit.\n[Stun] a unit. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Action",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-028",
@@ -1284,6 +1390,11 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs an additional cost to play this, exhaust a friendly unit.\nDraw 1 and channel 1 rune exhausted.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-029",
@@ -1327,6 +1438,8 @@
       ],
       "energy": 5,
       "might": 5,
+      "text": "When you play a card with Energy cost :rb_energy_7: or more, ready me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-030",
@@ -1370,6 +1483,11 @@
       ],
       "energy": 4,
       "might": 2,
+      "text": "[Shield 3] (+3 :rb_might: while I'm a defender.)\nWhen you play me to a battlefield, you may move another unit you control here to your base.",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-031",
@@ -1412,6 +1530,12 @@
         "calm"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Show Off] a gear. (As you play this, you may reveal a gear from hand or pick a friendly gear.)\nGive a unit +2 :rb_might: this turn. If you showed off, ready up to 2 runes.",
+      "keywords": [
+        "Reaction",
+        "Show Off"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-032",
@@ -1455,6 +1579,11 @@
       ],
       "energy": 1,
       "power": 1,
+      "text": "Choose one —\n• Move a friendly gear with [Deploy] to a battlefield.\n• Look at the top 5 cards of your Main Deck. You may reveal a gear from among them and draw it. Recycle the rest.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-033",
@@ -1493,6 +1622,11 @@
         "calm"
       ],
       "energy": 1,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nReady a friendly unit. It can't move this turn. Draw 1.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-034",
@@ -1535,6 +1669,11 @@
         "calm"
       ],
       "energy": 3,
+      "text": "When you play this, give a friendly unit +3 :rb_might: this turn.\nExhaust a friendly [Mighty] unit, :rb_exhaust:: Draw 1. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-035",
@@ -1578,6 +1717,11 @@
       ],
       "energy": 6,
       "might": 6,
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen a stunned enemy unit here dies, draw 1.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-036",
@@ -1622,6 +1766,11 @@
       "energy": 3,
       "power": 1,
       "might": 4,
+      "text": "Your gear have [Deflect]. (Opponents must pay :rb_rune_rainbow: to choose each with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-037",
@@ -1674,6 +1823,11 @@
         "Ahri",
         "Ionia"
       ],
+      "text": "[Disarm] (When I attack, give an enemy unit here -1 :rb_might: this turn.)\nWhen you reduce the Might of an enemy unit here by 1 or more, give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-038",
@@ -1713,6 +1867,8 @@
       ],
       "energy": 4,
       "power": 2,
+      "text": "Your units have +2 :rb_might:.\nWhen you play a unit, kill this.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-039",
@@ -1756,6 +1912,8 @@
       "energy": 7,
       "power": 1,
       "might": 7,
+      "text": "When you play me, ready a friendly legend.\nFriendly legends have \":rb_exhaust:: Give a unit +3 :rb_might: this turn.\"",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-040",
@@ -1794,6 +1952,11 @@
       "name": "Hush",
       "energy": 1,
       "power": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell with Power cost :rb_rune_rainbow::rb_rune_rainbow: or more.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-041",
@@ -1844,6 +2007,11 @@
         "Piltover",
         "Orianna"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\nI don't deal combat damage unless there's a friendly gear here.",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-042",
@@ -1910,6 +2078,12 @@
       "tags": [
         "Riven"
       ],
+      "text": "When I become exhausted, choose one that hasn't been chosen this turn —\n• [Buff] me. (Give me a +1 :rb_might: buff if I don't have one.)\n• Spend my buff to [Stun] an enemy unit. (It doesn't deal combat damage this turn.)\n• Spend my buff to ready me.",
+      "keywords": [
+        "Buff",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-043",
@@ -1978,6 +2152,12 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you play this, you may move an enemy unit to this battlefield.\nFriendly units here have [Shield 2]. (+2 :rb_might: while they're defenders.)",
+      "keywords": [
+        "Deploy",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-044",
@@ -2026,6 +2206,11 @@
         "Shurima",
         "K'Sante"
       ],
+      "text": "[Shield] (+1 :rb_might: while I'm a defender.)\nWhen I attack or defend, double the [Shield] of a unit you control here this turn.",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-045",
@@ -2088,6 +2273,8 @@
       ],
       "energy": 8,
       "power": 1,
+      "text": ":rb_exhaust:: Draw 1 and channel 1 rune exhausted.\nWhen I become exhausted, give a friendly unit +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-046",
@@ -2125,6 +2312,8 @@
       "oracleId": "4250de02-6384-53f3-a23b-50c17c00f99a",
       "name": "Fanfare",
       "energy": 3,
+      "text": "The next three times you play a unit this turn, draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-047",
@@ -2167,6 +2356,11 @@
         "mind"
       ],
       "energy": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit –:rb_might: this turn equal to the number of exhausted units you control.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-048",
@@ -2206,6 +2400,8 @@
       "name": "Industrious Mechsmith",
       "energy": 4,
       "might": 1,
+      "text": "When you play me, play a 3 :rb_might: Mech unit token here.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-049",
@@ -2249,6 +2445,12 @@
       ],
       "energy": 5,
       "might": 4,
+      "text": "When you play me, [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Disarm 2] (When I attack, give an enemy unit here -2 :rb_might: this turn.)",
+      "keywords": [
+        "Disarm",
+        "Predict"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-050",
@@ -2292,6 +2494,8 @@
       ],
       "energy": 2,
       "power": 1,
+      "text": "As an additional cost to play this, return a friendly unit to its owner's hand.\nDeal 5 to a unit at a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-051",
@@ -2337,6 +2541,11 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nAt the end of your turn, if you control this battlefield, play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-052",
@@ -2380,6 +2589,11 @@
       ],
       "energy": 2,
       "might": 2,
+      "text": "When I become exhausted, [Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
+      "keywords": [
+        "Predict"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-053",
@@ -2423,6 +2637,11 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "[Disarm] (When I attack, give an enemy unit here -1 :rb_might: this turn.)",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-054",
@@ -2466,6 +2685,11 @@
       ],
       "energy": 3,
       "might": 2,
+      "text": "Your Mechs have [Disarm]. (When each of us attacks, give an enemy unit there -1 :rb_might: this turn.)",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-055",
@@ -2509,6 +2733,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nChoose a friendly gear. Deal damage equal to its Energy cost to a unit at a battlefield.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-056",
@@ -2552,6 +2781,8 @@
       ],
       "energy": 4,
       "might": 3,
+      "text": "When you play a card, you may have my base Might become equal to that card's Energy cost this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-057",
@@ -2596,6 +2827,11 @@
       "energy": 4,
       "power": 1,
       "might": 3,
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\nWhen you play me, give an enemy unit -3 :rb_might: this turn.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-058",
@@ -2639,6 +2875,8 @@
       ],
       "energy": 9,
       "power": 1,
+      "text": "Deal 10 to a unit. Draw 2.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-059",
@@ -2685,6 +2923,12 @@
       "tags": [
         "Dragon"
       ],
+      "text": "[Show Off] a card. (As you play me, you may reveal a card from hand or pick another friendly one.)\nWhen you play me, if you showed off a card, [Predict] equal to its Power cost, then draw 2. (Look at that many cards from your Main Deck. Recycle any of them and put the rest back in any order.)",
+      "keywords": [
+        "Predict",
+        "Show Off"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-060",
@@ -2736,6 +2980,11 @@
         "Ekko",
         "Zaun"
       ],
+      "text": "As an additional cost to play me, return a friendly unit to its owner's hand.\n[Ganking] (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-061",
@@ -2804,6 +3053,12 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nOpponents must pay :rb_energy_1::rb_rune_rainbow: to move one or more units to this battlefield.\n[Deathknell][>] Draw 1. (When I die, get the effect.)",
+      "keywords": [
+        "Deathknell",
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-062",
@@ -2855,6 +3110,12 @@
         "Kai'Sa",
         "The Void"
       ],
+      "text": "[Disarm] (When I attack, give an enemy unit here -1 :rb_might: this turn).\nWhile I'm in a showdown, your spells have [Reaction]. (Play them any time, even before spells and abilities resolve.)",
+      "keywords": [
+        "Disarm",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-063",
@@ -2893,6 +3154,8 @@
         "mind"
       ],
       "energy": 2,
+      "text": ":rb_energy_1:, :rb_exhaust:: Choose an opponent. They guess a card type. Reveal the top card of your Main Deck. If it has that type, recycle it. Otherwise, draw it. (Unit, gear, and spell are types.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-064",
@@ -2944,6 +3207,11 @@
         "Piltover",
         "Seraphine"
       ],
+      "text": "[Disarm 2] (When I attack, give an enemy unit here -2 :rb_might: this turn.)\nOnce each turn, when you exhaust three or more friendly units at the same time, you may draw 1.",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-065",
@@ -3007,6 +3275,8 @@
       "energy": 6,
       "power": 1,
       "might": 4,
+      "text": "You may return a friendly gear to its owner's hand as an additional cost to play me.\nWhen you play me, if you paid the additional cost, ready me and give me +:rb_might: this turn equal to the Energy cost of the gear you returned.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-066",
@@ -3053,6 +3323,12 @@
       "tags": [
         "Mech"
       ],
+      "text": "When you play me or when I hold, [Predict 3].\n[Deathknell][>] Banish the top card of your Main Deck. You may play it, ignoring its Energy cost.",
+      "keywords": [
+        "Deathknell",
+        "Predict"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-067",
@@ -3103,6 +3379,8 @@
         "Piltover",
         "Orianna"
       ],
+      "text": "Once each turn, while I'm at a battlefield, you may pay :rb_energy_1::rb_rune_rainbow: less to play a gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-068",
@@ -3165,6 +3443,8 @@
       ],
       "energy": 9,
       "power": 2,
+      "text": "When you play a card, draw 2.\nWhen you draw 1 or more cards with 9 or more other cards in your hand, discard your hand, kill this, and choose an opponent. They score 1 point.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-069",
@@ -3206,6 +3486,11 @@
         "body"
       ],
       "energy": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\nThis costs :rb_energy_2: less if you've played a unit or gear to a battlefield this turn.\nGive a unit +3 :rb_might: this turn.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-070",
@@ -3250,6 +3535,12 @@
       "energy": 1,
       "might": 0,
       "mightBonus": 0,
+      "text": "Equip :rb_energy_1: (:rb_energy_1:: Attach this to a unit you control.)",
+      "effect": "[Shield 2] (+2 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-071",
@@ -3290,6 +3581,11 @@
       ],
       "energy": 2,
       "might": 2,
+      "text": "While there's a friendly gear with [Deploy] at my battlefield, I have +1 :rb_might:.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-072",
@@ -3335,6 +3631,12 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you play this or when you conquer here, [Buff] a friendly unit. (Give it a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Buff",
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-073",
@@ -3375,6 +3677,11 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "When I move, reveal the top card of your Main Deck. If it's [Mighty], draw it. Otherwise, recycle it. (A unit is Mighty while it has 5+ :rb_might:.)",
+      "keywords": [
+        "Mighty"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-074",
@@ -3418,6 +3725,11 @@
       ],
       "energy": 5,
       "might": 4,
+      "text": "You may return a friendly gear to its owner's hand as an additional cost to play me. If you do, I cost :rb_energy_2: less.\n[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-075",
@@ -3461,6 +3773,11 @@
       ],
       "energy": 2,
       "might": 1,
+      "text": "When I conquer, [Add] :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-076",
@@ -3504,6 +3821,11 @@
       ],
       "energy": 9,
       "might": 7,
+      "text": "I enter ready.\n[Shield 3] (+3 :rb_might: while I'm a defender.)",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-077",
@@ -3548,6 +3870,12 @@
       "energy": 6,
       "power": 1,
       "might": 4,
+      "text": "[Shield 3] (+3 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nWhen I move, you may deal damage equal to my [Shield] to a unit at a battlefield.",
+      "keywords": [
+        "Shield",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-078",
@@ -3591,6 +3919,8 @@
       ],
       "energy": 5,
       "power": 2,
+      "text": "Deal 3 to all units in bases.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-079",
@@ -3635,6 +3965,8 @@
       "energy": 8,
       "power": 2,
       "might": 8,
+      "text": "I cost :rb_energy_2: less for each battlefield you've conquered this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-080",
@@ -3678,6 +4010,11 @@
       ],
       "energy": 6,
       "might": 5,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give another friendly unit +3 :rb_might: this turn, then recycle me if I was played from face down.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-081",
@@ -3721,6 +4058,11 @@
       ],
       "energy": 4,
       "power": 2,
+      "text": "[Show Off] a unit. (As you play this, you may reveal a unit from hand or pick a friendly unit.)\nIf you showed off a unit, deal damage equal to that unit's Might to a unit.",
+      "keywords": [
+        "Show Off"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-082",
@@ -3764,6 +4106,11 @@
       ],
       "energy": 4,
       "might": 2,
+      "text": "[Shield 2] (+2 :rb_might: while I'm a defender.)\nWhen you play me, you may kill a gear with Energy cost :rb_energy_4: or less.",
+      "keywords": [
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-083",
@@ -3807,6 +4154,8 @@
       ],
       "energy": 4,
       "power": 1,
+      "text": "Opponents can't play spells this turn.\nMove a friendly unit to an occupied enemy battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-084",
@@ -3858,6 +4207,8 @@
         "Bilgewater",
         "Graves"
       ],
+      "text": "When I attack or defend, deal damage equal to my Might to all enemy units here.\nI don't deal combat damage.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-085",
@@ -3905,6 +4256,12 @@
         "Shurima",
         "K'Sante"
       ],
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\n[Shield 2] (+2 :rb_might: while I'm a defender.)\nWhen I hold, channel 1 rune.",
+      "keywords": [
+        "Accelerate",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-086",
@@ -3969,6 +4326,12 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you play this, you may pay :rb_rune_body: to ready a unit here.\nFriendly units here have [Ganking]. (They can move from battlefield to battlefield.)",
+      "keywords": [
+        "Deploy",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-087",
@@ -4009,6 +4372,12 @@
       "energy": 2,
       "power": 1,
       "might": 2,
+      "text": "[Assault 2], [Shield 2] (+2 :rb_might: while I'm an attacker or defender.)",
+      "keywords": [
+        "Assault",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-088",
@@ -4053,6 +4422,8 @@
       "tags": [
         "Device"
       ],
+      "text": "When you play a unit with Might greater than each other unit on the board, exhaust me to draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-089",
@@ -4103,6 +4474,11 @@
       "tags": [
         "Evelynn"
       ],
+      "text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play a card from face down, ready me and give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Ambush"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-090",
@@ -4177,6 +4553,12 @@
         "Demacia",
         "Jarvan IV"
       ],
+      "text": "Your gear with [Deploy] have [Action]. (They can be played on your turn or in showdowns.)\nWhen I conquer, if there is a friendly gear with [Deploy] here, channel 1 rune exhausted.",
+      "keywords": [
+        "Action",
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-091",
@@ -4245,6 +4627,8 @@
       "tags": [
         "Dragon"
       ],
+      "text": "If you would channel runes, channel that many runes plus 1 exhausted rune instead.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-092",
@@ -4284,6 +4668,11 @@
       ],
       "energy": 4,
       "might": 3,
+      "text": "I enter ready if you control no other units.\n[Disarm 2] (When I attack, give an enemy unit here -2 :rb_might: this turn.)",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-093",
@@ -4327,6 +4716,8 @@
       ],
       "energy": 6,
       "might": 6,
+      "text": "When I hold, play three Bomb gear tokens to a single battlefield. (They have [Deploy]. When each dies, deal 2 to an enemy there and kill your other Bombs there.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-094",
@@ -4370,6 +4761,12 @@
       ],
       "energy": 4,
       "might": 4,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, if it's not your turn, give me [Temporary]. (Kill me at the start of my controller's Beginning Phase, before scoring.)",
+      "keywords": [
+        "Hidden",
+        "Temporary"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-095",
@@ -4413,6 +4810,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "[Action] (Play on your turn or in showdowns.)\nMove a friendly unit, then play a Bomb gear token to a battlefield. (It has [Deploy]. When it dies, deal 2 to an enemy there and kill your other Bombs there.)",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-096",
@@ -4456,6 +4858,12 @@
       ],
       "energy": 2,
       "might": 1,
+      "text": "[Disarm] (When I attack, give an enemy unit here -1 :rb_might: this turn.)\n[Ganking] (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Disarm",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-097",
@@ -4498,6 +4906,11 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nMove an enemy unit that moved this turn.",
+      "keywords": [
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-098",
@@ -4541,6 +4954,8 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "When you play me, choose an opponent. You and that player each draw 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-099",
@@ -4583,6 +4998,11 @@
         "chaos"
       ],
       "energy": 1,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nPlay a Gold gear token exhausted. If it's your turn and you played this from face down, play three ready Gold gear tokens instead. (Gold tokens have \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-100",
@@ -4625,6 +5045,11 @@
         "chaos"
       ],
       "energy": 2,
+      "text": "[Action] (Play on your turn or in showdowns.)\nKill a gear. Its controller plays a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-101",
@@ -4667,6 +5092,12 @@
         "fury"
       ],
       "energy": 3,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nChoose a friendly unit, then choose one —\n• Move it to an open battlefield.\n• Give it [Ganking] this turn if there are no open battlefields. (It can move from battlefield to battlefield.)",
+      "keywords": [
+        "Ganking",
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-102",
@@ -4710,6 +5141,13 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Show Off] a card with [Hidden]. (As you play me, you may reveal such a card from hand or pick another friendly one on the board.)\nWhen you play me, if you showed off, [Add] :rb_rune_rainbow:.",
+      "keywords": [
+        "Add",
+        "Hidden",
+        "Show Off"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-103",
@@ -4750,6 +5188,11 @@
       "energy": 5,
       "power": 1,
       "might": 5,
+      "text": ":rb_exhaust:: [Stun] an enemy unit. (It doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-104",
@@ -4793,6 +5236,11 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_chaos: as an additional cost to have me enter ready.)\nWhen I become exhausted, choose one —\n• Play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")\n• Pay :rb_rune_chaos: to draw 1.",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-105",
@@ -4839,6 +5287,11 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you play this, discard 1, then draw 3.\nWhen you hold here, return this to its owner's hand.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-106",
@@ -4879,6 +5332,11 @@
       ],
       "energy": 2,
       "might": 2,
+      "text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, choose a battlefield. If there are 4 or more units there, you may return an enemy unit there to its owner's hand.",
+      "keywords": [
+        "Hidden"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-107",
@@ -4923,6 +5381,11 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhile you or an ally control this battlefield, that player may hide an additional card here.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-108",
@@ -4973,6 +5436,11 @@
       "tags": [
         "Evelynn"
       ],
+      "text": "[Disarm] (When I attack, give an enemy unit here -1 :rb_might: this turn.)\nWhen I hold, if you control a facedown card here, score 1 point.",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-109",
@@ -5047,6 +5515,8 @@
         "Bandle City",
         "Lulu"
       ],
+      "text": "When I move, you may have another unit's base Might become 4 this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-110",
@@ -5092,6 +5562,8 @@
       "tags": [
         "Device"
       ],
+      "text": "At the start of your Beginning Phase, each player reveals the top card of their Main Deck. If you revealed a card with the lowest Energy cost, draw it. Recycle the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-111",
@@ -5142,6 +5614,8 @@
         "Bandle City",
         "Ziggs"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Play a Bomb gear token to a battlefield. (It has [Deploy]. When it dies, deal 2 to an enemy there and kill your other Bombs there.)\nWhen I defend, you may kill a friendly gear to give me +2 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-112",
@@ -5204,6 +5678,11 @@
       ],
       "energy": 8,
       "might": 8,
+      "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n:rb_exhaust:: Choose an opponent. They must move a unit they control to my battlefield.",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-113",
@@ -5254,6 +5733,8 @@
       "tags": [
         "Riven"
       ],
+      "text": "When another friendly unit becomes exhausted, give me +1 :rb_might: this turn.\nExhaust a friendly unit: Ready a unit. Use this ability only once each turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-114",
@@ -5316,6 +5797,8 @@
       ],
       "energy": 6,
       "might": 4,
+      "text": ":rb_rune_chaos:, :rb_exhaust:: Return a friendly unit to its owner's hand. You may play a unit with less Might than that unit had, ignoring its cost.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-115",
@@ -5360,6 +5843,11 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you play this or when you conquer here, you may pay :rb_energy_1: to play a 1 :rb_might: Recruit unit token to your base.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-116",
@@ -5399,6 +5887,12 @@
         "order"
       ],
       "energy": 3,
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a battlefield. Give friendly units there [Shield 2] this turn. (+2 :rb_might: while they're defenders.)",
+      "keywords": [
+        "Reaction",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-117",
@@ -5442,6 +5936,8 @@
       ],
       "energy": 5,
       "might": 3,
+      "text": "When you play me, choose a friendly unit. Its base Might becomes 5 this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-118",
@@ -5485,6 +5981,12 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "[Deathknell][>] Play a 1 :rb_might: Bird unit token with [Deflect] to your base. (When I die, get the effect. Opponents must pay :rb_rune_rainbow: to choose a [Deflect] unit with a spell or ability.)",
+      "keywords": [
+        "Deathknell",
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-119",
@@ -5531,6 +6033,8 @@
       "tags": [
         "Device"
       ],
+      "text": "When you play a card with Energy cost :rb_energy_7: or more, you may play me from your trash for :rb_rune_order:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-120",
@@ -5569,6 +6073,13 @@
       "oracleId": "19c89540-2387-5245-8ba0-4002ae4c0a4b",
       "name": "One-Two Punch",
       "energy": 3,
+      "text": "[Action] (Play on your turn or in showdowns.)\n[Buff] a friendly unit and [Stun] an enemy unit. (Give the friendly unit a +1 :rb_might: buff if it doesn't have one. The enemy unit doesn't deal combat damage this turn.)",
+      "keywords": [
+        "Action",
+        "Buff",
+        "Stun"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-121",
@@ -5613,6 +6124,11 @@
       "energy": 9,
       "power": 1,
       "might": 6,
+      "text": "I cost :rb_energy_1: less for each exhausted unit you control.\n[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-122",
@@ -5654,6 +6170,14 @@
       "power": 1,
       "might": 1,
       "mightBonus": 1,
+      "text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_energy_1: (:rb_energy_1:: Attach this to a unit you control.)",
+      "effect": "[Tank] (I must be assigned combat damage first.)",
+      "keywords": [
+        "Equip",
+        "Quick-Draw",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-123",
@@ -5697,6 +6221,11 @@
       ],
       "energy": 3,
       "power": 1,
+      "text": "Banish a unit with 3 :rb_might: or less or a gear. [Burn 2]. (Put the top 2 cards of your Main Deck into your trash.)",
+      "keywords": [
+        "Burn"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-124",
@@ -5741,6 +6270,11 @@
       "energy": 7,
       "power": 1,
       "might": 7,
+      "text": "You may kill a friendly unit as an additional cost to play me. If you do, I cost :rb_energy_2: less.\n[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)",
+      "keywords": [
+        "Deflect"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-125",
@@ -5787,6 +6321,11 @@
       "tags": [
         "Spirit"
       ],
+      "text": "[Deathknell][>] You may kill a unit or gear here. (When I die, get the effect.)",
+      "keywords": [
+        "Deathknell"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-126",
@@ -5828,6 +6367,11 @@
         "order"
       ],
       "energy": 5,
+      "text": "[Show Off] a card with Energy cost :rb_energy_7: or more. (As you play this, you may reveal such a card from hand or pick a friendly one.)\nPlay two 1 :rb_might: Recruit unit tokens to your base. If you showed off, play four to your base instead.disa",
+      "keywords": [
+        "Show Off"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-127",
@@ -5871,6 +6415,11 @@
       ],
       "energy": 4,
       "might": 3,
+      "text": "[Tank] (I must be assigned combat damage first.)\nWhile there are 2 or more other friendly units and/or gear at my battlefield, I have +2 :rb_might:.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-128",
@@ -5914,6 +6463,8 @@
       ],
       "energy": 2,
       "might": 1,
+      "text": "When you play me, look at the top 4 cards of your Main Deck. You may reveal from among them a unit or gear with Energy cost no more than :rb_energy_3: and with Power cost no more than :rb_rune_rainbow: and draw it. Recycle the rest.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-129",
@@ -5957,6 +6508,8 @@
       ],
       "energy": 3,
       "might": 3,
+      "text": "When a friendly gear at a battlefield dies, you may pay :rb_energy_1: to return it to its owner's hand.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-130",
@@ -6000,6 +6553,11 @@
       "energy": 3,
       "power": 1,
       "might": 3,
+      "text": "When one or more friendly units die, [Buff] a friendly unit. (Give it a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-131",
@@ -6052,6 +6610,8 @@
         "Heimerdinger",
         "Piltover"
       ],
+      "text": "If you would play a unit token to a location while I'm at a battlefield, you may play a 3 :rb_might: Mech unit token to that same location instead.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-132",
@@ -6103,6 +6663,12 @@
         "Demacia",
         "Jarvan IV"
       ],
+      "text": "[Assault] (+1 :rb_might: while I'm attacking.)\n[Tank] (I must be assigned combat damage first.)\nWhen I attack, you may move a unit you control to my battlefield.",
+      "keywords": [
+        "Assault",
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-133",
@@ -6164,6 +6730,8 @@
       "name": "Raucous Anthem",
       "energy": 7,
       "power": 1,
+      "text": "Ready your units and give them +3 :rb_might: this turn.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-134",
@@ -6206,6 +6774,8 @@
       ],
       "energy": 8,
       "power": 2,
+      "text": "Play up to 3 units and/or gear from your trash, each with Energy cost no more than :rb_energy_3: and Power cost no more than :rb_rune_rainbow:, ignoring their costs.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-135",
@@ -6251,6 +6821,11 @@
       "tags": [
         "Device"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen you play this, banish a unit here.\nWhen you hold here, kill this to play the banished card, ignoring its cost. (Tokens aren't cards.)",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-136",
@@ -6299,6 +6874,8 @@
         "Noxus",
         "Mordekaiser"
       ],
+      "text": "When you play me or when I attack, you may discard 1 to kill a unit or gear.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-137",
@@ -6373,6 +6950,8 @@
         "Piltover",
         "Seraphine"
       ],
+      "text": "When you play me or when I become exhausted, play a 1 :rb_might: Recruit unit token to your base.\nI have +1 :rb_might: for each other exhausted unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-138",
@@ -6434,6 +7013,11 @@
       "tags": [
         "Ekko"
       ],
+      "text": "[Empower] — :rb_energy_1:, :rb_exhaust: (Use only if not Empowered.)\nDisempower me, :rb_exhaust:: Reduce the cost of the next unit you play this turn by :rb_energy_2::rb_rune_rainbow: and give it \"Kill me at end of turn.\"",
+      "keywords": [
+        "Empower"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-139",
@@ -6479,6 +7063,8 @@
       "tags": [
         "Ekko"
       ],
+      "text": "As an additional cost to play this, pay any amount of Power.\nBanish that many units you control, then for each, its owner plays that unit back to the same location or to their base, ignoring its cost. (You choose the order.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-140",
@@ -6524,6 +7110,8 @@
         "Yordle",
         "Ziggs"
       ],
+      "text": ":rb_energy_1::rb_rune_rainbow:, :rb_exhaust:: Play a Bomb gear token to a battlefield. (It has [Deploy]. When it dies, deal 2 to an enemy there and kill your other Bombs there.)",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-141",
@@ -6570,6 +7158,11 @@
       "tags": [
         "Ziggs"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nKill any number of friendly Bomb tokens. At end of turn, play that many Bomb tokens to a single battlefield.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-142",
@@ -6614,6 +7207,12 @@
       "tags": [
         "Mordekaiser"
       ],
+      "text": "[Reaction][>] Banish a unit or gear from your trash, :rb_exhaust:: [Add] :rb_rune_rainbow:. Spend this Power only to play units or gear. (Abilities that add resources can't be reacted to.)",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-143",
@@ -6660,6 +7259,8 @@
       "tags": [
         "Mordekaiser"
       ],
+      "text": "Give an enemy unit -2 :rb_might: this turn and a friendly unit +2 :rb_might: this turn. They deal damage equal to their Mights to each other.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-144",
@@ -6701,6 +7302,8 @@
       "tags": [
         "Orianna"
       ],
+      "text": "At the start of your Main Phase, you may pay :rb_energy_1: to choose a friendly gear. It becomes a unit gear with Might equal to its Energy cost until you choose another gear with me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-145",
@@ -6748,6 +7351,12 @@
         "Device",
         "Orianna"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\n[Ganking] (While this is a unit, it can move from battlefield to battlefield.)\nWhen you play or move this, choose one —\n• Draw 1.\n• Deal 2 to enemy units here.",
+      "keywords": [
+        "Deploy",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-146",
@@ -6789,6 +7398,12 @@
       "tags": [
         "K'Sante"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Give a friendly unit \"I have [Assault] equal to my [Shield]\" this turn. (+1 :rb_might: for each instance of Assault while it's an attacker.)",
+      "keywords": [
+        "Assault",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-147",
@@ -6835,6 +7450,12 @@
       "tags": [
         "K'Sante"
       ],
+      "text": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit [Shield 2] this turn, then deal damage equal to its [Shield] to an enemy unit. (A unit with Shield has +1 :rb_might: for each instance of Shield while it's a defender.)",
+      "keywords": [
+        "Action",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-148",
@@ -6879,6 +7500,8 @@
       "tags": [
         "Riven"
       ],
+      "text": "Units you play to battlefields you control enter ready.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-149",
@@ -6928,6 +7551,13 @@
         "Equipment",
         "Riven"
       ],
+      "text": "[Equip] — :rb_rune_rainbow: or exhaust a friendly unit. (Pay the cost: Attach this to a unit you control.)",
+      "effect": "[Ganking] (I can move from battlefield to battlefield.)",
+      "keywords": [
+        "Equip",
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-150",
@@ -6972,6 +7602,8 @@
       "tags": [
         "Seraphine"
       ],
+      "text": "As an additional cost to play a spell, you may exhaust me and three friendly units to reduce the cost of that spell by :rb_energy_2:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-151",
@@ -7018,6 +7650,8 @@
       "tags": [
         "Seraphine"
       ],
+      "text": "Choose two —\n• Deal 2 to a unit.\n• Play two 1 :rb_might: Recruit unit tokens.\n• Give up to two units each +1 :rb_might: this turn.\n• Look at the top 2 cards of your Main Deck, draw 1 and recycle the other.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-152",
@@ -7062,6 +7696,8 @@
       "tags": [
         "Evelynn"
       ],
+      "text": "Once each turn, when you play a card from face down, draw 1. Then, if it's not your turn, discard 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-153",
@@ -7107,6 +7743,12 @@
       "tags": [
         "Evelynn"
       ],
+      "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nThe next unit you play this turn (even from face down) can be played to any battlefield. When you play it, [Buff] it. (Give it a +1 :rb_might: buff if it doesn't have one.)",
+      "keywords": [
+        "Buff",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-154",
@@ -7151,6 +7793,11 @@
       "tags": [
         "Jarvan IV"
       ],
+      "text": "When you play a gear with [Deploy], you may exhaust me and pay :rb_rune_rainbow: to move a friendly unit to that battlefield.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-155",
@@ -7198,6 +7845,11 @@
         "Device",
         "Jarvan IV"
       ],
+      "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\nWhen one or more friendly units attack here, give one of them +2 :rb_might: this turn.\nWhen you hold here, you may return this to its owner's hand.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-156",
@@ -7238,6 +7890,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hide a card here, play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-157",
@@ -7279,6 +7933,8 @@
       "domains": [
         "colorless"
       ],
+      "text": ":rb_rune_rainbow::rb_rune_rainbow:: Draw 1. Each player may use this ability once on their turn (even if they don't control this battlefield).",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-158",
@@ -7320,6 +7976,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "For each player, the first time each turn a non-token unit they control dies here, they play a 1 :rb_might: Recruit unit token to their base.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-159",
@@ -7361,6 +8019,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you hold here, if your Rune Deck is empty, you score 1 point.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-160",
@@ -7402,6 +8062,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you defend here, choose a unit you control here. Give it [Tank] this combat. (It must be assigned combat damage first.)",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-161",
@@ -7443,6 +8108,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, the next unit you play this turn has [Accelerate]. (You may pay :rb_energy_1: and a Power of its Domain as an additional cost to have it enter ready.)",
+      "keywords": [
+        "Accelerate"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-162",
@@ -7484,6 +8154,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "For each player, the first unit or gear they play here on their turn costs :rb_energy_1: less.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-163",
@@ -7525,6 +8197,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "Champion units here have +1 :rb_might:.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-164",
@@ -7563,6 +8237,11 @@
       "domains": [
         "colorless"
       ],
+      "text": "For each player, the first time they play a unit or gear here each turn, they [Predict]. (They look at the top card of their Main Deck. They may recycle it.)",
+      "keywords": [
+        "Predict"
+      ],
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-165",
@@ -7604,6 +8283,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "When you conquer here, you may discard 1 and channel 1 rune exhausted.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-166",
@@ -7656,6 +8337,8 @@
         "Ixtal",
         "Neeko"
       ],
+      "text": "(Neutral cards can go in decks of any Domain.)\nIf Neeko is in your deck, choose 3 different legends in addition to your starting legend. (Different means none match names.)\nWhen you play me, choose one of those legends and add it to your Legend Zone while I'm on the board.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-167",
@@ -7700,6 +8383,11 @@
       "tags": [
         "Ekko"
       ],
+      "text": "[Empower] — :rb_energy_1:, :rb_exhaust:\nDisempower me, :rb_exhaust:: Reduce the cost of the next unit you play this turn by :rb_energy_2::rb_rune_rainbow: and give it \"Kill me at end of turn.\"",
+      "keywords": [
+        "Empower"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-168",
@@ -7762,6 +8450,8 @@
         "Yordle",
         "Ziggs"
       ],
+      "text": ":rb_energy_1::rb_rune_rainbow:, :rb_exhaust:: Play a Bomb gear token to a battlefield.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-169",
@@ -7825,6 +8515,12 @@
       "tags": [
         "Mordekaiser"
       ],
+      "text": "[Reaction][>] Banish a unit or gear from your trash, :rb_exhaust:: [Add] :rb_rune_rainbow:. Spend this Power only to play units or gear.",
+      "keywords": [
+        "Add",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-170",
@@ -7883,6 +8579,8 @@
       "tags": [
         "Orianna"
       ],
+      "text": "At the start of your Main Phase, you may pay :rb_energy_1: to choose a friendly gear. It becomes a unit gear with Might equal to its Energy cost until you choose another gear with me.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-171",
@@ -7943,6 +8641,12 @@
       "tags": [
         "K'Sante"
       ],
+      "text": ":rb_energy_1:, :rb_exhaust:: Give a friendly unit \"I have [Assault] equal to my [Shield]\" this turn.",
+      "keywords": [
+        "Assault",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-172",
@@ -8004,6 +8708,8 @@
       "tags": [
         "Riven"
       ],
+      "text": "Units you play to battlefields you control enter ready.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-173",
@@ -8062,6 +8768,8 @@
       "tags": [
         "Seraphine"
       ],
+      "text": "As an additional cost to play a spell, you may exhaust me and three friendly units to reduce the cost of that spell by :rb_energy_2:.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-174",
@@ -8120,6 +8828,8 @@
       "tags": [
         "Evelynn"
       ],
+      "text": "Once each turn, when you play a card from face down, draw 1. Then, if it's not your turn, discard 1.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-175",
@@ -8181,6 +8891,11 @@
       "tags": [
         "Jarvan IV"
       ],
+      "text": "When you play a gear with [Deploy], you may exhaust me and pay :rb_rune_rainbow: to move a friendly unit to that battlefield.",
+      "keywords": [
+        "Deploy"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-176",
@@ -8226,6 +8941,12 @@
         "Ekko",
         "Zaun"
       ],
+      "text": "I enter ready.\n[Assault]\n[Action][>] Discard 1, :rb_energy_1::rb_rune_fury:: Banish me, then play me to your base, ignoring my cost.",
+      "keywords": [
+        "Action",
+        "Assault"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-177",
@@ -8273,6 +8994,12 @@
         "Shurima",
         "K'Sante"
       ],
+      "text": "[Accelerate]\n[Shield 2]\nWhen I hold, channel 1 rune.",
+      "keywords": [
+        "Accelerate",
+        "Shield"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-178",
@@ -8341,6 +9068,11 @@
         "Aphelios",
         "Mount Targon"
       ],
+      "text": "When you attach an Equipment to me, choose one that hasn't been chosen this turn —\n• Ready 2 runes.\n• Channel 1 rune exhausted.\n• [Buff] a friendly unit.",
+      "keywords": [
+        "Buff"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-179",
@@ -8409,6 +9141,11 @@
         "Ezreal",
         "Piltover"
       ],
+      "text": "When I attack or defend, deal damage equal to my Might to an enemy unit here.\nI don't deal combat damage.\n:rb_rune_mind:: [Action] — Move me to your base.",
+      "keywords": [
+        "Action"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-180",
@@ -8480,6 +9217,11 @@
         "Ionia",
         "Demon"
       ],
+      "text": "[Weaponmaster]\nWhen I conquer a battlefield that was uncontrolled, deal damage equal to my Might to an enemy unit in a base.",
+      "keywords": [
+        "Weaponmaster"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-181",
@@ -8548,6 +9290,11 @@
         "Kayn",
         "Ionia"
       ],
+      "text": "[Ganking]\nIf I have moved twice this turn, I don't take damage.",
+      "keywords": [
+        "Ganking"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-182",
@@ -8616,6 +9363,11 @@
         "Sett",
         "Ionia"
       ],
+      "text": "[Tank]\nI get +1 :rb_might: for each buffed friendly unit at my battlefield.",
+      "keywords": [
+        "Tank"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-183",
@@ -8673,6 +9425,8 @@
       "domains": [
         "colorless"
       ],
+      "text": "Champion units here have +1 :rb_might:.",
+      "orientation": "landscape",
       "printings": [
         {
           "id": "RAD-184",
@@ -8721,6 +9475,11 @@
         "Ahri",
         "Ionia"
       ],
+      "text": "[Disarm]\nWhen you reduce the Might of an enemy unit here by 1 or more, give me +1 :rb_might: this turn.",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-SP1",
@@ -8769,6 +9528,11 @@
         "Ionia",
         "Akali"
       ],
+      "text": "The first time I move each turn, [Add] :rb_energy_1::rb_rune_rainbow:.\nThe second time I move each turn, banish the top card of your Main Deck. Until your next Ending Phase, you may play that card.",
+      "keywords": [
+        "Add"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-SP2",
@@ -8813,6 +9577,11 @@
       "tags": [
         "Evelynn"
       ],
+      "text": "[Disarm]\nWhen I hold, if you control a facedown card here, score 1 point.",
+      "keywords": [
+        "Disarm"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-SP3",
@@ -8861,6 +9630,12 @@
         "Kai'Sa",
         "The Void"
       ],
+      "text": "[Disarm]\nWhile I'm in a showdown, your spells have [Reaction].",
+      "keywords": [
+        "Disarm",
+        "Reaction"
+      ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-SP4",
@@ -8909,6 +9684,8 @@
         "Piltover",
         "Seraphine"
       ],
+      "text": "When you play me or when I become exhausted, play a 1 :rb_might: Recruit unit token to your base.\nI have +1 :rb_might: for each other exhausted unit you control.",
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-SP5",
@@ -8946,6 +9723,7 @@
       "domains": [
         "fury"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-R01",
@@ -9032,6 +9810,7 @@
       "domains": [
         "calm"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-R02",
@@ -9117,6 +9896,7 @@
       "domains": [
         "mind"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-R03",
@@ -9203,6 +9983,7 @@
       "domains": [
         "body"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-R04",
@@ -9289,6 +10070,7 @@
       "domains": [
         "chaos"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-R05",
@@ -9374,6 +10156,7 @@
       "domains": [
         "order"
       ],
+      "orientation": "portrait",
       "printings": [
         {
           "id": "RAD-R06",
