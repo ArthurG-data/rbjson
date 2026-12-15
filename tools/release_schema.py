@@ -68,32 +68,46 @@ def schemas() -> dict[str, dict]:
     """{schema file name: schema} for the four record files: AllSets.schema.json for AllSets.json, and so on."""
     sets = _source("sets.schema.json")["items"]
     cards = _source("cards.schema.json")
+    legality_defs = _source("legality.schema.json")["$defs"]
     card, defs = cards["properties"]["cards"]["items"], cards["$defs"]
     number = card["properties"]["number"]
     set_code = {"type": "string", "pattern": "^[A-Z]{2,3}$"}
     oracle = {**UUID, "description": "Shared by every card with this name and subtitle: a reprint has its own number "
                                      "and the same oracleId."}
+    is_tl = {"type": "boolean",
+             "description": "True when the record is a tournament-playable card from a released set as of meta.date "
+                            "(false for tokens, oversized promos, and unreleased preview sets)."}
+    legalities_ref = {"$ref": "#/$defs/legalitiesMap",
+                      "description": "Scryfall-style format legality map evaluated as of meta.date."}
+    leg_shared_defs = {
+        "legalityStatus": legality_defs["legalityStatus"],
+        "legalitiesMap": legality_defs["legalitiesMap"],
+    }
 
-    card_record = _record("cardRecord", card, ["id", "set", "uuid", "oracleId", "printings"],
+    card_record = _record("cardRecord", card,
+                          ["id", "set", "uuid", "oracleId", "printings", "isTournamentLegal", "legalities"],
                           id={**number, "description": "The card number, the card's key."}, set=set_code,
                           oracleId=oracle,
-                          printings={"type": "array", "minItems": 1, "items": defs["printing"]["properties"]["id"]})
+                          printings={"type": "array", "minItems": 1, "items": defs["printing"]["properties"]["id"]},
+                          isTournamentLegal=is_tl, legalities=legalities_ref)
     printing = _record("printingRecord", defs["printing"],
-                       ["number", "set", "language", "uuid", "oracleId", "finishesKnown"],
+                       ["number", "set", "language", "uuid", "oracleId", "finishesKnown",
+                        "isTournamentLegal", "legalities"],
                        number=number, set=set_code, oracleId=oracle,
                        finishesKnown={"type": "boolean", "description": "Whether the printing's finishes are known: "
                                       "false means unknown (never priced by TCGplayer, or a non-English printing), never "
-                                      "that it has no finish. True with finishesInferred when they were inferred."})
+                                      "that it has no finish. True with finishesInferred when they were inferred."},
+                       isTournamentLegal=is_tl, legalities=legalities_ref)
     product = _source("sealed.schema.json")["properties"]["products"]["items"]
     return {
         "AllSets.schema.json": _file(
             "rbjson AllSets.json", "Every set, keyed by set code.", _record("setRecord", sets, ["uuid"])),
         "AllCards.schema.json": _file(
             "rbjson AllCards.json", "Every card, keyed by card number: the facts its printings share.", card_record,
-            {"byLanguage": defs["byLanguage"]}),
+            {"byLanguage": defs["byLanguage"], **leg_shared_defs}),
         "AllPrintings.schema.json": _file(
             "rbjson AllPrintings.json", "Every printing, keyed by printing id, with its card's number and oracleId.",
-            printing),
+            printing, leg_shared_defs),
         "AllProducts.schema.json": _file(
             "rbjson AllProducts.json", "Every sealed product, keyed by product id.",
             _record("productRecord", product, ["uuid"])),
@@ -185,6 +199,94 @@ def translations_schema() -> dict:
     }
 
 
+def legality_schema() -> dict:
+    """Release schema for Legality.json (format rules, active banlists, rotation schedule, and banlist history)."""
+    src = _source("legality.schema.json")
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "rbjson Legality.json",
+        "description": "Official Riftbound format definitions, active ban lists as of meta.date, 2028 rotation schedule, and full chronological banlist history.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["meta", "data"],
+        "properties": {
+            "meta": _companion_meta(),
+            "data": {"$ref": "#/$defs/legalityData"},
+        },
+        "$defs": copy.deepcopy(src["$defs"]),
+    }
+
+
+def oracles_schema() -> dict:
+    """Release schema for AllOracles.json (Scryfall oracle_cards equivalent keyed by oracleId)."""
+    cards = _source("cards.schema.json")
+    card_props = copy.deepcopy(cards["properties"]["cards"]["items"]["properties"])
+    printing_id = copy.deepcopy(cards["$defs"]["printing"]["properties"]["id"])
+    legality_defs = _source("legality.schema.json")["$defs"]
+    gameplay_fields = (
+        "name", "subtitle", "type", "superTypes", "domains", "energy", "power",
+        "might", "mightBonus", "tags", "text", "effect", "keywords", "orientation",
+    )
+    oracle_props = {
+        "oracleId": {**UUID, "description": "The oracle's UUID, matching its key in data."},
+        **{k: card_props[k] for k in gameplay_fields},
+        "isTournamentLegal": {
+            "type": "boolean",
+            "description": "True when the oracle is a tournament-playable card with at least one released set on or before meta.date.",
+        },
+        "legalities": {
+            "$ref": "#/$defs/legalitiesMap",
+            "description": "Scryfall-style format legality map evaluated as of meta.date.",
+        },
+        "firstReleasedAt": {
+            "type": "string",
+            "format": "date",
+            "description": "Earliest releaseDate among sets containing this oracle, when known.",
+        },
+        "cardIds": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": True,
+            "items": copy.deepcopy(card_props["number"]),
+            "description": "Sorted card numbers (AllCards.json keys) sharing this oracleId.",
+        },
+        "printingIds": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": True,
+            "items": printing_id,
+            "description": "Sorted printing ids (AllPrintings.json keys) sharing this oracleId.",
+        },
+    }
+    oracle_record = {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["oracleId", "name", "isTournamentLegal", "legalities", "cardIds", "printingIds"],
+        "properties": oracle_props,
+    }
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "rbjson AllOracles.json",
+        "description": "Every Riftbound gameplay card (oracleId) with canonical gameplay facts, format legalities, first release date, and all card/printing ids.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["meta", "data"],
+        "properties": {
+            "meta": _companion_meta(),
+            "data": {
+                "type": "object",
+                "propertyNames": copy.deepcopy(legality_defs["uuid"]),
+                "additionalProperties": {"$ref": "#/$defs/oracle"},
+            },
+        },
+        "$defs": {
+            "legalityStatus": copy.deepcopy(legality_defs["legalityStatus"]),
+            "legalitiesMap": copy.deepcopy(legality_defs["legalitiesMap"]),
+            "oracle": oracle_record,
+        },
+    }
+
+
 @functools.cache
 def registry() -> Registry:
     """The two shared schemas under their file names, which the release schemas' $ref name."""
@@ -235,3 +337,45 @@ def translations_errors(doc: dict) -> list[str]:
     if len(found) > MAX_ERRORS:
         return [*found[:MAX_ERRORS], f"AllTranslations.json: and {len(found) - MAX_ERRORS} more"]
     return found
+
+
+def legality_errors(doc: dict) -> list[str]:
+    """Schema validation errors for Legality.json, at most MAX_ERRORS."""
+    validator = Draft202012Validator(legality_schema(), format_checker=FormatChecker())
+    found = [f"Legality.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
+    if len(found) > MAX_ERRORS:
+        return [*found[:MAX_ERRORS], f"Legality.json: and {len(found) - MAX_ERRORS} more"]
+    return found
+
+
+def oracles_errors(doc: dict, uuids_doc: dict | None = None) -> list[str]:
+    """Validate AllOracles.json against its schema, key==oracleId invariant, and live Uuids.json oracles."""
+    out: list[str] = []
+    data = doc.get("data", {})
+    key_mismatches = [
+        f"AllOracles.json: {key}: "
+        + (f"oracleId is {rec['oracleId']}, not its key" if "oracleId" in rec else "has no oracleId")
+        for key, rec in data.items()
+        if not isinstance(rec, dict) or rec.get("oracleId") != key
+    ]
+    out += key_mismatches[:MAX_ERRORS]
+    if len(key_mismatches) > MAX_ERRORS:
+        out.append(f"AllOracles.json: and {len(key_mismatches) - MAX_ERRORS} more")
+
+    validator = Draft202012Validator(oracles_schema(), format_checker=FormatChecker())
+    found = [f"AllOracles.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
+    out += found[:MAX_ERRORS]
+    if len(found) > MAX_ERRORS:
+        out.append(f"AllOracles.json: and {len(found) - MAX_ERRORS} more")
+
+    if not out and uuids_doc is not None:
+        live_oracles = {
+            u for u, entry in uuids_doc.get("data", {}).get("oracles", {}).items()
+            if entry.get("status") != "retired"
+        }
+        doc_oracles = set(data)
+        missing = sorted(live_oracles - doc_oracles)
+        extra = sorted(doc_oracles - live_oracles)
+        out += [f"AllOracles.json: missing live oracle UUID {u} from Uuids.json" for u in missing[:MAX_ERRORS]]
+        out += [f"AllOracles.json: oracle UUID {u} is not a live oracle in Uuids.json" for u in extra[:MAX_ERRORS]]
+    return out

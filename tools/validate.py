@@ -24,6 +24,7 @@ from pathlib import Path
 
 import cardmarket
 import gallery
+import legality
 import net
 import rbjson
 import release_schema
@@ -37,7 +38,8 @@ IMAGE_WORKERS = 6
 
 
 def online_errors(sets: list[dict], files: dict[str, dict], images: bool = False,
-                  sealed: dict[str, dict] | None = None) -> list[str]:
+                  sealed: dict[str, dict] | None = None,
+                  legality_data: tuple[dict, dict] | None = None) -> list[str]:
     printings = rbjson.flatten(sets, files)["printings"]
     errors: list[str] = []
     english = {e["id"]: e for e in gallery.cards(gallery.fetch("en-us"))}
@@ -54,6 +56,8 @@ def online_errors(sets: list[dict], files: dict[str, dict], images: bool = False
     errors += product_errors(printings, rbjson.flatten(sets, files, sealed)["products"])
     errors += cardmarket_errors(printings)
     errors += set_art_errors(sets)
+    if legality_data is not None:
+        errors += legality.online_errors(sets, files, *legality_data)
     if images:
         errors += image_errors(printings)
     return errors
@@ -102,33 +106,53 @@ def registry_at(ref: str) -> dict:
 
 
 def release_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
-                   rules: dict[str, dict] | None = None, translations: dict | None = None) -> list[str]:
+                   rules: dict[str, dict] | None = None, translations: dict | None = None,
+                   legality_data: tuple[dict, dict] | None = None) -> list[str]:
     """What building the release files would refuse: a record file against its release schema, an id that is not its
-    key, Uuids.json that does not describe the records, AllRules.json and AllTranslations.json against their schemas."""
-    flat = rbjson.flatten(sets, files, sealed)
-    errors = release_schema.errors(release_schema.documents(flat, CHECK_META))
+    key, Uuids.json that does not describe the records, AllOracles.json, Legality.json, AllRules.json and
+    AllTranslations.json against their schemas."""
+    if legality_data is None:
+        legality_data = legality.load()
+    if legality_data is None:
+        return ["legality/formats.json or legality/events.json missing"]
+    formats_doc, events_doc = legality_data
+    as_of = legality.default_as_of(events_doc)
+    meta = {**CHECK_META, "date": as_of}
+
+    errors = legality.validate(sets, files, formats_doc, events_doc, as_of=as_of)
+    if errors:
+        return errors
+    flat = rbjson.flatten(sets, files, sealed, legality_data=legality_data, as_of=as_of)
+    errors = release_schema.errors(release_schema.documents(flat, meta))
+    registry_doc = uuids_file.document(flat, registry, meta)
     if not errors:
-        errors = uuids_file.errors(uuids_file.document(flat, registry, CHECK_META), flat)
+        errors = uuids_file.errors(registry_doc, flat)
+    if not errors:
+        errors = release_schema.oracles_errors({"meta": meta, "data": flat["oracles"]}, registry_doc)
+    if not errors:
+        errors = release_schema.legality_errors(
+            {"meta": meta, "data": legality.document(sets, files, formats_doc, events_doc, as_of)})
     if not errors and rules is not None:
         errors = rbjson.validate_rules(rules, flat["cards"], sets) or release_schema.rules_errors(
-            {"meta": CHECK_META, "data": rules})
+            {"meta": meta, "data": rules})
     if not errors and translations is not None:
         errors = (rbjson.validate_translations(translations, flat["cards"], sets)
-                  or release_schema.translations_errors({"meta": CHECK_META, "data": translations}))
+                  or release_schema.translations_errors({"meta": meta, "data": translations}))
     return errors
 
 
 def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
                    before: dict | None = None, rules: dict[str, dict] | None = None,
-                   translations: dict | None = None) -> list[str]:
+                   translations: dict | None = None,
+                   legality_data: tuple[dict, dict] | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
-    ``registry``, then the release files a build would write (including AllRules.json and AllTranslations.json when
-    given), then, given an earlier registry, any UUID it gave that ``registry`` dropped or changed."""
+    ``registry``, then the release files a build would write (including AllOracles.json, Legality.json, AllRules.json
+    and AllTranslations.json), then, given an earlier registry, any UUID it gave that ``registry`` dropped or changed."""
     errors = rbjson.validate(sets, files, sealed)
     if errors:
         return errors  # what follows assumes valid data
     errors = uuids.errors(files, sealed, registry, sets) or release_errors(
-        sets, files, sealed, registry, rules, translations)
+        sets, files, sealed, registry, rules, translations, legality_data)
     if before is not None:
         errors += uuids.history_errors(before, registry)
     return errors
@@ -141,24 +165,30 @@ def main() -> None:
     ap.add_argument("--since", metavar="REF", help="also check that no id changed or lost its uuid since git REF")
     args = ap.parse_args()
     sets, files, sealed = rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed()
-    rules, translations = rbjson.load_rules(), rbjson.load_translations()
+    rules, translations, legality_data = rbjson.load_rules(), rbjson.load_translations(), legality.load()
     errors = offline_errors(sets, files, sealed, uuids.load(), registry_at(args.since) if args.since else None,
-                            rules, translations)
+                            rules, translations, legality_data)
     if not errors and args.online:
-        errors = online_errors(sets, files, args.images, sealed)
+        errors = online_errors(sets, files, args.images, sealed, legality_data)
     if errors:
         print("\n".join(errors), file=sys.stderr)
         sys.exit(1)
     n = sum(len(b["cards"]) for b in files.values())
     m = sum(len(c["printings"]) for b in files.values() for c in b["cards"])
     k = sum(len(b["products"]) for b in sealed.values())
+    oracles = len({c["oracleId"] for b in files.values() for c in b["cards"]})
     extra = ""
     if rules is not None:
         extra += (f", {len(rules['errata']['entries'])} errata, "
                   f"{len(rules['rulings']['rulings'])} rulings")
     if translations is not None:
         extra += f", {len(translations['oracles'])} translated oracles ({'/'.join(translations['languages'])})"
-    print(f"ok: {len(sets)} sets, {n} cards, {m} printings, {k} sealed products{extra}")
+    if legality_data is not None:
+        doc = legality.document(sets, files, *legality_data, legality.default_as_of(legality_data[1]))
+        extra += (f", bans: std={len(doc['formats']['standard']['bannedOracleIds'])}/"
+                  f"2v2={len(doc['formats']['two_v_two']['bannedOracleIds'])}/"
+                  f"kr={len(doc['formats']['korea_standard']['bannedOracleIds'])}")
+    print(f"ok: {len(sets)} sets, {oracles} oracles, {n} cards, {m} printings, {k} sealed products{extra}")
 
 
 if __name__ == "__main__":

@@ -16,6 +16,7 @@ CARDS = ROOT / "data" / "cards"
 SEALED = ROOT / "data" / "sealed"
 RULES = ROOT / "data" / "rules"
 TRANSLATIONS = ROOT / "data" / "translations.json"
+LEGALITY = ROOT / "legality"
 SCHEMAS = ROOT / "schema"
 # The namespace of every rbjson UUID (tools/uuids.py), and of each card's oracleId.
 NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/ArthurG-data/rbjson")
@@ -381,23 +382,42 @@ def _sealed_errors(sealed: dict[str, dict], set_ids, printing_ids: set[str], pro
     return errors
 
 
-def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None) -> dict[str, dict]:
-    """The release shape: sets, cards, printings and sealed products each keyed by id, every card carrying its number
-    as id and every printing its set, card and card's oracleId."""
+def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None, *,
+            legality_data: tuple[dict, dict] | None = None, as_of: str | None = None) -> dict[str, dict]:
+    """The release shape: sets, cards, printings, sealed products and oracles each keyed by id, every card carrying its
+    number as id and every printing its set, card and card's oracleId. When legality data is available (passed or loaded
+    from legality/), every oracle, card and printing also carries isTournamentLegal and Scryfall-style legalities."""
+    import legality
+
     out_sets = {s["id"]: s for s in sets}
     cards: dict[str, dict] = {}
     printings: dict[str, dict] = {}
+    if legality_data is None:
+        legality_data = legality.load()
+    if legality_data is not None:
+        formats_doc, events_doc = legality_data
+        effective_as_of = as_of or legality.default_as_of(events_doc)
+        oracle_leg, card_leg, printing_leg = legality.compute_legalities(sets, files, formats_doc, events_doc, effective_as_of)
+        oracles = legality.build_oracles(sets, files, oracle_leg)
+    else:
+        card_leg, printing_leg, oracles = {}, {}, {}
+
     for body in files.values():
         for card in body["cards"]:
             facts = {"id": card["number"], **{k: v for k, v in card.items() if k != "printings"}}
             facts["set"] = card["number"].split("-", 1)[0]
             facts.setdefault("oracleId", oracle_id(card))
             facts["printings"] = [p["id"] for p in card["printings"]]
+            if card["number"] in card_leg:
+                facts["isTournamentLegal"], facts["legalities"] = card_leg[card["number"]]
             cards[card["number"]] = facts
             for p in card["printings"]:
-                printings[p["id"]] = {"number": card["number"], "set": facts["set"], "language": language(p),
-                                      "oracleId": facts["oracleId"],
-                                      **{k: v for k, v in p.items() if k != "language"},
-                                      "finishesKnown": "finishes" in p}
+                rec = {"number": card["number"], "set": facts["set"], "language": language(p),
+                       "oracleId": facts["oracleId"],
+                       **{k: v for k, v in p.items() if k != "language"},
+                       "finishesKnown": "finishes" in p}
+                if p["id"] in printing_leg:
+                    rec["isTournamentLegal"], rec["legalities"] = printing_leg[p["id"]]
+                printings[p["id"]] = rec
     products = {p["id"]: p for body in (sealed or {}).values() for p in body["products"]}
-    return {"sets": out_sets, "cards": cards, "printings": printings, "products": products}
+    return {"sets": out_sets, "cards": cards, "printings": printings, "products": products, "oracles": oracles}

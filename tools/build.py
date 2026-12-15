@@ -26,13 +26,14 @@ import subprocess
 import sys
 from pathlib import Path
 
+import legality
 import rbjson
 import release_schema
 import uuids
 import uuids_file
 
 DIST = rbjson.ROOT / "dist"
-DATA_PATHS = ("sets", "data")
+DATA_PATHS = ("sets", "data", "legality")
 
 
 class Invalid(Exception):
@@ -40,19 +41,34 @@ class Invalid(Exception):
 
 
 def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict, meta: dict,
-            rules: dict[str, dict] | None = None, translations: dict | None = None) -> dict[str, dict]:
-    """{file name: document} for the record files, AllRules.json (when rules are given), AllTranslations.json
-    (when translations are given), Uuids.json and AllUuids.json, and the schemas of the files that have one.
-    ``meta`` is {"version", "date"}. Raises Invalid, listing every problem, when the data, its UUIDs, rules,
-    translations or a release file are invalid, so that a build writes every file or none."""
+            rules: dict[str, dict] | None = None, translations: dict | None = None,
+            legality_data: tuple[dict, dict] | None = None) -> dict[str, dict]:
+    """{file name: document} for the record files, AllOracles.json, Legality.json, AllRules.json (when rules are
+    given), AllTranslations.json (when translations are given), Uuids.json and AllUuids.json, and the schemas of the
+    files that have one. ``meta`` is {"version", "date"}. Raises Invalid, listing every problem, when the data, its
+    UUIDs, legality, rules, translations or a release file are invalid, so that a build writes every file or none."""
+    if legality_data is None:
+        legality_data = legality.load()
+    if legality_data is None:
+        raise Invalid("legality/formats.json or legality/events.json missing")
+    formats_doc, events_doc = legality_data
+
     errors = rbjson.validate(sets, files, sealed) or uuids.errors(files, sealed, registry, sets)
-    flat = rbjson.flatten(sets, files, sealed)
+    if not errors:
+        errors = legality.validate(sets, files, formats_doc, events_doc, as_of=meta["date"])
+    flat = rbjson.flatten(sets, files, sealed, legality_data=legality_data, as_of=meta["date"])
     docs = release_schema.documents(flat, meta)
     if not errors:
         errors = release_schema.errors(docs)
     registry_doc = uuids_file.document(flat, registry, meta)
     if not errors:
         errors = uuids_file.errors(registry_doc, flat)
+    oracles_doc = {"meta": meta, "data": flat["oracles"]}
+    if not errors:
+        errors = release_schema.oracles_errors(oracles_doc, registry_doc)
+    legality_doc = {"meta": meta, "data": legality.document(sets, files, formats_doc, events_doc, meta["date"])}
+    if not errors:
+        errors = release_schema.legality_errors(legality_doc)
     rules_doc: dict | None = None
     if rules is not None:
         rules_doc = {"meta": meta, "data": rules}
@@ -66,10 +82,16 @@ def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], r
                       or release_schema.translations_errors(translations_doc))
     if errors:
         raise Invalid("\n".join(errors))
+    docs["AllOracles.json"] = oracles_doc
+    docs["Legality.json"] = legality_doc
     docs["Uuids.json"] = registry_doc
     docs["AllUuids.json"] = {"meta": meta, "data": {k: {"keys": registry[k]["keys"], "bridges": registry[k]["bridges"]}
                                                     for k in release_schema.LEGACY_KINDS}}
-    schemas = release_schema.schemas() | {"AllUuids.schema.json": release_schema.uuids_schema()}
+    schemas = release_schema.schemas() | {
+        "AllOracles.schema.json": release_schema.oracles_schema(),
+        "Legality.schema.json": release_schema.legality_schema(),
+        "AllUuids.schema.json": release_schema.uuids_schema(),
+    }
     if rules_doc is not None:
         docs["AllRules.json"] = rules_doc
         schemas["AllRules.schema.json"] = release_schema.rules_schema()
@@ -101,8 +123,8 @@ def write(files: dict[str, bytes], dist: Path | None = None) -> None:
 
 
 def data_date(root: Path = rbjson.ROOT) -> str:
-    """meta.date: the UTC day of the last commit that changed sets/ or data/. Refuses a shallow clone, where the
-    oldest commit fetched looks as if it added every file."""
+    """meta.date: the UTC day of the last commit that changed sets/, data/ or legality/. Refuses a shallow clone,
+    where the oldest commit fetched looks as if it added every file."""
     def git(*args: str) -> str:
         return subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
     if git("rev-parse", "--is-shallow-repository") == "true":
@@ -110,26 +132,30 @@ def data_date(root: Path = rbjson.ROOT) -> str:
                       "or pass --date")
     stamp = git("log", "-1", "--format=%ct", "--", *DATA_PATHS)
     if not stamp:
-        raise Invalid("meta.date: no commit changed sets/ or data/")
+        raise Invalid("meta.date: no commit changed sets/ or data/ (or legality/)")
     return datetime.datetime.fromtimestamp(int(stamp), datetime.UTC).date().isoformat()
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", default="0.0.0-dev")
-    ap.add_argument("--date", type=datetime.date.fromisoformat, help="meta.date; default: the UTC day sets/ or data/ last changed")
+    ap.add_argument("--date", type=datetime.date.fromisoformat,
+                    help="meta.date; default: the UTC day sets/, data/ or legality/ last changed")
     args = ap.parse_args()
     try:
         meta = {"version": args.version, "date": args.date.isoformat() if args.date else data_date()}
         docs = outputs(rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed(), uuids.load(), meta,
-                       rules=rbjson.load_rules(), translations=rbjson.load_translations())
+                       rules=rbjson.load_rules(), translations=rbjson.load_translations(),
+                       legality_data=legality.load())
     except (Invalid, subprocess.CalledProcessError, OSError) as e:
         sys.exit(f"refusing to build:\n{e}")
     files = assets(docs)
     write(files)
     n = {name: len(docs[name]["data"]) for name in release_schema.RECORD_FILES}
-    extras = "".join(f", {name}" for name in ("AllRules.json", "AllTranslations.json") if name in docs)
-    print(f"dist/ written, {len(files)} files dated {meta['date']}: {n['AllSets.json']} sets, {n['AllCards.json']} cards, "
+    extras = "".join(f", {name}" for name in ("AllOracles.json", "Legality.json", "AllRules.json", "AllTranslations.json")
+                     if name in docs)
+    print(f"dist/ written, {len(files)} files dated {meta['date']}: {n['AllSets.json']} sets, "
+          f"{len(docs['AllOracles.json']['data'])} oracles, {n['AllCards.json']} cards, "
           f"{n['AllPrintings.json']} printings, {n['AllProducts.json']} sealed products{extras}, Uuids.json, AllUuids.json, "
           "the schemas, their gzip copies and SHA256SUMS")
 

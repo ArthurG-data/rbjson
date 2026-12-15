@@ -1,0 +1,308 @@
+{
+  "events": [
+    {
+      "id": "2026-03-31-first-bans",
+      "effectiveDate": "2026-03-31",
+      "announcedDate": "2026-03-30",
+      "formats": [
+        "standard",
+        "korea_standard"
+      ],
+      "action": "banned",
+      "entries": [
+        {
+          "oracleId": "899850c8-519a-553c-8faa-b505432c18a3",
+          "name": "Called Shot"
+        },
+        {
+          "oracleId": "be4bbdda-989d-5be7-8fa4-5f8b4d9fb18e",
+          "name": "Draven, Vanquisher"
+        },
+        {
+          "oracleId": "f310d30e-e3c6-5b47-a9c4-07691fc9359b",
+          "name": "Fight or Flight"
+        },
+        {
+          "oracleId": "f218b823-4be5-54bb-a1a4-4952319116a9",
+          "name": "Scrapheap"
+        },
+        {
+          "oracleId": "379630a8-3c36-50e0-aa15-662263e3fd7c",
+          "name": "The Dreaming Tree"
+        },
+        {
+          "oracleId": "1469a227-3bca-5bcf-83fe-56acc0d7f8b9",
+          "name": "Obelisk of Power"
+        },
+        {
+          "oracleId": "66d7b26c-78e2-59ed-9b22-5a127e895ee6",
+          "name": "Reaver's Row"
+        }
+      ],
+      "sourceUrl": "https://playriftbound.com/en-us/news/announcements/announcing-riftbounds-first-bans/",
+      "notes": "Riftbound's first competitive ban list: 4 Main Deck cards and 3 Battlefields banned in Standard Constructed (inherited by Korea Constructed when Korea launched on 2026-09-18)."
+    },
+    {
+      "id": "2026-07-24-july-standard",
+      "effectiveDate": "2026-07-24",
+      "announcedDate": "2026-07-17",
+      "formats": [
+        "standard",
+        "korea_standard"
+      ],
+      "action": "banned",
+      "entries": [
+        {
+          "oracleId": "443ee877-4d88-5787-95f6-f8d90fad24ae",
+          "name": "Stealthy Pursuer"
+        },
+        {
+          "oracleId": "99f56cdf-a235-5035-acba-c08b77725461",
+          "name": "The Arena's Greatest"
+        },
+        {
+          "oracleId": "73070004-b8a1-5dec-98ef-6da1ef694cdf",
+          "name": "Aspirant's Climb"
+        }
+      ],
+      "sourceUrl": "https://playriftbound.com/en-us/news/announcements/july-ban-list-updates/",
+      "notes": "July Ban List Updates: 1 Main Deck card and 2 Battlefields added to Standard Constructed (and inherited by Korea Constructed at launch)."
+    },
+    {
+      "id": "2026-07-24-july-2v2-launch",
+      "effectiveDate": "2026-07-24",
+      "announcedDate": "2026-07-17",
+      "formats": [
+        "two_v_two"
+      ],
+      "action": "banned",
+      "entries": [
+        {
+          "oracleId": "899850c8-519a-553c-8faa-b505432c18a3",
+          "name": "Called Shot"
+        },
+        {
+          "oracleId": "be4bbdda-989d-5be7-8fa4-5f8b4d9fb18e",
+          "name": "Draven, Vanquisher"
+        },
+        {
+          "oracleId": "f310d30e-e3c6-5b47-a9c4-07691fc9359b",
+          "name": "Fight or Flight"
+        },
+        {
+          "oracleId": "f218b823-4be5-54bb-a1a4-4952319116a9",
+          "name": "Scrapheap"
+        },
+        {
+          "oracleId": "379630a8-3c36-50e0-aa15-662263e3fd7c",
+          "name": "The Dreaming Tree"
+        },
+        {
+          "oracleId": "1469a227-3bca-5bcf-83fe-56acc0d7f8b9",
+          "name": "Obelisk of Power"
+        },
+        {
+          "oracleId": "66d7b26c-78e2-59ed-9b22-5a127e895ee6",
+          "name": "Reaver's Row"
+        },
+        {
+          "oracleId": "443ee877-4d88-5787-95f6-f8d90fad24ae",
+          "name": "Stealthy Pursuer"
+        },
+        {
+          "oracleId": "99f56cdf-a235-5035-acba-c08b77725461",
+          "name": "The Arena's Greatest"
+        },
+        {
+          "oracleId": "73070004-b8a1-5dec-98ef-6da1ef694cdf",
+          "name": "Aspirant's Climb"
+        },
+        {
+          "oracleId": "65c11166-ff84-5eac-b162-866e6fd82fcf",
+          "name": "Wuju Bladesman, Starter"
+        }
+      ],
+      "sourceUrl": "https://playriftbound.com/en-us/news/announcements/july-ban-list-updates/",
+      "notes": "Introduction of the 2v2 Constructed ban list: comprises the entire Standard ban list plus Master Yi, Wuju Bladesman (Legend)."
+    },
+    {
+      "id": "2026-09-18-september-bans",
+      "effectiveDate": "2026-09-18",
+      "announcedDate": "2026-09-15",
+      "formats": [
+        "standard",
+        "two_v_two",
+        "korea_standard"
+      ],
+      "action": "banned",
+      "entries": [
+        {
+          "oracleId": "a8f259ee-a328-5e04-8736-f60ac335594a",
+          "name": "Ekko, Recurrent"
+        },
+        {
+          "oracleId": "b12645f2-30cf-5db5-8aee-0703763937eb",
+          "name": "Stacked Deck"
+        }
+      ],
+      "sourceUrl": "https://playriftbound.com/en-us/news/announcements/september-ban-list-updates-effective-september-18-2026/",
+      "notes": "September Ban List Updates: Ekko, Recurrent and Stacked Deck banned in Standard, 2v2, and Korea Constructed ahead of Regional Championships."
+    },
+    {
+      "id": "2026-11-23-radiance-global",
+      "effectiveDate": "2026-11-23",
+      "announcedDate": "2026-11-13",
+      "formats": [
+        "standard",
+        "two_v_two"
+      ],
+      "action": "banned",
+      "entries": [
+        {
+          "oracleId": "4c95480b-7c57-5b87-bcd8-424963c97d15",
+          "name": "Riven, Broken Blade"
+        },
+        {
+          "oracleId": "cf824bda-109d-521f-9009-b0a2f06ef606",
+          "name": "Zhonya's Hourglass"
+        },
+        {
+          "oracleId": "d93919b1-be5a-5a9c-9845-46fae387e459",
+          "name": "Stellacorn Herder"
+        },
+        {
+          "oracleId": "af16e896-3b74-524b-ba0e-a6d55855a0cf",
+          "name": "Nocturne, Horrifying"
+        },
+        {
+          "oracleId": "8c691867-f86c-51fc-8a4e-dbf887a15a5d",
+          "name": "Rhasa the Sunderer"
+        },
+        {
+          "oracleId": "843c17f6-40b3-5588-bff4-bc8f2647b8b7",
+          "name": "Brynhir Thundersong"
+        },
+        {
+          "oracleId": "6ad4bf43-be3e-5174-a494-b391c4938cf5",
+          "name": "Dazzling Aurora"
+        },
+        {
+          "oracleId": "033d2dfa-92cd-580f-a89b-5372139e169c",
+          "name": "Baited Hook"
+        },
+        {
+          "oracleId": "8f9e7c9f-190c-5b95-aea3-5bfa44dc5272",
+          "name": "Emperor's Dais"
+        },
+        {
+          "oracleId": "85b8fe1c-366e-5e2f-a482-1ad758667aa6",
+          "name": "Star Spring"
+        }
+      ],
+      "sourceUrl": "https://playriftbound.com/en-us/news/announcements/radiance-ban-list-updates-effective-november-23-2026/",
+      "notes": "Radiance Ban List Updates: 8 Main Deck cards and 2 Battlefields added to Global Standard and 2v2 Constructed (not applied to Korea Constructed)."
+    },
+    {
+      "id": "2026-11-23-korea-origins-lift",
+      "effectiveDate": "2026-11-23",
+      "announcedDate": "2026-11-13",
+      "formats": [
+        "korea_standard"
+      ],
+      "action": "unbanned",
+      "entries": [
+        {
+          "oracleId": "899850c8-519a-553c-8faa-b505432c18a3",
+          "name": "Called Shot"
+        },
+        {
+          "oracleId": "be4bbdda-989d-5be7-8fa4-5f8b4d9fb18e",
+          "name": "Draven, Vanquisher"
+        },
+        {
+          "oracleId": "f310d30e-e3c6-5b47-a9c4-07691fc9359b",
+          "name": "Fight or Flight"
+        },
+        {
+          "oracleId": "f218b823-4be5-54bb-a1a4-4952319116a9",
+          "name": "Scrapheap"
+        },
+        {
+          "oracleId": "379630a8-3c36-50e0-aa15-662263e3fd7c",
+          "name": "The Dreaming Tree"
+        },
+        {
+          "oracleId": "1469a227-3bca-5bcf-83fe-56acc0d7f8b9",
+          "name": "Obelisk of Power"
+        },
+        {
+          "oracleId": "66d7b26c-78e2-59ed-9b22-5a127e895ee6",
+          "name": "Reaver's Row"
+        },
+        {
+          "oracleId": "443ee877-4d88-5787-95f6-f8d90fad24ae",
+          "name": "Stealthy Pursuer"
+        },
+        {
+          "oracleId": "99f56cdf-a235-5035-acba-c08b77725461",
+          "name": "The Arena's Greatest"
+        },
+        {
+          "oracleId": "73070004-b8a1-5dec-98ef-6da1ef694cdf",
+          "name": "Aspirant's Climb"
+        },
+        {
+          "oracleId": "a8f259ee-a328-5e04-8736-f60ac335594a",
+          "name": "Ekko, Recurrent"
+        },
+        {
+          "oracleId": "b12645f2-30cf-5db5-8aee-0703763937eb",
+          "name": "Stacked Deck"
+        }
+      ],
+      "sourceUrl": "https://playriftbound.com/ko-kr/news/announcements/kr-ban-list-nov-14/",
+      "notes": "Korea Constructed decouples from the global ban list: all previously applied global bans are lifted for the remainder of Korea's Origins season (2026-11-23 through 2026-12-10)."
+    },
+    {
+      "id": "2026-12-11-korea-spiritforged",
+      "effectiveDate": "2026-12-11",
+      "announcedDate": "2026-11-13",
+      "formats": [
+        "korea_standard"
+      ],
+      "action": "banned",
+      "entries": [
+        {
+          "oracleId": "899850c8-519a-553c-8faa-b505432c18a3",
+          "name": "Called Shot"
+        },
+        {
+          "oracleId": "be4bbdda-989d-5be7-8fa4-5f8b4d9fb18e",
+          "name": "Draven, Vanquisher"
+        },
+        {
+          "oracleId": "f310d30e-e3c6-5b47-a9c4-07691fc9359b",
+          "name": "Fight or Flight"
+        },
+        {
+          "oracleId": "f218b823-4be5-54bb-a1a4-4952319116a9",
+          "name": "Scrapheap"
+        },
+        {
+          "oracleId": "379630a8-3c36-50e0-aa15-662263e3fd7c",
+          "name": "The Dreaming Tree"
+        },
+        {
+          "oracleId": "1469a227-3bca-5bcf-83fe-56acc0d7f8b9",
+          "name": "Obelisk of Power"
+        },
+        {
+          "oracleId": "66d7b26c-78e2-59ed-9b22-5a127e895ee6",
+          "name": "Reaver's Row"
+        }
+      ],
+      "sourceUrl": "https://playriftbound.com/ko-kr/rules-hub/",
+      "notes": "Spiritforged Korea launch ban list: the 7 First Bans take effect in Korea Constructed alongside Spiritforged (SFD)."
+    }
+  ]
+}

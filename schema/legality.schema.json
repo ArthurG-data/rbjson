@@ -1,0 +1,512 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/rbjson/schema/legality.schema.json",
+  "title": "rbjson legality definitions, event ledger and Legality.json data",
+  "description": "Defines legality/formats.json (#/$defs/formatsFile), legality/events.json (#/$defs/eventsFile), and the data payload of Legality.json (#/$defs/legalityData).",
+  "$ref": "#/$defs/legalityData",
+  "$defs": {
+    "uuid": {
+      "type": "string",
+      "format": "uuid",
+      "maxLength": 36,
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "formatId": {
+      "enum": [
+        "standard",
+        "two_v_two",
+        "korea_standard",
+        "limited",
+        "ffa"
+      ]
+    },
+    "language": {
+      "enum": [
+        "en",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "zh-cn"
+      ]
+    },
+    "legalityStatus": {
+      "enum": [
+        "legal",
+        "banned",
+        "not_legal"
+      ]
+    },
+    "legalitiesMap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "standard",
+        "two_v_two",
+        "korea_standard",
+        "limited",
+        "ffa"
+      ],
+      "properties": {
+        "standard": {
+          "$ref": "#/$defs/legalityStatus"
+        },
+        "two_v_two": {
+          "$ref": "#/$defs/legalityStatus"
+        },
+        "korea_standard": {
+          "$ref": "#/$defs/legalityStatus"
+        },
+        "limited": {
+          "$ref": "#/$defs/legalityStatus"
+        },
+        "ffa": {
+          "$ref": "#/$defs/legalityStatus"
+        }
+      }
+    },
+    "deckRules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "legendCount",
+        "mainDeckSize",
+        "runeDeckSize",
+        "battlefieldCount",
+        "sideboardMax",
+        "maxCopies",
+        "usesBanList"
+      ],
+      "properties": {
+        "legendCount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "mainDeckSize": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "runeDeckSize": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "battlefieldCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sideboardMax": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "maxCopies": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "usesBanList": {
+          "type": "boolean"
+        }
+      }
+    },
+    "formatDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "region",
+        "description",
+        "releaseLanguage",
+        "allowedLanguages",
+        "deckRules",
+        "source"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/formatId"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region": {
+          "enum": [
+            "global",
+            "korea"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "releaseLanguage": {
+          "enum": [
+            "any",
+            "en",
+            "fr",
+            "de",
+            "ja",
+            "ko",
+            "zh-cn"
+          ]
+        },
+        "allowedLanguages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/language"
+          }
+        },
+        "deckRules": {
+          "$ref": "#/$defs/deckRules"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "rotationBlock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "sets",
+        "rotatesOutWith",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sets": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2,3}$"
+          }
+        },
+        "rotatesOutWith": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "active",
+            "upcoming",
+            "rotated"
+          ]
+        }
+      }
+    },
+    "rotationSchedule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "plannedYear",
+        "appliesTo",
+        "trigger",
+        "status",
+        "description",
+        "source",
+        "blocks"
+      ],
+      "properties": {
+        "plannedYear": {
+          "type": "integer",
+          "minimum": 2025
+        },
+        "appliesTo": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/formatId"
+          }
+        },
+        "trigger": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "announced",
+            "active"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/rotationBlock"
+          }
+        }
+      }
+    },
+    "formatsFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "formats",
+        "rotationSchedule"
+      ],
+      "properties": {
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/formatDefinition"
+          }
+        },
+        "rotationSchedule": {
+          "$ref": "#/$defs/rotationSchedule"
+        }
+      }
+    },
+    "eventEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "oracleId",
+        "name"
+      ],
+      "properties": {
+        "oracleId": {
+          "$ref": "#/$defs/uuid"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "banEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "effectiveDate",
+        "announcedDate",
+        "formats",
+        "action",
+        "entries",
+        "sourceUrl",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+$"
+        },
+        "effectiveDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "announcedDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/formatId"
+          }
+        },
+        "action": {
+          "enum": [
+            "banned",
+            "unbanned"
+          ]
+        },
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/eventEntry"
+          }
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "eventsFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "events"
+      ],
+      "properties": {
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/banEvent"
+          }
+        }
+      }
+    },
+    "formatState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "region",
+        "description",
+        "releaseLanguage",
+        "allowedLanguages",
+        "deckRules",
+        "source",
+        "legalSetIds",
+        "bannedOracleIds"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/formatId"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region": {
+          "enum": [
+            "global",
+            "korea"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "releaseLanguage": {
+          "enum": [
+            "any",
+            "en",
+            "fr",
+            "de",
+            "ja",
+            "ko",
+            "zh-cn"
+          ]
+        },
+        "allowedLanguages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/language"
+          }
+        },
+        "deckRules": {
+          "$ref": "#/$defs/deckRules"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "legalSetIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2,3}$"
+          }
+        },
+        "bannedOracleIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/uuid"
+          }
+        }
+      }
+    },
+    "legalityData": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asOf",
+        "formats",
+        "rotationSchedule",
+        "events"
+      ],
+      "properties": {
+        "asOf": {
+          "type": "string",
+          "format": "date"
+        },
+        "formats": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "standard",
+            "two_v_two",
+            "korea_standard",
+            "limited",
+            "ffa"
+          ],
+          "properties": {
+            "standard": {
+              "$ref": "#/$defs/formatState"
+            },
+            "two_v_two": {
+              "$ref": "#/$defs/formatState"
+            },
+            "korea_standard": {
+              "$ref": "#/$defs/formatState"
+            },
+            "limited": {
+              "$ref": "#/$defs/formatState"
+            },
+            "ffa": {
+              "$ref": "#/$defs/formatState"
+            }
+          }
+        },
+        "rotationSchedule": {
+          "$ref": "#/$defs/rotationSchedule"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/banEvent"
+          }
+        }
+      }
+    }
+  }
+}
