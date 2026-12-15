@@ -82,7 +82,7 @@ def schemas() -> dict[str, dict]:
                        ["number", "set", "language", "uuid", "oracleId", "finishesKnown"],
                        number=number, set=set_code, oracleId=oracle,
                        finishesKnown={"type": "boolean", "description": "Whether the printing's finishes are known: "
-                                      "false means unknown (never priced by TCGplayer, or a Korean printing), never "
+                                      "false means unknown (never priced by TCGplayer, or a non-English printing), never "
                                       "that it has no finish. True with finishesInferred when they were inferred."})
     product = _source("sealed.schema.json")["properties"]["products"]["items"]
     return {
@@ -165,6 +165,26 @@ def rules_schema() -> dict:
     }
 
 
+def translations_schema() -> dict:
+    """Release schema for AllTranslations.json (localized vocabularies, set names, and per-oracleId card text)."""
+    src = _source("translations.schema.json")
+    defs = src.get("$defs", {})
+    data_schema = {k: v for k, v in src.items() if k not in ("$schema", "$id", "$defs")}
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "rbjson AllTranslations.json",
+        "description": "Localized closed-vocabulary labels, per-set names, and per-oracleId card names, subtitles, rules text, Equipment effects, and tags across all printed languages.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["meta", "data"],
+        "properties": {
+            "meta": _companion_meta(),
+            "data": data_schema,
+        },
+        "$defs": defs,
+    }
+
+
 @functools.cache
 def registry() -> Registry:
     """The two shared schemas under their file names, which the release schemas' $ref name."""
@@ -205,4 +225,13 @@ def rules_errors(doc: dict) -> list[str]:
     found = [f"AllRules.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
     if len(found) > MAX_ERRORS:
         return [*found[:MAX_ERRORS], f"AllRules.json: and {len(found) - MAX_ERRORS} more"]
+    return found
+
+
+def translations_errors(doc: dict) -> list[str]:
+    """Schema validation errors for AllTranslations.json, at most MAX_ERRORS."""
+    validator = Draft202012Validator(translations_schema(), format_checker=FormatChecker())
+    found = [f"AllTranslations.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
+    if len(found) > MAX_ERRORS:
+        return [*found[:MAX_ERRORS], f"AllTranslations.json: and {len(found) - MAX_ERRORS} more"]
     return found

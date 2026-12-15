@@ -7,12 +7,14 @@
       "name": "Annie",
       "names": {
         "en": "Annie",
-        "ko": "애니"
+        "ko": "애니",
+        "zh-cn": "安妮"
       },
       "subtitle": "Fiery",
       "subtitles": {
         "en": "Fiery",
-        "ko": "화염"
+        "ko": "화염",
+        "zh-cn": "汹涌烈焰"
       },
       "type": "unit",
       "superTypes": [
@@ -31,7 +33,8 @@
       "text": "Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)",
       "texts": {
         "en": "Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)",
-        "ko": "내 주문 및 스킬이 1의 추가 피해를 입힙니다. (1의 추가 피해는 주문이 입히는 각 피해마다 적용됩니다.)"
+        "ko": "내 주문 및 스킬이 1의 추가 피해를 입힙니다. (1의 추가 피해는 주문이 입히는 각 피해마다 적용됩니다.)",
+        "zh-cn": "你的法术和技能造成的伤害+1（每段伤害都+1）。"
       },
       "orientation": "portrait",
       "printings": [
@@ -78,6 +81,22 @@
             "galleryId": "ogs-001-024",
             "publicCode": "OGS-001/024"
           }
+        },
+        {
+          "id": "OGS-001~zh-cn",
+          "uuid": "67076e5b-a755-5eed-b304-528d3a3b4a13",
+          "language": "zh-cn",
+          "collectorNumber": 1,
+          "rarity": "epic",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/21bb738c5d9cc9ef9af712e8b0b57173a360ea43-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Polar Engine Studio"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-001-024",
+            "publicCode": "OGS-001/024"
+          }
         }
       ]
     },
@@ -88,7 +107,8 @@
       "name": "Firestorm",
       "names": {
         "en": "Firestorm",
-        "ko": "불의 폭풍"
+        "ko": "불의 폭풍",
+        "zh-cn": "烈火风暴"
       },
       "type": "spell",
       "domains": [
@@ -99,7 +119,8 @@
       "text": "Deal 3 to all enemy units at a battlefield.",
       "texts": {
         "en": "Deal 3 to all enemy units at a battlefield.",
-        "ko": "한 전장에 있는 모든 적 유닛에게 3의 피해를 입힙니다."
+        "ko": "한 전장에 있는 모든 적 유닛에게 3의 피해를 입힙니다.",
+        "zh-cn": "对一处战场的所有敌方单位各造成3点伤害。"
       },
       "orientation": "portrait",
       "printings": [
@@ -146,6 +167,22 @@
             "galleryId": "ogs-002-024",
             "publicCode": "OGS-002/024"
           }
+        },
+        {
+          "id": "OGS-002~zh-cn",
+          "uuid": "7976d2c1-a757-53bf-893c-660de1c52e04",
+          "language": "zh-cn",
+          "collectorNumber": 2,
+          "rarity": "uncommon",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8c77b60ecbc6c0f424e77080560a9e71dcbd1959-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-002-024",
+            "publicCode": "OGS-002/024"
+          }
         }
       ]
     },
@@ -156,7 +193,8 @@
       "name": "Incinerate",
       "names": {
         "en": "Incinerate",
-        "ko": "소각"
+        "ko": "소각",
+        "zh-cn": "焚烧"
       },
       "type": "spell",
       "domains": [
@@ -166,7 +204,8 @@
       "text": "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield.",
       "texts": {
         "en": "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield.",
-        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명에게 2의 피해를 입힙니다."
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명에게 2의 피해를 입힙니다.",
+        "zh-cn": "[迅捷]（可在你的回合或法术对决中打出。）\n对战场上的一名单位造成2点伤害。"
       },
       "keywords": [
         "Action"
@@ -216,6 +255,22 @@
             "galleryId": "ogs-003-024",
             "publicCode": "OGS-003/024"
           }
+        },
+        {
+          "id": "OGS-003~zh-cn",
+          "uuid": "7365e2f1-a7fb-51f9-9863-1e9f01ae61f9",
+          "language": "zh-cn",
+          "collectorNumber": 3,
+          "rarity": "common",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6458f9b61c5c0dc6049542465624e3fb0e158129-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-003-024",
+            "publicCode": "OGS-003/024"
+          }
         }
       ]
     },
@@ -226,12 +281,14 @@
       "name": "Master Yi",
       "names": {
         "en": "Master Yi",
-        "ko": "마스터 이"
+        "ko": "마스터 이",
+        "zh-cn": "易"
       },
       "subtitle": "Meditative",
       "subtitles": {
         "en": "Meditative",
-        "ko": "사색"
+        "ko": "사색",
+        "zh-cn": "禅心大道"
       },
       "type": "unit",
       "superTypes": [
@@ -250,7 +307,8 @@
       "text": "While you have 8+ runes, I have +4 :rb_might:.",
       "texts": {
         "en": "While you have 8+ runes, I have +4 :rb_might:.",
-        "ko": "내가 8+ 룬을 보유하는 동안, 이 카드가 +4 :rb_might:을 가집니다."
+        "ko": "내가 8+ 룬을 보유하는 동안, 이 카드가 +4 :rb_might:을 가집니다.",
+        "zh-cn": "如果你拥有不少于八枚符文，则我获得:rb_might:+4。"
       },
       "orientation": "portrait",
       "printings": [
@@ -297,6 +355,22 @@
             "galleryId": "ogs-004-024",
             "publicCode": "OGS-004/024"
           }
+        },
+        {
+          "id": "OGS-004~zh-cn",
+          "uuid": "5dfb30fa-8b04-5050-a98e-0ff8f478c643",
+          "language": "zh-cn",
+          "collectorNumber": 4,
+          "rarity": "rare",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f0fe48d803e3f2f14ee77f72c0a0cfa3b0f06fc-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-004-024",
+            "publicCode": "OGS-004/024"
+          }
         }
       ]
     },
@@ -307,7 +381,8 @@
       "name": "Zephyr Sage",
       "names": {
         "en": "Zephyr Sage",
-        "ko": "서풍의 현자"
+        "ko": "서풍의 현자",
+        "zh-cn": "和风贤者"
       },
       "type": "unit",
       "domains": [
@@ -323,7 +398,8 @@
       "text": "[Shield] (+1 :rb_might: while I'm a defender.)",
       "texts": {
         "en": "[Shield] (+1 :rb_might: while I'm a defender.)",
-        "ko": "[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)"
+        "ko": "[보호막] (이 카드가 방어자인 동안 +1 :rb_might:을 획득합니다.)",
+        "zh-cn": "[坚守]（如果我是防守方，则:rb_might:+1。）"
       },
       "keywords": [
         "Shield"
@@ -373,6 +449,22 @@
             "galleryId": "ogs-005-024",
             "publicCode": "OGS-005/024"
           }
+        },
+        {
+          "id": "OGS-005~zh-cn",
+          "uuid": "2e69e9ab-8637-5174-a615-c692aa734545",
+          "language": "zh-cn",
+          "collectorNumber": 5,
+          "rarity": "uncommon",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eca4c7aab791576d376607108c7d6d6156a4a031-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Six More Vodka"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-005-024",
+            "publicCode": "OGS-005/024"
+          }
         }
       ]
     },
@@ -383,12 +475,14 @@
       "name": "Lux",
       "names": {
         "en": "Lux",
-        "ko": "럭스"
+        "ko": "럭스",
+        "zh-cn": "拉克丝"
       },
       "subtitle": "Illuminated",
       "subtitles": {
         "en": "Illuminated",
-        "ko": "광명"
+        "ko": "광명",
+        "zh-cn": "明丽光华"
       },
       "type": "unit",
       "superTypes": [
@@ -407,7 +501,8 @@
       "text": "When you play a spell that costs :rb_energy_5: or more, give me +3 :rb_might: this turn.",
       "texts": {
         "en": "When you play a spell that costs :rb_energy_5: or more, give me +3 :rb_might: this turn.",
-        "ko": "비용이 :rb_energy_5: 이상인 주문을 사용하면, 이번 턴에 이 카드가 +3 :rb_might:을 획득합니다."
+        "ko": "비용이 :rb_energy_5: 이상인 주문을 사용하면, 이번 턴에 이 카드가 +3 :rb_might:을 획득합니다.",
+        "zh-cn": "每当你打出费用不低于:rb_energy_5:的法术时，让我本回合内:rb_might:+3。"
       },
       "orientation": "portrait",
       "printings": [
@@ -454,6 +549,22 @@
             "galleryId": "ogs-006-024",
             "publicCode": "OGS-006/024"
           }
+        },
+        {
+          "id": "OGS-006~zh-cn",
+          "uuid": "7290d4b2-2496-5eb4-99a0-db99707ae0b3",
+          "language": "zh-cn",
+          "collectorNumber": 6,
+          "rarity": "rare",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec09b2fe7de0694950cb1c6056e9a0dd828c58e3-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Six More Vodka"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-006-024",
+            "publicCode": "OGS-006/024"
+          }
         }
       ]
     },
@@ -464,12 +575,14 @@
       "name": "Garen",
       "names": {
         "en": "Garen",
-        "ko": "가렌"
+        "ko": "가렌",
+        "zh-cn": "盖伦"
       },
       "subtitle": "Rugged",
       "subtitles": {
         "en": "Rugged",
-        "ko": "강건"
+        "ko": "강건",
+        "zh-cn": "身经百战"
       },
       "type": "unit",
       "superTypes": [
@@ -489,7 +602,8 @@
       "text": "[Assault 2], [Shield 2] (+2 :rb_might: while I'm an attacker or defender.)",
       "texts": {
         "en": "[Assault 2], [Shield 2] (+2 :rb_might: while I'm an attacker or defender.)",
-        "ko": "[맹공 2], [보호막 2] (이 카드가 공격자 또는 방어자인 동안 +2 :rb_might:을 획득합니다.)"
+        "ko": "[맹공 2], [보호막 2] (이 카드가 공격자 또는 방어자인 동안 +2 :rb_might:을 획득합니다.)",
+        "zh-cn": "[强攻2]（如果我是进攻方，则:rb_might:+2。）\n[坚守2]（如果我是防守方，则:rb_might:+2。）"
       },
       "keywords": [
         "Assault",
@@ -540,6 +654,22 @@
             "galleryId": "ogs-007-024",
             "publicCode": "OGS-007/024"
           }
+        },
+        {
+          "id": "OGS-007~zh-cn",
+          "uuid": "948bc488-e9c6-5c7f-8815-b7cb13255ebb",
+          "language": "zh-cn",
+          "collectorNumber": 7,
+          "rarity": "rare",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/06629d2aa193a90ef7f92068a85fc1706bd241ce-745x1041.png?accountingTag=RB",
+          "artists": [
+            "Six More Vodka"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-007-024",
+            "publicCode": "OGS-007/024"
+          }
         }
       ]
     },
@@ -550,7 +680,8 @@
       "name": "Gentlemen's Duel",
       "names": {
         "en": "Gentlemen's Duel",
-        "ko": "신사의 결투"
+        "ko": "신사의 결투",
+        "zh-cn": "绅士决斗"
       },
       "type": "spell",
       "domains": [
@@ -561,7 +692,8 @@
       "text": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +3 :rb_might: this turn. Then choose an enemy unit. They deal damage equal to their Mights to each other.",
       "texts": {
         "en": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +3 :rb_might: this turn. Then choose an enemy unit. They deal damage equal to their Mights to each other.",
-        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 아군 유닛 1명에게 +3 :rb_might:을 부여합니다. 이후 적 유닛 1명을 선택합니다. 각 유닛이 자신의 위력만큼 서로에게 피해를 입힙니다."
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 아군 유닛 1명에게 +3 :rb_might:을 부여합니다. 이후 적 유닛 1명을 선택합니다. 각 유닛이 자신의 위력만큼 서로에게 피해를 입힙니다.",
+        "zh-cn": "[迅捷]（可在你的回合或法术对决中打出。）\n让一名友方单位本回合内:rb_might:+3。随后，选择一名敌方单位，让这两名单位相互以自身战力给对方造成伤害。"
       },
       "keywords": [
         "Action"
@@ -611,6 +743,22 @@
             "galleryId": "ogs-008-024",
             "publicCode": "OGS-008/024"
           }
+        },
+        {
+          "id": "OGS-008~zh-cn",
+          "uuid": "b9c93190-2e1b-50fa-8277-bfee9bf93787",
+          "language": "zh-cn",
+          "collectorNumber": 8,
+          "rarity": "common",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/17e328765d8a426683918895232de91ec14cff92-745x1041.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-008-024",
+            "publicCode": "OGS-008/024"
+          }
         }
       ]
     },
@@ -621,12 +769,14 @@
       "name": "Master Yi",
       "names": {
         "en": "Master Yi",
-        "ko": "마스터 이"
+        "ko": "마스터 이",
+        "zh-cn": "易"
       },
       "subtitle": "Honed",
       "subtitles": {
         "en": "Honed",
-        "ko": "연마"
+        "ko": "연마",
+        "zh-cn": "锋芒毕现"
       },
       "type": "unit",
       "superTypes": [
@@ -645,7 +795,8 @@
       "text": "[Ganking] (I can move from battlefield to battlefield.)\nI enter ready.",
       "texts": {
         "en": "[Ganking] (I can move from battlefield to battlefield.)\nI enter ready.",
-        "ko": "[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n이 카드는 준비 상태로 진입합니다."
+        "ko": "[개입] (이 카드는 전장에서 전장으로 이동할 수 있습니다.)\n이 카드는 준비 상태로 진입합니다.",
+        "zh-cn": "[游走]（我可以向其他战场进行移动。）\n我以活跃状态进场。"
       },
       "keywords": [
         "Ganking"
@@ -695,6 +846,22 @@
             "galleryId": "ogs-009-024",
             "publicCode": "OGS-009/024"
           }
+        },
+        {
+          "id": "OGS-009~zh-cn",
+          "uuid": "5ba7b6c9-c28a-5da6-b8c9-0f5b47d502c5",
+          "language": "zh-cn",
+          "collectorNumber": 9,
+          "rarity": "epic",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f2f88b40e75561e3f3fe85e39475e0cf06a0feb5-745x1041.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-009-024",
+            "publicCode": "OGS-009/024"
+          }
         }
       ]
     },
@@ -705,12 +872,14 @@
       "name": "Annie",
       "names": {
         "en": "Annie",
-        "ko": "애니"
+        "ko": "애니",
+        "zh-cn": "安妮"
       },
       "subtitle": "Stubborn",
       "subtitles": {
         "en": "Stubborn",
-        "ko": "고집불통"
+        "ko": "고집불통",
+        "zh-cn": "野火丛生"
       },
       "type": "unit",
       "superTypes": [
@@ -729,7 +898,8 @@
       "text": "When you play me, return a spell from your trash to your hand.",
       "texts": {
         "en": "When you play me, return a spell from your trash to your hand.",
-        "ko": "이 카드를 사용하면, 주문 1개를 내 폐기장에서 내 손으로 되돌립니다."
+        "ko": "이 카드를 사용하면, 주문 1개를 내 폐기장에서 내 손으로 되돌립니다.",
+        "zh-cn": "当你打出我时，让一个法术牌从你的废牌堆返回你的手牌。"
       },
       "orientation": "portrait",
       "printings": [
@@ -776,6 +946,22 @@
             "galleryId": "ogs-010-024",
             "publicCode": "OGS-010/024"
           }
+        },
+        {
+          "id": "OGS-010~zh-cn",
+          "uuid": "fbf330b2-c78f-5af8-8acf-01e938849210",
+          "language": "zh-cn",
+          "collectorNumber": 10,
+          "rarity": "rare",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35b912877b14e6876d0c602a950322648312b5e4-745x1041.png?accountingTag=RB",
+          "artists": [
+            "League Splash Team"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-010-024",
+            "publicCode": "OGS-010/024"
+          }
         }
       ]
     },
@@ -786,7 +972,8 @@
       "name": "Flash",
       "names": {
         "en": "Flash",
-        "ko": "점멸"
+        "ko": "점멸",
+        "zh-cn": "闪现"
       },
       "type": "spell",
       "domains": [
@@ -796,7 +983,8 @@
       "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nMove up to 2 friendly units to base.",
       "texts": {
         "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nMove up to 2 friendly units to base.",
-        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n최대 2명의 아군 유닛을 기지로 이동시킵니다."
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n최대 2명의 아군 유닛을 기지로 이동시킵니다.",
+        "zh-cn": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n将最多两名友方单位从战场上移动到基地。"
       },
       "keywords": [
         "Reaction"
@@ -846,6 +1034,22 @@
             "galleryId": "ogs-011-024",
             "publicCode": "OGS-011/024"
           }
+        },
+        {
+          "id": "OGS-011~zh-cn",
+          "uuid": "c06491b5-1f1d-5622-a700-0fe38e889cf0",
+          "language": "zh-cn",
+          "collectorNumber": 11,
+          "rarity": "common",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/79b1c0e52b78a9a235dacfb1951c505b405e9451-745x1041.png?accountingTag=RB",
+          "artists": [
+            "Sugar Free"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-011-024",
+            "publicCode": "OGS-011/024"
+          }
         }
       ]
     },
@@ -856,7 +1060,8 @@
       "name": "Blast of Power",
       "names": {
         "en": "Blast of Power",
-        "ko": "폭발하는 힘"
+        "ko": "폭발하는 힘",
+        "zh-cn": "爆能术"
       },
       "type": "spell",
       "domains": [
@@ -867,7 +1072,8 @@
       "text": "[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield.",
       "texts": {
         "en": "[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield.",
-        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명을 처치합니다."
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n전장에 있는 유닛 1명을 처치합니다.",
+        "zh-cn": "[迅捷]（可在你的回合或法术对决中打出。）\n摧毁战场上的一名单位。"
       },
       "keywords": [
         "Action"
@@ -917,6 +1123,22 @@
             "galleryId": "ogs-012-024",
             "publicCode": "OGS-012/024"
           }
+        },
+        {
+          "id": "OGS-012~zh-cn",
+          "uuid": "9c2cb5e1-9e96-55ab-afce-c57f8d6dd071",
+          "language": "zh-cn",
+          "collectorNumber": 12,
+          "rarity": "common",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dc116a1ae3de1b82581d90ccd3b548fc4316ec12-745x1041.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-012-024",
+            "publicCode": "OGS-012/024"
+          }
         }
       ]
     },
@@ -927,12 +1149,14 @@
       "name": "Garen",
       "names": {
         "en": "Garen",
-        "ko": "가렌"
+        "ko": "가렌",
+        "zh-cn": "盖伦"
       },
       "subtitle": "Commander",
       "subtitles": {
         "en": "Commander",
-        "ko": "지휘관"
+        "ko": "지휘관",
+        "zh-cn": "剑尉长"
       },
       "type": "unit",
       "superTypes": [
@@ -952,7 +1176,8 @@
       "text": "Other friendly units have +1 :rb_might: here.",
       "texts": {
         "en": "Other friendly units have +1 :rb_might: here.",
-        "ko": "이곳에 있는 다른 아군 유닛이 +1 :rb_might:을 가집니다."
+        "ko": "이곳에 있는 다른 아군 유닛이 +1 :rb_might:을 가집니다.",
+        "zh-cn": "此处的其他友方单位获得:rb_might:+1。"
       },
       "orientation": "portrait",
       "printings": [
@@ -999,6 +1224,22 @@
             "galleryId": "ogs-013-024",
             "publicCode": "OGS-013/024"
           }
+        },
+        {
+          "id": "OGS-013~zh-cn",
+          "uuid": "bf7fc1b7-a4ae-5f43-a220-8f395ccb50dd",
+          "language": "zh-cn",
+          "collectorNumber": 13,
+          "rarity": "epic",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/786d3a8041f4f2093ab1cc506030d5364ec55d8b-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Six More Vodka"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-013-024",
+            "publicCode": "OGS-013/024"
+          }
         }
       ]
     },
@@ -1009,12 +1250,14 @@
       "name": "Lux",
       "names": {
         "en": "Lux",
-        "ko": "럭스"
+        "ko": "럭스",
+        "zh-cn": "拉克丝"
       },
       "subtitle": "Crownguard",
       "subtitles": {
         "en": "Crownguard",
-        "ko": "크라운가드"
+        "ko": "크라운가드",
+        "zh-cn": "冕卫之光"
       },
       "type": "unit",
       "superTypes": [
@@ -1032,7 +1275,8 @@
       "text": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_2:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
       "texts": {
         "en": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_2:. Use only to play spells. (Abilities that add resources can't be reacted to.)",
-        "ko": ":rb_exhaust:: [반응] — :rb_energy_2: [추가] 주문을 사용할 때만 이용합니다. (자원을 추가하는 스킬에는 반응할 수 없습니다.)"
+        "ko": ":rb_exhaust:: [반응] — :rb_energy_2: [추가] 주문을 사용할 때만 이용합니다. (자원을 추가하는 스킬에는 반응할 수 없습니다.)",
+        "zh-cn": ":rb_exhaust:：[反应]—[获得]:rb_energy_2:，但仅可用于打出法术。（获得费用资源的技能无法成为其他法术的反应目标。）"
       },
       "keywords": [
         "Add",
@@ -1083,6 +1327,22 @@
             "galleryId": "ogs-014-024",
             "publicCode": "OGS-014/024"
           }
+        },
+        {
+          "id": "OGS-014~zh-cn",
+          "uuid": "66777db8-dc0f-56a7-9a06-b59895235816",
+          "language": "zh-cn",
+          "collectorNumber": 14,
+          "rarity": "epic",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5aaff5906130fd80f639a188509c2ff500f41d59-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Envar Studio"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-014-024",
+            "publicCode": "OGS-014/024"
+          }
         }
       ]
     },
@@ -1093,7 +1353,8 @@
       "name": "Recruit the Vanguard",
       "names": {
         "en": "Recruit the Vanguard",
-        "ko": "선봉대 모집"
+        "ko": "선봉대 모집",
+        "zh-cn": "共同献身"
       },
       "type": "spell",
       "domains": [
@@ -1103,7 +1364,8 @@
       "text": "[Action] (Play on your turn or in showdowns.)\nPlay four 1 :rb_might: Recruit unit tokens. (They can be played to your base or to battlefields you control.)",
       "texts": {
         "en": "[Action] (Play on your turn or in showdowns.)\nPlay four 1 :rb_might: Recruit unit tokens. (They can be played to your base or to battlefields you control.)",
-        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n1 :rb_might: 신병 유닛 토큰 4개를 사용합니다. (해당 토큰은 내 기지 또는 내가 통제하는 전장에 사용할 수 있습니다.)"
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n1 :rb_might: 신병 유닛 토큰 4개를 사용합니다. (해당 토큰은 내 기지 또는 내가 통제하는 전장에 사용할 수 있습니다.)",
+        "zh-cn": "[迅捷]（可在你的回合或法术对决中打出。）\n打出四名1:rb_might:的“随从”。（可以将其打出到你的基地或你已控制的战场。）"
       },
       "keywords": [
         "Action"
@@ -1153,6 +1415,22 @@
             "galleryId": "ogs-015-024",
             "publicCode": "OGS-015/024"
           }
+        },
+        {
+          "id": "OGS-015~zh-cn",
+          "uuid": "7e03085e-7e02-58f7-b2c2-10acc9cec708",
+          "language": "zh-cn",
+          "collectorNumber": 15,
+          "rarity": "uncommon",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fa65b61ef37772658d2bed462ea03d6d3ada33f6-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-015-024",
+            "publicCode": "OGS-015/024"
+          }
         }
       ]
     },
@@ -1163,7 +1441,8 @@
       "name": "Vanguard Attendant",
       "names": {
         "en": "Vanguard Attendant",
-        "ko": "선봉대 수행원"
+        "ko": "선봉대 수행원",
+        "zh-cn": "先锋扈从"
       },
       "type": "unit",
       "domains": [
@@ -1179,7 +1458,8 @@
       "text": "I enter ready.",
       "texts": {
         "en": "I enter ready.",
-        "ko": "이 카드는 준비 상태로 진입합니다."
+        "ko": "이 카드는 준비 상태로 진입합니다.",
+        "zh-cn": "我以活跃状态进场。"
       },
       "orientation": "portrait",
       "printings": [
@@ -1226,6 +1506,22 @@
             "galleryId": "ogs-016-024",
             "publicCode": "OGS-016/024"
           }
+        },
+        {
+          "id": "OGS-016~zh-cn",
+          "uuid": "0c689db9-3d82-5319-abc5-bf6cf1a08af3",
+          "language": "zh-cn",
+          "collectorNumber": 16,
+          "rarity": "common",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4f2171777036d13f99517bcfc0c9cbfc745ca1da-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Six More Vodka"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-016-024",
+            "publicCode": "OGS-016/024"
+          }
         }
       ]
     },
@@ -1236,12 +1532,14 @@
       "name": "Dark Child",
       "names": {
         "en": "Dark Child",
-        "ko": "어둠의 아이"
+        "ko": "어둠의 아이",
+        "zh-cn": "黑暗之女"
       },
       "subtitle": "Starter",
       "subtitles": {
         "en": "Starter",
-        "ko": "입문자"
+        "ko": "입문자",
+        "zh-cn": "入门"
       },
       "type": "legend",
       "superTypes": [
@@ -1257,7 +1555,8 @@
       "text": "At the end of your turn, ready 2 runes.",
       "texts": {
         "en": "At the end of your turn, ready 2 runes.",
-        "ko": "내 턴 종료 시, 룬 최대 2장을 준비시킵니다."
+        "ko": "내 턴 종료 시, 룬 최대 2장을 준비시킵니다.",
+        "zh-cn": "在你回合结束时，让两枚符文变为活跃状态。"
       },
       "orientation": "portrait",
       "printings": [
@@ -1304,6 +1603,22 @@
             "galleryId": "ogs-017-024",
             "publicCode": "OGS-017/024"
           }
+        },
+        {
+          "id": "OGS-017~zh-cn",
+          "uuid": "9e6c9759-acff-5ac6-b6c7-3cfc8a557a2e",
+          "language": "zh-cn",
+          "collectorNumber": 17,
+          "rarity": "rare",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e4fd59d60767bbb66c1c33c4b6bd89ea55bafd9-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Six More Vodka"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-017-024",
+            "publicCode": "OGS-017/024"
+          }
         }
       ]
     },
@@ -1314,12 +1629,14 @@
       "name": "Tibbers",
       "names": {
         "en": "Tibbers",
-        "ko": "티버"
+        "ko": "티버",
+        "zh-cn": "提伯斯"
       },
       "subtitle": "Annie",
       "subtitles": {
         "en": "Annie",
-        "ko": "애니"
+        "ko": "애니",
+        "zh-cn": "安妮"
       },
       "type": "unit",
       "superTypes": [
@@ -1338,7 +1655,8 @@
       "text": "When you play me, deal 3 to all units at battlefields.",
       "texts": {
         "en": "When you play me, deal 3 to all units at battlefields.",
-        "ko": "이 카드를 사용하면, 전장에 있는 모든 유닛에게 3의 피해를 입힙니다."
+        "ko": "이 카드를 사용하면, 전장에 있는 모든 유닛에게 3의 피해를 입힙니다.",
+        "zh-cn": "当你打出我时，对所有战场上的单位各造成3点伤害。"
       },
       "orientation": "portrait",
       "printings": [
@@ -1385,6 +1703,22 @@
             "galleryId": "ogs-018-024",
             "publicCode": "OGS-018/024"
           }
+        },
+        {
+          "id": "OGS-018~zh-cn",
+          "uuid": "68cca602-7176-5432-a910-547c70c4ea9e",
+          "language": "zh-cn",
+          "collectorNumber": 18,
+          "rarity": "epic",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5a098e07e711f629efd10e8655376db06c03a640-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Polar Engine Studio"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-018-024",
+            "publicCode": "OGS-018/024"
+          }
         }
       ]
     },
@@ -1395,12 +1729,14 @@
       "name": "Wuju Bladesman",
       "names": {
         "en": "Wuju Bladesman",
-        "ko": "우주 검사"
+        "ko": "우주 검사",
+        "zh-cn": "无极剑圣"
       },
       "subtitle": "Starter",
       "subtitles": {
         "en": "Starter",
-        "ko": "입문자"
+        "ko": "입문자",
+        "zh-cn": "入门"
       },
       "type": "legend",
       "superTypes": [
@@ -1416,7 +1752,8 @@
       "text": "While a friendly unit defends alone, it gets +2 :rb_might:.",
       "texts": {
         "en": "While a friendly unit defends alone, it gets +2 :rb_might:.",
-        "ko": "아군 유닛이 단독으로 방어하는 동안, 해당 유닛이 +2 :rb_might:을 획득합니다."
+        "ko": "아군 유닛이 단독으로 방어하는 동안, 해당 유닛이 +2 :rb_might:을 획득합니다.",
+        "zh-cn": "如果你只有一名友方单位防守一处战场，则该单位:rb_might:+2。"
       },
       "orientation": "portrait",
       "printings": [
@@ -1463,6 +1800,22 @@
             "galleryId": "ogs-019-024",
             "publicCode": "OGS-019/024"
           }
+        },
+        {
+          "id": "OGS-019~zh-cn",
+          "uuid": "1a7779aa-a70b-5314-9f18-8a6bbefcbb56",
+          "language": "zh-cn",
+          "collectorNumber": 19,
+          "rarity": "rare",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b91458b354565f2d8adfb1aeb77747948f7497c8-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Grafit Studio/Quy Ho"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-019-024",
+            "publicCode": "OGS-019/024"
+          }
         }
       ]
     },
@@ -1473,12 +1826,14 @@
       "name": "Highlander",
       "names": {
         "en": "Highlander",
-        "ko": "최후의 전사"
+        "ko": "최후의 전사",
+        "zh-cn": "高原血统"
       },
       "subtitle": "Yi",
       "subtitles": {
         "en": "Yi",
-        "ko": "이"
+        "ko": "이",
+        "zh-cn": "易"
       },
       "type": "spell",
       "superTypes": [
@@ -1495,7 +1850,8 @@
       "text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. The next time it dies this turn, recall it exhausted instead. (Send it to base. This isn't a move.)",
       "texts": {
         "en": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. The next time it dies this turn, recall it exhausted instead. (Send it to base. This isn't a move.)",
-        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n아군 유닛 1명을 선택합니다. 해당 유닛이 이후 이번 턴에 사망할 때, 대신 그 유닛을 회복, 탈진, 귀환시킵니다. (유닛을 기지로 보냅니다. 이는 이동이 아닙니다.)"
+        "ko": "[반응] (주문 및 스킬이 처리되기 전을 포함해 시점에 관계없이 사용합니다.)\n아군 유닛 1명을 선택합니다. 해당 유닛이 이후 이번 턴에 사망할 때, 대신 그 유닛을 회복, 탈진, 귀환시킵니다. (유닛을 기지로 보냅니다. 이는 이동이 아닙니다.)",
+        "zh-cn": "[反应]（可在任意时机打出，甚至先于其他法术和技能的结算。）\n选择一名友方单位。如果该单位在本回合内被摧毁，则改为以休眠状态将其召回。（把该单位送回基地，此行动不算作移动。）"
       },
       "keywords": [
         "Reaction"
@@ -1545,6 +1901,22 @@
             "galleryId": "ogs-020-024",
             "publicCode": "OGS-020/024"
           }
+        },
+        {
+          "id": "OGS-020~zh-cn",
+          "uuid": "646d9af0-aa34-591d-b343-35e3f463a3c3",
+          "language": "zh-cn",
+          "collectorNumber": 20,
+          "rarity": "epic",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7ca1b3c2b246b0990d2fc5f5d889618056f9af3c-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-020-024",
+            "publicCode": "OGS-020/024"
+          }
         }
       ]
     },
@@ -1555,12 +1927,14 @@
       "name": "Lady of Luminosity",
       "names": {
         "en": "Lady of Luminosity",
-        "ko": "광명의 소녀"
+        "ko": "광명의 소녀",
+        "zh-cn": "光辉女郎"
       },
       "subtitle": "Starter",
       "subtitles": {
         "en": "Starter",
-        "ko": "입문자"
+        "ko": "입문자",
+        "zh-cn": "入门"
       },
       "type": "legend",
       "superTypes": [
@@ -1576,7 +1950,8 @@
       "text": "When you play a spell that costs :rb_energy_5: or more, draw 1.",
       "texts": {
         "en": "When you play a spell that costs :rb_energy_5: or more, draw 1.",
-        "ko": "내가 비용이 :rb_energy_5: 이상인 주문을 사용하면, 카드 1장을 뽑습니다."
+        "ko": "내가 비용이 :rb_energy_5: 이상인 주문을 사용하면, 카드 1장을 뽑습니다.",
+        "zh-cn": "每当你打出一张费用不低于:rb_energy_5:的法术时，抽一张牌。"
       },
       "orientation": "portrait",
       "printings": [
@@ -1623,6 +1998,22 @@
             "galleryId": "ogs-021-024",
             "publicCode": "OGS-021/024"
           }
+        },
+        {
+          "id": "OGS-021~zh-cn",
+          "uuid": "761027b7-d568-5b23-8929-2abfade48a56",
+          "language": "zh-cn",
+          "collectorNumber": 21,
+          "rarity": "rare",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/571c3522ef5e12c71afcc7a8e54160a3feec5218-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Grafit Studio/Maki Planas Mata"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-021-024",
+            "publicCode": "OGS-021/024"
+          }
         }
       ]
     },
@@ -1633,12 +2024,14 @@
       "name": "Final Spark",
       "names": {
         "en": "Final Spark",
-        "ko": "최후의 섬광"
+        "ko": "최후의 섬광",
+        "zh-cn": "终极闪光"
       },
       "subtitle": "Lux",
       "subtitles": {
         "en": "Lux",
-        "ko": "럭스"
+        "ko": "럭스",
+        "zh-cn": "拉克丝"
       },
       "type": "spell",
       "superTypes": [
@@ -1655,7 +2048,8 @@
       "text": "[Action] (Play on your turn or in showdowns.)\nDeal 8 to a unit.",
       "texts": {
         "en": "[Action] (Play on your turn or in showdowns.)\nDeal 8 to a unit.",
-        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n유닛 1명에게 8의 피해를 입힙니다."
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n유닛 1명에게 8의 피해를 입힙니다.",
+        "zh-cn": "[迅捷]（可在你的回合或法术对决中打出。）\n对一名单位造成8点伤害。"
       },
       "keywords": [
         "Action"
@@ -1705,6 +2099,22 @@
             "galleryId": "ogs-022-024",
             "publicCode": "OGS-022/024"
           }
+        },
+        {
+          "id": "OGS-022~zh-cn",
+          "uuid": "1cc3bbba-5fe1-5f08-a987-d7d90e60140c",
+          "language": "zh-cn",
+          "collectorNumber": 22,
+          "rarity": "epic",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b83617ae4a7c459fd1b95f21171b82f3d8284d75-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-022-024",
+            "publicCode": "OGS-022/024"
+          }
         }
       ]
     },
@@ -1715,12 +2125,14 @@
       "name": "Might of Demacia",
       "names": {
         "en": "Might of Demacia",
-        "ko": "데마시아의 힘"
+        "ko": "데마시아의 힘",
+        "zh-cn": "德玛西亚之力"
       },
       "subtitle": "Starter",
       "subtitles": {
         "en": "Starter",
-        "ko": "입문자"
+        "ko": "입문자",
+        "zh-cn": "入门"
       },
       "type": "legend",
       "superTypes": [
@@ -1736,7 +2148,8 @@
       "text": "When you conquer, if you have 4+ units at that battlefield, draw 2.",
       "texts": {
         "en": "When you conquer, if you have 4+ units at that battlefield, draw 2.",
-        "ko": "내 유닛이 4명 이상 있는 전장을 정복하면, 카드 2장을 뽑습니다."
+        "ko": "내 유닛이 4명 이상 있는 전장을 정복하면, 카드 2장을 뽑습니다.",
+        "zh-cn": "当你征服一处战场时，如果你在该战场上拥有不少于四名单位，则抽两张牌。"
       },
       "orientation": "portrait",
       "printings": [
@@ -1783,6 +2196,22 @@
             "galleryId": "ogs-023-024",
             "publicCode": "OGS-023/024"
           }
+        },
+        {
+          "id": "OGS-023~zh-cn",
+          "uuid": "25fa46a5-b072-5743-8b92-d23291e590e9",
+          "language": "zh-cn",
+          "collectorNumber": 23,
+          "rarity": "rare",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0517622dc117117b94cc458b058ee59134f3331-745x1040.png?accountingTag=RB",
+          "artists": [
+            "Six More Vodka"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-023-024",
+            "publicCode": "OGS-023/024"
+          }
         }
       ]
     },
@@ -1793,12 +2222,14 @@
       "name": "Decisive Strike",
       "names": {
         "en": "Decisive Strike",
-        "ko": "결정타"
+        "ko": "결정타",
+        "zh-cn": "致命打击"
       },
       "subtitle": "Garen",
       "subtitles": {
         "en": "Garen",
-        "ko": "가렌"
+        "ko": "가렌",
+        "zh-cn": "盖伦"
       },
       "type": "spell",
       "superTypes": [
@@ -1816,7 +2247,8 @@
       "text": "[Action] (Play on your turn or in showdowns.)\nGive friendly units +2 :rb_might: this turn.",
       "texts": {
         "en": "[Action] (Play on your turn or in showdowns.)\nGive friendly units +2 :rb_might: this turn.",
-        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 아군 유닛들에게 +2 :rb_might:을 부여합니다."
+        "ko": "[행동] (내 턴 또는 결전 시 사용합니다.)\n이번 턴에 아군 유닛들에게 +2 :rb_might:을 부여합니다.",
+        "zh-cn": "[迅捷]（可在你的回合或法术对决中打出。）\n在本回合内，让所有友方单位:rb_might:+2。"
       },
       "keywords": [
         "Action"
@@ -1858,6 +2290,22 @@
           "collectorNumber": 24,
           "rarity": "epic",
           "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8fe0144d244f6055444cf213ff69ac2008758a5c-1488x2079.png?accountingTag=RB",
+          "artists": [
+            "Kudos Productions"
+          ],
+          "source": "riot-gallery",
+          "identifiers": {
+            "galleryId": "ogs-024-024",
+            "publicCode": "OGS-024/024"
+          }
+        },
+        {
+          "id": "OGS-024~zh-cn",
+          "uuid": "5273cb02-8688-5c10-a869-83e06f1c5040",
+          "language": "zh-cn",
+          "collectorNumber": 24,
+          "rarity": "epic",
+          "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3ddbda71848c4f284d6b57be65d9c21fe5a2ed80-745x1040.png?accountingTag=RB",
           "artists": [
             "Kudos Productions"
           ],

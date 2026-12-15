@@ -123,7 +123,8 @@ def _with_korean_ahri():
     sets, files = copy.deepcopy(sets), copy.deepcopy(files)
     ahri = next(c for c in files["OGN"]["cards"] if c["number"] == "OGN-119")
     ahri["printings"] = [p for p in ahri["printings"] if p.get("language", "en") == "en"]
-    ahri.pop("names", None), ahri.pop("subtitles", None)
+    for field in ("names", "subtitles", "texts", "effects"):
+        ahri.pop(field, None)
     twin = ahri["printings"][1]
     ko = {"id": "OGN-119a~ko", "language": "ko", "collectorNumber": twin["collectorNumber"], "suffix": "a",
           "rarity": twin["rarity"], "image": "https://r/ko.png", "source": "riot-gallery",
@@ -242,7 +243,7 @@ def test_refresh_runs_the_importers_in_the_order_each_needs_then_validates():
     cmds = refresh.commands(refresh=True, online=False)
     steps = [cmd[1].rsplit("/", 1)[1] for cmd in cmds]
     assert steps == ["import_gallery.py", "import_tcgcsv.py", "import_sealed.py", "import_cardmarket.py", "uuids.py",
-                     "import_rules.py", "readme.py", "validate.py"]
+                     "import_rules.py", "build_translations.py", "readme.py", "validate.py"]
     assert all("--refresh" in cmd for cmd in cmds[:4])
     assert "--refresh" in cmds[5]
     assert "--online" in refresh.commands(False, True)[-1]

@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/rbjson/schema/translations.schema.json",
+  "title": "rbjson translations",
+  "description": "data/translations.json: localized closed-vocabulary labels, per-set release names, and per-oracleId card text across all printed Riftbound languages.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "languages",
+    "vocabularies",
+    "sets",
+    "oracles"
+  ],
+  "properties": {
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/language"
+      },
+      "description": "Languages with printed cards in the dataset, in canonical order."
+    },
+    "vocabularies": {
+      "type": "object",
+      "description": "Localized labels for closed vocabularies (type, superTypes, domains, rarity, orientation, setType, finishes, keywords, tags) keyed by language then vocabulary name.",
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "propertyNames": {
+          "enum": [
+            "type",
+            "superTypes",
+            "domains",
+            "rarity",
+            "orientation",
+            "setType",
+            "finishes",
+            "keywords",
+            "tags"
+          ]
+        },
+        "additionalProperties": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "sets": {
+      "type": "object",
+      "description": "Localized set names keyed by set code then language.",
+      "propertyNames": {
+        "pattern": "^[A-Z]{2,3}$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/byLanguage"
+      }
+    },
+    "oracles": {
+      "type": "object",
+      "description": "Localized card names, subtitles, rules text, Equipment effects, and tags keyed by oracleId.",
+      "propertyNames": {
+        "format": "uuid",
+        "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "names"
+        ],
+        "properties": {
+          "names": {
+            "$ref": "#/$defs/byLanguage"
+          },
+          "subtitles": {
+            "$ref": "#/$defs/byLanguage"
+          },
+          "texts": {
+            "$ref": "#/$defs/byLanguage"
+          },
+          "effects": {
+            "$ref": "#/$defs/byLanguage"
+          },
+          "tags": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": {
+              "$ref": "#/$defs/language"
+            },
+            "additionalProperties": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "language": {
+      "enum": [
+        "en",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "zh-cn"
+      ]
+    },
+    "byLanguage": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/language"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

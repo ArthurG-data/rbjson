@@ -86,16 +86,16 @@ _BR = re.compile(r"<br\s*/?>", re.I)
 _LI_OPEN = re.compile(r"<li(?:\s[^>]*)?>", re.I)
 _BLOCK_CLOSE = re.compile(r"</(?:p|li|ul|ol|div|h[1-6]|tr)>", re.I)
 _TAG = re.compile(r"<[^>]+>")
-_PARENS = re.compile(r"\([^()]*\)")
+_PARENS = re.compile(r"\([^()]*\)|（[^（）]*）")
 _BRACKET = re.compile(r"\[([^\[\]]+)\]")
 _PARAM_SUFFIX = re.compile(r"\s+\d+$")
 _SYMBOL = re.compile(r":rb_[a-z0-9_]+:")
-_NO_TEXT = re.compile(r"^\[no\s+text\]$", re.I)
+_NO_TEXT = re.compile(r"^\[(?:no\s+text|无文本)\]$", re.I)
 
 
 def clean_text(raw: str | None) -> str | None:
     """Convert Riot gallery HTML rich text to clean plain text with inline ``:rb_*`` symbols intact.
-    Returns None for empty text or Riot's ``[NO TEXT]`` placeholder."""
+    Returns None for empty text or Riot's ``[NO TEXT]`` / ``[无文本]`` placeholders."""
     if not raw:
         return None
     s = _BR.sub("\n", raw)
@@ -111,7 +111,7 @@ def clean_text(raw: str | None) -> str | None:
 
 
 def strip_reminder(text: str | None) -> str:
-    """Remove parenthetical reminder text ``(...)`` and normalize whitespace."""
+    """Remove parenthetical reminder text ``(...)`` / ``（...）`` and normalize whitespace."""
     if not text:
         return ""
     s = text

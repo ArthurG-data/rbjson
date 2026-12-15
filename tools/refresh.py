@@ -26,6 +26,7 @@ def commands(refresh: bool, online: bool) -> list[list[str]]:
     steps = [[sys.executable, str(TOOLS / f"{step}.py"), *flag] for step in STEPS]
     return steps + [[sys.executable, str(TOOLS / "uuids.py")],
                     [sys.executable, str(TOOLS / "import_rules.py"), *flag],
+                    [sys.executable, str(TOOLS / "build_translations.py")],
                     [sys.executable, str(TOOLS / "readme.py")],
                     [sys.executable, str(TOOLS / "validate.py"), *(["--online"] if online else [])]]
 
