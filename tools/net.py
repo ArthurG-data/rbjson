@@ -14,6 +14,9 @@ import urllib.error
 import urllib.request
 from collections.abc import Callable
 from pathlib import Path
+from typing import Any, TypeVar
+
+T = TypeVar("T")
 
 _ROOT = Path(__file__).resolve().parents[1]
 VERSION = tomllib.loads((_ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
@@ -21,7 +24,7 @@ USER_AGENT = f"rbjson/{VERSION} (+https://github.com/ArthurG-data/rbjson)"
 TRIES = 3
 
 
-def _retried(call: Callable[[], object], tries: int) -> object:
+def _retried(call: Callable[[], T], tries: int) -> T:
     """call(), tried again after a 5xx or a dropped connection, waiting 1 s, 2 s, ... between tries. A 4xx is
     final. The last failure is raised."""
     for attempt in range(tries):
@@ -41,11 +44,11 @@ def get(url: str, timeout: int = 60, tries: int = TRIES) -> bytes:
     def call() -> bytes:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.read()
+            return bytes(r.read())
     return _retried(call, tries)
 
 
-def get_json(url: str, timeout: int = 60) -> object:
+def get_json(url: str, timeout: int = 60) -> Any:
     return json.loads(get(url, timeout).decode("utf-8"))
 
 
@@ -77,7 +80,7 @@ def write_atomic(path: Path, text: str) -> None:
         raise
 
 
-def cached(path: Path, refresh: bool, fetch: Callable[[], object]) -> object:
+def cached(path: Path, refresh: bool, fetch: Callable[[], Any]) -> Any:
     """The JSON document kept at path, else ``fetch()``, kept at path for the next call. With refresh, fetch
     again whatever is kept."""
     if path.exists() and not refresh:

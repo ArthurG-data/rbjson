@@ -163,6 +163,23 @@ def _companion_meta() -> dict:
         "properties": {
             "version": {"type": "string", "minLength": 1},
             "date": {"type": "string", "format": "date"},
+            "sources": {
+                "type": "object",
+                "minProperties": 1,
+                "additionalProperties": {
+                    "type": "object",
+                    "additionalProperties": False,
+                    "required": ["url", "fetchedAt", "counts"],
+                    "properties": {
+                        "url": {"type": "string", "format": "uri"},
+                        "fetchedAt": {"type": "string", "format": "date"},
+                        "counts": {
+                            "type": "object",
+                            "additionalProperties": {"type": "integer", "minimum": 0},
+                        },
+                    },
+                },
+            },
         },
     }
 
@@ -394,3 +411,160 @@ def oracles_errors(doc: dict, uuids_doc: dict | None = None) -> list[str]:
         out += [f"AllOracles.json: missing live oracle UUID {u} from Uuids.json" for u in missing[:MAX_ERRORS]]
         out += [f"AllOracles.json: oracle UUID {u} is not a live oracle in Uuids.json" for u in extra[:MAX_ERRORS]]
     return out
+
+
+def changes_schema() -> dict:
+    """Release schema for Changes.json (structured dataset diff against a baseline release/ref)."""
+    totals = {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["sets", "oracles", "cards", "printings", "products", "banEvents", "errata", "rulings"],
+        "properties": {
+            k: {"type": "integer", "minimum": 0}
+            for k in ("sets", "oracles", "cards", "printings", "products", "banEvents", "errata", "rulings")
+        },
+    }
+    field_change = {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["id", "fields"],
+        "properties": {
+            "id": {"type": "string", "minLength": 1},
+            "fields": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        },
+    }
+    oracle_ref = {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["oracleId", "name"],
+        "properties": {
+            "oracleId": {"type": "string", "minLength": 1},
+            "name": {"type": "string", "minLength": 1},
+            "subtitle": {"type": "string", "minLength": 1},
+        },
+    }
+    status_change = {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["id", "before", "after"],
+        "properties": {
+            "id": {"type": "string", "minLength": 1},
+            "before": {"type": ["string", "null"]},
+            "after": {"type": ["string", "null"]},
+        },
+    }
+    str_list = {"type": "array", "items": {"type": "string", "minLength": 1}}
+    int_map = {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}
+    summary_counts = (
+        "setsAdded", "setsRemoved", "setsChanged",
+        "oraclesAdded", "oraclesRemoved",
+        "cardsAdded", "cardsRemoved", "cardsChanged",
+        "printingsAdded", "printingsRemoved",
+        "productsAdded", "productsRemoved", "productsStatusChanged",
+        "banEventsAdded", "banEventsRemoved",
+    )
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "rbjson Changes.json",
+        "description": "Machine-readable release diff comparing the dataset against a baseline release or git ref.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["meta", "data"],
+        "properties": {
+            "meta": _companion_meta(),
+            "data": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["baseline", "summary", "sets", "oracles", "cards", "printings", "products", "banEvents"],
+                "properties": {
+                    "baseline": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["ref"],
+                        "properties": {
+                            "ref": {"type": "string", "minLength": 1},
+                            "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+                        },
+                    },
+                    "summary": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["before", "after", *summary_counts],
+                        "properties": {
+                            "before": totals,
+                            "after": totals,
+                            **{k: {"type": "integer", "minimum": 0} for k in summary_counts},
+                        },
+                    },
+                    "sets": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["added", "removed", "changed"],
+                        "properties": {
+                            "added": str_list,
+                            "removed": str_list,
+                            "changed": {"type": "array", "items": field_change},
+                        },
+                    },
+                    "oracles": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["added", "removed"],
+                        "properties": {
+                            "added": {"type": "array", "items": oracle_ref},
+                            "removed": {"type": "array", "items": oracle_ref},
+                        },
+                    },
+                    "cards": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["added", "removed", "changed"],
+                        "properties": {
+                            "added": str_list,
+                            "removed": str_list,
+                            "changed": {"type": "array", "items": field_change},
+                        },
+                    },
+                    "printings": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["added", "removed", "byLanguageAdded", "byLanguageRemoved"],
+                        "properties": {
+                            "added": str_list,
+                            "removed": str_list,
+                            "byLanguageAdded": int_map,
+                            "byLanguageRemoved": int_map,
+                        },
+                    },
+                    "products": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["added", "removed", "statusChanged"],
+                        "properties": {
+                            "added": str_list,
+                            "removed": str_list,
+                            "statusChanged": {"type": "array", "items": status_change},
+                        },
+                    },
+                    "banEvents": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["added", "removed"],
+                        "properties": {
+                            "added": str_list,
+                            "removed": str_list,
+                        },
+                    },
+                },
+            },
+        },
+    }
+
+
+def changes_errors(doc: dict) -> list[str]:
+    """Schema validation errors for Changes.json, at most MAX_ERRORS."""
+    validator = Draft202012Validator(changes_schema(), format_checker=FormatChecker())
+    found = [f"Changes.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
+    if len(found) > MAX_ERRORS:
+        return [*found[:MAX_ERRORS], f"Changes.json: and {len(found) - MAX_ERRORS} more"]
+    return found

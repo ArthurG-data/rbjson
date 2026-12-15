@@ -227,7 +227,7 @@ def test_a_correction_the_gallery_has_caught_up_with_is_a_note_and_one_it_contra
              **_fix("OGN-237", ["A"], ["B"]), **_fix("OGN-238", ["A"], ["B"])}
     entries = [_tagged("OGN-235/298", ["Karma", "Ionia"]), _tagged("OGN-236/298", ["A"]), _tagged("OGN-237/298", ["C"])]
     notes, problems = import_gallery.correction_notes(entries, fixes)
-    assert notes == ["corrections/gallery.json: the gallery now gives OGN-235 its printed tags; remove the correction"]
+    assert notes == ["mappings/gallery_corrections.json: the gallery now gives OGN-235 its printed tags; remove the correction"]
     assert [p.split(": ", 1)[1][:40] for p in problems] == ["the gallery now gives OGN-237 tags ['C']", "the gallery no longer lists OGN-238"]
 
 
@@ -257,5 +257,5 @@ def test_reprints_whose_tags_differ_only_in_order_are_not_listed():
 def test_a_gallery_that_gives_the_printed_tags_in_another_order_has_caught_up():
     fixes = _fix("SFD-230", ["Yordle", "Teemo"], ["Teemo", "Bandle City", "Yordle"])
     notes, problems = import_gallery.correction_notes([_tagged("SFD-230/221", ["Yordle", "Teemo", "Bandle City"])], fixes)
-    assert notes == ["corrections/gallery.json: the gallery now gives SFD-230 its printed tags; remove the correction"]
+    assert notes == ["mappings/gallery_corrections.json: the gallery now gives SFD-230 its printed tags; remove the correction"]
     assert problems == []

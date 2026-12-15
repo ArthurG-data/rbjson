@@ -23,11 +23,13 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import cardmarket
+import decisions
 import gallery
 import legality
 import net
 import rbjson
 import release_schema
+import sources
 import tcgcsv
 import uuids
 import uuids_file
@@ -161,15 +163,22 @@ def release_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, d
 def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
                    before: dict | None = None, rules: dict[str, dict] | None = None,
                    translations: dict | None = None,
-                   legality_data: tuple[dict, dict] | None = None) -> list[str]:
+                   legality_data: tuple[dict, dict] | None = None,
+                   *, check_decisions: bool = False,
+                   sources_doc: dict | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
     ``registry``, then the release files a build would write (including AllOracles.json, Legality.json, AllRules.json
-    and AllTranslations.json), then, given an earlier registry, any UUID it gave that ``registry`` dropped or changed."""
+    and AllTranslations.json), optionally curated decision drift and sources.json provenance, then, given an earlier
+    registry, any UUID it gave that ``registry`` dropped or changed."""
     errors = rbjson.validate(sets, files, sealed)
     if errors:
         return errors  # what follows assumes valid data
     errors = uuids.errors(files, sealed, registry, sets) or release_errors(
         sets, files, sealed, registry, rules, translations, legality_data)
+    if not errors and check_decisions:
+        errors = decisions.validate(sets, files, sealed)
+    if not errors and sources_doc is not None:
+        errors = sources.validate(sources_doc, sets, files, sealed, rules)
     if before is not None:
         errors += uuids.history_errors(before, registry)
     return errors
@@ -184,7 +193,8 @@ def main() -> None:
     sets, files, sealed = rbjson.load_sets(), rbjson.load_cards(), rbjson.load_sealed()
     rules, translations, legality_data = rbjson.load_rules(), rbjson.load_translations(), legality.load()
     errors = offline_errors(sets, files, sealed, uuids.load(), registry_at(args.since) if args.since else None,
-                            rules, translations, legality_data)
+                            rules, translations, legality_data,
+                            check_decisions=True, sources_doc=sources.load())
     if not errors and args.online:
         errors = online_errors(sets, files, args.images, sealed, legality_data)
     if errors:

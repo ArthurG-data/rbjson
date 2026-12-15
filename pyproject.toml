@@ -1,14 +1,16 @@
 [project]
 name = "rbjson"
-version = "0.4.0"
+version = "0.8.0"
 description = "An open dataset of Riftbound sets, cards and printings"
 requires-python = ">=3.11"
 dependencies = ["jsonschema[format]>=4.21"]
 
 [dependency-groups]
 dev = [
+    "mypy>=1.14",
     "pytest>=8",
     "ruff>=0.17.6",
+    "types-jsonschema>=4.23",
 ]
 
 [tool.pytest.ini_options]
@@ -27,3 +29,13 @@ src = ["tools", "tests"]
 select = ["E", "F", "W", "I", "B", "UP"]
 # Long lines here are mostly messages and docstrings that read better whole.
 ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+mypy_path = "tools"
+files = ["tools"]
+ignore_missing_imports = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+check_untyped_defs = true
+no_implicit_optional = true

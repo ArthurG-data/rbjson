@@ -25,6 +25,7 @@ import re
 import sys
 from pathlib import Path
 
+import decisions
 import gallery
 import keywords
 import rbjson
@@ -37,7 +38,7 @@ SCALARS = ("energy", "power", "might", "mightBonus")
 LOCALES = ("ko-kr", "zh-cn")
 # Facts the gallery gets wrong, checked by hand against the printed card. Each names what the gallery says and what
 # the card prints, so a correction Riot has since made in the gallery is reported and can be removed.
-CORRECTIONS = rbjson.ROOT / "corrections" / "gallery.json"
+CORRECTIONS = decisions.GALLERY_CORRECTIONS
 TAG_REVIEW = rbjson.ROOT / "review" / "gallery-tags.json"
 
 
@@ -170,13 +171,13 @@ def correction_notes(entries: list[dict], corrections: dict[str, dict[str, dict]
     for target, fixes in sorted(corrections.items()):
         for field, fix in sorted(fixes.items()):
             if target not in card_facts_by_key:
-                problems.append(f"corrections/gallery.json: the gallery no longer lists {target}")
+                problems.append(f"mappings/gallery_corrections.json: the gallery no longer lists {target}")
                 continue
             said = card_facts_by_key[target].get(field)
             if _same(field, said, fix["printed"]):
-                notes.append(f"corrections/gallery.json: the gallery now gives {target} its printed {field}; remove the correction")
+                notes.append(f"mappings/gallery_corrections.json: the gallery now gives {target} its printed {field}; remove the correction")
             elif said != fix["gallery"]:
-                problems.append(f"corrections/gallery.json: the gallery now gives {target} {field} {said!r}, neither "
+                problems.append(f"mappings/gallery_corrections.json: the gallery now gives {target} {field} {said!r}, neither "
                                 f"{fix['gallery']!r} nor the printed {fix['printed']!r}: check the card again")
     return notes, problems
 

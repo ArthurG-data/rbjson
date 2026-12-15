@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/rbjson/schema/sources.schema.json",
+  "title": "rbjson upstream source provenance (sources.json)",
+  "description": "Machine-readable provenance of every upstream source snapshot that produced the committed rbjson dataset.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "sources"],
+  "properties": {
+    "schemaVersion": {
+      "const": 1,
+      "description": "Version of the sources.json provenance schema."
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "additionalProperties": {"$ref": "#/$defs/source"}
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "url", "fetchedAt", "counts"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable name of the upstream source."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Canonical URL of the upstream catalog or API."
+        },
+        "fetchedAt": {
+          "type": "string",
+          "format": "date",
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$",
+          "description": "UTC date (YYYY-MM-DD) of the snapshot that produced the committed records."
+        },
+        "counts": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "description": "Exact record counts contributed by this source in the committed dataset."
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional upstream snapshot version or identifier."
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional notes about scope, coverage, or caveats."
+        }
+      }
+    }
+  }
+}

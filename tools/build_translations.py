@@ -16,9 +16,13 @@ import collections
 import copy
 import json
 import re
+from collections.abc import Mapping
+from typing import TypeVar
 
 import keywords
 import rbjson
+
+_V = TypeVar("_V")
 
 CURATED = rbjson.ROOT / "mappings" / "translations.json"
 OUT = rbjson.TRANSLATIONS
@@ -34,7 +38,7 @@ def _lang_order(langs) -> list[str]:
     return sorted(langs, key=lambda code: (0 if code == "en" else 1, code))
 
 
-def _ordered_by_lang(mapping: dict[str, object]) -> dict[str, object]:
+def _ordered_by_lang(mapping: Mapping[str, _V]) -> dict[str, _V]:
     return {lang: mapping[lang] for lang in _lang_order(mapping)}
 
 
@@ -115,7 +119,7 @@ def build(sets: list[dict], files: dict[str, dict], curated: dict | None = None)
     sets_out: dict[str, dict[str, str]] = {}
     for s in sorted(sets, key=lambda x: x["id"]):
         rel_names = {r["language"]: r["name"] for r in s["releases"]}
-        sets_out[s["id"]] = _ordered_by_lang(rel_names)  # type: ignore[assignment]
+        sets_out[s["id"]] = _ordered_by_lang(rel_names)
 
     # Order cards by sets.json order (non-promo sets before promo sets) so original prints win ties.
     set_rank = {s["id"]: (1 if s["type"] == "promo" else 0, idx) for idx, s in enumerate(sets)}

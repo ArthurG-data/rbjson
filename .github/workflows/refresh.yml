@@ -52,7 +52,9 @@ jobs:
       - name: Check the rebuilt data
         run: |
           uv run python tools/validate.py --since HEAD
+          uv run python tools/check_losses.py --since HEAD
           uv run ruff check tools tests
+          uv run mypy tools
           uv run pytest -q
 
       # The token reaches only this step, the one that pushes and calls gh, not the importers or the tests.
@@ -60,7 +62,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          paths="sets data review corrections README.md"
+          paths="sets data review mappings sources.json README.md"
           if git diff --quiet -- $paths && [ -z "$(git ls-files --others --exclude-standard -- $paths)" ]; then
             echo "The sources hold nothing new."
             exit 0

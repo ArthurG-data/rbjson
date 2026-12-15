@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "cardmarket-22": {
+      "name": "Cardmarket Product Catalog (idGame=22 — Riftbound)",
+      "url": "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_22.json",
+      "fetchedAt": "2026-12-15",
+      "counts": {
+        "expansions": 10,
+        "singles": 1776,
+        "sealed": 57
+      },
+      "notes": "Cardmarket public S3 singles (products_singles_22.json) and non-singles (products_nonsingles_22.json) catalogs."
+    },
+    "riot-gallery-en-us": {
+      "name": "Riot Riftbound Card Gallery (English)",
+      "url": "https://playriftbound.com/en-us/card-gallery/",
+      "fetchedAt": "2026-12-15",
+      "counts": {
+        "printings": 1408,
+        "sets": 6
+      },
+      "notes": "Official Next.js card gallery JSON (en-us); canonical source for English cards, text, stats, art, and artists."
+    },
+    "riot-gallery-ko-kr": {
+      "name": "Riot Riftbound Card Gallery (Korean)",
+      "url": "https://playriftbound.com/ko-kr/card-gallery/",
+      "fetchedAt": "2026-12-15",
+      "counts": {
+        "printings": 652,
+        "sets": 3
+      },
+      "notes": "Official Next.js card gallery JSON (ko-kr); localized Korean printings with distinct card images and Korean card text."
+    },
+    "riot-gallery-zh-cn": {
+      "name": "Riot Riftbound Card Gallery (Simplified Chinese)",
+      "url": "https://playriftbound.com/zh-cn/card-gallery/",
+      "fetchedAt": "2026-12-15",
+      "counts": {
+        "printings": 1376,
+        "sets": 6
+      },
+      "notes": "Official Next.js card gallery JSON (zh-cn); localized Simplified Chinese printings and card text across all gallery sets."
+    },
+    "riot-rules-hub": {
+      "name": "Riot Riftbound Rules Hub & Patch Notes",
+      "url": "https://playriftbound.com/en-us/rules-hub/",
+      "fetchedAt": "2026-12-15",
+      "counts": {
+        "documents": 22,
+        "keywords": 34,
+        "errata": 90,
+        "rulings": 187
+      },
+      "notes": "Official Core Rules, Tournament Rules, card errata, and Rules FAQ & Clarifications."
+    },
+    "tcgcsv-89": {
+      "name": "TCGCSV (TCGplayer Category 89 — Riftbound)",
+      "url": "https://tcgcsv.com/tcgplayer/89/groups",
+      "fetchedAt": "2026-12-15",
+      "counts": {
+        "groups": 15,
+        "singles": 1814,
+        "mintedPrintings": 415,
+        "sealed": 85
+      },
+      "notes": "TCGplayer catalog mirror for Riftbound singles, finishes, minted promos/runes/tokens, and sealed products."
+    }
+  }
+}
