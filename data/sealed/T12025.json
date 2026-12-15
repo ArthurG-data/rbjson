@@ -4,7 +4,7 @@
       "id": "t1-worlds-champion-player-bundle",
       "uuid": "e4a13b8f-1468-5d8a-b8f7-5d13221f3dcf",
       "set": "T12025",
-      "category": "other",
+      "category": "collection",
       "name": "T1 Worlds Champion Player Bundle",
       "identifiers": {
         "tcgplayerProductIds": [
@@ -14,8 +14,53 @@
           923937
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "cards": [
+          {
+            "printing": "T12025-T1A001",
+            "count": 1
+          },
+          {
+            "printing": "T12025-T1A002",
+            "count": 1
+          },
+          {
+            "printing": "T12025-T1A003",
+            "count": 1
+          },
+          {
+            "printing": "T12025-T1A004",
+            "count": 1
+          },
+          {
+            "printing": "T12025-T1A005",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "deckbox",
+            "description": "T1 Worlds Champion deck box",
+            "count": 1
+          },
+          {
+            "kind": "binder",
+            "description": "T1 Worlds Champion card binder",
+            "count": 1
+          },
+          {
+            "kind": "sleeves",
+            "description": "T1 Worlds Champion card sleeve pack",
+            "count": 1
+          },
+          {
+            "kind": "dice",
+            "description": "Metal D12 die",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/716007"
       ],
@@ -25,7 +70,7 @@
       "id": "t1-worlds-champion-signature-edition-bundle",
       "uuid": "3f2646b7-5afa-55b9-b823-09d52d89e3df",
       "set": "T12025",
-      "category": "other",
+      "category": "collection",
       "name": "T1 Worlds Champion Signature Edition Bundle",
       "identifiers": {
         "tcgplayerProductIds": [
@@ -35,8 +80,43 @@
           904026
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "cards": [
+          {
+            "printing": "T12025-T1S001",
+            "count": 1
+          },
+          {
+            "printing": "T12025-T1S002",
+            "count": 1
+          },
+          {
+            "printing": "T12025-T1S003",
+            "count": 1
+          },
+          {
+            "printing": "T12025-T1S004",
+            "count": 1
+          },
+          {
+            "printing": "T12025-T1S005",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "display_stand",
+            "description": "Acrylic illuminated display stand",
+            "count": 1
+          },
+          {
+            "kind": "storage_box",
+            "description": "Matte black collector box with gold T1 emblem clasp (1 of the 5 cards is serialized /2025 and gold-signed)",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/716008"
       ],

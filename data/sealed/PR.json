@@ -4,7 +4,7 @@
       "id": "riftbound-league-of-legends-arcane-box-set",
       "uuid": "9c61a1e0-d638-5f87-8d1b-a57f79a1c1b7",
       "set": "PR",
-      "category": "starter_deck",
+      "category": "collection",
       "name": "Riftbound: League of Legends Arcane Box Set",
       "identifiers": {
         "tcgplayerProductIds": [
@@ -14,8 +14,42 @@
           858985
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "cards": [
+          {
+            "printing": "PR-OGN036a",
+            "count": 1
+          },
+          {
+            "printing": "PR-OGN068a",
+            "count": 1
+          },
+          {
+            "printing": "PR-OGN111a",
+            "count": 1
+          },
+          {
+            "printing": "PR-OGN159a",
+            "count": 1
+          },
+          {
+            "printing": "PR-OGN202",
+            "count": 1
+          },
+          {
+            "printing": "PR-OGN246b",
+            "count": 1
+          }
+        ],
+        "other": [
+          {
+            "kind": "display_stand",
+            "description": "Arcane collector display case",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/655495"
       ],

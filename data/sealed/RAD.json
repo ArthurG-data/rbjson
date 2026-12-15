@@ -14,11 +14,12 @@
           897515
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "radiance-booster-pack"
+            "product": "radiance-booster-pack",
+            "count": 24
           }
         ]
       },
@@ -41,11 +42,12 @@
           897516
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "radiance-booster-display"
+            "product": "radiance-booster-display",
+            "count": 6
           }
         ]
       },
@@ -68,11 +70,20 @@
           897512
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "RAD"
+            "set": "RAD",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -95,8 +106,16 @@
           917622
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "pool": [
+          {
+            "set": "OPP",
+            "count": 3,
+            "description": "3 Nexus Night promo cards (RAD season pool)"
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/732873"
       ],
@@ -116,8 +135,19 @@
           897519
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "radiance-booster-display",
+            "count": 1
+          },
+          {
+            "product": "radiance-pre-rift-kit",
+            "count": 16
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/711371"
       ],
@@ -134,8 +164,27 @@
           711370
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "radiance-booster-pack",
+            "count": 5
+          }
+        ],
+        "other": [
+          {
+            "kind": "mini_deck",
+            "description": "Seeded 15-card Legend mini-preconstructed deck (1 of 9 varieties)",
+            "count": 1
+          },
+          {
+            "kind": "promo_pack",
+            "description": "Pre-Rift stamped participation promo card",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
         "https://www.tcgplayer.com/product/711370"
       ],
@@ -155,10 +204,274 @@
           897517
         ]
       },
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "complete",
+      "contents": {
+        "sealed": [
+          {
+            "product": "radiance-booster-pack",
+            "count": 2
+          }
+        ],
+        "cards": [
+          {
+            "printing": "OGN-135",
+            "count": 2
+          },
+          {
+            "printing": "OGN-211",
+            "count": 2
+          },
+          {
+            "printing": "OGN-278",
+            "count": 1
+          },
+          {
+            "printing": "RAD-047",
+            "count": 2
+          },
+          {
+            "printing": "RAD-048",
+            "count": 2
+          },
+          {
+            "printing": "RAD-049",
+            "count": 2
+          },
+          {
+            "printing": "RAD-053",
+            "count": 3
+          },
+          {
+            "printing": "RAD-057",
+            "count": 2
+          },
+          {
+            "printing": "RAD-059",
+            "count": 2
+          },
+          {
+            "printing": "RAD-060",
+            "count": 1
+          },
+          {
+            "printing": "RAD-065",
+            "count": 2
+          },
+          {
+            "printing": "RAD-070",
+            "count": 2
+          },
+          {
+            "printing": "RAD-076",
+            "count": 3
+          },
+          {
+            "printing": "RAD-077",
+            "count": 2
+          },
+          {
+            "printing": "RAD-081",
+            "count": 2
+          },
+          {
+            "printing": "RAD-086",
+            "count": 1
+          },
+          {
+            "printing": "RAD-090",
+            "count": 1
+          },
+          {
+            "printing": "RAD-095",
+            "count": 2
+          },
+          {
+            "printing": "RAD-097",
+            "count": 3
+          },
+          {
+            "printing": "RAD-098",
+            "count": 2
+          },
+          {
+            "printing": "RAD-099",
+            "count": 2
+          },
+          {
+            "printing": "RAD-100",
+            "count": 2
+          },
+          {
+            "printing": "RAD-102",
+            "count": 1
+          },
+          {
+            "printing": "RAD-103",
+            "count": 2
+          },
+          {
+            "printing": "RAD-104",
+            "count": 1
+          },
+          {
+            "printing": "RAD-105",
+            "count": 2
+          },
+          {
+            "printing": "RAD-106",
+            "count": 1
+          },
+          {
+            "printing": "RAD-108",
+            "count": 1
+          },
+          {
+            "printing": "RAD-109",
+            "count": 1
+          },
+          {
+            "printing": "RAD-116",
+            "count": 3
+          },
+          {
+            "printing": "RAD-117",
+            "count": 1
+          },
+          {
+            "printing": "RAD-118",
+            "count": 1
+          },
+          {
+            "printing": "RAD-119",
+            "count": 2
+          },
+          {
+            "printing": "RAD-120",
+            "count": 2
+          },
+          {
+            "printing": "RAD-122",
+            "count": 1
+          },
+          {
+            "printing": "RAD-124",
+            "count": 1
+          },
+          {
+            "printing": "RAD-125",
+            "count": 1
+          },
+          {
+            "printing": "RAD-127",
+            "count": 2
+          },
+          {
+            "printing": "RAD-128",
+            "count": 2
+          },
+          {
+            "printing": "RAD-132",
+            "count": 1
+          },
+          {
+            "printing": "RAD-134",
+            "count": 2
+          },
+          {
+            "printing": "RAD-138",
+            "count": 1
+          },
+          {
+            "printing": "RAD-151",
+            "count": 1
+          },
+          {
+            "printing": "RAD-152",
+            "count": 1
+          },
+          {
+            "printing": "RAD-153",
+            "count": 1
+          },
+          {
+            "printing": "RAD-154",
+            "count": 1
+          },
+          {
+            "printing": "RAD-157",
+            "count": 1
+          },
+          {
+            "printing": "RAD-159",
+            "count": 1
+          },
+          {
+            "printing": "RAD-165",
+            "count": 1
+          },
+          {
+            "printing": "RAD-166",
+            "count": 1
+          },
+          {
+            "printing": "RAD-R03",
+            "count": 6
+          },
+          {
+            "printing": "RAD-R04",
+            "count": 6
+          },
+          {
+            "printing": "RAD-R05",
+            "count": 6
+          },
+          {
+            "printing": "RAD-R06",
+            "count": 6
+          },
+          {
+            "printing": "SFD-121",
+            "count": 2
+          },
+          {
+            "printing": "UNL-066",
+            "count": 1
+          },
+          {
+            "printing": "UNL-141",
+            "count": 2
+          },
+          {
+            "printing": "UNL-218",
+            "count": 1
+          },
+          {
+            "printing": "VEN-106",
+            "count": 2
+          }
+        ],
+        "other": [
+          {
+            "kind": "playmat",
+            "description": "Full-size paper playmat",
+            "count": 2
+          },
+          {
+            "kind": "deckbox",
+            "description": "Foldable custom paper deck box",
+            "count": 2
+          },
+          {
+            "kind": "rulebook",
+            "description": "Rules and deck-building guide booklet",
+            "count": 1
+          }
+        ]
+      },
       "sources": [
-        "https://www.tcgplayer.com/product/711368"
+        "https://www.tcgplayer.com/product/711368",
+        "https://riftmana.com/",
+        "https://riftbinder.com/"
       ],
       "releaseDate": "2026-10-23"
     },
@@ -173,11 +486,12 @@
           711369
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "radiance-showdown-decks-evelynn-vs-seraphine"
+            "product": "radiance-showdown-decks-evelynn-vs-seraphine",
+            "count": 4
           }
         ]
       },
@@ -200,11 +514,20 @@
           897513
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "pool": [
           {
-            "set": "RAD"
+            "set": "RAD",
+            "count": 14,
+            "description": "14 game cards per booster pack"
+          }
+        ],
+        "other": [
+          {
+            "kind": "insert",
+            "description": "Informational insert",
+            "count": 1
           }
         ]
       },
@@ -224,11 +547,12 @@
           711364
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "radiance-sleeved-booster-pack"
+            "product": "radiance-sleeved-booster-pack",
+            "count": 3
           }
         ]
       },
@@ -251,16 +575,61 @@
           897518
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "radiance-booster-pack"
+            "product": "radiance-booster-pack",
+            "count": 6
+          }
+        ],
+        "cards": [
+          {
+            "printing": "RAD-R01",
+            "count": 6
+          },
+          {
+            "printing": "RAD-R02",
+            "count": 6
+          },
+          {
+            "printing": "RAD-R03",
+            "count": 6
+          },
+          {
+            "printing": "RAD-R04",
+            "count": 6
+          },
+          {
+            "printing": "RAD-R05",
+            "count": 6
+          },
+          {
+            "printing": "RAD-R06",
+            "count": 6
+          }
+        ],
+        "other": [
+          {
+            "kind": "token",
+            "description": "Double-sided full-art foil promo token",
+            "count": 3
+          },
+          {
+            "kind": "dividers",
+            "description": "Punch-out art divider",
+            "count": 2
+          },
+          {
+            "kind": "storage_box",
+            "description": "Reusable custom card storage box",
+            "count": 1
           }
         ]
       },
       "sources": [
-        "https://www.tcgplayer.com/product/711372"
+        "https://www.tcgplayer.com/product/711372",
+        "https://playriftbound.com/en-us/"
       ],
       "releaseDate": "2026-10-23"
     },
@@ -275,11 +644,12 @@
           711446
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "radiance-vault-bundle"
+            "product": "radiance-vault-bundle",
+            "count": 12
           }
         ]
       },

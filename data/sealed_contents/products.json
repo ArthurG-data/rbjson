@@ -1,0 +1,436 @@
+{
+  "origins-champion-deck-jinx": {
+    "contentsStatus": "complete",
+    "decks": ["origins-champion-deck-jinx"],
+    "sealed": [{"product": "origins-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftbound.gg/decks/"]
+  },
+  "origins-champion-deck-viktor": {
+    "contentsStatus": "complete",
+    "decks": ["origins-champion-deck-viktor"],
+    "sealed": [{"product": "origins-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftbound.gg/decks/"]
+  },
+  "origins-champion-deck-lee-sin": {
+    "contentsStatus": "complete",
+    "decks": ["origins-champion-deck-lee-sin"],
+    "sealed": [{"product": "origins-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftbound.gg/decks/"]
+  },
+  "origins-proving-grounds-box-set": {
+    "contentsStatus": "complete",
+    "decks": [
+      "proving-grounds-annie",
+      "proving-grounds-master-yi",
+      "proving-grounds-lux",
+      "proving-grounds-garen"
+    ],
+    "other": [
+      {"kind": "playmat", "description": "Multiplayer paper playmat", "count": 1},
+      {"kind": "tracker", "description": "Custom acrylic champion score tracker", "count": 4},
+      {"kind": "rulebook", "description": "Learn-to-play rulebook", "count": 1}
+    ],
+    "sources": ["https://playriftbound.com/en-us/"]
+  },
+  "spiritforged-champion-deck-fiora": {
+    "contentsStatus": "complete",
+    "decks": ["spiritforged-champion-deck-fiora"],
+    "sealed": [{"product": "spiritforged-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "token", "description": "Sand Soldier double-sided token card", "count": 5},
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftmana.com/"]
+  },
+  "spiritforged-champion-deck-rumble": {
+    "contentsStatus": "complete",
+    "decks": ["spiritforged-champion-deck-rumble"],
+    "sealed": [{"product": "spiritforged-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "token", "description": "Mech double-sided token card", "count": 7},
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftatlas.com/"]
+  },
+  "unleashed-champion-deck-vi": {
+    "contentsStatus": "complete",
+    "decks": ["unleashed-champion-deck-vi"],
+    "sealed": [{"product": "unleashed-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "token", "description": "Bird // Gold double-sided token card", "count": 4},
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftbinder.com/"]
+  },
+  "unleashed-champion-deck-vex": {
+    "contentsStatus": "complete",
+    "decks": ["unleashed-champion-deck-vex"],
+    "sealed": [{"product": "unleashed-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "token", "description": "XP Tracker // Buff double-sided token card", "count": 1},
+      {"kind": "token", "description": "Sprite // Buff double-sided token card", "count": 3},
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftbinder.com/"]
+  },
+  "vendetta-showdown-decks-zed-vs-shen": {
+    "contentsStatus": "complete",
+    "decks": ["vendetta-showdown-zed", "vendetta-showdown-shen"],
+    "sealed": [{"product": "vendetta-booster-pack", "count": 2}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 2},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 2},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftmana.com/", "https://riftbinder.com/"]
+  },
+  "radiance-showdown-decks-evelynn-vs-seraphine": {
+    "contentsStatus": "complete",
+    "decks": ["radiance-showdown-evelynn", "radiance-showdown-seraphine"],
+    "sealed": [{"product": "radiance-booster-pack", "count": 2}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 2},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 2},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ],
+    "sources": ["https://riftmana.com/", "https://riftbinder.com/"]
+  },
+  "legacy-champion-deck-ashe": {
+    "contentsStatus": "partial",
+    "sealed": [{"product": "legacy-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ]
+  },
+  "legacy-champion-deck-garen": {
+    "contentsStatus": "partial",
+    "sealed": [{"product": "legacy-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ]
+  },
+  "legacy-champion-deck-lux": {
+    "contentsStatus": "partial",
+    "sealed": [{"product": "legacy-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ]
+  },
+  "legacy-champion-deck-tryndamere": {
+    "contentsStatus": "partial",
+    "sealed": [{"product": "legacy-booster-pack", "count": 1}],
+    "other": [
+      {"kind": "playmat", "description": "Full-size paper playmat", "count": 1},
+      {"kind": "deckbox", "description": "Foldable custom paper deck box", "count": 1},
+      {"kind": "rulebook", "description": "Rules and deck-building guide booklet", "count": 1}
+    ]
+  },
+  "legacy-champion-deck-display": {
+    "contentsStatus": "complete",
+    "sealed": [
+      {"product": "legacy-champion-deck-ashe", "count": 1},
+      {"product": "legacy-champion-deck-garen", "count": 1},
+      {"product": "legacy-champion-deck-lux", "count": 1},
+      {"product": "legacy-champion-deck-tryndamere", "count": 1}
+    ]
+  },
+  "unleashed-vault-bundle": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "unleashed-booster-pack", "count": 6}],
+    "cards": [
+      {"printing": "UNL-R01", "count": 6},
+      {"printing": "UNL-R02", "count": 6},
+      {"printing": "UNL-R03", "count": 6},
+      {"printing": "UNL-R04", "count": 6},
+      {"printing": "UNL-R05", "count": 6},
+      {"printing": "UNL-R06", "count": 6}
+    ],
+    "other": [
+      {"kind": "token", "description": "Double-sided full-art promo token", "count": 3},
+      {"kind": "dividers", "description": "Punch-out art divider", "count": 2},
+      {"kind": "storage_box", "description": "Reusable custom card storage box", "count": 1}
+    ],
+    "sources": ["https://playriftbound.com/en-us/"]
+  },
+  "vendetta-vault-bundle": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "vendetta-booster-pack", "count": 6}],
+    "cards": [
+      {"printing": "VEN-R01", "count": 6},
+      {"printing": "VEN-R02", "count": 6},
+      {"printing": "VEN-R03", "count": 6},
+      {"printing": "VEN-R04", "count": 6},
+      {"printing": "VEN-R05", "count": 6},
+      {"printing": "VEN-R06", "count": 6}
+    ],
+    "other": [
+      {"kind": "token", "description": "Double-sided full-art promo token", "count": 3},
+      {"kind": "dividers", "description": "Punch-out art divider", "count": 2},
+      {"kind": "storage_box", "description": "Reusable custom card storage box", "count": 1}
+    ],
+    "sources": ["https://playriftbound.com/en-us/"]
+  },
+  "radiance-vault-bundle": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "radiance-booster-pack", "count": 6}],
+    "cards": [
+      {"printing": "RAD-R01", "count": 6},
+      {"printing": "RAD-R02", "count": 6},
+      {"printing": "RAD-R03", "count": 6},
+      {"printing": "RAD-R04", "count": 6},
+      {"printing": "RAD-R05", "count": 6},
+      {"printing": "RAD-R06", "count": 6}
+    ],
+    "other": [
+      {"kind": "token", "description": "Double-sided full-art foil promo token", "count": 3},
+      {"kind": "dividers", "description": "Punch-out art divider", "count": 2},
+      {"kind": "storage_box", "description": "Reusable custom card storage box", "count": 1}
+    ],
+    "sources": ["https://playriftbound.com/en-us/"]
+  },
+  "legacy-vault-bundle": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "legacy-booster-pack", "count": 6}],
+    "pool": [{"set": "LGC", "count": 36, "description": "36 basic Rune cards (6 of each domain)"}],
+    "other": [
+      {"kind": "token", "description": "Full-art foil promo token", "count": 4},
+      {"kind": "dividers", "description": "Punch-out art divider", "count": 2},
+      {"kind": "storage_box", "description": "Reusable custom card storage box", "count": 1}
+    ],
+    "sources": ["https://playriftbound.com/en-us/"]
+  },
+  "spiritforged-pre-rift-kit": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "spiritforged-booster-pack", "count": 5}],
+    "other": [
+      {"kind": "mini_deck", "description": "Seeded 15-card Legend mini-preconstructed deck (1 of 6 varieties)", "count": 1},
+      {"kind": "promo_pack", "description": "Pre-Rift stamped participation promo card", "count": 1}
+    ]
+  },
+  "spiritforged-pre-rift-event-kit": {
+    "contentsStatus": "complete",
+    "sealed": [
+      {"product": "spiritforged-booster-display", "count": 1},
+      {"product": "spiritforged-pre-rift-kit", "count": 16}
+    ]
+  },
+  "unleashed-pre-rift-kit": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "unleashed-booster-pack", "count": 5}],
+    "other": [
+      {"kind": "mini_deck", "description": "Seeded 15-card Legend mini-preconstructed deck (1 of 6 varieties)", "count": 1},
+      {"kind": "promo_pack", "description": "Pre-Rift stamped participation promo card", "count": 1}
+    ]
+  },
+  "unleashed-pre-rift-event-kit": {
+    "contentsStatus": "complete",
+    "sealed": [
+      {"product": "unleashed-booster-display", "count": 1},
+      {"product": "unleashed-pre-rift-kit", "count": 16}
+    ]
+  },
+  "vendetta-pre-rift-kit": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "vendetta-booster-pack", "count": 5}],
+    "other": [
+      {"kind": "mini_deck", "description": "Seeded 15-card Legend mini-preconstructed deck (1 of 9 varieties)", "count": 1},
+      {"kind": "promo_pack", "description": "Pre-Rift stamped participation promo card", "count": 1}
+    ]
+  },
+  "vendetta-pre-rift-event-kit": {
+    "contentsStatus": "complete",
+    "sealed": [
+      {"product": "vendetta-booster-display", "count": 1},
+      {"product": "vendetta-pre-rift-kit", "count": 16}
+    ]
+  },
+  "radiance-pre-rift-kit": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "radiance-booster-pack", "count": 5}],
+    "other": [
+      {"kind": "mini_deck", "description": "Seeded 15-card Legend mini-preconstructed deck (1 of 9 varieties)", "count": 1},
+      {"kind": "promo_pack", "description": "Pre-Rift stamped participation promo card", "count": 1}
+    ]
+  },
+  "radiance-pre-rift-event-kit": {
+    "contentsStatus": "complete",
+    "sealed": [
+      {"product": "radiance-booster-display", "count": 1},
+      {"product": "radiance-pre-rift-kit", "count": 16}
+    ]
+  },
+  "legacy-pre-rift-kit": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "legacy-booster-pack", "count": 5}],
+    "other": [
+      {"kind": "mini_deck", "description": "Region-themed Pre-Rift pack with 2 guaranteed Legends (1 of 6 regions)", "count": 1},
+      {"kind": "promo_pack", "description": "Prerelease-stamped promo card", "count": 2}
+    ]
+  },
+  "legacy-pre-rift-event-kit": {
+    "contentsStatus": "complete",
+    "sealed": [
+      {"product": "legacy-booster-display", "count": 1},
+      {"product": "legacy-pre-rift-kit", "count": 18}
+    ]
+  },
+  "riftbound-bulk-runes": {
+    "contentsStatus": "complete",
+    "cards": [
+      {"printing": "OGN-007", "count": 54},
+      {"printing": "OGN-042", "count": 54},
+      {"printing": "OGN-089", "count": 54},
+      {"printing": "OGN-126", "count": 54},
+      {"printing": "OGN-166", "count": 54},
+      {"printing": "OGN-214", "count": 54}
+    ],
+    "other": [
+      {"kind": "storage_box", "description": "Reusable bulk rune storage box", "count": 1}
+    ]
+  },
+  "riftbound-league-of-legends-arcane-box-set": {
+    "contentsStatus": "complete",
+    "cards": [
+      {"printing": "PR-OGN036a", "count": 1},
+      {"printing": "PR-OGN068a", "count": 1},
+      {"printing": "PR-OGN111a", "count": 1},
+      {"printing": "PR-OGN159a", "count": 1},
+      {"printing": "PR-OGN202", "count": 1},
+      {"printing": "PR-OGN246b", "count": 1}
+    ],
+    "other": [
+      {"kind": "display_stand", "description": "Arcane collector display case", "count": 1}
+    ]
+  },
+  "riftbound-worlds-bundle-2025": {
+    "contentsStatus": "complete",
+    "cards": [
+      {"printing": "RWB-263a", "count": 1},
+      {"printing": "RWB-276a", "count": 1},
+      {"printing": "RWB-276a.oversized", "count": 1},
+      {"printing": "RWB-278a", "count": 1},
+      {"printing": "RWB-278a.oversized", "count": 1},
+      {"printing": "RWB-293a", "count": 1},
+      {"printing": "RWB-293a.oversized", "count": 1}
+    ],
+    "other": [
+      {"kind": "playmat", "description": "Worlds 2025 gold-foiled playmat with point tracker", "count": 1},
+      {"kind": "deckbox", "description": "Black-and-gold embossed magnetic deck box", "count": 1},
+      {"kind": "sleeves", "description": "Riftbound Worlds 2025 card sleeve pack", "count": 1}
+    ]
+  },
+  "secret-garden-box": {
+    "contentsStatus": "complete",
+    "sealed": [{"product": "unleashed-booster-pack", "count": 3}],
+    "cards": [
+      {"printing": "SGN-001", "count": 1},
+      {"printing": "SGN-002", "count": 1},
+      {"printing": "SGN-003", "count": 1}
+    ],
+    "other": [
+      {"kind": "token", "description": "Frameless alt-art double-sided token", "count": 5},
+      {"kind": "sleeves", "description": "Secret Garden landscape art card sleeve pack", "count": 2},
+      {"kind": "postcard", "description": "Full-art Secret Garden postcard", "count": 2},
+      {"kind": "storage_box", "description": "Premium card storage box", "count": 1}
+    ]
+  },
+  "t1-worlds-champion-player-bundle": {
+    "contentsStatus": "complete",
+    "cards": [
+      {"printing": "T12025-T1A001", "count": 1},
+      {"printing": "T12025-T1A002", "count": 1},
+      {"printing": "T12025-T1A003", "count": 1},
+      {"printing": "T12025-T1A004", "count": 1},
+      {"printing": "T12025-T1A005", "count": 1}
+    ],
+    "other": [
+      {"kind": "deckbox", "description": "T1 Worlds Champion deck box", "count": 1},
+      {"kind": "binder", "description": "T1 Worlds Champion card binder", "count": 1},
+      {"kind": "sleeves", "description": "T1 Worlds Champion card sleeve pack", "count": 1},
+      {"kind": "dice", "description": "Metal D12 die", "count": 1}
+    ]
+  },
+  "t1-worlds-champion-signature-edition-bundle": {
+    "contentsStatus": "complete",
+    "cards": [
+      {"printing": "T12025-T1S001", "count": 1},
+      {"printing": "T12025-T1S002", "count": 1},
+      {"printing": "T12025-T1S003", "count": 1},
+      {"printing": "T12025-T1S004", "count": 1},
+      {"printing": "T12025-T1S005", "count": 1}
+    ],
+    "other": [
+      {"kind": "display_stand", "description": "Acrylic illuminated display stand", "count": 1},
+      {"kind": "storage_box", "description": "Matte black collector box with gold T1 emblem clasp (1 of the 5 cards is serialized /2025 and gold-signed)", "count": 1}
+    ]
+  },
+  "gift-of-the-rift-bundle": {
+    "contentsStatus": "complete",
+    "sealed": [
+      {"product": "origins-booster-pack", "count": 3},
+      {"product": "radiance-booster-pack", "count": 4},
+      {"product": "spiritforged-booster-pack", "count": 3},
+      {"product": "unleashed-booster-pack", "count": 3},
+      {"product": "vendetta-booster-pack", "count": 3}
+    ],
+    "cards": [
+      {"printing": "GRFT-R01c", "count": 6},
+      {"printing": "GRFT-R02c", "count": 6},
+      {"printing": "GRFT-R03c", "count": 6},
+      {"printing": "GRFT-R04c", "count": 6},
+      {"printing": "GRFT-R05c", "count": 6},
+      {"printing": "GRFT-R06c", "count": 6},
+      {"printing": "PR-VEN139a", "count": 1}
+    ],
+    "other": [
+      {"kind": "sleeves", "description": "Ramen Akali card sleeves", "count": 100},
+      {"kind": "storage_box", "description": "2,000-card storage box with dividers", "count": 1}
+    ]
+  },
+  "riftbound-x-k-da-couture-collection-sealed-promotional-bundle": {
+    "contentsStatus": "complete",
+    "cards": [
+      {"printing": "RXKDA-001*", "count": 1},
+      {"printing": "RXKDA-002*", "count": 1},
+      {"printing": "RXKDA-003*", "count": 1},
+      {"printing": "RXKDA-004*", "count": 1},
+      {"printing": "RXKDA-005*", "count": 1}
+    ],
+    "other": [
+      {"kind": "playmat", "description": "Limited-edition K/DA playmat", "count": 1},
+      {"kind": "deckbox", "description": "Limited-edition K/DA deck box", "count": 1},
+      {"kind": "sleeves", "description": "Limited-edition K/DA card sleeves", "count": 75},
+      {"kind": "dice", "description": "Limited-edition K/DA metal D12 die", "count": 4},
+      {"kind": "other", "description": "FIRESTARTER KiT keychain with user manual", "count": 1}
+    ]
+  }
+}

@@ -212,7 +212,7 @@
       },
       "type": "unit",
       "domains": [
-        "body"
+        "fury"
       ],
       "energy": 3,
       "might": 3,
@@ -605,7 +605,7 @@
         "en": "Rally for War",
         "zh-cn": "战争集结"
       },
-      "type": "gear",
+      "type": "spell",
       "domains": [
         "fury"
       ],
@@ -1101,7 +1101,7 @@
         "en": "Runeblade Anvil",
         "zh-cn": "符刃铁砧"
       },
-      "type": "unit",
+      "type": "gear",
       "domains": [
         "fury"
       ],
@@ -1502,7 +1502,7 @@
         "en": "Coalesced Energy",
         "zh-cn": "能量聚合体"
       },
-      "type": "spell",
+      "type": "unit",
       "domains": [
         "fury"
       ],
@@ -2637,7 +2637,7 @@
         "en": "Consult the Heavens",
         "zh-cn": "聆听天意"
       },
-      "type": "unit",
+      "type": "spell",
       "domains": [
         "calm"
       ],
@@ -3428,7 +3428,7 @@
         "en": "Command: Attack",
         "zh-cn": "指令：攻击"
       },
-      "type": "gear",
+      "type": "spell",
       "domains": [
         "calm"
       ],
@@ -3621,7 +3621,7 @@
         "en": "Invigorating Bloom",
         "zh-cn": "醒神花"
       },
-      "type": "unit",
+      "type": "gear",
       "domains": [
         "calm"
       ],
@@ -4032,7 +4032,7 @@
         "en": "Ephemeral Ward",
         "zh-cn": "除灵结界"
       },
-      "type": "unit",
+      "type": "gear",
       "domains": [
         "calm"
       ],
@@ -4689,7 +4689,7 @@
         "en": "Hunting Blind",
         "zh-cn": "狩猎掩体"
       },
-      "type": "unit",
+      "type": "gear",
       "domains": [
         "calm"
       ],
@@ -4970,7 +4970,7 @@
         "en": "Resplendent Rostrum",
         "zh-cn": "辉映圣坛"
       },
-      "type": "spell",
+      "type": "gear",
       "domains": [
         "calm"
       ],
@@ -5960,7 +5960,7 @@
         "en": "Improvised Projectile",
         "zh-cn": "随手投掷"
       },
-      "type": "gear",
+      "type": "spell",
       "domains": [
         "mind"
       ],
@@ -6258,9 +6258,9 @@
         "en": "Supernova",
         "zh-cn": "超新星"
       },
-      "type": "unit",
+      "type": "spell",
       "domains": [
-        "order"
+        "mind"
       ],
       "energy": 9,
       "power": 1,
@@ -6857,7 +6857,7 @@
         "en": "Scrutinizing Scope",
         "zh-cn": "严审透镜"
       },
-      "type": "spell",
+      "type": "gear",
       "domains": [
         "mind"
       ],
@@ -7510,7 +7510,7 @@
         "en": "Zero Point Inflection",
         "zh-cn": "临界零点"
       },
-      "type": "spell",
+      "type": "gear",
       "domains": [
         "mind"
       ],
@@ -7706,7 +7706,7 @@
       },
       "type": "gear",
       "domains": [
-        "order"
+        "body"
       ],
       "energy": 1,
       "might": 0,
@@ -7804,7 +7804,7 @@
         "en": "Overloaded Traveler",
         "zh-cn": "满载的旅人"
       },
-      "type": "spell",
+      "type": "unit",
       "domains": [
         "body"
       ],
@@ -9380,7 +9380,7 @@
         "en": "Portable Portal",
         "zh-cn": "便携传送门"
       },
-      "type": "unit",
+      "type": "gear",
       "domains": [
         "body"
       ],
@@ -10541,7 +10541,7 @@
         "en": "Siren of the Shallows",
         "zh-cn": "浅滩海妖"
       },
-      "type": "spell",
+      "type": "unit",
       "domains": [
         "chaos"
       ],
@@ -10937,7 +10937,7 @@
         "en": "An Offer You Can't Refuse",
         "zh-cn": "无法拒绝的提议"
       },
-      "type": "gear",
+      "type": "spell",
       "domains": [
         "chaos"
       ],
@@ -11635,7 +11635,7 @@
         "en": "Bushwhack Trap",
         "zh-cn": "伏击陷阱"
       },
-      "type": "unit",
+      "type": "gear",
       "domains": [
         "chaos"
       ],
@@ -13077,7 +13077,7 @@
         "en": "Meticulous Restorationist",
         "zh-cn": "细心的修复师"
       },
-      "type": "gear",
+      "type": "unit",
       "domains": [
         "order"
       ],
@@ -13488,9 +13488,9 @@
         "en": "Burn Away",
         "zh-cn": "冥火销魂"
       },
-      "type": "gear",
+      "type": "spell",
       "domains": [
-        "body"
+        "order"
       ],
       "energy": 3,
       "power": 1,
@@ -14088,7 +14088,7 @@
         "en": "Battlefield Armorer",
         "zh-cn": "战地甲胄师"
       },
-      "type": "spell",
+      "type": "unit",
       "domains": [
         "order"
       ],
@@ -14183,7 +14183,7 @@
         "en": "Demacian Illuminators",
         "zh-cn": "光照者教团"
       },
-      "type": "spell",
+      "type": "unit",
       "domains": [
         "order"
       ],
@@ -14773,7 +14773,7 @@
         "en": "Dockside Lock-Up",
         "zh-cn": "码头囚笼"
       },
-      "type": "unit",
+      "type": "gear",
       "domains": [
         "order"
       ],

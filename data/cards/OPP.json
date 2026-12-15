@@ -5672,7 +5672,7 @@
       "uuid": "18c5280f-b235-53cf-b152-7f0c6bc38a3b",
       "oracleId": "0078f22f-80b3-5b11-931c-df2783da8015",
       "name": "Portable Portal",
-      "type": "unit",
+      "type": "gear",
       "domains": [
         "body"
       ],
@@ -6097,7 +6097,7 @@
       "uuid": "ae87d579-23ee-57e2-9f39-a8377884120f",
       "oracleId": "79701eb7-21e7-52ab-92dd-48b5428a87e9",
       "name": "Battlefield Armorer",
-      "type": "spell",
+      "type": "unit",
       "domains": [
         "order"
       ],

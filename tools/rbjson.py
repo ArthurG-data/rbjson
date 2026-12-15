@@ -391,20 +391,30 @@ def _sealed_errors(sealed: dict[str, dict], set_ids, printing_ids: set[str], pro
                         errors.append(f"{shop} product {product_id} is on {owners[product_id]} and {p['id']}")
                     owners[product_id] = p["id"]
             contents = p["contents"]
+            seen_sealed: set[str] = set()
             for item in contents.get("sealed", []):
                 if item["product"] not in products or item["product"] == p["id"]:
                     errors.append(f"{where}: holds {item['product']}, which is not another sealed product")
+                if item["product"] in seen_sealed:
+                    errors.append(f"{where}: lists sealed product {item['product']} more than once")
+                seen_sealed.add(item["product"])
+            seen_cards: set[str] = set()
             for item in contents.get("cards", []):
                 if item["printing"] not in printing_ids:
                     errors.append(f"{where}: holds printing {item['printing']}, which does not exist")
+                if item["printing"] in seen_cards:
+                    errors.append(f"{where}: lists printing {item['printing']} more than once")
+                seen_cards.add(item["printing"])
             for item in contents.get("pool", []):
                 if item["set"] not in set_ids:
                     errors.append(f"{where}: pool set {item['set']} is not in sets.json")
             if p["contentsStatus"] == "unknown" and any(contents.values()):
                 errors.append(f"{where}: lists contents but says contentsStatus unknown")
-            if p["contentsStatus"] == "complete" and any("count" not in i for k in ("sealed", "cards")
-                                                       for i in contents.get(k, [])):
-                errors.append(f"{where}: complete contents need a count on every item")
+            if p["contentsStatus"] == "complete":
+                if not any(contents.values()):
+                    errors.append(f"{where}: says contentsStatus complete but lists no contents")
+                elif any("count" not in i for k in ("sealed", "cards", "pool", "other") for i in contents.get(k, [])):
+                    errors.append(f"{where}: complete contents need a count on every item")
     return errors
 
 

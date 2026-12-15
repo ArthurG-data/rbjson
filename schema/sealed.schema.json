@@ -47,7 +47,18 @@
               "cards": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["printing"],
                         "properties": {"printing": {"type": "string"}, "count": {"type": "integer", "minimum": 1}}}},
               "pool": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["set"],
-                       "properties": {"set": {"type": "string"}}}}
+                       "properties": {"set": {"type": "string"},
+                                      "count": {"type": "integer", "minimum": 1},
+                                      "description": {"type": "string", "minLength": 1}}}},
+              "other": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+                        "required": ["kind", "description", "count"],
+                        "properties": {
+                          "kind": {"enum": ["playmat", "deckbox", "sleeves", "storage_box", "dividers",
+                                            "binder", "dice", "token", "tracker", "rulebook", "insert",
+                                            "display_stand", "postcard", "promo_pack", "mini_deck", "other"]},
+                          "description": {"type": "string", "minLength": 1},
+                          "count": {"type": "integer", "minimum": 1}
+                        }}}
             }
           },
           "sources": {"type": "array", "minItems": 1, "items": {"type": "string", "format": "uri"}}
