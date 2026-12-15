@@ -25,9 +25,11 @@ Each tagged release attaches the record files and the UUID registry to a GitHub 
 
 ```
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllSets.json
+https://github.com/ArthurG-data/rbjson/releases/latest/download/AllOracles.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllCards.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllPrintings.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllProducts.json
+https://github.com/ArthurG-data/rbjson/releases/latest/download/Legality.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllRules.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/AllTranslations.json
 https://github.com/ArthurG-data/rbjson/releases/latest/download/Uuids.json
@@ -36,19 +38,21 @@ https://github.com/ArthurG-data/rbjson/releases/latest/download/AllUuids.json
 
 Every file is `{"meta": {"version": "0.7.0", "date": "2026-12-03", "contractVersion": 2}, "data": {...}}`, with no
 other top-level key. `meta.version` is the release version without its `v`. `meta.date` is the day, in UTC, of the
-last commit that changed `sets/` or `data/`, so a release that changes only code keeps the date before it and
+last commit that changed `sets/`, `data/` or `legality/`, so a release that changes only code keeps the date before it and
 building the same commit twice gives the same bytes. `meta.contractVersion` is `2` in the four record files: they
 follow version 2 of the contract the four datasets share (opjson, pkmjson, ygjson and rbjson). `Uuids.json` has
-`uuidsVersion` in its place, and `AllUuids.json`, `AllRules.json` and `AllTranslations.json` carry `version` and `date`. All the files come
+`uuidsVersion` in its place, and `AllOracles.json`, `Legality.json`, `AllUuids.json`, `AllRules.json` and `AllTranslations.json` carry `version` and `date`. All the files come
 from one build, so a reader that downloads them separately can check that the versions agree. In the four record
-files every record has an `id` equal to its key.
+files every record has an `id` equal to its key; in `AllOracles.json` every record has an `oracleId` equal to its key.
 
 | File | Keyed by | Holds |
 |---|---|---|
 | `AllSets.json` | set code (`OGN`) | the set's `id` and `uuid`, type, set size, parent set, TCGplayer group ids (`tcgplayerGroupIds`), Cardmarket expansion ids (`cardmarketExpansionIds`), and per release (`en`, `ko` for Origins / Proving Grounds / Spiritforged, and `zh-cn` for all six gallery sets) the name, date, source page and key art |
-| `AllCards.json` | card number (`OGN-119`) | the card number again as `id`, the card's `uuid` and `oracleId`, the facts every printing of the card shares (including official `text`, Equipment `effect`, `keywords`, `orientation`, and localized `names`/`subtitles`/`texts`/`effects`), its set, and the ids of its printings |
-| `AllPrintings.json` | printing id (`OGN-119a`, `OGN-119a~ko`, `OGN-119a~zh-cn`) | the printing's `id`, `uuid` and `oracleId` (its card's), set, card number, language, collector number, suffix, rarity, image link, artists, finishes, gallery, TCGplayer and Cardmarket (`cardmarketProductIds`) identifiers |
+| `AllOracles.json` | `oracleId` (UUID) | Scryfall `oracle_cards` equivalent: one canonical gameplay record per `oracleId` with canonical facts (`name`, `subtitle`, `type`, `superTypes`, `domains`, `energy`, `power`, `might`, `mightBonus`, `tags`, `text`, `effect`, `keywords`, `orientation`), `isTournamentLegal`, Scryfall-style `legalities`, `firstReleasedAt`, `cardIds`, and `printingIds` |
+| `AllCards.json` | card number (`OGN-119`) | the card number again as `id`, the card's `uuid` and `oracleId`, the facts every printing of the card shares (including official `text`, Equipment `effect`, `keywords`, `orientation`, localized `names`/`subtitles`/`texts`/`effects`, `isTournamentLegal`, and `legalities`), its set, and the ids of its printings |
+| `AllPrintings.json` | printing id (`OGN-119a`, `OGN-119a~ko`, `OGN-119a~zh-cn`) | the printing's `id`, `uuid` and `oracleId` (its card's), set, card number, language, collector number, suffix, rarity, image link, artists, finishes, `isTournamentLegal`, `legalities`, gallery, TCGplayer and Cardmarket (`cardmarketProductIds`) identifiers |
 | `AllProducts.json` | product id (`origins-booster-display`) | the sealed products: `id`, `uuid`, set, category, name, release date, TCGplayer product id, and what the product holds |
+| `Legality.json` | `asOf`, `formats`, `rotationSchedule`, `events` | formal definitions for all 5 official formats (`standard`, `two_v_two`, `korea_standard`, `limited`, `ffa`), active `legalSetIds` and `bannedOracleIds` as of `meta.date`, 2028 Standard rotation schedule, and the full chronological banlist history |
 | `AllRules.json` | `rules`, `errata`, `rulings` | Riot's official Core Rules / Tournament Rules / Patch Notes document index, core rules constants, `:rb_*:` inline symbol legend, canonical keywords, structured before/after card errata, and official Rules FAQ & Clarifications rulings mapped to `card` and `oracleId` |
 | `AllTranslations.json` | `languages`, `vocabularies`, `sets`, `oracles` | localized closed-vocabulary labels (`type`, `superTypes`, `domains`, `rarity`, `keywords`, `tags`, etc.), localized set names, and per-`oracleId` localized `names`, `subtitles`, `texts`, `effects` and `tags` across all printed languages (`en`, `ko`, `zh-cn`) |
 | `Uuids.json` | kind, then UUID | every UUID rbjson has given, live or retired, with the id of its record, the ids it had before and what replaced it (see [UUIDs](#uuids)) |
@@ -59,6 +63,8 @@ The release also attaches:
 | File | Holds |
 |---|---|
 | `AllSets.schema.json`, `AllCards.schema.json`, `AllPrintings.schema.json`, `AllProducts.schema.json` | the JSON Schema the build checked each record file against. Every field is declared |
+| `AllOracles.schema.json` | the JSON Schema of `AllOracles.json` |
+| `Legality.schema.json` | the JSON Schema of `Legality.json` |
 | `AllRules.schema.json` | the JSON Schema of `AllRules.json` |
 | `AllTranslations.schema.json` | the JSON Schema of `AllTranslations.json` |
 | `AllUuids.schema.json` | the schema of `AllUuids.json` |
@@ -462,12 +468,13 @@ the gallery import stays as the cross-check.
 - **Cardmarket ids.** Alternate arts and overnumbered prints have no Cardmarket id, because Cardmarket lists them
   under the base card's name and the base card's own product is left unmatched with them. Cardmarket's promotional
   expansions are not covered. Cardmarket's sealed products are not imported.
-- **Sealed contents.** Deck lists and counts are not stated: a case or display names what it holds without how many, and a deck has no card list. Format legality is not covered.
+- **Sealed contents.** Deck lists and counts are not stated: a case or display names what it holds without how many, and a deck has no card list.
 - **No reprint links.** A champion reprinted with the same subtitle in a later set is a separate card.
 
 ## Layout
 
 - `sets/sets.json` lists every set, with its UUID, type, set size, parent and releases (with their key art). Hand-kept, and `tools/uuids.py` writes the UUIDs.
+- `legality/{formats,events}.json` holds formal definitions for all 5 official Riftbound formats (`standard`, `two_v_two`, `korea_standard`, `limited`, `ffa`), the 2028 Standard rotation schedule, and the append-only chronological ban/unban event ledger keyed by `oracleId`.
 - `data/cards/<set>.json` holds the cards of one set, each with every printing of it. Written by the importer.
 - `review/gallery.json` lists the variants whose gallery entry disagrees with their base. Written by the importer.
 - `review/gallery-tags.json` lists the cards of one name and subtitle whose tags differ. Written by the same importer.
@@ -483,13 +490,14 @@ the gallery import stays as the cross-check.
 - `data/uuids.json` maps the identity key of every set, card, printing, sealed product and oracle ever seen to its UUID,
   and records what replaced each UUID that left (see [UUIDs](#uuids)). Written only by `tools/uuids.py`, after the
   import chain; never edited by hand.
-- `schema/{sets,cards,sealed,rules,errata,rulings,translations}.schema.json` define the file shapes.
+- `schema/{sets,cards,sealed,rules,errata,rulings,translations,legality}.schema.json` define the file shapes.
 - `schema/release/` holds unchanged copies of `dataset_release.schema.json` and `dataset_uuids.schema.json`, the two
   schemas the four datasets share. They come from AutoMana's `docs/architecture/`. `tools/release_schema.py` builds
   the schema of each release file on them.
 - `tools/` holds the importers (gallery, TCGCSV, sealed, Cardmarket, rules), `keywords.py` (text cleaning & keyword
-  extraction), `build_translations.py`, the validator, the build script (with `release_schema.py` and `uuids_file.py`,
-  which write the release schemas and `Uuids.json`), and the gallery, TCGCSV and Cardmarket fetchers.
+  extraction), `build_translations.py`, `legality.py` (format legality replay, `AllOracles.json` & `Legality.json`
+  builder, and live Riot Rules Hub banlist drift check), the validator, the build script (with `release_schema.py` and
+  `uuids_file.py`, which write the release schemas and `Uuids.json`), and the gallery, TCGCSV and Cardmarket fetchers.
 - `tests/` checks the tools against a small gallery fixture and the committed data against the schemas.
 
 ## Building
@@ -505,6 +513,7 @@ uv run python tools/import_cardmarket.py       # Cardmarket product ids, cached 
 uv run python tools/uuids.py                   # stamp every set, card, printing, oracle and sealed product UUID once, after the import chain
 uv run python tools/import_rules.py            # official rules, errata, and FAQ rulings into data/rules/, cached in .cache/rules
 uv run python tools/build_translations.py      # localized vocabularies, set names, and per-oracleId text into data/translations.json
+uv run python tools/legality.py [--online]     # validate legality/{formats,events}.json and optionally verify live EN/KO Rules Hub ban lists
 uv run python tools/validate.py [--online [--images]] [--since main]
 uv run python tools/build.py --version 0.7.0   # dist/: the release files, their schemas, gzip copies, SHA256SUMS
 uv run pytest -q

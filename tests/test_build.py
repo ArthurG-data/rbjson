@@ -15,10 +15,10 @@ import release_schema
 import uuids
 
 META = {"version": "1.0.0", "date": "2026-11-27"}
-SCHEMAS = ["AllSets.schema.json", "AllCards.schema.json", "AllPrintings.schema.json", "AllProducts.schema.json",
-           "AllUuids.schema.json"]
-JSON_ASSETS = sorted(["AllSets.json", "AllCards.json", "AllPrintings.json", "AllProducts.json", "AllUuids.json",
-                      "Uuids.json", *SCHEMAS, *release_schema.SHARED_FILES])
+SCHEMAS = ["AllSets.schema.json", "AllOracles.schema.json", "AllCards.schema.json", "AllPrintings.schema.json",
+           "AllProducts.schema.json", "Legality.schema.json", "AllUuids.schema.json"]
+JSON_ASSETS = sorted(["AllSets.json", "AllOracles.json", "AllCards.json", "AllPrintings.json", "AllProducts.json",
+                      "Legality.json", "AllUuids.json", "Uuids.json", *SCHEMAS, *release_schema.SHARED_FILES])
 
 
 @functools.cache
@@ -35,7 +35,7 @@ def test_a_build_writes_every_release_asset(tmp_path):
     build.write(build.assets(outputs()), tmp_path)
     assert sorted(p.name for p in tmp_path.iterdir()) == sorted(
         JSON_ASSETS + [f"{name}.gz" for name in JSON_ASSETS] + ["SHA256SUMS"])
-    assert len(list(tmp_path.iterdir())) == 27
+    assert len(list(tmp_path.iterdir())) == 35
 
 
 def test_the_four_record_files_carry_contract_version_2_and_the_registries_do_not():
@@ -44,6 +44,8 @@ def test_the_four_record_files_carry_contract_version_2_and_the_registries_do_no
         assert docs[name]["meta"] == {**META, "contractVersion": 2}
     assert docs["Uuids.json"]["meta"] == {**META, "uuidsVersion": 1}
     assert docs["AllUuids.json"]["meta"] == META
+    assert docs["AllOracles.json"]["meta"] == META
+    assert docs["Legality.json"]["meta"] == META
 
 
 def test_the_old_registry_keeps_its_shape_with_exactly_four_kinds_each_of_keys_and_bridges():

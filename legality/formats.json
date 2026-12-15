@@ -1,0 +1,159 @@
+{
+  "formats": [
+    {
+      "id": "standard",
+      "name": "Standard Constructed",
+      "region": "global",
+      "description": "Primary sanctioned 1v1 Constructed format. All released sets are legal until Standard set rotation begins in 2028.",
+      "releaseLanguage": "any",
+      "allowedLanguages": [
+        "en",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "zh-cn"
+      ],
+      "deckRules": {
+        "legendCount": 1,
+        "mainDeckSize": 40,
+        "runeDeckSize": 12,
+        "battlefieldCount": 3,
+        "sideboardMax": 8,
+        "maxCopies": 3,
+        "usesBanList": true
+      },
+      "source": "https://playriftbound.com/en-us/rules-hub/"
+    },
+    {
+      "id": "two_v_two",
+      "name": "2v2 Constructed",
+      "region": "global",
+      "description": "Sanctioned two-versus-two Constructed format. Uses all Standard Constructed bans plus 2v2-specific Legend bans (Master Yi, Wuju Bladesman).",
+      "releaseLanguage": "any",
+      "allowedLanguages": [
+        "en",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "zh-cn"
+      ],
+      "deckRules": {
+        "legendCount": 1,
+        "mainDeckSize": 40,
+        "runeDeckSize": 12,
+        "battlefieldCount": 3,
+        "sideboardMax": 8,
+        "maxCopies": 3,
+        "usesBanList": true
+      },
+      "source": "https://playriftbound.com/en-us/rules-hub/"
+    },
+    {
+      "id": "korea_standard",
+      "name": "Korea Constructed",
+      "region": "korea",
+      "description": "Release-paced Korean Constructed format covering sets released in Korea (Origins, Proving Grounds, Spiritforged) with Korea's regional ban list.",
+      "releaseLanguage": "ko",
+      "allowedLanguages": [
+        "ko"
+      ],
+      "deckRules": {
+        "legendCount": 1,
+        "mainDeckSize": 40,
+        "runeDeckSize": 12,
+        "battlefieldCount": 3,
+        "sideboardMax": 8,
+        "maxCopies": 3,
+        "usesBanList": true
+      },
+      "source": "https://playriftbound.com/ko-kr/rules-hub/"
+    },
+    {
+      "id": "limited",
+      "name": "Limited",
+      "region": "global",
+      "description": "Sealed Deck and Booster Draft formats built from opened packs. No constructed ban list or 3-copy limit applies.",
+      "releaseLanguage": "any",
+      "allowedLanguages": [
+        "en",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "zh-cn"
+      ],
+      "deckRules": {
+        "legendCount": null,
+        "mainDeckSize": 25,
+        "runeDeckSize": 12,
+        "battlefieldCount": 3,
+        "sideboardMax": null,
+        "maxCopies": null,
+        "usesBanList": false
+      },
+      "source": "https://playriftbound.com/en-us/rules-hub/"
+    },
+    {
+      "id": "ffa",
+      "name": "Free-for-All",
+      "region": "global",
+      "description": "Multiplayer Free-for-All Constructed format (3-player Skirmish and 4-player War). Uses standard deck construction without a constructed ban list.",
+      "releaseLanguage": "any",
+      "allowedLanguages": [
+        "en",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "zh-cn"
+      ],
+      "deckRules": {
+        "legendCount": 1,
+        "mainDeckSize": 40,
+        "runeDeckSize": 12,
+        "battlefieldCount": 3,
+        "sideboardMax": null,
+        "maxCopies": 3,
+        "usesBanList": false
+      },
+      "source": "https://playriftbound.com/en-us/rules-hub/"
+    }
+  ],
+  "rotationSchedule": {
+    "plannedYear": 2028,
+    "appliesTo": [
+      "standard"
+    ],
+    "trigger": "Set 10 release",
+    "status": "announced",
+    "description": "Starting in 2028, Riot intends to introduce Standard Constructed set rotation: Sets 1-5 (Origins through Radiance, including Proving Grounds) rotate out when Set 10 releases, leaving Set 6 (Legacy) onward legal.",
+    "source": "https://playriftbound.com/en-us/rules-hub/",
+    "blocks": [
+      {
+        "id": "block-1",
+        "label": "Sets 1-5 (Origins - Radiance)",
+        "sets": [
+          "OGN",
+          "OGS",
+          "SFD",
+          "UNL",
+          "VEN",
+          "RAD"
+        ],
+        "rotatesOutWith": "Set 10 (2028)",
+        "status": "active"
+      },
+      {
+        "id": "block-2",
+        "label": "Set 6+ (Legacy onward)",
+        "sets": [
+          "LGC"
+        ],
+        "rotatesOutWith": null,
+        "status": "upcoming"
+      }
+    ]
+  }
+}
