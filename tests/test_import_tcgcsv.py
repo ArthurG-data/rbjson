@@ -227,3 +227,24 @@ def test_an_image_is_probed_once_and_kept_in_the_record(monkeypatch):
     assert [has(5), has(7), has(8), has(7)] == [True, True, False, True]
     assert record == {5, 7} and len(asked) == 2
     assert import_tcgcsv.image_check({5}, probe=False)(7) is False
+
+
+def test_product_to_set_routes_singles_out_of_an_umbrella_group():
+    sets = [
+        {"id": "SGN", "type": "box", "collectorNumberMax": 3, "releases": [{"language": "en", "name": "Secret Garden"}]},
+    ]
+    groups = [{"groupId": 24977, "name": "Riftbound Bundles", "abbreviation": "RFTB"}]
+    products = [
+        Product(710874, 24977, "Lillia, Bashful Bloom", {"Number": "001/003", "Rarity": "Promo"}),
+        Product(999999, 24977, "Mystery Promo", {"Number": "001/001", "Rarity": "Promo"}),
+    ]
+    files: dict = {}
+    result = import_tcgcsv.apply(files, sets, groups, lambda gid: products, {}, product_to_set={710874: "SGN"})
+    assert "SGN" in files and files["SGN"]["cards"][0]["printings"][0]["id"] == "SGN-001"
+    assert result["review"]["unmatched_groups"] == [
+        {"groupId": 24977, "name": "Riftbound Bundles", "abbreviation": "RFTB", "singles": 1}
+    ]
+    # Once all singles in the umbrella group are routed, the group leaves review/unmatched_groups.
+    files2: dict = {}
+    result2 = import_tcgcsv.apply(files2, sets, groups, lambda gid: products[:1], {}, product_to_set={710874: "SGN"})
+    assert result2["review"]["unmatched_groups"] == []

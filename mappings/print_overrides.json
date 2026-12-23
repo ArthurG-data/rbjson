@@ -1,5 +1,5 @@
 {
-  "description": "Curated editorial overrides for TCGplayer (category 89) printing import: stamp finishes that TCGplayer has never priced, and product number/variant fixes for misprinted TCGCSV entries.",
+  "description": "Curated editorial overrides for TCGplayer (category 89) printing and sealed import: stamp finishes that TCGplayer has never priced, product number/variant fixes for misprinted TCGCSV entries, and per-product set routing for umbrella TCGplayer groups (e.g. group 24977 'Riftbound Bundles' / RFTB).",
   "stampFinishes": {
     "metal-best-of": [
       "foil"
@@ -19,5 +19,42 @@
       "number": "176*/167",
       "note": "TCGplayer lists Jarvan IV, Exemplar of Demacia (Signature) with typo 179*/167 (Aphelios's number); Exemplar of Demacia is RAD-176."
     }
+  },
+  "productToSet": {
+    "658333": "RWB",
+    "670598": "RWB",
+    "672073": "RWB",
+    "672083": "RWB",
+    "672088": "RWB",
+    "710238": "SGN",
+    "710873": "SGN",
+    "710874": "SGN",
+    "710875": "SGN",
+    "716007": "T12025",
+    "716008": "T12025",
+    "716010": "T12025",
+    "716012": "T12025",
+    "716013": "T12025",
+    "716015": "T12025",
+    "716016": "T12025",
+    "716018": "T12025",
+    "716020": "T12025",
+    "716021": "T12025",
+    "716022": "T12025",
+    "716024": "T12025",
+    "716026": "T12025",
+    "716028": "T12025",
+    "716034": "T12025",
+    "716035": "T12025",
+    "716036": "T12025",
+    "722659": "RWB",
+    "722660": "RWB",
+    "722662": "RWB",
+    "732649": "RXKDA",
+    "732651": "RXKDA",
+    "732652": "RXKDA",
+    "732653": "RXKDA",
+    "732654": "RXKDA",
+    "732655": "RXKDA"
   }
 }

@@ -80,6 +80,12 @@ def product_overrides(path: Path = PRINT_OVERRIDES) -> dict[int, dict[str, str]]
     return out
 
 
+def product_to_set(path: Path = PRINT_OVERRIDES) -> dict[int, str]:
+    """{tcgplayer_product_id: set_id} routing products from umbrella TCGCSV groups into their rbjson set."""
+    raw = load_print_overrides(path).get("productToSet", {})
+    return {int(pid_str): str(set_id) for pid_str, set_id in raw.items()}
+
+
 def load_cardmarket_overrides(path: Path = CARDMARKET_OVERRIDES) -> dict[str, Any]:
     """Load mappings/cardmarket_overrides.json."""
     if not path.exists():
@@ -121,6 +127,11 @@ def validate(
     tcg_product_ids = {
         pid
         for p in printings.values()
+        for pid in p.get("identifiers", {}).get("tcgplayerProductIds", [])
+    }
+    sealed_tcg_product_ids = {
+        pid
+        for p in products.values()
         for pid in p.get("identifiers", {}).get("tcgplayerProductIds", [])
     }
 
@@ -171,6 +182,20 @@ def validate(
             if pid_int not in tcg_product_ids:
                 errors.append(
                     f"mappings/print_overrides.json: TCGplayer product {pid_int} no longer appears on any printing"
+                )
+        for pid_str, target_set in po.get("productToSet", {}).items():
+            try:
+                pid_int = int(pid_str)
+            except ValueError:
+                errors.append(f"mappings/print_overrides.json: productToSet key {pid_str!r} is not an integer")
+                continue
+            if target_set not in set_ids:
+                errors.append(
+                    f"mappings/print_overrides.json: productToSet[{pid_str}] names unknown set {target_set!r}"
+                )
+            if pid_int not in tcg_product_ids and pid_int not in sealed_tcg_product_ids:
+                errors.append(
+                    f"mappings/print_overrides.json: productToSet[{pid_int}] no longer appears on any printing or sealed product"
                 )
 
     # 3. mappings/cardmarket_overrides.json
@@ -271,6 +296,7 @@ def summary() -> dict[str, int]:
         "galleryCorrections": len(gal),
         "stampFinishes": len(po.get("stampFinishes", {})),
         "tcgplayerProductOverrides": len(po.get("productOverrides", {})),
+        "tcgplayerProductToSet": len(po.get("productToSet", {})),
         "cardmarketProductOverrides": len(cm.get("productToPrinting", {})),
         "cardmarketSealedOverrides": len(cm.get("sealedProductToId", {})),
         "cardmarketIgnored": len(cm.get("ignoreProducts", [])),

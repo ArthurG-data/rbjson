@@ -45,7 +45,7 @@
     "riot-rules-hub": {
       "name": "Riot Riftbound Rules Hub & Patch Notes",
       "url": "https://playriftbound.com/en-us/rules-hub/",
-      "fetchedAt": "2026-12-15",
+      "fetchedAt": "2026-12-23",
       "counts": {
         "documents": 22,
         "keywords": 34,
@@ -57,9 +57,9 @@
     "tcgcsv-89": {
       "name": "TCGCSV (TCGplayer Category 89 — Riftbound)",
       "url": "https://tcgcsv.com/tcgplayer/89/groups",
-      "fetchedAt": "2026-12-15",
+      "fetchedAt": "2026-12-23",
       "counts": {
-        "groups": 15,
+        "groups": 11,
         "singles": 1814,
         "mintedPrintings": 415,
         "sealed": 85

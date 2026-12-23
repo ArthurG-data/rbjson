@@ -259,3 +259,38 @@ def test_a_gallery_that_gives_the_printed_tags_in_another_order_has_caught_up():
     notes, problems = import_gallery.correction_notes([_tagged("SFD-230/221", ["Yordle", "Teemo", "Bandle City"])], fixes)
     assert notes == ["mappings/gallery_corrections.json: the gallery now gives SFD-230 its printed tags; remove the correction"]
     assert problems == []
+
+
+def test_union_pages_deduplicates_repeated_entries_within_the_first_page():
+    import gallery
+
+    def page(*ids):
+        return {"pageProps": {"page": {"blades": [{"type": gallery.BLADE, "cards": {"items": [{"id": i} for i in ids]}}]}}}
+
+    merged = gallery.union_pages(page("a", "b", "a"), page("b", "c"))
+    assert [e["id"] for e in gallery.cards(gallery.blade(merged))] == ["a", "b", "c"]
+
+
+def test_next_data_extracts_embedded_gallery_props_and_fetch_retries_until_expected_ids_appear(monkeypatch):
+    import gallery
+
+    blade = {"type": gallery.BLADE, "cards": {"items": [{"id": "a"}]}}
+    html = f'<html><script id="__NEXT_DATA__" type="application/json">{{"props":{{"pageProps":{{"page":{{"blades":[{json.dumps(blade)}]}}}}}}}}</script></html>'
+    assert [e["id"] for e in gallery.cards(gallery.blade(gallery.next_data(html)))] == ["a"]
+    assert gallery.next_data("<html></html>") is None
+
+    snapshots = [
+        {"pageProps": {"page": {"blades": [{"type": gallery.BLADE, "cards": {"items": [{"id": "a"}]}}]}}},
+        {"pageProps": {"page": {"blades": [{"type": gallery.BLADE, "cards": {"items": [{"id": "a"}, {"id": "b"}]}}]}}},
+    ]
+    calls = []
+
+    def fake_page(locale):
+        calls.append(locale)
+        return snapshots[min(len(calls) - 1, len(snapshots) - 1)]
+
+    monkeypatch.setattr(gallery, "_page", fake_page)
+    sleeps = []
+    got = gallery.fetch("ko-kr", expect_ids={"a", "b"}, retries=2, retry_delay=5.0, sleep=sleeps.append)
+    assert [e["id"] for e in gallery.cards(got)] == ["a", "b"]
+    assert len(calls) == 2 and sleeps == [5.0]

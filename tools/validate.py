@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import sys
 import tempfile
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -41,15 +42,26 @@ IMAGE_WORKERS = 6
 
 def online_errors(sets: list[dict], files: dict[str, dict], images: bool = False,
                   sealed: dict[str, dict] | None = None,
-                  legality_data: tuple[dict, dict] | None = None) -> list[str]:
+                  legality_data: tuple[dict, dict] | None = None,
+                  *, retries: int = 0, retry_delay: float = 20.0, sleep=time.sleep) -> list[str]:
     printings = rbjson.flatten(sets, files)["printings"]
     errors: list[str] = []
     english = {e["id"]: e for e in gallery.cards(gallery.fetch("en-us"))}
     for lang in sorted({p["language"] for p in printings.values()}):
         tag = "" if lang == "en" else f"{lang} "
+        locale = "en-us" if lang == "en" else gallery.LOCALE[lang]
         by_gallery = {p["identifiers"]["galleryId"]: pid for pid, p in printings.items()
                       if p["language"] == lang and p["source"] == "riot-gallery"}
-        entries = english if lang == "en" else {e["id"]: e for e in gallery.cards(gallery.fetch(gallery.LOCALE[lang]))}
+        entries = english if lang == "en" else {e["id"]: e for e in gallery.cards(gallery.fetch(locale))}
+        # Riot's Next.js ISR / Netlify Durable Cache occasionally omits 1-2 random cards for one TTL window (~15-60s).
+        # Retry only when expected entries appear gone, unioning across fresh renders before failing.
+        for _ in range(retries):
+            if all(gid in entries for gid in by_gallery):
+                break
+            if retry_delay > 0:
+                sleep(retry_delay)
+            for e in gallery.cards(gallery.fetch(locale)):
+                entries.setdefault(e["id"], e)
         errors += [f"printing {pid}: {tag}gallery entry {gid} is gone" for gid, pid in by_gallery.items() if gid not in entries]
         # English lists every entry as a printing; another language only the entries whose image differs
         wanted = {gid for gid, e in entries.items()
@@ -196,7 +208,7 @@ def main() -> None:
                             rules, translations, legality_data,
                             check_decisions=True, sources_doc=sources.load())
     if not errors and args.online:
-        errors = online_errors(sets, files, args.images, sealed, legality_data)
+        errors = online_errors(sets, files, args.images, sealed, legality_data, retries=2)
     if errors:
         print("\n".join(errors), file=sys.stderr)
         sys.exit(1)

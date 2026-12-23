@@ -10902,7 +10902,6 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true,
           "promoTypes": [
             "metal",
             "organized_play",
@@ -11273,7 +11272,6 @@
           "finishes": [
             "nonfoil"
           ],
-          "finishesInferred": true,
           "promoTypes": [
             "metal",
             "organized_play",

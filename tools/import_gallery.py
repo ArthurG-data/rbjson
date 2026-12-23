@@ -365,18 +365,28 @@ def main() -> None:
     sets_list = rbjson.load_sets()
     known = {s["id"] for s in sets_list}
     releases = {s["id"]: {r["language"] for r in s["releases"]} for s in sets_list}
-    g = gallery.fetch("en-us", args.cache, args.refresh)
+    existing_cards = rbjson.load_cards()
+    expected_en = {
+        p["identifiers"]["galleryId"]
+        for body in existing_cards.values()
+        for c in body["cards"]
+        for p in c["printings"]
+        if p.get("source") == "riot-gallery" and rbjson.language(p) == "en"
+    }
+    retries = 3 if args.refresh else 0
+    g = gallery.fetch("en-us", args.cache, args.refresh, expect_ids=expected_en, retries=retries)
     for s in gallery.sets(g):
         if s["id"] not in known:
             print(f"new set {s['id']} ({s['name']}, {s['collectorNumberMax']} cards): add it to sets/sets.json")
     english = gallery.cards(g)
+    expected_loc = {e["id"] for e in english}
     corrections = load_corrections()
     notes, problems = correction_notes(english, corrections)
     files, unknown, disagreements = build_files(english, known, corrections=corrections)
     problems += unknown
     for locale in args.locale or LOCALES:
         language = gallery.language(locale)
-        loc_gallery = gallery.fetch(locale, args.cache, args.refresh)
+        loc_gallery = gallery.fetch(locale, args.cache, args.refresh, expect_ids=expected_loc, retries=retries)
         loc_set_names = {s["id"]: s["name"] for s in gallery.sets(loc_gallery)}
         added, found = merge_locale(files, english, gallery.cards(loc_gallery), language,
                                     releases=releases, set_names=loc_set_names)
@@ -386,7 +396,7 @@ def main() -> None:
         for locale, count in probe_unmerged_locales(english, args.cache, args.refresh).items():
             if count:
                 notes.append(f"monitored locale {locale} now serves {count} non-English card images: add it to LOCALES")
-    rest = others(rbjson.load_cards(), files, {s["id"] for s in gallery.sets(g)})
+    rest = others(existing_cards, files, {s["id"] for s in gallery.sets(g)})
     kept = {stem: body for stem, body in rest.items() if body is not None}
     for stem, body in {**kept, **files}.items():
         rbjson.dump(rbjson.CARDS / f"{stem}.json", body)

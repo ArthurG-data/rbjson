@@ -95,3 +95,16 @@ def test_a_repeated_name_gets_its_product_id_so_ids_stay_unique():
                 {"id": "a", "identifiers": {"tcgplayerProductIds": [2]}}]
     import_sealed._dedupe_ids(products)
     assert [p["id"] for p in products] == ["a", "a-2"]
+
+
+def test_product_to_set_routes_sealed_from_an_umbrella_group_and_uses_the_sets_release_date():
+    sets = [{"id": "SGN", "releases": [{"language": "en", "name": "Secret Garden", "releaseDate": "2025-07-30"}]}]
+    groups = [{"groupId": 24977, "name": "Riftbound Bundles", "abbreviation": "RFTB", "publishedOn": "2026-12-01T00:00:00"}]
+    products = [
+        Product(710238, 24977, "Secret Garden Box", {}, None),
+        Product(738952, 24977, "Riftbound: Worlds Bundle 2026", {}, None),
+    ]
+    by_set, review = import_sealed.build(sets, groups, lambda gid: products, product_to_set={710238: "SGN"})
+    assert [p["id"] for p in by_set["SGN"]] == ["secret-garden-box"]
+    assert by_set["SGN"][0]["releaseDate"] == "2025-07-30"
+    assert review == [{"productId": 738952, "groupId": 24977, "group": "RFTB", "name": "Riftbound: Worlds Bundle 2026"}]
