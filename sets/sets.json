@@ -311,9 +311,6 @@
         "releaseDate": "2025-10-28",
         "source": "https://tcgcsv.com/tcgplayer/89/24502/products"
       }
-    ],
-    "tcgplayerGroupIds": [
-      24502
     ]
   },
   {
@@ -332,9 +329,6 @@
     ],
     "cardmarketExpansionIds": [
       6681
-    ],
-    "tcgplayerGroupIds": [
-      24797
     ]
   },
   {
@@ -353,9 +347,6 @@
     ],
     "cardmarketExpansionIds": [
       6705
-    ],
-    "tcgplayerGroupIds": [
-      24861
     ]
   },
   {
@@ -392,9 +383,6 @@
     ],
     "cardmarketExpansionIds": [
       6938
-    ],
-    "tcgplayerGroupIds": [
-      24943
     ]
   }
 ]

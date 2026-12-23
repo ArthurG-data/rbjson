@@ -21,10 +21,12 @@ import argparse
 import collections
 import re
 
+import decisions
 import rbjson
 import tcgcsv
 
 CACHE = rbjson.ROOT / ".cache" / "tcgcsv"
+PRODUCT_TO_SET: dict[int, str] = decisions.product_to_set()
 REVIEW = rbjson.ROOT / "review" / "sealed.json"
 
 # (regex on the product name, category). First match wins, so containers come before what they contain.
@@ -56,16 +58,32 @@ def release_date(group: dict, released_on: str | None) -> str | None:
     return released_on or (group.get("publishedOn") or "")[:10] or None
 
 
-def build(sets: list[dict], groups: list[dict], products_of) -> tuple[dict[str, list[dict]], list[dict]]:
+def build(
+    sets: list[dict],
+    groups: list[dict],
+    products_of,
+    product_to_set: dict[int, str] | None = None,
+) -> tuple[dict[str, list[dict]], list[dict]]:
     """({set id: products}, review entries). ``products_of(group_id)`` lists a group's products."""
+    set_ids = {s["id"] for s in sets}
     set_of_group = {gid: s["id"] for s in sets for gid in s.get("tcgplayerGroupIds", [])}
+    set_release_date = {
+        s["id"]: next(
+            (r["releaseDate"] for r in s.get("releases", []) if r.get("language", "en") == "en" and r.get("releaseDate")),
+            None,
+        )
+        for s in sets
+    }
+    routed_sets = PRODUCT_TO_SET if product_to_set is None else product_to_set
     by_set: dict[str, list[dict]] = collections.defaultdict(list)
     review = []
     for g in sorted(groups, key=lambda g: g["groupId"]):
-        set_id = set_of_group.get(g["groupId"])
+        group_set_id = set_of_group.get(g["groupId"])
         for p in sorted(products_of(g["groupId"]), key=lambda p: p.product_id):
             if p.is_single:
                 continue
+            routed_set_id = routed_sets.get(p.product_id)
+            set_id = routed_set_id if routed_set_id in set_ids else group_set_id
             if set_id is None:
                 review.append({"productId": p.product_id, "groupId": g["groupId"],
                                "group": g.get("abbreviation"), "name": p.name})
@@ -75,7 +93,9 @@ def build(sets: list[dict], groups: list[dict], products_of) -> tuple[dict[str, 
                        "identifiers": {"tcgplayerProductIds": [p.product_id]},
                        "contentsStatus": "unknown", "contents": {},
                        "sources": [f"https://www.tcgplayer.com/product/{p.product_id}"]}
-            if released := release_date(g, p.released_on):
+            # Umbrella groups carry the umbrella group's publishedOn date rather than the bundle's release date.
+            fallback_date = set_release_date.get(set_id) if group_set_id is None else None
+            if released := (p.released_on or fallback_date or release_date(g, None)):
                 product["releaseDate"] = released
             if category in ("booster_pack", "sleeved_booster_pack"):
                 product["contents"]["pool"] = [{"set": set_id}]

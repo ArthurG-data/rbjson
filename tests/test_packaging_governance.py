@@ -75,6 +75,7 @@ def test_decisions_detects_dead_print_override_and_conflicting_cardmarket_overri
     bad_print.write_text(json.dumps({
         "stampFinishes": {"metal-best-of": ["foil"]},
         "productOverrides": {"999999999": {"number": "001/298"}},
+        "productToSet": {"888888888": "UNKNOWN_SET"},
     }), encoding="utf-8")
 
     bad_cm = tmp_path / "cardmarket_overrides.json"
@@ -88,6 +89,8 @@ def test_decisions_detects_dead_print_override_and_conflicting_cardmarket_overri
 
     errors = decisions.validate(sets, files, sealed, print_path=bad_print, cardmarket_path=bad_cm)
     assert any("999999999" in e for e in errors)
+    assert any("UNKNOWN_SET" in e for e in errors)
+    assert any("888888888" in e for e in errors)
     assert any("NOPE" in e for e in errors)
     assert any("both ignoreProducts and productToPrinting" in e for e in errors)
     assert any("DOES-NOT-EXIST" in e for e in errors)

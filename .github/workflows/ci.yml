@@ -89,12 +89,21 @@ jobs:
           while read -r _ name; do
             files+=("dist/$name")
           done < dist/SHA256SUMS
+          # Any SemVer pre-release tag (e.g. v0.8.0-rc1) must stay marked as a prerelease and must never
+          # displace releases/latest (which stays on the last stable release until cutover).
+          release_flags=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then
+            release_flags=(--prerelease --latest=false)
+          fi
           if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
             gh release upload "$GITHUB_REF_NAME" "${files[@]}" --clobber
+            if [[ "$GITHUB_REF_NAME" == *-* ]]; then
+              gh release edit "$GITHUB_REF_NAME" --prerelease --latest=false
+            fi
           elif [ -f dist/CHANGES.md ]; then
-            gh release create "$GITHUB_REF_NAME" "${files[@]}" --notes-file dist/CHANGES.md
+            gh release create "$GITHUB_REF_NAME" "${files[@]}" "${release_flags[@]}" --notes-file dist/CHANGES.md
           else
-            gh release create "$GITHUB_REF_NAME" "${files[@]}" --generate-notes
+            gh release create "$GITHUB_REF_NAME" "${files[@]}" "${release_flags[@]}" --generate-notes
           fi
         env:
           GH_TOKEN: ${{ github.token }}

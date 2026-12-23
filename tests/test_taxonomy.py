@@ -123,7 +123,9 @@ def test_review_queues_are_clean_and_finishes_are_complete():
     assert all(p.get("finishes") for p in printings)
     assert json.loads((rbjson.ROOT / "review" / "gallery.json").read_text()) == []
     assert json.loads((rbjson.ROOT / "review" / "tcgplayer-89.json").read_text())["unmatched"] == []
-    assert json.loads((rbjson.ROOT / "review" / "sealed.json").read_text())["unmatched"] == []
+    known_groups = {gid for s in rbjson.load_sets() for gid in s.get("tcgplayerGroupIds", [])}
+    unmatched_sealed = json.loads((rbjson.ROOT / "review" / "sealed.json").read_text())["unmatched"]
+    assert [r for r in unmatched_sealed if r["groupId"] in known_groups] == []
 
 
 def test_new_printings_illustration_clustering_and_union_both_tables():

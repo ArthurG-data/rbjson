@@ -115,3 +115,31 @@ def test_validate_checks_history_even_when_a_uuid_is_missing():
     before["sets"]["keys"]["id:ZZZ"] = "00000000-0000-0000-0000-000000000000"
     found = validate.offline_errors(sets, files, sealed, registry, before)
     assert found == ["set id:ZZZ: its uuid 00000000-0000-0000-0000-000000000000 was dropped from data/uuids.json"]
+
+
+def test_online_errors_retries_transient_gallery_omissions_before_failing(monkeypatch):
+    def printing(pid, gid, **extra):
+        return {"id": pid, "collectorNumber": 1, "rarity": "common", "image": "https://r/1.png", "source": "riot-gallery",
+                "identifiers": {"galleryId": gid, "publicCode": "OGN-001/298"}, **extra}
+
+    files = {"OGN": {"cards": [{"number": "OGN-001", "name": "x", "printings": [
+        printing("OGN-001", "ogn-001-298"), printing("OGN-001~ko", "ogn-001-298", language="ko")]}]}}
+    en = [{"id": "ogn-001-298", "cardImage": {"url": "https://r/1.png"}}]
+    ko_reads = [[], [{"id": "ogn-001-298", "cardImage": {"url": "https://r/ko-1.png"}}]]
+    ko_calls = 0
+
+    def fake_fetch(locale):
+        nonlocal ko_calls
+        if locale == "en-us":
+            return {"cards": {"items": en}}
+        idx = min(ko_calls, len(ko_reads) - 1)
+        ko_calls += 1
+        return {"cards": {"items": ko_reads[idx]}}
+
+    monkeypatch.setattr(validate.gallery, "fetch", fake_fetch)
+    monkeypatch.setattr(validate, "product_errors", lambda *a: [])
+    monkeypatch.setattr(validate, "cardmarket_errors", lambda *a: [])
+    monkeypatch.setattr(validate, "set_art_errors", lambda *a: [])
+    sleeps = []
+    assert validate.online_errors([{"id": "OGN"}], files, retries=2, retry_delay=1.0, sleep=sleeps.append) == []
+    assert ko_calls == 2 and sleeps == [1.0]

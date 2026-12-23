@@ -58,6 +58,7 @@ FALLBACK_RARITY = "showcase"
 # Curated editorial overrides loaded from mappings/print_overrides.json (tools/decisions.py).
 STAMP_FINISHES = decisions.stamp_finishes()
 PRODUCT_OVERRIDES: dict[int, dict[str, str]] = decisions.product_overrides()
+PRODUCT_TO_SET: dict[int, str] = decisions.product_to_set()
 
 # Official token face definitions for faces that do not appear as standalone single-sided gallery tokens
 # (verified against official Riot card reminder text in data/cards/).
@@ -518,7 +519,7 @@ def image_check(record: set[int], probe: bool):
 
 
 def apply(files: dict[str, dict], sets: list[dict], groups: list[dict], products_of, finishes: dict[int, set[str]],
-          has_image=lambda pid: False) -> dict:
+          has_image=lambda pid: False, product_to_set: dict[int, str] | None = None) -> dict:
     """Write the product ids, finishes, images, treatments and group ids into ``files`` and ``sets`` in place; returns
     the review document and counts. ``products_of(group_id)`` lists a group's products; ``has_image(product id)`` says
     whether TCGplayer serves its image."""
@@ -553,19 +554,24 @@ def apply(files: dict[str, dict], sets: list[dict], groups: list[dict], products
     for p in by_key.values():
         p.get("identifiers", {}).pop("tcgplayerProductIds", None)
         p.pop("tcgplayer", None)
+    routed_sets = PRODUCT_TO_SET if product_to_set is None else product_to_set
     for s in sets:
         s.pop("tcgplayerGroupIds", None)
     for group in sorted(groups, key=lambda g: g["groupId"]):
-        set_entry = set_codes.get(group.get("abbreviation") or "")
-        if set_entry is None:
-            products = products_of(group["groupId"])
-            review["unmatched_groups"].append({
-                "groupId": group["groupId"], "name": group["name"], "abbreviation": group.get("abbreviation"),
-                "singles": sum(1 for p in products if p.is_single)})
-            counts["unmatched_group_singles"] += sum(1 for p in products if p.is_single)
-            continue
-        set_entry.setdefault("tcgplayerGroupIds", []).append(group["groupId"])
+        group_set = set_codes.get(group.get("abbreviation") or "")
+        if group_set is not None:
+            group_set.setdefault("tcgplayerGroupIds", []).append(group["groupId"])
+        unrouted_singles = 0
+        routed_any = False
         for product in sorted(products_of(group["groupId"]), key=lambda p: p.product_id):
+            routed_code = routed_sets.get(product.product_id)
+            set_entry = set_codes.get(routed_code) if routed_code else group_set
+            if set_entry is None:
+                if product.is_single:
+                    unrouted_singles += 1
+                continue
+            if group_set is None:
+                routed_any = True
             if not product.is_single:
                 counts["sealed"] += 1
                 continue
@@ -595,6 +601,11 @@ def apply(files: dict[str, dict], sets: list[dict], groups: list[dict], products
             if found:
                 printing["finishes"] = sorted(set(printing.get("finishes", [])) | found)
             counts["matched"] += 1
+        if group_set is None and (unrouted_singles or not routed_any):
+            review["unmatched_groups"].append({
+                "groupId": group["groupId"], "name": group["name"], "abbreviation": group.get("abbreviation"),
+                "singles": unrouted_singles})
+            counts["unmatched_group_singles"] += unrouted_singles
     counts["finishes_inferred"] = _infer_stamp_finishes(by_key) + _infer_remaining_finishes(files, sets)
     counts["images_from_tcgplayer"] = add_images(by_key.values(), has_image)
     minter.sort()
