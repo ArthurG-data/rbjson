@@ -225,8 +225,8 @@ def test_check_losses_passes_on_growth_and_catches_drops():
 
 
 def test_check_losses_passes_against_v070_when_tag_exists():
-    if not changelog.latest_release_tag():
-        pytest.skip("no v* tag in shallow checkout")
+    if not changelog._git(["rev-parse", "--verify", "v0.7.0^{commit}"]):
+        pytest.skip("v0.7.0 tag not present in shallow checkout")
     before = changelog.load_snapshot_at("v0.7.0")
     after = changelog.load_current()
     assert check_losses.losses(check_losses.metrics(before), check_losses.metrics(after)) == []
